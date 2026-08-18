@@ -135,7 +135,7 @@ export default function ActivityDetailPage() {
           )}
           {islam.hadith && (
             <p className="mt-3">
-              {islam.hadith.text} — {islam.hadith.collection} {islam.hadith.reference}
+              {islam.hadith.text} ({islam.hadith.collection} {islam.hadith.reference})
               {islam.hadith.authenticationInformation
                 ? ` (${islam.hadith.authenticationInformation})`
                 : ""}
@@ -170,7 +170,7 @@ export default function ActivityDetailPage() {
 
 function Info({ label, value }: { label: string; value: string }) {
   return (
-    <div className="rounded-2xl bg-white p-4">
+    <div className="min-w-0 rounded-[1.6rem] bg-white p-5 shadow-[0_10px_24px_rgba(27,43,75,0.06)]">
       <dt className="text-sm text-navy/60">{label}</dt>
       <dd className="font-semibold">{value}</dd>
     </div>

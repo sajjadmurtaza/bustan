@@ -1,6 +1,6 @@
 {
   "loadingWorld": "Dünyan açılıyor…",
-  "loadingPath": "Yol bulunuyor…",
+  "loadingPath": "Misk maceranı arıyor…",
   "loadingGarden": "Bahçen bulunuyor…",
   "home": {
     "welcome": "Merhaba {name}!",
@@ -76,6 +76,8 @@
     "addPiece": "Parça ekle",
     "testIt": "Dene",
     "findPair": "Eşini bul.",
+    "findShadow": "Gölgeyi bul.",
+    "shadowOf": "{picture} gölgesi",
     "notice": "Ne görüyorsun?",
     "stand": "Dur",
     "reach": "Uzan",
@@ -104,7 +106,22 @@
     "longCloud": "Uzun bulut",
     "tinyCloud": "Küçük bulut",
     "cardBack": "Kart",
-    "tryThePot": "Saksıyı dene."
+    "tryThePot": "Saksıyı dene.",
+    "pathStart": "Başla",
+    "pathFinish": "Bitiş",
+    "notYetStep": "Henüz değil. {step}",
+    "towerVoice": "Yüksek yap!",
+    "bottomBlock": "Alt blok",
+    "middleBlock": "Orta blok",
+    "topBlock": "Üst blok",
+    "testTower": "Dokun",
+    "towerHeld": "Ayakta!",
+    "carVoice": "Araba yap!",
+    "carBody": "Araba gövdesi",
+    "leftWheel": "Sol teker",
+    "rightWheel": "Sağ teker",
+    "testCar": "Yuvarla",
+    "carRolled": "Yuvarlandı!"
   },
   "play": {
     "prompt": "Büyükten küçüğe",
@@ -149,7 +166,7 @@
   "grow": {
     "look": "Bak! Büyüdü!",
     "tapPlant": "Bahçede yeni bitki",
-    "seeWorld": "Dünyayı gör"
+    "seeWorld": "Bahçeni gör"
   },
   "away": {
     "finished": "Şimdi SEN!",
@@ -177,7 +194,7 @@
     "sentence": "Bir cümle, istersen",
     "didIt": "Yaptım",
     "notThisTime": "Bu sefer değil",
-    "grow": "Bak! Büyüdü!",
+    "grow": "Bitirdim!",
     "growing": "Büyüyor…",
     "parentNotes": "Ebeveyn notları",
     "parentHint": "Önce çocuğunuzun denemesine izin verin. Yardım etmeden önce ne düşündüğünü sorun.",
@@ -197,7 +214,9 @@
     "clear": "Temizle",
     "color": "Renk {hex}",
     "howWasIt": "Nasıldı?",
-    "drawIt": "Çiz!"
+    "drawIt": "Bahçe için çiz!",
+    "drawHint": "Az önce yaptığını çiz. Bahçede kalabilir. Geçebilirsin.",
+    "drawPlaceholder": "Buraya çiz"
   },
   "garden": {
     "title": "Bak! Büyüdü!",

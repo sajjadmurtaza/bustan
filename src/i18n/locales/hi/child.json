@@ -1,6 +1,6 @@
 {
   "loadingWorld": "तुम्हारी दुनिया खुल रही है…",
-  "loadingPath": "रास्ता ढूँढ रहे हैं…",
+  "loadingPath": "मिस्क तुम्हारा खेल ढूँढ रहा है…",
   "loadingGarden": "तुम्हारा बगीचा ढूँढ रहे हैं…",
   "home": {
     "welcome": "नमस्ते {name}!",
@@ -76,6 +76,8 @@
     "addPiece": "एक टुकड़ा जोड़ो",
     "testIt": "आज़माओ",
     "findPair": "जोड़ा ढूँढो.",
+    "findShadow": "परछाई ढूँढो.",
+    "shadowOf": "{picture} की परछाई",
     "notice": "क्या दिखता है?",
     "stand": "खड़े हो",
     "reach": "हाथ बढ़ाओ",
@@ -104,7 +106,22 @@
     "longCloud": "लंबा बादल",
     "tinyCloud": "छोटा बादल",
     "cardBack": "पत्ते",
-    "tryThePot": "गमले में रखो।"
+    "tryThePot": "गमले में रखो।",
+    "pathStart": "शुरू",
+    "pathFinish": "समाप्त",
+    "notYetStep": "अभी नहीं। {step}",
+    "towerVoice": "ऊँचा बनाओ!",
+    "bottomBlock": "नीचे का ब्लॉक",
+    "middleBlock": "बीच का ब्लॉक",
+    "topBlock": "ऊपर का ब्लॉक",
+    "testTower": "इस पर टैप करो",
+    "towerHeld": "खड़ा है!",
+    "carVoice": "गाड़ी बनाओ!",
+    "carBody": "गाड़ी का शरीर",
+    "leftWheel": "बायाँ पहिया",
+    "rightWheel": "दायाँ पहिया",
+    "testCar": "लुढ़काओ",
+    "carRolled": "लुढ़क गई!"
   },
   "play": {
     "prompt": "बड़े से छोटे तक",
@@ -149,7 +166,7 @@
   "grow": {
     "look": "देखो! उग आया!",
     "tapPlant": "बगीचे में नया पौधा",
-    "seeWorld": "दुनिया देखो"
+    "seeWorld": "अपना बगीचा देखो"
   },
   "away": {
     "finished": "अब तुम करो!",
@@ -177,7 +194,7 @@
     "sentence": "एक वाक्य, अगर चाहो",
     "didIt": "मैंने कर लिया",
     "notThisTime": "इस बार नहीं",
-    "grow": "देखो! उग आया!",
+    "grow": "हो गया!",
     "growing": "बढ़ रहा है…",
     "parentNotes": "अभिभावक के नोट",
     "parentHint": "पहले बच्चे को आज़माने दें। मदद से पहले पूछें वे क्या सोचते हैं।",
@@ -197,7 +214,9 @@
     "clear": "साफ़ करो",
     "color": "रंग {hex}",
     "howWasIt": "कैसा लगा?",
-    "drawIt": "इसका चित्र बनाओ!"
+    "drawIt": "बगीचे के लिए बनाओ!",
+    "drawHint": "जो अभी किया वह बनाओ। बगीचे में रह सकता है। छोड़ भी सकते हो।",
+    "drawPlaceholder": "यहाँ बनाओ"
   },
   "garden": {
     "title": "देखो! उग आया!",

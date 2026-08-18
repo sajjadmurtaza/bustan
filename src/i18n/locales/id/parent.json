@@ -151,11 +151,11 @@
     "lead": "Misi dunia nyata yang singkat, membantu anak Muslim berpikir, mencipta, menjelajah, bergerak, membangun keterampilan praktis, dan mengembangkan karakter yang indah.",
     "start": "Mulai Petualangan Hari Ini",
     "lessWatching": "Lebih sedikit menonton pasif. Lebih banyak melakukan sungguhan.",
-    "lessWatchingBody": "Anak belajar lewat gerakan, percakapan, membangun, menjelajah, membantu, dan mencipta — bukan video tanpa akhir.",
+    "lessWatchingBody": "Anak belajar lewat gerakan, percakapan, membangun, menjelajah, membantu, dan mencipta, bukan video tanpa akhir.",
     "oneAdventure": "Satu petualangan kecil setiap hari",
     "wholeChild": "Kembangkan anak secara utuh",
     "rooted": "Berakar pada karakter Islam",
-    "rootedBody": "Syukur, kesabaran, kebaikan, tanggung jawab, kebersihan, kejujuran, dan cinta belajar ditenun ke hari-hari biasa — bukan ditempel sebagai hiasan.",
+    "rootedBody": "Syukur, kesabaran, kebaikan, tanggung jawab, kebersihan, kejujuran, dan cinta belajar ditenun ke hari-hari biasa, bukan ditempel sebagai hiasan.",
     "realLife": "Dibuat untuk kehidupan nyata",
     "realLifeBody": "Sekitar 5 menit daring, lalu kegiatan nyata, lalu renungan opsional. Situs ini dimaksudkan untuk mengirim anak kembali ke dunia.",
     "gardenGrows": "Taman anak Anda tumbuh bersama mereka",
@@ -173,9 +173,9 @@
       "grow": "Lihat Bustan tumbuh"
     },
     "howBody": {
-      "see": "Seorang tokoh menunjukkan permainan bergambar singkat — tanpa video panjang.",
+      "see": "Seorang tokoh menunjukkan permainan bergambar singkat. Tanpa video panjang.",
       "try": "Anak mengetuk, menyeret, atau meniru gerakan. Satu langkah berikutnya yang jelas.",
-      "outside": "Mereka meninggalkan layar dan melakukan misi nyata — menanam, meloncat, membangun, atau membantu.",
+      "outside": "Mereka meninggalkan layar dan melakukan misi nyata: menanam, meloncat, membangun, atau membantu.",
       "back": "Saat kembali, mereka boleh cerita rasanya. Pilihan saja, tanpa tekanan.",
       "grow": "Tanaman, gambar, atau jembatan tetap di Bustan mereka. Hari yang terlewat tidak menghapusnya."
     },
@@ -230,11 +230,12 @@
     "help": "Bantuan",
     "questions": "Pertanyaan umum",
     "privacy": "Privasi",
-    "about": "Tentang"
+    "about": "Tentang",
+    "helpAndQuestions": "Bantuan & pertanyaan umum"
   },
   "help": {
     "title": "Bantuan dan pertanyaan",
-    "lead": "Jawaban singkat untuk orang tua. Anak melihat Beranda, Dengar lagi, dan Orang tua — bukan halaman ini.",
+    "lead": "Jawaban singkat untuk orang tua. Anak melihat Beranda, Dengar lagi, dan Orang tua, bukan halaman ini.",
     "commonTitle": "Pertanyaan umum",
     "categories": {
       "getting-started": "Mulai",
@@ -304,7 +305,7 @@
       },
       "stuck": {
         "q": "Layar macet. Apa yang dilakukan?",
-        "a": "Ke Beranda anak — misi tetap. Di orang tua, menu yang sama. Lalu buka Bantuan."
+        "a": "Ke Beranda anak. Misi tetap. Di orang tua, menu yang sama. Lalu buka Bantuan."
       }
     }
   }

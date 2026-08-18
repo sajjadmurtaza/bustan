@@ -5,7 +5,6 @@ import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { Character } from "@/components/characters/character";
 import { MissionCelebration } from "@/components/child/play/mission-celebration";
-import { SpeakerButton } from "@/components/child/play/speaker-button";
 import { SuccessBurst } from "@/components/child/play/success-burst";
 import { VisualChoice } from "@/components/child/play/visual-choice";
 import { VoiceInstruction } from "@/components/child/play/voice-instruction";
@@ -34,7 +33,7 @@ export function ObserveCloudsPlay({ onDone }: { onDone: () => void }) {
     setFound(id);
     play("mission");
     speak(t("youFoundOne"));
-    window.setTimeout(() => setCelebrating(true), reduce ? 80 : 700);
+    window.setTimeout(() => setCelebrating(true), reduce ? 80 : 400);
   }
 
   return (
@@ -49,10 +48,9 @@ export function ObserveCloudsPlay({ onDone }: { onDone: () => void }) {
             size={96}
             showName={false}
           />
-          <p className="max-w-xs text-[length:var(--child-question)] font-extrabold leading-none text-navy">
+          <p className="max-w-xs text-[length:var(--child-question)] font-extrabold leading-tight text-navy">
             {prompt}
           </p>
-          <SpeakerButton onPress={() => speak(prompt, { replay: true })} />
         </div>
         <div className="mt-4 grid grid-cols-3 gap-3">
           {CLOUDS.map((id) => (

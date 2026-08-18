@@ -1,6 +1,6 @@
 {
   "loadingWorld": "تمہاری دنیا کھل رہی ہے…",
-  "loadingPath": "راستہ ڈھونڈ رہے ہیں…",
+  "loadingPath": "مسک تمہارا سفر ڈھونڈ رہا ہے…",
   "loadingGarden": "تمہارا باغ ڈھونڈ رہے ہیں…",
   "home": {
     "welcome": "سلام {name}!",
@@ -76,6 +76,8 @@
     "addPiece": "ایک ٹکڑا رکھو",
     "testIt": "آزماؤ",
     "findPair": "جوڑا ڈھونڈو.",
+    "findShadow": "سایہ ڈھونڈو.",
+    "shadowOf": "{picture} کا سایہ",
     "notice": "کیا دیکھتے ہو؟",
     "stand": "کھڑے ہو",
     "reach": "ہاتھ بڑھاؤ",
@@ -104,7 +106,22 @@
     "longCloud": "لمبا بادل",
     "tinyCloud": "چھوٹا بادل",
     "cardBack": "کارڈ",
-    "tryThePot": "گملے میں رکھو۔"
+    "tryThePot": "گملے میں رکھو۔",
+    "pathStart": "شروع",
+    "pathFinish": "ختم",
+    "notYetStep": "ابھی نہیں۔ {step}",
+    "towerVoice": "اسے اونچا بناؤ!",
+    "bottomBlock": "نیچے والا بلاک",
+    "middleBlock": "درمیان والا بلاک",
+    "topBlock": "اوپر والا بلاک",
+    "testTower": "اسے چھوؤ",
+    "towerHeld": "کھڑا ہے!",
+    "carVoice": "گاڑی بناؤ!",
+    "carBody": "گاڑی کا جسم",
+    "leftWheel": "بائیں پہیہ",
+    "rightWheel": "دائیں پہیہ",
+    "testCar": "لڑھکاؤ",
+    "carRolled": "لڑھک گئی!"
   },
   "play": {
     "prompt": "بڑے سے چھوٹے کی طرف",
@@ -149,7 +166,7 @@
   "grow": {
     "look": "دیکھو! اگ آیا!",
     "tapPlant": "باغ میں نیا پودا",
-    "seeWorld": "دنیا دیکھو"
+    "seeWorld": "اپنا باغ دیکھو"
   },
   "away": {
     "finished": "اب تم کرو!",
@@ -177,7 +194,7 @@
     "sentence": "ایک جملہ، اگر چاہو",
     "didIt": "میں نے کر لیا",
     "notThisTime": "اس بار نہیں",
-    "grow": "دیکھو! اگ آیا!",
+    "grow": "ہو گیا!",
     "growing": "بڑھ رہا ہے…",
     "parentNotes": "والدین کی نوٹ",
     "parentHint": "پہلے بچے کو آزمانے دیں۔ مدد سے پہلے پوچھیں وہ کیا سوچتے ہیں۔",
@@ -197,7 +214,9 @@
     "clear": "صاف کرو",
     "color": "رنگ {hex}",
     "howWasIt": "کیسا لگا؟",
-    "drawIt": "اسے بناؤ!"
+    "drawIt": "باغ کے لیے بناؤ!",
+    "drawHint": "جو ابھی کیا وہ بناؤ۔ باغ میں رہ سکتا ہے۔ چھوڑ بھی سکتے ہو۔",
+    "drawPlaceholder": "یہاں بناؤ"
   },
   "garden": {
     "title": "دیکھو! اگ آیا!",

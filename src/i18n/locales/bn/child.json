@@ -1,6 +1,6 @@
 {
   "loadingWorld": "তোমার পৃথিবী খুলছে…",
-  "loadingPath": "পথ খুঁজছি…",
+  "loadingPath": "মিস্ক তোমার অভিযান খুঁজছে…",
   "loadingGarden": "তোমার বাগান খুঁজছি…",
   "home": {
     "welcome": "হাই {name}!",
@@ -76,6 +76,8 @@
     "addPiece": "এক টুকরো দাও",
     "testIt": "পরীক্ষা",
     "findPair": "জোড়া খোঁজো.",
+    "findShadow": "ছায়া খোঁজো.",
+    "shadowOf": "{picture} এর ছায়া",
     "notice": "কী দেখছ?",
     "stand": "দাঁড়াও",
     "reach": "হাত বাড়াও",
@@ -104,7 +106,22 @@
     "longCloud": "লম্বা মেঘ",
     "tinyCloud": "ছোট মেঘ",
     "cardBack": "কার্ড",
-    "tryThePot": "টবে রাখো।"
+    "tryThePot": "টবে রাখো।",
+    "pathStart": "শুরু",
+    "pathFinish": "শেষ",
+    "notYetStep": "এখনো না। {step}",
+    "towerVoice": "উঁচু করে গড়ো!",
+    "bottomBlock": "নিচের ব্লক",
+    "middleBlock": "মাঝের ব্লক",
+    "topBlock": "উপরের ব্লক",
+    "testTower": "ট্যাপ করো",
+    "towerHeld": "দাঁড়িয়েছে!",
+    "carVoice": "গাড়ি বানাও!",
+    "carBody": "গাড়ির দেহ",
+    "leftWheel": "বাঁ চাকা",
+    "rightWheel": "ডান চাকা",
+    "testCar": "গড়াতে দাও",
+    "carRolled": "গড়াল!"
   },
   "play": {
     "prompt": "বড় থেকে ছোট",
@@ -149,7 +166,7 @@
   "grow": {
     "look": "দেখো! বেড়েছে!",
     "tapPlant": "বাগানে নতুন গাছ",
-    "seeWorld": "দুনিয়া দেখো"
+    "seeWorld": "তোমার বাগান দেখো"
   },
   "away": {
     "finished": "এবার তুমি!",
@@ -177,7 +194,7 @@
     "sentence": "একটি বাক্য, চাইলে",
     "didIt": "আমি করেছি",
     "notThisTime": "এইবার না",
-    "grow": "দেখো! বেড়েছে!",
+    "grow": "হয়ে গেছে!",
     "growing": "বাড়ছে…",
     "parentNotes": "অভিভাবকের নোট",
     "parentHint": "আগে সন্তানকে চেষ্টা করতে দিন। সাহায্যের আগে জিজ্ঞাসা করুন তারা কী ভাবছে।",
@@ -197,7 +214,9 @@
     "clear": "খালি করো",
     "color": "রঙ {hex}",
     "howWasIt": "কেমন ছিল?",
-    "drawIt": "এঁকে দেখাও!"
+    "drawIt": "বাগানের জন্য আঁকো!",
+    "drawHint": "এইমাত্র যা করেছ তা আঁকো। বাগানে থাকতে পারে। বাদও দিতে পারো।",
+    "drawPlaceholder": "এখানে আঁকো"
   },
   "garden": {
     "title": "দেখো! বেড়েছে!",

@@ -1,5 +1,12 @@
 export const BRIDGE_PIECES = ["left", "right", "plank"] as const;
 export type BridgePiece = (typeof BRIDGE_PIECES)[number];
+export type StackBuildMode = "bridge" | "tower" | "car";
+
+export function stackBuildMode(activityId?: string): StackBuildMode {
+  if (activityId === "build-tower-challenge") return "tower";
+  if (activityId === "build-toy-car") return "car";
+  return "bridge";
+}
 
 export type BridgePhase = "build" | "test" | "held";
 

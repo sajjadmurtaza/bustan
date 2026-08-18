@@ -10,11 +10,13 @@ export function VisualChoice({
   label,
   illustration,
   state = "idle",
+  badge,
   onSelect,
 }: {
   label: string;
   illustration: ReactNode;
   state?: VisualChoiceState;
+  badge?: string;
   onSelect: () => void;
 }) {
   const reduce = useSafeReducedMotion();
@@ -38,7 +40,7 @@ export function VisualChoice({
                 ? { scale: 0.96 }
                 : undefined
       }
-      className={`flex min-h-32 flex-col items-center justify-end gap-2 rounded-[1.6rem] bg-[#fff9ed] px-2 py-3 shadow-md ${
+      className={`relative flex min-h-32 flex-col items-center justify-end gap-2 rounded-[1.6rem] bg-[#fff9ed] px-2 py-3 shadow-md ${
         state === "correct"
           ? "ring-4 ring-[#72d572] shadow-[0_0_28px_rgba(114,213,114,0.7)]"
           : ""
@@ -46,6 +48,11 @@ export function VisualChoice({
         state === "disabled" ? "opacity-50" : ""
       }`}
     >
+      {badge ? (
+        <span className="absolute -top-3 start-1/2 -translate-x-1/2 rounded-full bg-[#ffd84d] px-3 py-1 text-[length:var(--child-min)] font-extrabold text-navy shadow">
+          {badge}
+        </span>
+      ) : null}
       <span className="flex flex-1 items-center justify-center">{illustration}</span>
       <span className="text-[length:var(--child-min)] font-extrabold">{label}</span>
     </motion.button>

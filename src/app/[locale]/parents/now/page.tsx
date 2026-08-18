@@ -12,6 +12,7 @@ import { reflectionService } from "@/domains/reflection/reflection-service";
 import { useFormatRecommend } from "@/i18n/format-recommend";
 import { Link, useRouter } from "@/i18n/navigation";
 import { useLocalizedActivities } from "@/i18n/use-localized-activities";
+import { surface } from "@/shared/design/tokens";
 
 export default function SomethingNowPage() {
   const t = useTranslations("parent.now");
@@ -36,7 +37,15 @@ export default function SomethingNowPage() {
   }, [ready, parent, child, router]);
 
   if (!child) {
-    return <p>{common("loading")}</p>;
+    return (
+      <>
+        <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold break-words">
+          {t("title")}
+        </h1>
+        <p className="mt-2 max-w-xl text-navy/70">{t("subtitle")}</p>
+        <div className={`mt-6 h-48 ${surface.card}`} aria-hidden />
+      </>
+    );
   }
 
   const rec = (() => {
@@ -151,7 +160,7 @@ export default function SomethingNowPage() {
         />
       </div>
 
-      <section className="mt-8 min-w-0 rounded-[2rem] bg-[#fffaf0] p-5 sm:p-6">
+      <section className={`mt-8 ${surface.warm}`}>
         <p className="text-sm font-semibold uppercase tracking-wide text-emerald">
           {t("rightNow")}
         </p>

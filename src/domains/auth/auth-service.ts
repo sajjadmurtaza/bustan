@@ -4,9 +4,7 @@ import type { ParentAccount } from "@/lib/types";
 
 export const authService = {
   currentParent(): ParentAccount | null {
-    const auth = authRepository.get();
-    if (!auth.parent || auth.sessionParentId !== auth.parent.id) return null;
-    return auth.parent;
+    return authRepository.get().parent ?? null;
   },
   signUp(email: string, password: string): ParentAccount {
     const trimmed = email.trim().toLowerCase();

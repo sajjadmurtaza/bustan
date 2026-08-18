@@ -10,6 +10,7 @@ import { CATEGORY_IDS } from "@/domains/garden/garden-service";
 import { Link } from "@/i18n/navigation";
 import { useLocalizedActivities } from "@/i18n/use-localized-activities";
 import type { CategoryId } from "@/lib/types";
+import { surface } from "@/shared/design/tokens";
 
 export function ActivitiesLibraryPage() {
   const t = useTranslations("parent.library");
@@ -95,7 +96,7 @@ export function ActivitiesLibraryPage() {
       </div>
       <div className="mt-6 grid min-w-0 gap-4 md:grid-cols-2">
         {items.length === 0 && (
-          <div className="rounded-[1.6rem] bg-[#fffaf0] p-6 md:col-span-2">
+          <div className={`${surface.warm} md:col-span-2`}>
             <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold">
               {t("emptyTitle")}
             </h2>
@@ -117,7 +118,7 @@ export function ActivitiesLibraryPage() {
           <Link
             key={activity.id}
             href={`/parents/activities/${activity.id}`}
-            className="flex min-w-0 flex-col rounded-[1.6rem] bg-[#fffaf0] p-4 shadow-[0_10px_24px_rgba(27,43,75,0.06)]"
+            className={`flex flex-col ${surface.warm}`}
           >
             <div className="flex items-start gap-3">
               <CategoryScene id={activity.categoryId} />

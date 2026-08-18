@@ -16,8 +16,8 @@ describe("SEO QA gates", () => {
     for (const rest of indexableRests()) {
       expect(isNoindexRest(rest)).toBe(false);
       for (const locale of SUPPORTED_LOCALES) {
-        const topic = rest.startsWith("parents/activities/")
-          ? rest.slice("parents/activities/".length)
+        const topic = rest.startsWith("activities/")
+          ? rest.slice("activities/".length)
           : undefined;
         const seo = seoFor(localePath(locale, rest), topic);
         expect(seo.title.length).toBeGreaterThan(8);

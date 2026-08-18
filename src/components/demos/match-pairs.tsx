@@ -5,7 +5,6 @@ import { useTranslations } from "next-intl";
 import { Character } from "@/components/characters/character";
 import { CardBack, PairPicture } from "@/components/child/illustrations/pair-pictures";
 import { MissionCelebration } from "@/components/child/play/mission-celebration";
-import { SpeakerButton } from "@/components/child/play/speaker-button";
 import { SuccessBurst } from "@/components/child/play/success-burst";
 import { VoiceInstruction } from "@/components/child/play/voice-instruction";
 import { usePlaySound } from "@/components/child/play/use-play-sound";
@@ -15,6 +14,7 @@ import {
   DEFAULT_MATCH_PAIRS,
   allMatched,
   dealMatchCards,
+  dealShadowCards,
   isMatch,
   type MatchCard,
   type MatchPairDef,
@@ -22,9 +22,13 @@ import {
 
 export function MatchPairsPlay({
   pairs = DEFAULT_MATCH_PAIRS,
+  activityId = "think-memory-tray",
+  mode = "twins",
   onDone,
 }: {
   pairs?: readonly MatchPairDef[];
+  activityId?: string;
+  mode?: "twins" | "shadows";
   onDone: () => void;
 }) {
   const t = useTranslations("child.demo");
@@ -33,21 +37,32 @@ export function MatchPairsPlay({
   const reduce = useSafeReducedMotion();
   const play = usePlaySound();
   const { speak } = useNarration();
-  const [cards] = useState(() => dealMatchCards(pairs));
+  const shadows = mode === "shadows";
+  const [cards] = useState(() =>
+    shadows ? dealShadowCards(pairs) : dealMatchCards(pairs),
+  );
   const [open, setOpen] = useState<string[]>([]);
   const [matched, setMatched] = useState<string[]>([]);
   const [wrong, setWrong] = useState<string[]>([]);
   const [burst, setBurst] = useState(false);
   const [celebrating, setCelebrating] = useState(false);
-  const prompt = t("findPair");
+  const [finished, setFinished] = useState(false);
+  const findPrompt = shadows ? t("findShadow") : t("findPair");
+  const prompt = celebrating || finished ? t("youFoundThem") : findPrompt;
 
   useEffect(() => {
     speak(prompt);
   }, [prompt, speak]);
 
+  function cardLabel(card: MatchCard) {
+    const picture = t(card.picture);
+    return card.face === "shadow" ? t("shadowOf", { picture }) : picture;
+  }
+
   function tap(card: MatchCard) {
     if (
       celebrating ||
+      finished ||
       matched.includes(card.key) ||
       open.includes(card.key) ||
       wrong.length
@@ -56,7 +71,7 @@ export function MatchPairsPlay({
     }
     const next = [...open, card.key];
     setOpen(next);
-    speak(t(card.picture));
+    speak(cardLabel(card));
     if (next.length < 2) return;
     const first = cards.find((item) => item.key === next[0]);
     const second = cards.find((item) => item.key === next[1]);
@@ -86,6 +101,17 @@ export function MatchPairsPlay({
     }
   }
 
+  if (finished) {
+    return (
+      <div className="flex min-w-0 items-start gap-3 rounded-[1.6rem] bg-[#d8efe0] p-5 shadow-[0_10px_24px_rgba(27,43,75,0.06)]">
+        <Character id="lina" state="celebrate" size={80} showName={false} />
+        <p className="min-w-0 flex-1 text-[length:var(--child-question)] font-extrabold leading-tight text-navy">
+          {t("youFoundThem")}
+        </p>
+      </div>
+    );
+  }
+
   return (
     <div className="relative touch-pan-y overflow-visible rounded-[2rem] bg-[#d8efe0] p-4">
       <VoiceInstruction text={prompt} />
@@ -96,10 +122,9 @@ export function MatchPairsPlay({
           size={96}
           showName={false}
         />
-        <p className="max-w-xs text-[length:var(--child-question)] font-extrabold leading-none text-navy">
+        <p className="max-w-xs text-[length:var(--child-question)] font-extrabold leading-tight text-navy">
           {prompt}
         </p>
-        <SpeakerButton onPress={() => speak(prompt, { replay: true })} />
       </div>
       <div className="relative mx-auto mt-4 grid max-w-sm grid-cols-2 gap-3">
         {cards.map((card) => {
@@ -109,14 +134,19 @@ export function MatchPairsPlay({
             <button
               key={card.key}
               type="button"
-              aria-label={faceUp ? t(card.picture) : t("cardBack")}
+              aria-label={faceUp ? cardLabel(card) : t("cardBack")}
               aria-pressed={faceUp}
+              data-testid={card.face === "shadow" ? "shadow-card" : "object-card"}
               onClick={() => tap(card)}
               className={`relative flex min-h-28 items-center justify-center rounded-[1.6rem] bg-[#fff9ed] shadow-md ${
                 glow ? "ring-4 ring-[#72d572]" : ""
               } ${wrong.includes(card.key) ? "ring-2 ring-[#ffa94d]" : ""}`}
             >
-              {faceUp ? <PairPicture picture={card.picture} /> : <CardBack />}
+              {faceUp ? (
+                <PairPicture picture={card.picture} face={card.face} />
+              ) : (
+                <CardBack />
+              )}
             </button>
           );
         })}
@@ -128,9 +158,12 @@ export function MatchPairsPlay({
         <MissionCelebration
           message={celebration("youFoundAMatch")}
           category="think"
-          activityId="think-memory-tray"
+          activityId={activityId}
           achievement="match-pairs"
-          onDone={onDone}
+          onDone={() => {
+            setFinished(true);
+            onDone();
+          }}
         />
       )}
     </div>

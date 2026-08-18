@@ -14,6 +14,8 @@ export default function robots(): MetadataRoute.Robots {
         "/*/parents/now",
         "/*/parents/garden",
         "/*/parents/settings",
+        "/*/parents/help",
+        "/*/parents/activities",
       ],
     },
     sitemap: `${siteUrl()}/sitemap.xml`,

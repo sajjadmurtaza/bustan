@@ -115,7 +115,7 @@
   },
   "settings": {
     "title": "Settings",
-    "subtitle": "Language, sound, and a quiet PIN — that's all.",
+    "subtitle": "Language, sound, and a quiet PIN. That's all.",
     "soundTitle": "Sound",
     "lookTitle": "Look",
     "safetyTitle": "PIN and reminder",
@@ -152,11 +152,11 @@
     "lead": "Short real-world missions that help Muslim children think, create, explore, move, build practical skills, and develop beautiful character.",
     "start": "Start Today's Adventure",
     "lessWatching": "Less passive watching. More real doing.",
-    "lessWatchingBody": "Children learn through movement, conversation, building, exploring, helping, and creating — not endless videos.",
+    "lessWatchingBody": "Children learn through movement, conversation, building, exploring, helping, and creating, not endless videos.",
     "oneAdventure": "One small adventure every day",
     "wholeChild": "Develop the whole child",
     "rooted": "Rooted in Islamic character",
-    "rootedBody": "Gratitude, patience, kindness, responsibility, cleanliness, honesty, and love of learning are woven into ordinary days — not stuck on as decoration.",
+    "rootedBody": "Gratitude, patience, kindness, responsibility, cleanliness, honesty, and love of learning are woven into ordinary days, not stuck on as decoration.",
     "realLife": "Built for real life",
     "realLifeBody": "About 5 minutes online, then a real activity, then an optional reflection. The website is meant to send children back into the world.",
     "gardenGrows": "Your child's garden grows with them",
@@ -173,9 +173,9 @@
       "grow": "Watch Bustan grow"
     },
     "howBody": {
-      "see": "A character shows a short picture game — no long video.",
+      "see": "A character shows a short picture game. No long video.",
       "try": "The child taps, drags, or copies a move. One clear next step.",
-      "outside": "They leave the screen and do the real mission — plant, jump, build, or help.",
+      "outside": "They leave the screen and do the real mission: plant, jump, build, or help.",
       "back": "When they return, they can tell how it felt. Optional, never pressured.",
       "grow": "A plant, drawing, or bridge stays in their Bustan. Missed days never reset it."
     },
@@ -228,13 +228,14 @@
   },
   "footer": {
     "help": "Help",
+    "helpAndQuestions": "Help & Common Questions",
     "questions": "Common questions",
     "privacy": "Privacy",
     "about": "About"
   },
   "help": {
-    "title": "Help & questions",
-    "lead": "Short answers for parents. Children see Home, Hear again, and Parents — not this page.",
+    "title": "Help & Common Questions",
+    "lead": "Short answers for parents. Children see Home, Hear again, and Parents, not this page.",
     "commonTitle": "Common questions",
     "categories": {
       "getting-started": "Getting started",
@@ -261,7 +262,7 @@
       },
       "garden-grow": {
         "q": "How does the garden grow?",
-        "a": "Completed real-world activities create visible memories in the child's Bustan — a bean becomes a plant, a drawing appears, a bridge stays, flowers grow."
+        "a": "Completed real-world activities create visible memories in the child's Bustan: a bean becomes a plant, a drawing appears, a bridge stays, flowers grow."
       },
       "how-voice": {
         "q": "How do voices work?",
@@ -301,7 +302,7 @@
       },
       "stuck": {
         "q": "A screen looks stuck. What should I try?",
-        "a": "Go Home from Child Mode — the mission stays. In Parent Mode use the same menu. Then open Help again if needed."
+        "a": "Go Home from Child Mode. The mission stays. In Parent Mode use the same menu. Then open Help again if needed."
       }
     }
   }

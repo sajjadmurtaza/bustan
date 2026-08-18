@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { useMemo, useState } from "react";
+import { useMemo, useState, type FormEvent } from "react";
 import { parentGate, type GateChallenge } from "@/domains/settings/parent-gate";
 
 export function ParentGateModal({
@@ -22,12 +22,30 @@ export function ParentGateModal({
   );
   const [value, setValue] = useState("");
   const [error, setError] = useState("");
+  const [wasOpen, setWasOpen] = useState(open);
+  if (wasOpen !== open) {
+    setWasOpen(open);
+    setValue("");
+    setError("");
+  }
 
   if (!open || !challenge) return null;
 
+  function submit(event?: FormEvent) {
+    event?.preventDefault();
+    if (!challenge) return;
+    if (parentGate.verify(value, challenge)) {
+      setValue("");
+      setError("");
+      onSuccess();
+      return;
+    }
+    setError(t("retry"));
+  }
+
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-navy/40 p-4"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-navy/70 p-4"
       role="presentation"
       onKeyDown={(event) => {
         if (event.key === "Escape") {
@@ -37,11 +55,12 @@ export function ParentGateModal({
         }
       }}
     >
-      <div
+      <form
         role="dialog"
         aria-modal="true"
         aria-labelledby="parent-gate-title"
         className="w-full max-w-md rounded-3xl bg-cream p-6 shadow-xl"
+        onSubmit={submit}
       >
         <h2
           id="parent-gate-title"
@@ -65,17 +84,8 @@ export function ParentGateModal({
         {error && <p className="mt-2 text-coral">{error}</p>}
         <div className="mt-6 flex gap-3">
           <button
-            type="button"
+            type="submit"
             className="min-h-12 flex-1 rounded-2xl bg-emerald px-4 font-semibold text-white"
-            onClick={() => {
-              if (parentGate.verify(value, challenge)) {
-                setValue("");
-                setError("");
-                onSuccess();
-              } else {
-                setError(t("retry"));
-              }
-            }}
           >
             {t("continue")}
           </button>
@@ -91,7 +101,7 @@ export function ParentGateModal({
             {t("back")}
           </button>
         </div>
-      </div>
+      </form>
     </div>
   );
 }

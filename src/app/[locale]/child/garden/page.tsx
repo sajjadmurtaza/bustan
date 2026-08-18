@@ -46,7 +46,9 @@ export default function ChildGardenPage() {
         highlightGarden={grew}
       />
       <div className="mx-auto mt-8 w-full max-w-md">
-        <ChildPrimaryAction href="/child">{common("home")}</ChildPrimaryAction>
+        <ChildPrimaryAction arrivalGuard href="/child">
+          {common("home")}
+        </ChildPrimaryAction>
       </div>
     </div>
   );

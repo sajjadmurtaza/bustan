@@ -209,7 +209,7 @@ export const STRESS_NICKNAME =
   "Lina-Noor-Samir-the-extraordinarily-curious-explorer-of-creation";
 
 export const STRESS_ARABIC =
-  "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ — All praise is for Allah";
+  "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ. All praise is for Allah";
 
 export function stressProfile(): LocalStore {
   return withFamily(

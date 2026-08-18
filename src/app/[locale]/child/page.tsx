@@ -15,7 +15,7 @@ import { missionService } from "@/domains/mission/mission-service";
 import { firstDayMission, recommend } from "@/domains/recommendations/recommend";
 import { reflectionService } from "@/domains/reflection/reflection-service";
 import { CATEGORY_IDS } from "@/domains/garden/garden-service";
-import { childGreetingKey, worldMemory } from "@/domains/garden/world-memory";
+import { worldMemory } from "@/domains/garden/world-memory";
 import {
   useLocalizedActivities,
   useLocalizedActivity,
@@ -43,12 +43,16 @@ export default function ChildHomePage() {
   const resumeActivity = useLocalizedActivity(resumeId ?? "");
   const departingRef = useRef(false);
   const [departing, setDeparting] = useState(false);
+  const [heldWelcome, setHeldWelcome] = useState(false);
 
   if (!child) return <ChildLoading message={childCopy("loadingWorld")} />;
-  const welcome = !missionService.hasWelcome(child.id);
+  const welcome =
+    (departing && heldWelcome) ||
+    (!departing && !missionService.hasWelcome(child.id));
 
-  const resume = missionService.resumePath(child.id);
-  const showResume = Boolean(resume) && !departing;
+  const storedResume = missionService.resumePath(child.id);
+  const resume = departing ? null : storedResume;
+  const showResume = Boolean(resume);
   const completions = reflectionService.listForChild(child.id);
   const rec = (() => {
     try {
@@ -69,12 +73,16 @@ export default function ChildHomePage() {
   const memory = worldMemory(child.id, completions, catalog);
   const dayKey = systemClock.now().toISOString().slice(0, 10);
   const grew = memory.beanPlant || Boolean(memory.latestDrawingUrl);
-  const greeting = t(`greetings.${childGreetingKey(child.id, dayKey, grew && !welcome)}`);
+  const greeting = t("firstQuestion");
 
   function start(id: string) {
     if (departingRef.current) return;
     departingRef.current = true;
-    flushSync(() => setDeparting(true));
+    const fromWelcome = !missionService.hasWelcome(child!.id);
+    flushSync(() => {
+      setDeparting(true);
+      setHeldWelcome(fromWelcome);
+    });
     const from = missionService.get(child!.id).missionStatus ?? "not_started";
     missionService.start(child!.id, id);
     missionService.markWelcome(child!.id);
@@ -105,6 +113,7 @@ export default function ChildHomePage() {
               categoryId={firstMission.categoryId}
               character={CATEGORY_META[firstMission.categoryId].character}
               actionLabel={t("yes")}
+              departing={departing}
               onClick={() => start(firstMission.id)}
             />
           </div>
@@ -124,19 +133,23 @@ export default function ChildHomePage() {
               character={CATEGORY_META[offered.categoryId].character}
               actionLabel={showResume ? t("keepGoing") : t("yes")}
               href={showResume ? (resume ?? undefined) : undefined}
+              departing={departing}
               onClick={showResume ? undefined : () => start(offered.id)}
             />
           </div>
         )}
 
-        <div className="mt-4 flex flex-wrap justify-center gap-2">
+        <div
+          className={`mt-4 flex flex-wrap justify-center gap-2 ${
+            departing ? "pointer-events-none" : ""
+          }`}
+        >
           {profile.showExplore && (
             <ChildPrimaryAction
               href="/child/world"
               tone="cream"
               size="secondary"
               width="auto"
-              arrivalGuard={false}
             >
               {t("explore")}
             </ChildPrimaryAction>
@@ -146,7 +159,6 @@ export default function ChildHomePage() {
             tone="cream"
             size="secondary"
             width="auto"
-            arrivalGuard={false}
           >
             {t("myGarden")}
           </ChildPrimaryAction>
@@ -156,7 +168,6 @@ export default function ChildHomePage() {
               tone="cream"
               size="secondary"
               width="auto"
-              arrivalGuard={false}
             >
               {t("bored")}
             </ChildPrimaryAction>

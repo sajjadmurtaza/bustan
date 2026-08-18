@@ -112,6 +112,36 @@ test("safe parent navigation links resolve", async ({ page }) => {
   await expect(page).toHaveURL(/\/parents\/activities/);
 });
 
+test("signed-in parent on the public catalog stays in the app", async ({ page }) => {
+  await seedFamily(page);
+  await page.goto(L("/activities"));
+  await expect(page.getByRole("link", { name: /start lina's bustan/i })).toBeVisible();
+  await page.getByRole("link", { name: "Home" }).click();
+  await expect(page).toHaveURL(/\/parents\/home/);
+});
+
+test("public catalog marks Activities, not Home", async ({ page }) => {
+  await seedFamily(page);
+  await page.goto(L("/activities"));
+  await expect(page.getByRole("link", { name: /^activities$/i }).first()).toHaveAttribute(
+    "aria-current",
+    "page",
+  );
+  await expect(page.getByRole("link", { name: /^home$/i })).not.toHaveAttribute(
+    "aria-current",
+    "page",
+  );
+});
+
+test("homepage Activities opens the public catalog", async ({ page }) => {
+  await seedFamily(page);
+  await page.goto(L("/"));
+  await page.getByRole("link", { name: /^activities$/i }).first().click();
+  await expect(page).toHaveURL(/\/en\/activities$/);
+  await page.locator('a[href$="/activities/character"]').first().click();
+  await expect(page).toHaveURL(/\/activities\/character/);
+});
+
 test("parent chrome stays the same on every parent page", async ({ page }) => {
   await seedFamily(page);
   const labels = ["Home", "Right now", "Library", "Garden", "Settings", "Help"];

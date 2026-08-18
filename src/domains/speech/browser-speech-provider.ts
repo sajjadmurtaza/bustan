@@ -40,8 +40,8 @@ export function createBrowserSpeechProvider(): SpeechProvider {
         pronounceForTts(input.text, input.locale),
       );
       utterance.lang = input.locale;
-      utterance.rate = input.rate ?? (input.voiceRole === "character" ? 0.92 : 0.88);
-      utterance.pitch = input.voiceRole === "character" ? 1.08 : 1.04;
+      utterance.rate = input.rate ?? (input.voiceRole === "character" ? 0.82 : 0.8);
+      utterance.pitch = input.voiceRole === "character" ? 1.02 : 1.0;
       utterance.volume = 1;
       const voice = pickVoiceLang(await voicesOf(api), input.locale);
       if (voice) {

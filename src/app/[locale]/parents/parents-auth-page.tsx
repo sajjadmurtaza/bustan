@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { authService } from "@/domains/auth/auth-service";
 import { familyService } from "@/domains/family/family-service";
@@ -12,12 +12,17 @@ export function ParentsAuthPage() {
   const t = useTranslations("parent.auth");
   const common = useTranslations("common");
   const router = useRouter();
-  const { refresh } = useApp();
+  const { ready, parent, refresh } = useApp();
   const [mode, setMode] = useState<"login" | "signup">("signup");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [submitting, setSubmitting] = useState(false);
+
+  useEffect(() => {
+    if (!ready || !parent) return;
+    router.replace(familyService.list().length ? "/parents/home" : "/onboarding");
+  }, [ready, parent, router]);
 
   function goNext() {
     refresh();

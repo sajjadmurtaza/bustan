@@ -35,6 +35,7 @@ export function ChildChromeProvider({ children }: { children: ReactNode }) {
   if (speakPath !== path) {
     setSpeakPath(path);
     setSpeaking(false);
+    setLine("");
   }
 
   useEffect(() => {

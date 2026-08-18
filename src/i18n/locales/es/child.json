@@ -1,6 +1,6 @@
 {
   "loadingWorld": "Abriendo tu mundo…",
-  "loadingPath": "Buscando el camino…",
+  "loadingPath": "Misk busca tu aventura…",
   "loadingGarden": "Buscando tu jardín…",
   "home": {
     "welcome": "¡Hola {name}!",
@@ -76,6 +76,8 @@
     "addPiece": "Añade una pieza",
     "testIt": "Pruébalo",
     "findPair": "Encuentra el par.",
+    "findShadow": "Encuentra la sombra.",
+    "shadowOf": "sombra de {picture}",
     "notice": "¿Qué notas?",
     "stand": "Párate",
     "reach": "Estira",
@@ -104,7 +106,22 @@
     "longCloud": "Nube larga",
     "tinyCloud": "Nube chica",
     "cardBack": "Carta",
-    "tryThePot": "Prueba la maceta."
+    "tryThePot": "Prueba la maceta.",
+    "pathStart": "Inicio",
+    "pathFinish": "Final",
+    "notYetStep": "Todavía no. {step}",
+    "towerVoice": "¡Hazla alta!",
+    "bottomBlock": "Bloque de abajo",
+    "middleBlock": "Bloque del medio",
+    "topBlock": "Bloque de arriba",
+    "testTower": "Tócalo",
+    "towerHeld": "¡Se sostiene!",
+    "carVoice": "¡Haz un coche!",
+    "carBody": "Carrocería",
+    "leftWheel": "Rueda izquierda",
+    "rightWheel": "Rueda derecha",
+    "testCar": "Ródalo",
+    "carRolled": "¡Rueda!"
   },
   "play": {
     "prompt": "De mayor a menor",
@@ -149,7 +166,7 @@
   "grow": {
     "look": "¡Mira! ¡Creció!",
     "tapPlant": "Nueva planta en el jardín",
-    "seeWorld": "Ver el mundo"
+    "seeWorld": "Ver tu jardín"
   },
   "away": {
     "finished": "¡Ahora TÚ!",
@@ -177,7 +194,7 @@
     "sentence": "Una frase, si quieres",
     "didIt": "Lo hice",
     "notThisTime": "Esta vez no",
-    "grow": "¡Mira! ¡Creció!",
+    "grow": "¡Ya está!",
     "growing": "Creciendo…",
     "parentNotes": "Notas de los padres",
     "parentHint": "Deja que tu hijo intente primero. Pregunta qué piensa antes de ayudar.",
@@ -197,7 +214,9 @@
     "clear": "Limpiar",
     "color": "Color {hex}",
     "howWasIt": "¿Qué tal estuvo?",
-    "drawIt": "¡Dibújalo!"
+    "drawIt": "¡Dibújalo para el jardín!",
+    "drawHint": "Dibuja lo que acabas de hacer. Puede quedarse en el jardín. Puedes saltarlo.",
+    "drawPlaceholder": "Dibuja aquí"
   },
   "garden": {
     "title": "¡Mira! ¡Creció!",

@@ -151,11 +151,11 @@
     "lead": "De courtes missions dans le vrai monde qui aident les enfants musulmans à penser, créer, explorer, bouger, construire des compétences pratiques et développer un beau caractère.",
     "start": "Commencer l'aventure du jour",
     "lessWatching": "Moins de regard passif. Plus de vrai faire.",
-    "lessWatchingBody": "Les enfants apprennent en bougeant, en parlant, en construisant, en explorant, en aidant et en créant — pas avec des vidéos sans fin.",
+    "lessWatchingBody": "Les enfants apprennent en bougeant, en parlant, en construisant, en explorant, en aidant et en créant, pas avec des vidéos sans fin.",
     "oneAdventure": "Une petite aventure chaque jour",
     "wholeChild": "Développer l'enfant tout entier",
     "rooted": "Enraciné dans le caractère islamique",
-    "rootedBody": "La gratitude, la patience, la gentillesse, la responsabilité, la propreté, l'honnêteté et l'amour d'apprendre se tissent dans les jours ordinaires — ils ne sont pas collés comme un décor.",
+    "rootedBody": "La gratitude, la patience, la gentillesse, la responsabilité, la propreté, l'honnêteté et l'amour d'apprendre se tissent dans les jours ordinaires. Ils ne sont pas collés comme un décor.",
     "realLife": "Conçu pour la vraie vie",
     "realLifeBody": "Environ 5 minutes en ligne, puis une vraie activité, puis une réflexion facultative. Le site est fait pour renvoyer les enfants dans le monde.",
     "gardenGrows": "Le jardin de votre enfant grandit avec lui",
@@ -173,9 +173,9 @@
       "grow": "Voir Bustan grandir"
     },
     "howBody": {
-      "see": "Un personnage montre un court jeu illustré — pas de longue vidéo.",
+      "see": "Un personnage montre un court jeu illustré. Pas de longue vidéo.",
       "try": "L’enfant appuie, glisse ou copie un geste. Une prochaine étape claire.",
-      "outside": "Ils quittent l’écran et font la vraie mission — planter, sauter, construire ou aider.",
+      "outside": "Ils quittent l’écran et font la vraie mission : planter, sauter, construire ou aider.",
       "back": "Au retour, ils peuvent dire ce qu’ils ont ressenti. Facultatif, sans pression.",
       "grow": "Une plante, un dessin ou un pont reste dans leur Bustan. Les jours manqués ne l’effacent pas."
     },
@@ -230,11 +230,12 @@
     "help": "Aide",
     "questions": "Questions fréquentes",
     "privacy": "Confidentialité",
-    "about": "À propos"
+    "about": "À propos",
+    "helpAndQuestions": "Aide et questions fréquentes"
   },
   "help": {
     "title": "Aide et questions",
-    "lead": "Réponses courtes pour les parents. L'enfant voit Accueil, Réécouter et Parents — pas cette page.",
+    "lead": "Réponses courtes pour les parents. L'enfant voit Accueil, Réécouter et Parents, pas cette page.",
     "commonTitle": "Questions fréquentes",
     "categories": {
       "getting-started": "Pour commencer",
@@ -264,7 +265,7 @@
       },
       "garden-grow": {
         "q": "Comment le jardin grandit-il ?",
-        "a": "Les activités réelles terminées deviennent des souvenirs visibles — un haricot devient plante, un dessin apparaît, un pont reste, des fleurs poussent."
+        "a": "Les activités réelles terminées deviennent des souvenirs visibles : un haricot devient plante, un dessin apparaît, un pont reste, des fleurs poussent."
       },
       "how-voice": {
         "q": "Comment marchent les voix ?",
@@ -304,7 +305,7 @@
       },
       "stuck": {
         "q": "L'écran bloque. Que faire ?",
-        "a": "Allez à l'accueil enfant — la mission reste. En mode parent, le même menu. Puis rouvrez l'aide."
+        "a": "Allez à l'accueil enfant. La mission reste. En mode parent, le même menu. Puis rouvrez l'aide."
       }
     }
   }

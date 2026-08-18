@@ -5,7 +5,6 @@ import { useTranslations } from "next-intl";
 import { Character } from "@/components/characters/character";
 import { SeedPicture, SunPicture } from "@/components/child/illustrations/need-pictures";
 import { MissionCelebration } from "@/components/child/play/mission-celebration";
-import { SpeakerButton } from "@/components/child/play/speaker-button";
 import { SuccessBurst } from "@/components/child/play/success-burst";
 import { VoiceInstruction } from "@/components/child/play/voice-instruction";
 import { usePlaySound } from "@/components/child/play/use-play-sound";
@@ -28,7 +27,7 @@ export function LookNoticePlay({ onDone }: { onDone: () => void }) {
     setFound(true);
     play("mission");
     speak(t("youFoundOne"));
-    window.setTimeout(() => setCelebrating(true), 700);
+    window.setTimeout(() => setCelebrating(true), 400);
   }
 
   return (
@@ -41,10 +40,9 @@ export function LookNoticePlay({ onDone }: { onDone: () => void }) {
           size={96}
           showName={false}
         />
-        <p className="max-w-xs text-[length:var(--child-question)] font-extrabold leading-none text-navy">
+        <p className="max-w-xs text-[length:var(--child-question)] font-extrabold leading-tight text-navy">
           {prompt}
         </p>
-        <SpeakerButton onPress={() => speak(prompt, { replay: true })} />
       </div>
       <div className="mt-6 flex justify-center gap-6">
         <button

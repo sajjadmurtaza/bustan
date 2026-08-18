@@ -63,5 +63,8 @@ test("reflection drawing tools are usable", async ({ page }) => {
   await page.mouse.down();
   await page.mouse.move(box.x + 80, box.y + 70);
   await page.mouse.up();
-  await page.getByRole("button", { name: "Undo" }).click();
+  await page.getByRole("button", { name: /erase/i }).click();
+  await page.getByRole("button", { name: /^undo$/i }).click();
+  await page.getByRole("button", { name: /^clear$/i }).click();
+  await expect(page.getByText(/draw here/i)).toBeVisible();
 });

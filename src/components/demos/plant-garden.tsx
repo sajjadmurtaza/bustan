@@ -17,7 +17,6 @@ import { CharacterReaction } from "@/components/child/play/character-reaction";
 import { CurrentTarget, PlayCoach } from "@/components/child/play/current-target";
 import { DraggableObject } from "@/components/child/play/draggable-object";
 import { MissionCelebration } from "@/components/child/play/mission-celebration";
-import { SpeakerButton } from "@/components/child/play/speaker-button";
 import { StepFeedback } from "@/components/child/play/step-feedback";
 import { StepSequence } from "@/components/child/play/step-sequence";
 import { SuccessBurst } from "@/components/child/play/success-burst";
@@ -238,7 +237,7 @@ export function PlantGarden({ onDone }: { onDone: () => void }) {
         beanRef.current = cleared;
         setBean(cleared);
       },
-      reduce ? 80 : 420,
+      1100,
     );
   }
 
@@ -339,7 +338,7 @@ export function PlantGarden({ onDone }: { onDone: () => void }) {
         beanRef.current = cleared;
         setBean(cleared);
       },
-      reduce ? 80 : 520,
+      1100,
     );
   }
 
@@ -434,7 +433,6 @@ export function PlantGarden({ onDone }: { onDone: () => void }) {
                 total={progress.total}
               />
             </div>
-            <SpeakerButton onPress={() => spoken && speak(spoken, { replay: true })} />
           </div>
         </>
       )}

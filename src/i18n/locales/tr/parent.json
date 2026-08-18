@@ -151,11 +151,11 @@
     "lead": "Müslüman çocukların düşünmesine, yaratmasına, keşfetmesine, hareket etmesine, pratik beceriler kurmasına ve güzel karakter geliştirmesine yardımcı olan kısa gerçek dünya görevleri.",
     "start": "Bugünün macerasını başlat",
     "lessWatching": "Daha az pasif izleme. Daha çok gerçek yapma.",
-    "lessWatchingBody": "Çocuklar hareket, konuşma, yapma, keşif, yardım ve yaratma ile öğrenir — sonsuz videolarla değil.",
+    "lessWatchingBody": "Çocuklar hareket, konuşma, yapma, keşif, yardım ve yaratma ile öğrenir, sonsuz videolarla değil.",
     "oneAdventure": "Her gün küçük bir macera",
     "wholeChild": "Tüm çocuğu geliştir",
     "rooted": "İslami karaktere kök salmış",
-    "rootedBody": "Şükür, sabır, nezaket, sorumluluk, temizlik, dürüstlük ve öğrenme sevgisi sıradan günlere örülür — süs gibi yapıştırılmaz.",
+    "rootedBody": "Şükür, sabır, nezaket, sorumluluk, temizlik, dürüstlük ve öğrenme sevgisi sıradan günlere örülür, süs gibi yapıştırılmaz.",
     "realLife": "Gerçek hayat için yapılmış",
     "realLifeBody": "Yaklaşık 5 dakika çevrimiçi, sonra gerçek bir etkinlik, sonra isteğe bağlı bir düşünme. Site çocukları dünyaya geri göndermek içindir.",
     "gardenGrows": "Çocuğunuzun bahçesi onunla büyür",
@@ -173,9 +173,9 @@
       "grow": "Bustan’ın büyüdüğünü izle"
     },
     "howBody": {
-      "see": "Bir karakter kısa bir resimli oyun gösterir — uzun video yok.",
+      "see": "Bir karakter kısa bir resimli oyun gösterir. Uzun video yok.",
       "try": "Çocuk dokunur, sürükler veya bir hareketi taklit eder. Tek net sonraki adım.",
-      "outside": "Ekranı bırakıp gerçek görevi yaparlar — ekmek, zıplamak, yapmak veya yardım.",
+      "outside": "Ekranı bırakıp gerçek görevi yaparlar: ekmek, zıplamak, yapmak veya yardım.",
       "back": "Dönünce nasıl hissettiklerini anlatabilirler. İsteğe bağlı, baskısız.",
       "grow": "Bir bitki, çizim veya köprü Bustan’larında kalır. Kaçırılan günler onu silmez."
     },
@@ -230,11 +230,12 @@
     "help": "Yardım",
     "questions": "Sık sorulanlar",
     "privacy": "Gizlilik",
-    "about": "Hakkında"
+    "about": "Hakkında",
+    "helpAndQuestions": "Yardım ve sık sorulanlar"
   },
   "help": {
     "title": "Yardım ve sorular",
-    "lead": "Ebeveynler için kısa yanıtlar. Çocuk Ana sayfa, Yeniden dinle ve Ebeveynler görür — bu sayfayı değil.",
+    "lead": "Ebeveynler için kısa yanıtlar. Çocuk Ana sayfa, Yeniden dinle ve Ebeveynler görür, bu sayfayı değil.",
     "commonTitle": "Sık sorulanlar",
     "categories": {
       "getting-started": "Başlangıç",
@@ -304,7 +305,7 @@
       },
       "stuck": {
         "q": "Ekran takıldı. Ne yapayım?",
-        "a": "Çocuk Ana sayfasına gidin — görev kalır. Ebeveynde aynı menü. Sonra Yardım'ı açın."
+        "a": "Çocuk Ana sayfasına gidin. Görev kalır. Ebeveynde aynı menü. Sonra Yardım'ı açın."
       }
     }
   }

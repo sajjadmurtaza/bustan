@@ -1,6 +1,6 @@
 {
   "loadingWorld": "On ouvre ton monde…",
-  "loadingPath": "On cherche le chemin…",
+  "loadingPath": "Misk cherche ton aventure…",
   "loadingGarden": "On cherche ton jardin…",
   "home": {
     "welcome": "Salut {name} !",
@@ -76,6 +76,8 @@
     "addPiece": "Ajoute une pièce",
     "testIt": "Essaie",
     "findPair": "Trouve la paire.",
+    "findShadow": "Trouve l'ombre.",
+    "shadowOf": "ombre de {picture}",
     "notice": "Que remarques-tu ?",
     "stand": "Debout",
     "reach": "Étire",
@@ -104,7 +106,22 @@
     "longCloud": "Nuage long",
     "tinyCloud": "Petit nuage",
     "cardBack": "Carte",
-    "tryThePot": "Essaie le pot."
+    "tryThePot": "Essaie le pot.",
+    "pathStart": "Départ",
+    "pathFinish": "Arrivée",
+    "notYetStep": "Pas encore. {step}",
+    "towerVoice": "Construis-la haute !",
+    "bottomBlock": "Bloc du bas",
+    "middleBlock": "Bloc du milieu",
+    "topBlock": "Bloc du haut",
+    "testTower": "Donne un tap",
+    "towerHeld": "Elle tient !",
+    "carVoice": "Fais une voiture !",
+    "carBody": "Carrosserie",
+    "leftWheel": "Roue gauche",
+    "rightWheel": "Roue droite",
+    "testCar": "Fais-la rouler",
+    "carRolled": "Elle roule !"
   },
   "play": {
     "prompt": "Du plus grand au plus petit",
@@ -149,7 +166,7 @@
   "grow": {
     "look": "Regarde ! Ça a poussé !",
     "tapPlant": "Nouvelle plante dans le jardin",
-    "seeWorld": "Voir le monde"
+    "seeWorld": "Voir ton jardin"
   },
   "away": {
     "finished": "À toi maintenant !",
@@ -177,7 +194,7 @@
     "sentence": "Une phrase, si tu veux",
     "didIt": "Je l'ai fait",
     "notThisTime": "Pas cette fois",
-    "grow": "Regarde ! Ça a poussé !",
+    "grow": "J'ai fini !",
     "growing": "Ça pousse…",
     "parentNotes": "Notes des parents",
     "parentHint": "Laisse d'abord ton enfant essayer. Demande ce qu'il pense avant d'aider.",
@@ -197,7 +214,9 @@
     "clear": "Tout effacer",
     "color": "Couleur {hex}",
     "howWasIt": "C’était comment ?",
-    "drawIt": "Dessine-le !"
+    "drawIt": "Dessine-le pour le jardin !",
+    "drawHint": "Dessine ce que tu viens de faire. Ça peut rester dans le jardin. Tu peux passer.",
+    "drawPlaceholder": "Dessine ici"
   },
   "garden": {
     "title": "Regarde ! Ça a poussé !",

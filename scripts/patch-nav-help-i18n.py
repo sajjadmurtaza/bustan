@@ -250,7 +250,7 @@ SETTINGS = {
 
 HELP_EN = {
     "title": "Help & questions",
-    "lead": "Short answers for parents. Children see Home, Hear again, and Parents — not this page.",
+    "lead": "Short answers for parents. Children see Home, Hear again, and Parents, not this page.",
     "commonTitle": "Common questions",
     "categories": {
         "getting-started": "Getting started",
@@ -277,7 +277,7 @@ HELP_EN = {
         },
         "garden-grow": {
             "q": "How does the garden grow?",
-            "a": "Completed real-world activities create visible memories in the child's Bustan — a bean becomes a plant, a drawing appears, a bridge stays, flowers grow.",
+            "a": "Completed real-world activities create visible memories in the child's Bustan, a bean becomes a plant, a drawing appears, a bridge stays, flowers grow.",
         },
         "how-voice": {
             "q": "How do voices work?",
@@ -317,7 +317,7 @@ HELP_EN = {
         },
         "stuck": {
             "q": "A screen looks stuck. What should I try?",
-            "a": "Go Home from Child Mode — the mission stays. In Parent Mode use the same menu. Then open Help again if needed.",
+            "a": "Go Home from Child Mode, the mission stays. In Parent Mode use the same menu. Then open Help again if needed.",
         },
     },
 }
@@ -325,7 +325,7 @@ HELP_EN = {
 HELP_TR = {
     "de": {
         "title": "Hilfe & Fragen",
-        "lead": "Kurze Antworten für Eltern. Kinder sehen Start, Nochmal hören und Eltern — nicht diese Seite.",
+        "lead": "Kurze Antworten für Eltern. Kinder sehen Start, Nochmal hören und Eltern, nicht diese Seite.",
         "commonTitle": "Häufige Fragen",
         "getting-started": "Erste Schritte",
         "child-mode": "Kindermodus",
@@ -341,7 +341,7 @@ HELP_TR = {
         "troubleshooting": "Probleme lösen",
         "how-works": ("Wie funktioniert Bustan?", "Ein kurzes digitales Spiel startet eine echte Mission. Das Kind verlässt den Bildschirm und kann später das Wachstum feiern."),
         "why-leave": ("Warum schickt Bustan mein Kind weg?", "Bustan nutzt ein kurzes Spiel, um eine echte Mission zu starten. Das Verlassen des Bildschirms ist Teil des Produkts, keine Unterbrechung."),
-        "garden-grow": ("Wie wächst der Garten?", "Abgeschlossene echte Aktivitäten werden zu sichtbaren Erinnerungen — eine Bohne wird zur Pflanze, eine Zeichnung erscheint, eine Brücke bleibt, Blumen wachsen."),
+        "garden-grow": ("Wie wächst der Garten?", "Abgeschlossene echte Aktivitäten werden zu sichtbaren Erinnerungen, eine Bohne wird zur Pflanze, eine Zeichnung erscheint, eine Brücke bleibt, Blumen wachsen."),
         "how-voice": ("Wie funktionieren die Stimmen?", "Die Kindersprache kommt aus deiner Auswahl. Sprache kann wiederholt werden. Du kannst sie ausstellen. Bustan funktioniert auch ohne Ton."),
         "change-language": ("Wie ändere ich die Sprache?", "Öffne die Einstellungen und wähle die Familiensprache. Der Kindermodus folgt dieser Sprache, nicht dem Standort."),
         "enter-parent": ("Wie komme ich in den Elternmodus?", "Tippe im Kindermodus auf Eltern und gib die PIN ein oder löse die kurze Prüfung."),
@@ -351,7 +351,7 @@ HELP_TR = {
         "mute-audio": ("Wie stelle ich allen Kinderton stumm?", "Unter Einstellungen gibt es „Alles stumm“. Das schaltet Sprache, Tipptöne und Weltgeräusche aus."),
         "islamic-content": ("Wie funktionieren islamische Inhalte?", "Aktivitäten können geprüfte Quellen enthalten. Die normale Stimme rezitiert keinen Koran. Rezitation nutzt nur lizenziertes Audio."),
         "privacy": ("Wo liegen unsere Familiendaten?", "Diese Demo speichert Familiendaten auf diesem Gerät. Gib keine privaten Notizen in Cloud-Stimmen ein."),
-        "stuck": ("Ein Bildschirm hängt. Was tun?", "Geh im Kindermodus nach Hause — die Mission bleibt. Im Elternmodus dasselbe Menü nutzen. Dann erneut Hilfe öffnen."),
+        "stuck": ("Ein Bildschirm hängt. Was tun?", "Geh im Kindermodus nach Hause, die Mission bleibt. Im Elternmodus dasselbe Menü nutzen. Dann erneut Hilfe öffnen."),
     },
 }
 
@@ -377,7 +377,7 @@ HELP_PACKS = {
     "de": HELP_TR["de"],
     "fr": {
         "title": "Aide et questions",
-        "lead": "Réponses courtes pour les parents. L'enfant voit Accueil, Réécouter et Parents — pas cette page.",
+        "lead": "Réponses courtes pour les parents. L'enfant voit Accueil, Réécouter et Parents, pas cette page.",
         "commonTitle": "Questions fréquentes",
         "getting-started": "Pour commencer",
         "child-mode": "Mode enfant",
@@ -393,7 +393,7 @@ HELP_PACKS = {
         "troubleshooting": "Dépannage",
         "how-works": ("Comment fonctionne Bustan ?", "Un court jeu lance une mission réelle. L'enfant quitte l'écran, puis peut revenir célébrer."),
         "why-leave": ("Pourquoi Bustan envoie-t-il mon enfant ailleurs ?", "Bustan utilise un court jeu pour lancer une mission réelle. Quitter l'écran fait partie du produit, ce n'est pas une interruption."),
-        "garden-grow": ("Comment le jardin grandit-il ?", "Les activités réelles terminées deviennent des souvenirs visibles — un haricot devient plante, un dessin apparaît, un pont reste, des fleurs poussent."),
+        "garden-grow": ("Comment le jardin grandit-il ?", "Les activités réelles terminées deviennent des souvenirs visibles, un haricot devient plante, un dessin apparaît, un pont reste, des fleurs poussent."),
         "how-voice": ("Comment marchent les voix ?", "La langue enfant vient de votre choix. On peut réécouter. Vous pouvez couper la voix. L'enfant peut jouer sans son."),
         "change-language": ("Comment changer de langue ?", "Ouvrez Réglages et choisissez la langue familiale. Le mode enfant suit cette langue, pas le lieu."),
         "enter-parent": ("Comment entrer en mode parent ?", "Touchez Parents dans le mode enfant, puis le code PIN ou le petit calcul."),
@@ -403,11 +403,11 @@ HELP_PACKS = {
         "mute-audio": ("Comment tout couper ?", "Réglages propose Tout couper : voix, sons de tap et sons du monde."),
         "islamic-content": ("Comment marche le contenu islamique ?", "Les activités peuvent citer des sources relues. La voix ordinaire ne récite pas le Coran."),
         "privacy": ("Où sont nos données ?", "Cette démo garde les données sur cet appareil. N'envoyez pas de notes privées vers une voix en ligne."),
-        "stuck": ("L'écran bloque. Que faire ?", "Allez à l'accueil enfant — la mission reste. En mode parent, le même menu. Puis rouvrez l'aide."),
+        "stuck": ("L'écran bloque. Que faire ?", "Allez à l'accueil enfant, la mission reste. En mode parent, le même menu. Puis rouvrez l'aide."),
     },
     "es": {
         "title": "Ayuda y preguntas",
-        "lead": "Respuestas cortas para padres. El niño ve Inicio, Oír otra vez y Padres — no esta página.",
+        "lead": "Respuestas cortas para padres. El niño ve Inicio, Oír otra vez y Padres, no esta página.",
         "commonTitle": "Preguntas frecuentes",
         "getting-started": "Primeros pasos",
         "child-mode": "Modo niño",
@@ -437,7 +437,7 @@ HELP_PACKS = {
     },
     "ar": {
         "title": "المساعدة والأسئلة",
-        "lead": "إجابات قصيرة للأهل. يرى الطفل الرئيسية وإعادة الاستماع والأهل — لا هذه الصفحة.",
+        "lead": "إجابات قصيرة للأهل. يرى الطفل الرئيسية وإعادة الاستماع والأهل, لا هذه الصفحة.",
         "commonTitle": "أسئلة شائعة",
         "getting-started": "البداية",
         "child-mode": "وضع الطفل",
@@ -463,11 +463,11 @@ HELP_PACKS = {
         "mute-audio": ("كيف أكتم كل صوت الطفل؟", "في الإعدادات: كتم الكل يوقف السرد وأصوات النقر والعالم."),
         "islamic-content": ("كيف يعمل المحتوى الإسلامي؟", "قد تتضمن الأنشطة مصادر مراجعة. الصوت العادي لا يرتل القرآن."),
         "privacy": ("أين بيانات عائلتنا؟", "هذا العرض يحفظ بيانات العائلة على هذا الجهاز. لا تضع ملاحظات خاصة في أصوات سحابية."),
-        "stuck": ("الشاشة توقفت. ماذا أفعل؟", "عد إلى الرئيسية في وضع الطفل — المهمة تبقى. في وضع الأهل استخدم القائمة نفسها ثم افتح المساعدة."),
+        "stuck": ("الشاشة توقفت. ماذا أفعل؟", "عد إلى الرئيسية في وضع الطفل, المهمة تبقى. في وضع الأهل استخدم القائمة نفسها ثم افتح المساعدة."),
     },
     "ur": {
         "title": "مدد اور سوالات",
-        "lead": "والدین کے لیے مختصر جوابات۔ بچہ گھر، دوبارہ سنو اور والدین دیکھتا ہے — یہ صفحہ نہیں۔",
+        "lead": "والدین کے لیے مختصر جوابات۔ بچہ گھر، دوبارہ سنو اور والدین دیکھتا ہے, یہ صفحہ نہیں۔",
         "commonTitle": "عام سوالات",
         "getting-started": "شروعات",
         "child-mode": "بچوں کا موڈ",
@@ -483,7 +483,7 @@ HELP_PACKS = {
         "troubleshooting": "مسائل",
         "how-works": ("بستان کیسے کام کرتا ہے؟", "مختصر کھیل حقیقی مشن شروع کرتا ہے۔ بچہ اسکرین چھوڑتا ہے، پھر بڑھتے باغ کا جشن منا سکتا ہے۔"),
         "why-leave": ("بستان میرے بچے کو کیوں باہر بھیجتا ہے؟", "بستان مختصر ڈیجیٹل سرگرمی سے حقیقی مشن شروع کرتا ہے۔ اسکرین چھوڑنا پروڈکٹ کا حصہ ہے، رکاوٹ نہیں۔"),
-        "garden-grow": ("باغ کیسے بڑھتا ہے؟", "مکمل حقیقی سرگرمیاں یادیں بناتی ہیں — پھلی پودا بنتی ہے، تصویر آتی ہے، پل رہتا ہے، پھول اگتے ہیں۔"),
+        "garden-grow": ("باغ کیسے بڑھتا ہے؟", "مکمل حقیقی سرگرمیاں یادیں بناتی ہیں, پھلی پودا بنتی ہے، تصویر آتی ہے، پل رہتا ہے، پھول اگتے ہیں۔"),
         "how-voice": ("آوازیں کیسے کام کرتی ہیں؟", "بچے کی زبان آپ کے انتخاب سے آتی ہے۔ دوبارہ سنی جا سکتی ہے۔ آپ اسے بند کر سکتے ہیں۔ بغیر آواز بھی چل سکتا ہے۔"),
         "change-language": ("زبان کیسے بدلوں؟", "ترتیبات کھولیں اور خاندانی زبان چنیں۔ بچوں کا موڈ اسی زبان پر چلتا ہے، مقام پر نہیں۔"),
         "enter-parent": ("والدین کے موڈ میں کیسے جاؤں؟", "بچوں کے موڈ میں والدین دبائیں، پھر پن یا چھوٹا حساب۔"),
@@ -493,7 +493,7 @@ HELP_PACKS = {
         "mute-audio": ("ساری آواز کیسے بند کروں؟", "ترتیبات میں سب بند سب بیانیہ، تھپکی اور دنیا کی آواز روکتا ہے۔"),
         "islamic-content": ("اسلامی مواد کیسے ہے؟", "سرگرمیوں میں جائزہ شدہ حوالے ہو سکتے ہیں۔ عام آواز قرآن نہیں پڑھتی۔"),
         "privacy": ("ہمارا ڈیٹا کہاں ہے؟", "یہ ڈیمو خاندانی ڈیٹا اسی آلے پر رکھتا ہے۔ ذاتی نوٹ کلاؤڈ آواز میں نہ لکھیں۔"),
-        "stuck": ("اسکرین رکی ہے۔ کیا کروں؟", "بچوں کے موڈ سے گھر جائیں — مشن رہتا ہے۔ والدین میں وہی مینو۔ پھر مدد کھولیں۔"),
+        "stuck": ("اسکرین رکی ہے۔ کیا کروں؟", "بچوں کے موڈ سے گھر جائیں, مشن رہتا ہے۔ والدین میں وہی مینو۔ پھر مدد کھولیں۔"),
     },
     "ja": {
         "title": "ヘルプと質問",
@@ -527,7 +527,7 @@ HELP_PACKS = {
     },
     "hi": {
         "title": "मदद और प्रश्न",
-        "lead": "अभिभावकों के छोटे उत्तर। बच्चा घर, फिर सुनो और अभिभावक देखता है — यह पृष्ठ नहीं।",
+        "lead": "अभिभावकों के छोटे उत्तर। बच्चा घर, फिर सुनो और अभिभावक देखता है, यह पृष्ठ नहीं।",
         "commonTitle": "सामान्य प्रश्न",
         "getting-started": "शुरुआत",
         "child-mode": "बच्चे का मोड",
@@ -543,7 +543,7 @@ HELP_PACKS = {
         "troubleshooting": "समस्याएँ",
         "how-works": ("बुस्तान कैसे चलता है?", "छोटा डिजिटल खेल असली मिशन शुरू करता है। बच्चा स्क्रीन छोड़ता है, फिर बढ़ते बगीचे का उत्सव मना सकता है।"),
         "why-leave": ("बुस्तान बच्चे को क्यों बाहर भेजता है?", "छोटा खेल असली मिशन शुरू करता है। स्क्रीन छोड़ना उत्पाद का हिस्सा है, रुकावट नहीं।"),
-        "garden-grow": ("बगीचा कैसे बढ़ता है?", "पूरी असली गतिविधियाँ यादें बनाती हैं — सेम पौधा बनती है, चित्र आता है, पुल रहता है, फूल उगते हैं।"),
+        "garden-grow": ("बगीचा कैसे बढ़ता है?", "पूरी असली गतिविधियाँ यादें बनाती हैं, सेम पौधा बनती है, चित्र आता है, पुल रहता है, फूल उगते हैं।"),
         "how-voice": ("आवाज़ें कैसे काम करती हैं?", "बच्चे की भाषा आपके चयन से आती है। फिर सुनी जा सकती है। आप इसे बंद कर सकते हैं। बिना आवाज़ भी चल सकता है।"),
         "change-language": ("भाषा कैसे बदलूँ?", "सेटिंग में परिवार की भाषा चुनें। बच्चे का मोड उसी भाषा पर चलता है, जगह पर नहीं।"),
         "enter-parent": ("अभिभावक मोड में कैसे जाऊँ?", "बच्चे के मोड में अभिभावक दबाएँ, फिर पिन या छोटा जोड़।"),
@@ -553,11 +553,11 @@ HELP_PACKS = {
         "mute-audio": ("सारी आवाज़ कैसे बंद करूँ?", "सेटिंग में सब म्यूट कथा, थपकी और संसार की आवाज़ बंद करता है।"),
         "islamic-content": ("इस्लामी सामग्री कैसे है?", "गतिविधियों में जाँचे गए स्रोत हो सकते हैं। साधारण आवाज़ कुरान नहीं पढ़ती।"),
         "privacy": ("हमारा डेटा कहाँ है?", "यह डेमो परिवार का डेटा इसी उपकरण पर रखता है। निजी नोट क्लाउड आवाज़ में न लिखें।"),
-        "stuck": ("स्क्रीन रुक गई। क्या करूँ?", "बच्चे के घर जाएँ — मिशन रहता है। अभिभावक में वही मेनू। फिर मदद खोलें।"),
+        "stuck": ("स्क्रीन रुक गई। क्या करूँ?", "बच्चे के घर जाएँ, मिशन रहता है। अभिभावक में वही मेनू। फिर मदद खोलें।"),
     },
     "bn": {
         "title": "সাহায্য ও প্রশ্ন",
-        "lead": "অভিভাবকদের ছোট উত্তর। শিশু দেখে হোম, আবার শোনো ও অভিভাবক — এই পাতা নয়।",
+        "lead": "অভিভাবকদের ছোট উত্তর। শিশু দেখে হোম, আবার শোনো ও অভিভাবক, এই পাতা নয়।",
         "commonTitle": "সাধারণ প্রশ্ন",
         "getting-started": "শুরু",
         "child-mode": "শিশুর মোড",
@@ -573,7 +573,7 @@ HELP_PACKS = {
         "troubleshooting": "সমস্যা",
         "how-works": ("বুস্তান কীভাবে চলে?", "ছোট ডিজিটাল খেলা আসল মিশন শুরু করে। শিশু পর্দা ছেড়ে পরে বাগানের বৃদ্ধি উদযাপন করতে পারে।"),
         "why-leave": ("বুস্তান আমার শিশুকে কেন বাইরে পাঠায়?", "ছোট খেলা আসল মিশন শুরু করে। পর্দা ছাড়া পণ্যের অংশ, বাধা নয়।"),
-        "garden-grow": ("বাগান কীভাবে বাড়ে?", "শেষ আসল কাজগুলো স্মৃতি হয় — শিম গাছ হয়, ছবি আসে, সেতু থাকে, ফুল গজায়।"),
+        "garden-grow": ("বাগান কীভাবে বাড়ে?", "শেষ আসল কাজগুলো স্মৃতি হয়, শিম গাছ হয়, ছবি আসে, সেতু থাকে, ফুল গজায়।"),
         "how-voice": ("কণ্ঠ কীভাবে কাজ করে?", "শিশুর ভাষা আপনার পছন্দ থেকে আসে। আবার শোনা যায়। বন্ধ করা যায়। শব্দ ছাড়াও চলে।"),
         "change-language": ("ভাষা কীভাবে বদলাব?", "সেটিংসে পরিবারের ভাষা বেছে নিন। শিশুর মোড সেই ভাষা অনুসরণ করে, স্থান নয়।"),
         "enter-parent": ("অভিভাবক মোডে কীভাবে যাব?", "শিশুর মোডে অভিভাবক চাপুন, তারপর পিন বা ছোট যোগ।"),
@@ -583,11 +583,11 @@ HELP_PACKS = {
         "mute-audio": ("সব শব্দ কীভাবে বন্ধ করব?", "সেটিংসের সব মিউট কথা, টোকা ও জগতের শব্দ বন্ধ করে।"),
         "islamic-content": ("ইসলামি বিষয় কেমন?", "কাজে পর্যালোচিত উৎস থাকতে পারে। সাধারণ কণ্ঠ কুরআন তেলাওয়াত করে না।"),
         "privacy": ("আমাদের তথ্য কোথায়?", "এই ডেমো পরিবারের তথ্য এই যন্ত্রে রাখে। ব্যক্তিগত নোট ক্লাউড কণ্ঠে লিখবেন না।"),
-        "stuck": ("পর্দা আটকে গেলে কী করব?", "শিশুর হোমে যান — মিশন থাকে। অভিভাবকে একই মেনু। তারপর সাহায্য খুলুন।"),
+        "stuck": ("পর্দা আটকে গেলে কী করব?", "শিশুর হোমে যান, মিশন থাকে। অভিভাবকে একই মেনু। তারপর সাহায্য খুলুন।"),
     },
     "tr": {
         "title": "Yardım ve sorular",
-        "lead": "Ebeveynler için kısa yanıtlar. Çocuk Ana sayfa, Yeniden dinle ve Ebeveynler görür — bu sayfayı değil.",
+        "lead": "Ebeveynler için kısa yanıtlar. Çocuk Ana sayfa, Yeniden dinle ve Ebeveynler görür, bu sayfayı değil.",
         "commonTitle": "Sık sorulanlar",
         "getting-started": "Başlangıç",
         "child-mode": "Çocuk modu",
@@ -613,11 +613,11 @@ HELP_PACKS = {
         "mute-audio": ("Tüm sesi nasıl kapatırım?", "Ayarlar'daki Tümünü sessize al anlatımı, dokunma ve dünya seslerini kapatır."),
         "islamic-content": ("İslami içerik nasıl?", "Etkinliklerde gözden geçirilmiş kaynaklar olabilir. Sıradan ses Kur'an okumaz."),
         "privacy": ("Verilerimiz nerede?", "Bu demo aile verisini bu cihazda tutar. Özel notları bulut sese yazmayın."),
-        "stuck": ("Ekran takıldı. Ne yapayım?", "Çocuk Ana sayfasına gidin — görev kalır. Ebeveynde aynı menü. Sonra Yardım'ı açın."),
+        "stuck": ("Ekran takıldı. Ne yapayım?", "Çocuk Ana sayfasına gidin, görev kalır. Ebeveynde aynı menü. Sonra Yardım'ı açın."),
     },
     "id": {
         "title": "Bantuan dan pertanyaan",
-        "lead": "Jawaban singkat untuk orang tua. Anak melihat Beranda, Dengar lagi, dan Orang tua — bukan halaman ini.",
+        "lead": "Jawaban singkat untuk orang tua. Anak melihat Beranda, Dengar lagi, dan Orang tua, bukan halaman ini.",
         "commonTitle": "Pertanyaan umum",
         "getting-started": "Mulai",
         "child-mode": "Mode anak",
@@ -643,7 +643,7 @@ HELP_PACKS = {
         "mute-audio": ("Bagaimana senyapkan semua?", "Di Pengaturan, Senyapkan semua mematikan narasi, ketukan, dan suara dunia."),
         "islamic-content": ("Bagaimana konten Islam?", "Kegiatan bisa memuat sumber yang ditinjau. Suara biasa tidak membaca Quran."),
         "privacy": ("Data keluarga di mana?", "Demo ini menyimpan data di perangkat ini. Jangan kirim catatan pribadi ke suara awan."),
-        "stuck": ("Layar macet. Apa yang dilakukan?", "Ke Beranda anak — misi tetap. Di orang tua, menu yang sama. Lalu buka Bantuan."),
+        "stuck": ("Layar macet. Apa yang dilakukan?", "Ke Beranda anak, misi tetap. Di orang tua, menu yang sama. Lalu buka Bantuan."),
     },
 }
 

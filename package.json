@@ -22,7 +22,8 @@
     "validate:seed": "tsx --tsconfig tsconfig.json scripts/validate-seed-data.ts",
     "validate:islamic-content": "tsx --tsconfig tsconfig.json scripts/check-islamic-content.ts",
     "validate:i18n": "tsx --tsconfig tsconfig.json scripts/validate-i18n.ts",
-    "verify": "npm run format:check && npm run lint && npm run typecheck && npm run test:coverage && npm run validate:seed && npm run validate:islamic-content && npm run validate:i18n && npm run build",
+    "validate:seo": "tsx --tsconfig tsconfig.json scripts/validate-seo.ts",
+    "verify": "npm run format:check && npm run lint && npm run typecheck && npm run test:coverage && npm run validate:seed && npm run validate:islamic-content && npm run validate:i18n && npm run validate:seo && npm run build",
     "verify:full": "npm run verify && npm run test:e2e"
   },
   "dependencies": {

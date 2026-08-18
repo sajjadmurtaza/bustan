@@ -1,6 +1,6 @@
 {
   "loadingWorld": "نفتح عالمك…",
-  "loadingPath": "نبحث عن الطريق…",
+  "loadingPath": "مسك يبحث عن مغامرتك…",
   "loadingGarden": "نبحث عن حديقتك…",
   "home": {
     "welcome": "مرحباً {name}!",
@@ -76,6 +76,8 @@
     "addPiece": "أضف قطعة",
     "testIt": "جرّبها",
     "findPair": "جد الزوج.",
+    "findShadow": "جد الظل.",
+    "shadowOf": "ظل {picture}",
     "notice": "ماذا تلاحظ؟",
     "stand": "قف",
     "reach": "مدّ",
@@ -104,7 +106,22 @@
     "longCloud": "غيمة طويلة",
     "tinyCloud": "غيمة صغيرة",
     "cardBack": "بطاقة",
-    "tryThePot": "جربي الوعاء."
+    "tryThePot": "جربي الوعاء.",
+    "pathStart": "البداية",
+    "pathFinish": "النهاية",
+    "notYetStep": "ليس بعد. {step}",
+    "towerVoice": "ابنِه عالياً!",
+    "bottomBlock": "مكعب أسفل",
+    "middleBlock": "مكعب وسط",
+    "topBlock": "مكعب أعلى",
+    "testTower": "المسه",
+    "towerHeld": "وقف!",
+    "carVoice": "اصنع سيارة!",
+    "carBody": "جسم السيارة",
+    "leftWheel": "العجلة اليسرى",
+    "rightWheel": "العجلة اليمنى",
+    "testCar": "دحرجها",
+    "carRolled": "تدحرجت!"
   },
   "play": {
     "prompt": "من الأكبر إلى الأصغر",
@@ -149,7 +166,7 @@
   "grow": {
     "look": "انظر! نمت!",
     "tapPlant": "نبتة جديدة في الحديقة",
-    "seeWorld": "انظر إلى العالم"
+    "seeWorld": "انظر حديقتك"
   },
   "away": {
     "finished": "الآن جرّب أنت!",
@@ -177,7 +194,7 @@
     "sentence": "جملة واحدة، إن أحببت",
     "didIt": "فعلتها",
     "notThisTime": "ليس هذه المرة",
-    "grow": "انظر! نمت!",
+    "grow": "انتهيت!",
     "growing": "تنمو…",
     "parentNotes": "ملاحظات الأهل",
     "parentHint": "دع طفلك يجرّب أولاً. اسأله عمّا يفكّر قبل أن تساعد.",
@@ -197,7 +214,9 @@
     "clear": "إفراغ",
     "color": "اللون {hex}",
     "howWasIt": "كيف كانت؟",
-    "drawIt": "ارسمها!"
+    "drawIt": "ارسمه للحديقة!",
+    "drawHint": "ارسم ما فعلته للتو. يمكن أن يبقى في الحديقة. يمكنك التخطي.",
+    "drawPlaceholder": "ارسم هنا"
   },
   "garden": {
     "title": "انظر! نمت!",

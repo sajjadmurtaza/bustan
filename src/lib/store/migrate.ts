@@ -179,7 +179,9 @@ export function migrateStore(raw: unknown): LocalStore {
             }
           : null,
       sessionParentId:
-        typeof auth?.sessionParentId === "string" ? auth.sessionParentId : null,
+        parent && typeof parent.id === "string" && typeof parent.email === "string"
+          ? parent.id
+          : null,
     },
     family: { children, activeChildId },
     progress: {

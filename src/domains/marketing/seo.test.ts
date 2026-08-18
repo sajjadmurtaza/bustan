@@ -39,7 +39,9 @@ describe("seoFor", () => {
     ).map((rest) => seoFor(localePath("en", rest)).title);
     expect(new Set(titles).size).toBe(titles.length);
     expect(indexableRests()).not.toContain("child");
-    expect(indexableRests()).toContain("parents/activities");
+    expect(indexableRests()).toContain("activities");
+    expect(indexableRests()).toContain("activities/grow-a-bean");
+    expect(indexableRests()).not.toContain("parents/activities");
   });
 
   it("marks child, onboarding, and parent dashboards as noindex", () => {
@@ -53,6 +55,9 @@ describe("seoFor", () => {
     expect(seoFor("/en/dev/celebration").robots).toBe("noindex, nofollow");
     expect(seoFor("/en").robots).toBe("index, follow");
     expect(seoFor("/en/parents").robots).toBe("index, follow");
+    expect(seoFor("/en/parents/activities").robots).toBe("noindex, nofollow");
+    expect(seoFor("/en/parents/help").robots).toBe("noindex, nofollow");
+    expect(seoFor("/en/activities/grow-a-bean").robots).toBe("index, follow");
     expect(isNoindexRest("study/review")).toBe(false);
   });
 
@@ -61,15 +66,13 @@ describe("seoFor", () => {
   });
 
   it("names activity pages from the topic when provided", () => {
-    expect(
-      seoFor("/en/parents/activities/nature-grow-bean", "Grow Your First Bean").title,
-    ).toContain("Grow Your First Bean");
-    expect(seoFor("/en/parents/activities/nature-grow-bean").title).toContain(
-      "nature-grow-bean",
+    expect(seoFor("/en/activities/grow-a-bean", "Grow Your First Bean").title).toContain(
+      "Grow Your First Bean",
     );
+    expect(seoFor("/en/activities/grow-a-bean").title).toContain("grow-a-bean");
     expect(
       seoFor(
-        "/en/parents/activities/nature-grow-bean",
+        "/en/activities/grow-a-bean",
         "Grow Your First Bean",
         "Plant a bean and watch it grow.",
       ).description,
@@ -93,6 +96,8 @@ describe("hreflang and schema", () => {
     const home = jsonLd("/en");
     const graph = home["@graph"] as { "@type": string; mainEntity?: unknown[] }[];
     const faq = graph.find((item) => item["@type"] === "FAQPage");
+    expect(graph.some((item) => item["@type"] === "Organization")).toBe(true);
+    expect(graph.some((item) => item["@type"] === "WebSite")).toBe(true);
     expect(faq?.mainEntity).toHaveLength(FAQS.en.length);
     const library = jsonLd("/en/parents/activities");
     const libraryGraph = library["@graph"] as { "@type": string }[];
@@ -100,26 +105,22 @@ describe("hreflang and schema", () => {
   });
 
   it("builds breadcrumbs for the library and an activity", () => {
-    const crumbs = breadcrumbs(
-      "en",
-      "parents/activities/nature-grow-bean",
-      "Grow Your First Bean",
-    );
+    const crumbs = breadcrumbs("en", "activities/grow-a-bean", "Grow Your First Bean");
     expect(crumbs[0]?.path).toBe("/en");
     expect(crumbs.at(-1)?.name).toBe("Grow Your First Bean");
-    expect(crumbs.at(-1)?.path).toBe("/en/parents/activities/nature-grow-bean");
+    expect(crumbs.at(-1)?.path).toBe("/en/activities/grow-a-bean");
     expect(breadcrumbs("en", "").length).toBe(1);
   });
 
   it("covers remaining helpers and schema branches", () => {
     expect(seoFor("/ar/parents").title.length).toBeGreaterThan(8);
-    expect(seoFor("/en/parents/activities").title).toMatch(/library/i);
+    expect(seoFor("/en/activities").title).toMatch(/activities/i);
     expect(absoluteUrl("og.svg")).toBe(`${siteUrl()}/og.svg`);
     expect(absoluteUrl("/og.svg")).toBe(`${siteUrl()}/og.svg`);
     expect(ACTIVITIES.length).toBeGreaterThan(20);
     expect(
       (
-        jsonLd("/en/parents/activities/nature-grow-bean", "Bean")["@graph"] as {
+        jsonLd("/en/activities/grow-a-bean", "Bean")["@graph"] as {
           "@type": string;
         }[]
       ).some((item) => item["@type"] === "LearningResource"),

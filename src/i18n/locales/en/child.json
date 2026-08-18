@@ -1,6 +1,6 @@
 {
   "loadingWorld": "Opening your world…",
-  "loadingPath": "Finding the path…",
+  "loadingPath": "Misk is finding your adventure…",
   "loadingGarden": "Finding your garden…",
   "home": {
     "welcome": "Hi {name}!",
@@ -77,6 +77,8 @@
     "addPiece": "Add a piece",
     "testIt": "Test it",
     "findPair": "Find the pair.",
+    "findShadow": "Find the shadow.",
+    "shadowOf": "{picture} shadow",
     "notice": "What do you notice?",
     "stand": "Stand",
     "reach": "Reach",
@@ -104,7 +106,22 @@
     "fluffyCloud": "Fluffy cloud",
     "longCloud": "Long cloud",
     "tinyCloud": "Tiny cloud",
-    "cardBack": "Card"
+    "cardBack": "Card",
+    "pathStart": "Start",
+    "pathFinish": "Finish",
+    "notYetStep": "Not yet. {step}",
+    "towerVoice": "Build it tall!",
+    "bottomBlock": "Bottom block",
+    "middleBlock": "Middle block",
+    "topBlock": "Top block",
+    "testTower": "Give it a tap",
+    "towerHeld": "It stands!",
+    "carVoice": "Make a car!",
+    "carBody": "Car body",
+    "leftWheel": "Left wheel",
+    "rightWheel": "Right wheel",
+    "testCar": "Roll it",
+    "carRolled": "It rolls!"
   },
   "play": {
     "prompt": "Biggest to smallest",
@@ -149,7 +166,7 @@
   "grow": {
     "look": "Look! It grew!",
     "tapPlant": "New plant in the garden",
-    "seeWorld": "See the world"
+    "seeWorld": "See your garden"
   },
   "away": {
     "finished": "Now YOU try!",
@@ -175,11 +192,13 @@
     "okay": "Good",
     "hard": "Tricky",
     "draw": "Draw it!",
-    "drawIt": "Draw it!",
+    "drawIt": "Draw it for the garden!",
+    "drawHint": "Draw what you just did. It can stay in your garden. You can skip.",
+    "drawPlaceholder": "Draw here",
     "sentence": "One sentence, if you like",
     "didIt": "I did it",
     "notThisTime": "Not this time",
-    "grow": "Look! It grew!",
+    "grow": "I'm done!",
     "growing": "Growing…",
     "parentNotes": "Parent notes",
     "parentHint": "Let your child try first. Ask what they think before helping.",
@@ -209,13 +228,13 @@
     "prompt": "What do you want?",
     "build": "Build",
     "find": "Think",
-    "move": "Run",
+    "move": "Move",
     "help": "Help",
-    "create": "Make Art",
-    "explore": "Go Outside",
-    "run": "Run",
-    "art": "Make Art",
-    "outside": "Go Outside"
+    "create": "Make",
+    "explore": "Outside",
+    "run": "Move",
+    "art": "Make",
+    "outside": "Outside"
   },
   "gate": {
     "title": "Parent check",

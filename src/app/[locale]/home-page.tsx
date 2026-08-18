@@ -1,6 +1,8 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { PUBLIC_NAV } from "@/domains/marketing/public-copy";
+import { parseLocale } from "@/i18n/config";
 import { useApp } from "@/components/app-provider";
 import { HowStepArt, type HowStep } from "@/components/marketing/how-step-art";
 import { HelpAccordion } from "@/components/parent/help-accordion";
@@ -23,10 +25,12 @@ const TRUST_KEYS = ["noAds", "noProfiles", "noStreaks", "parent", "realWorld"] a
 
 export function HomePage() {
   const t = useTranslations("parent.marketing");
+  const nav = PUBLIC_NAV[parseLocale(useLocale())];
   const help = useTranslations("parent.help");
   const categories = useTranslations("common.categories");
   const activities = useLocalizedActivities();
-  const { child, ready } = useApp();
+  const { child, ready, parent } = useApp();
+  const signedIn = ready && Boolean(parent);
   const samples = activities.filter((a) =>
     ["nature-grow-bean", "build-cardboard-bridge", "deen-kindness-jar"].includes(a.id),
   );
@@ -55,12 +59,20 @@ export function HomePage() {
         <p className="font-[family-name:var(--font-display)] text-2xl font-extrabold text-emerald">
           Bustan
         </p>
-        <Link
-          href="/parents"
-          className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-5 font-semibold leading-none shadow"
-        >
-          {t("forParents")}
-        </Link>
+        <div className="flex flex-wrap items-center gap-3">
+          <Link
+            href="/activities"
+            className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#fffaf0] px-5 font-semibold leading-none"
+          >
+            {nav.activities}
+          </Link>
+          <Link
+            href={signedIn ? (child ? "/parents/home" : "/onboarding") : "/parents"}
+            className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-5 font-semibold leading-none shadow"
+          >
+            {t("forParents")}
+          </Link>
+        </div>
       </header>
 
       <section className="mx-auto max-w-6xl px-4 pb-16">
@@ -139,7 +151,7 @@ export function HomePage() {
           {samples.map((activity) => (
             <article
               key={activity.id}
-              className="flex flex-col rounded-[1.6rem] bg-white p-4 shadow"
+              className="flex min-w-0 flex-col rounded-[1.6rem] bg-white p-5 shadow-[0_10px_24px_rgba(27,43,75,0.06)]"
             >
               <div className="flex items-start gap-3">
                 <CategoryScene id={activity.categoryId} />
@@ -157,7 +169,7 @@ export function HomePage() {
           ))}
         </div>
         {journey ? (
-          <div className="mt-8 rounded-[1.6rem] bg-white p-5 shadow-sm">
+          <div className="mt-8 min-w-0 rounded-[1.6rem] bg-white p-5 shadow-[0_10px_24px_rgba(27,43,75,0.06)]">
             <h3 className="font-[family-name:var(--font-display)] text-xl font-extrabold">
               {t("exampleTitle")}
             </h3>

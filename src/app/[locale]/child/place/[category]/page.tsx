@@ -78,7 +78,7 @@ export default function PlacePage() {
       {extra && (
         <button
           type="button"
-          className="mt-4 min-h-14 w-full rounded-[1.4rem] bg-[#fffaf0] px-4 text-left font-extrabold"
+          className="mt-4 min-h-14 w-full rounded-[1.6rem] bg-[#fffaf0] px-4 text-left font-extrabold"
           onClick={() => start(extra.id)}
         >
           {placeCopy("another")}

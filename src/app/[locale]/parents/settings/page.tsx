@@ -8,13 +8,12 @@ import { Link } from "@/i18n/navigation";
 import { useAmbientWorld } from "@/components/child/play/use-ambient-world";
 import { previewPlaySound } from "@/components/child/play/use-play-sound";
 import { useNarration } from "@/i18n/use-narration";
-import { authService } from "@/domains/auth/auth-service";
 import { settingsService } from "@/domains/settings/settings-service";
-import { useRouter } from "@/i18n/navigation";
+import { surface } from "@/shared/design/tokens";
 
 export default function SettingsPage() {
   const t = useTranslations("parent.settings");
-  const router = useRouter();
+  const auth = useTranslations("parent.auth");
   const { settings, refresh } = useApp();
   const [pin, setPin] = useState("");
   const a11y = settings.accessibility;
@@ -38,7 +37,7 @@ export default function SettingsPage() {
       </h1>
       <p className="mt-2 text-navy/70">{t("subtitle")}</p>
 
-      <section className="mt-8 rounded-[1.6rem] bg-white p-5">
+      <section className={`mt-8 ${surface.card}`}>
         <h2 className="font-[family-name:var(--font-display)] text-xl font-extrabold">
           {t("language")}
         </h2>
@@ -48,7 +47,7 @@ export default function SettingsPage() {
         </div>
       </section>
 
-      <section className="mt-4 rounded-[1.6rem] bg-white p-5">
+      <section className={`mt-4 ${surface.card}`}>
         <h2 className="font-[family-name:var(--font-display)] text-xl font-extrabold">
           {t("childAudio")}
         </h2>
@@ -117,7 +116,7 @@ export default function SettingsPage() {
         </button>
       </section>
 
-      <section className="mt-4 rounded-[1.6rem] bg-white p-5">
+      <section className={`mt-4 ${surface.card}`}>
         <h2 className="font-[family-name:var(--font-display)] text-xl font-extrabold">
           {t("lookTitle")}
         </h2>
@@ -145,7 +144,7 @@ export default function SettingsPage() {
         </div>
       </section>
 
-      <section className="mt-4 rounded-[1.6rem] bg-white p-5">
+      <section className={`mt-4 ${surface.card}`}>
         <h2 className="font-[family-name:var(--font-display)] text-xl font-extrabold">
           {t("safetyTitle")}
         </h2>
@@ -189,17 +188,7 @@ export default function SettingsPage() {
         </label>
       </section>
 
-      <button
-        type="button"
-        className="mt-6 text-sm font-semibold text-navy/60"
-        onClick={() => {
-          authService.logout();
-          refresh();
-          router.push("/");
-        }}
-      >
-        {t("logout")}
-      </button>
+      <p className="mt-6 text-sm text-navy/60">{auth("localOnly")}</p>
     </div>
   );
 }

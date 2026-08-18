@@ -1,6 +1,6 @@
 {
   "loadingWorld": "世界を開いています…",
-  "loadingPath": "道を探しています…",
+  "loadingPath": "ミスクがぼうけんをさがしてる…",
   "loadingGarden": "庭を探しています…",
   "home": {
     "welcome": "{name}、こんにちは！",
@@ -76,6 +76,8 @@
     "addPiece": "パーツを足す",
     "testIt": "ためす",
     "findPair": "ペアをさがして。",
+    "findShadow": "かげをさがして。",
+    "shadowOf": "{picture}のかげ",
     "notice": "なにが見える？",
     "stand": "立つ",
     "reach": "のばす",
@@ -104,7 +106,22 @@
     "longCloud": "ながいくも",
     "tinyCloud": "ちいさいくも",
     "cardBack": "カード",
-    "tryThePot": "つぼに入れて。"
+    "tryThePot": "つぼに入れて。",
+    "pathStart": "スタート",
+    "pathFinish": "ゴール",
+    "notYetStep": "まだだよ。{step}",
+    "towerVoice": "高く積もう！",
+    "bottomBlock": "下のブロック",
+    "middleBlock": "まんなかのブロック",
+    "topBlock": "上のブロック",
+    "testTower": "タップしてね",
+    "towerHeld": "立った！",
+    "carVoice": "くるまをつくろう！",
+    "carBody": "くるまのからだ",
+    "leftWheel": "ひだりのタイヤ",
+    "rightWheel": "みぎのタイヤ",
+    "testCar": "ころがそう",
+    "carRolled": "ころがった！"
   },
   "play": {
     "prompt": "大きいものから小さいものへ",
@@ -149,7 +166,7 @@
   "grow": {
     "look": "みて！そだったよ！",
     "tapPlant": "庭の新しい植物",
-    "seeWorld": "世界を見る"
+    "seeWorld": "にわをみる"
   },
   "away": {
     "finished": "こんどはきみ！",
@@ -177,7 +194,7 @@
     "sentence": "一文だけ、書きたければ",
     "didIt": "できた",
     "notThisTime": "こんかいはしない",
-    "grow": "みて！そだったよ！",
+    "grow": "できた！",
     "growing": "育っています…",
     "parentNotes": "保護者メモ",
     "parentHint": "まずはお子さんにやらせて。助ける前に、どう思うか聞いてください。",
@@ -197,7 +214,9 @@
     "clear": "クリア",
     "color": "色 {hex}",
     "howWasIt": "どうだった？",
-    "drawIt": "かいてみよう！"
+    "drawIt": "にわにかいて！",
+    "drawHint": "いまやったことをかいて。にわにのこせるよ。とばしてもいい。",
+    "drawPlaceholder": "ここにかく"
   },
   "garden": {
     "title": "みて！そだったよ！",

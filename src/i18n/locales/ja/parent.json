@@ -230,7 +230,8 @@
     "help": "ヘルプ",
     "questions": "よくある質問",
     "privacy": "プライバシー",
-    "about": "ブスタンについて"
+    "about": "ブスタンについて",
+    "helpAndQuestions": "ヘルプとよくある質問"
   },
   "help": {
     "title": "ヘルプと質問",

@@ -12,13 +12,21 @@ import {
   gardenStageFromCount,
 } from "@/domains/garden/garden-service";
 import { reflectionService } from "@/domains/reflection/reflection-service";
+import { surface } from "@/shared/design/tokens";
 
 export default function ParentGardenPage() {
   const t = useTranslations("parent.garden");
   const categories = useTranslations("common.categories");
   const { child } = useApp();
   if (!child) {
-    return <p>{t("loading")}</p>;
+    return (
+      <>
+        <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold">
+          {t("subtitle")}
+        </h1>
+        <div className={`mt-6 h-48 ${surface.card}`} aria-hidden />
+      </>
+    );
   }
   const completions = reflectionService.listForChild(child.id);
   const catalog = activityService.list();
@@ -39,7 +47,7 @@ export default function ParentGardenPage() {
         {CATEGORY_IDS.map((id) => (
           <div
             key={id}
-            className="flex items-start gap-3 rounded-[1.6rem] bg-white p-4 shadow-[0_10px_24px_rgba(27,43,75,0.06)]"
+            className={`flex items-start gap-3 ${surface.card}`}
           >
             <CategoryScene id={id} />
             <div className="min-w-0">

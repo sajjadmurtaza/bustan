@@ -9,9 +9,7 @@ import { MagneticDropZone } from "@/components/child/play/magnetic-drop-zone";
 import { MissionCelebration } from "@/components/child/play/mission-celebration";
 import { SuccessBurst } from "@/components/child/play/success-burst";
 import { VisualHint } from "@/components/child/play/visual-hint";
-import { SpeakerButton } from "@/components/child/play/speaker-button";
 import { VoiceInstruction } from "@/components/child/play/voice-instruction";
-import { useNarration } from "@/i18n/use-narration";
 import { useIdleHint } from "@/components/child/play/use-idle-hint";
 import { usePlaySound } from "@/components/child/play/use-play-sound";
 import { INITIAL_PLAY, canInteract, reducePlay } from "@/domains/child-play/play-machine";
@@ -47,7 +45,6 @@ export function SortSizesPlay({ onDone }: { onDone: () => void }) {
   const reduce = useSafeReducedMotion();
   const profile = useExplorerProfile();
   const playSound = usePlaySound();
-  const { speak } = useNarration();
   const [play, dispatch] = useReducer(
     (state: Parameters<typeof reducePlay>[0], event: Parameters<typeof reducePlay>[1]) =>
       reducePlay(state, event, { hintAfterMisses: profile.hintAfterMisses }),
@@ -256,7 +253,7 @@ export function SortSizesPlay({ onDone }: { onDone: () => void }) {
     <div className="relative touch-pan-y overflow-visible rounded-[2rem] bg-white p-4 sm:p-6">
       {play.phase !== "celebrating" && (
         <>
-          <VoiceInstruction text={prompt} />
+          <VoiceInstruction text={coach || successLine || prompt} />
           <div className="flex items-center gap-3">
             <CharacterReaction
               id="noor"
@@ -273,14 +270,11 @@ export function SortSizesPlay({ onDone }: { onDone: () => void }) {
               />
             )}
             <p
-              className="max-w-xs text-[length:var(--child-question)] font-extrabold leading-none text-navy"
+              className="max-w-xs text-[length:var(--child-question)] font-extrabold leading-tight text-navy"
               aria-live="polite"
             >
               {coach || successLine || prompt}
             </p>
-            <SpeakerButton
-              onPress={() => speak(coach || successLine || prompt, { replay: true })}
-            />
           </div>
         </>
       )}

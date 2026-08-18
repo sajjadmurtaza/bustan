@@ -1,10 +1,27 @@
-import { ACTIVITIES } from "@/domains/activities/seed";
 import {
   SUPPORTED_LOCALES,
   isSupportedLocale,
   parseLocale,
   type SupportedLocale,
 } from "@/i18n/config";
+import {
+  ABOUT_COPY,
+  AGE_COPY,
+  CATALOG_COPY,
+  CATEGORY_COPY,
+  GUIDE_COPY,
+  RAMADAN_ACTIVITIES_COPY,
+  RAMADAN_COPY,
+  activityPublicCopy,
+} from "./public-copy";
+import {
+  PUBLIC_ACTIVITY_RESTS,
+  PUBLIC_AGE_SLUGS,
+  PUBLIC_CATEGORY_SLUGS,
+  PUBLIC_STATIC_RESTS,
+  featuredBySlug,
+  type PublicCategorySlug,
+} from "./public-catalog";
 import {
   FAQS,
   HOME_COPY,
@@ -16,13 +33,11 @@ import {
 
 export { FAQS } from "./seo-copy";
 
-const ACTIVITY_RESTS = ACTIVITIES.map((activity) => `parents/activities/${activity.id}`);
-
 export const PUBLIC_RESTS = [
   "",
   "parents",
-  "parents/activities",
-  ...ACTIVITY_RESTS,
+  ...PUBLIC_STATIC_RESTS,
+  ...PUBLIC_ACTIVITY_RESTS,
 ] as const;
 
 export const NOINDEX_RESTS = [
@@ -36,6 +51,8 @@ export const NOINDEX_RESTS = [
   "parents/now",
   "parents/garden",
   "parents/settings",
+  "parents/help",
+  "parents/activities",
 ] as const;
 
 export const OG_LOCALE: Record<SupportedLocale, string> = {
@@ -65,6 +82,8 @@ export function isNoindexRest(rest: string): boolean {
   if ((NOINDEX_RESTS as readonly string[]).includes(rest)) return true;
   if (rest.startsWith("child/") || rest === "child") return true;
   if (rest.startsWith("dev/") || rest === "dev") return true;
+  if (rest.startsWith("parents/activities")) return true;
+  if (rest.startsWith("parents/help")) return true;
   return false;
 }
 
@@ -107,7 +126,27 @@ export function seoFor(
   const noindex = isNoindexRest(rest);
   let copy = HOME_COPY[lang];
   if (rest === "parents") copy = PARENTS_COPY[lang];
-  else if (rest === "parents/activities") copy = LIBRARY_COPY[lang];
+  else if (rest === "about") copy = ABOUT_COPY[lang];
+  else if (rest === "activities") copy = CATALOG_COPY[lang];
+  else if (rest === "ramadan") copy = RAMADAN_COPY[lang];
+  else if (rest === "ramadan/activities") copy = RAMADAN_ACTIVITIES_COPY[lang];
+  else if (rest.startsWith("guides/")) {
+    const slug = rest.slice("guides/".length) as keyof typeof GUIDE_COPY;
+    copy = GUIDE_COPY[slug]?.[lang] ?? NOT_FOUND_COPY[lang];
+  } else if (rest.startsWith("activities/")) {
+    const slug = rest.slice("activities/".length);
+    if ((PUBLIC_CATEGORY_SLUGS as readonly string[]).includes(slug)) {
+      copy = CATEGORY_COPY[slug as PublicCategorySlug][lang];
+    } else if ((PUBLIC_AGE_SLUGS as readonly string[]).includes(slug)) {
+      copy = AGE_COPY[slug as keyof typeof AGE_COPY][lang];
+    } else if (featuredBySlug(slug)) {
+      copy = activityPublicCopy(
+        lang,
+        topic || slug,
+        pageDescription || CATALOG_COPY[lang].description,
+      );
+    } else copy = NOT_FOUND_COPY[lang];
+  } else if (rest === "parents/activities") copy = LIBRARY_COPY[lang];
   else if (rest.startsWith("parents/activities/")) {
     const name = topic || rest.slice("parents/activities/".length);
     copy = {
@@ -151,6 +190,41 @@ export function breadcrumbs(
       path: localePath(locale, "parents"),
     });
   }
+  if (rest === "about") {
+    crumbs.push({
+      name: ABOUT_COPY[locale].title.split(" | ")[0] ?? "About",
+      path: localePath(locale, "about"),
+    });
+  }
+  if (rest === "ramadan" || rest.startsWith("ramadan/")) {
+    crumbs.push({
+      name: RAMADAN_COPY[locale].title.split(" | ")[0] ?? "Ramadan",
+      path: localePath(locale, "ramadan"),
+    });
+  }
+  if (rest.startsWith("guides/")) {
+    crumbs.push({
+      name: "Guides",
+      path: localePath(locale, "guides/screen-free-muslim-kids"),
+    });
+    crumbs.push({
+      name: topic || rest.slice("guides/".length),
+      path: localePath(locale, rest),
+    });
+    return crumbs;
+  }
+  if (rest === "activities" || rest.startsWith("activities/")) {
+    crumbs.push({
+      name: CATALOG_COPY[locale].title.split(" | ")[0] ?? "Activities",
+      path: localePath(locale, "activities"),
+    });
+  }
+  if (rest.startsWith("activities/") && rest !== "activities") {
+    crumbs.push({
+      name: topic || rest.slice("activities/".length),
+      path: localePath(locale, rest),
+    });
+  }
   if (rest === "parents/activities" || rest.startsWith("parents/activities/")) {
     crumbs.push({
       name: LIBRARY_COPY[locale].title.split(" | ")[0] ?? "Library",
@@ -178,11 +252,18 @@ export function jsonLd(
   const crumbs = breadcrumbs(seo.lang, seo.rest, topic);
   const graph: Record<string, unknown>[] = [
     {
+      "@type": "Organization",
+      name: "Bustan",
+      url: siteUrl(),
+      logo: absoluteUrl("/og.svg"),
+    },
+    {
       "@type": "WebSite",
       name: "Bustan",
       url: siteUrl(),
       inLanguage: [...SUPPORTED_LOCALES],
       description: HOME_COPY.en.description,
+      publisher: { "@type": "Organization", name: "Bustan", url: siteUrl() },
     },
     {
       "@type": "WebPage",
@@ -202,7 +283,10 @@ export function jsonLd(
       })),
     },
   ];
-  if (seo.rest.startsWith("parents/activities/") && seo.rest !== "parents/activities") {
+  if (
+    seo.rest.startsWith("activities/") &&
+    featuredBySlug(seo.rest.slice("activities/".length))
+  ) {
     graph.push({
       "@type": "LearningResource",
       name: seo.title,

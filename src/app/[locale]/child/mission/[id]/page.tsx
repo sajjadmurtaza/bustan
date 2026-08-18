@@ -9,18 +9,20 @@ import { DigitalDemoPlay } from "@/components/demos/digital-demo";
 import { missionService } from "@/domains/mission/mission-service";
 import {
   fromLegacyStatus,
+  mayRenderVisitedMission,
   visitMissionIntent,
 } from "@/domains/missions/model/mission-machine";
 import { traceMissionTransition } from "@/domains/missions/model/mission-trace";
+import { ChildLoading } from "@/components/child/child-shell";
 import { MissingEntity } from "@/components/recovery/missing-entity";
 import { useRouter } from "@/i18n/navigation";
 import { useLocalizedActivity } from "@/i18n/use-localized-activities";
 import { markChildTransition } from "@/components/child/play/child-nav-guard";
-import { CATEGORY_META } from "@/lib/types";
 
 export default function MissionPage() {
   const params = useParams<{ id: string }>();
   const t = useTranslations("child.mission");
+  const childCopy = useTranslations("child");
   const errors = useTranslations("common.errors");
   const router = useRouter();
   const { child } = useApp();
@@ -29,30 +31,35 @@ export default function MissionPage() {
   const activityId = activity?.id;
   const leavingRef = useRef(false);
   const stored = childId ? missionService.get(childId) : null;
+  const from = fromLegacyStatus(stored?.missionStatus);
+  const currentId = stored?.lastActiveMissionId ?? null;
+  const visit = activityId ? visitMissionIntent(activityId, currentId, from) : null;
+  const visitAction = visit?.action ?? null;
+  const visitPath = visit?.action === "redirect" ? visit.path : null;
+  const playAllowed = mayRenderVisitedMission(activityId ?? "", currentId, from);
   const savedReady =
-    Boolean(activityId) &&
+    playAllowed &&
     stored?.lastActiveMissionId === activityId &&
-    stored.demoReady === true;
+    stored?.demoReady === true;
   const [ready, setReady] = useState(savedReady);
 
   useEffect(() => {
     if (!childId || !activityId) return;
-    const current = missionService.get(childId);
-    const from = fromLegacyStatus(current.missionStatus);
-    const intent = visitMissionIntent(activityId, current.lastActiveMissionId, from);
-    if (intent.action === "redirect") {
+    if (visitAction === "redirect" && visitPath) {
       traceMissionTransition({
         mission: activityId,
         from,
         event: "recover",
         to: from,
-        route: intent.path,
+        route: visitPath,
       });
-      router.replace(intent.path);
+      router.replace(visitPath);
       return;
     }
-    missionService.start(childId, activityId);
-  }, [childId, activityId, router]);
+    if (visitAction === "start") {
+      missionService.start(childId, activityId);
+    }
+  }, [childId, activityId, from, visitAction, visitPath, router]);
 
   if (!child || !activity) {
     return (
@@ -94,20 +101,22 @@ export default function MissionPage() {
           {t("betterWithParent")}
         </p>
       )}
-      <DigitalDemoPlay
-        demo={activity.digitalDemo}
-        activityId={activity.id}
-        onReady={() => {
-          missionService.markDemoReady(activeChild.id);
-          setReady(true);
-        }}
-      />
-      {ready && (
-        <ContinuePath
-          label={t("tryForReal")}
-          character={CATEGORY_META[activity.categoryId].character}
-          onClick={leaveScreen}
-        />
+      {!playAllowed ? (
+        <ChildLoading message={childCopy("loadingPath")} />
+      ) : (
+        <>
+          <DigitalDemoPlay
+            demo={activity.digitalDemo}
+            activityId={activity.id}
+            onReady={() => {
+              missionService.markDemoReady(activeChild.id);
+              setReady(true);
+            }}
+          />
+          {ready && (
+            <ContinuePath label={t("tryForReal")} onClick={leaveScreen} />
+          )}
+        </>
       )}
     </div>
   );

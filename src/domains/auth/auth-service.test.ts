@@ -19,7 +19,7 @@ describe("authService", () => {
   it("logs in with the same email and password", () => {
     authService.signUp("parent@example.com", "secret1");
     authService.logout();
-    expect(authService.currentParent()).toBeNull();
+    expect(authService.currentParent()?.email).toBe("parent@example.com");
     const parent = authService.login("parent@example.com", "secret1");
     expect(parent.email).toBe("parent@example.com");
     expect(() => authService.login("parent@example.com", "wrong")).toThrow(

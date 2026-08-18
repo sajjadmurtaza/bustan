@@ -8,3 +8,6 @@ export function localePath(locale: string, path: string): string {
 export function L(path: string): string {
   return localePath(E2E_LOCALE, path);
 }
+
+/** Arrival-guard window after a child navigation. Humans perceive the new screen; Playwright does not. */
+export const CHILD_ARRIVAL_MS = 400;

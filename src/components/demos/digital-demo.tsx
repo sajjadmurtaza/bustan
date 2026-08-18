@@ -20,9 +20,18 @@ export function DigitalDemoPlay({
 }) {
   if (demo.kind === "plant-bean") return <PlantGarden onDone={onReady} />;
   if (demo.kind === "sort-sizes") return <SortSizesPlay onDone={onReady} />;
-  if (demo.kind === "stack-bridge") return <StackBridgePlay onDone={onReady} />;
+  if (demo.kind === "stack-bridge") {
+    return <StackBridgePlay activityId={activityId} onDone={onReady} />;
+  }
   if (demo.kind === "match-pairs") {
-    return <MatchPairsPlay pairs={demo.pairs} onDone={onReady} />;
+    return (
+      <MatchPairsPlay
+        pairs={demo.pairs}
+        activityId={activityId}
+        mode={activityId === "think-shadow-shapes" ? "shadows" : "twins"}
+        onDone={onReady}
+      />
+    );
   }
   if (demo.kind === "stretch-path") return <StretchPathPlay onDone={onReady} />;
   if (activityId === "nature-cloud-watch") return <ObserveCloudsPlay onDone={onReady} />;

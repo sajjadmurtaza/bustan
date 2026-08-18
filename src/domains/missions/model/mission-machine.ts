@@ -132,6 +132,15 @@ export function visitMissionIntent(
   return path ? { action: "redirect", path } : { action: "start" };
 }
 
+/** First paint must not mount another mission's picture play. */
+export function mayRenderVisitedMission(
+  activityId: string,
+  currentId: string | null,
+  status: MissionLifecycle | null,
+): boolean {
+  return visitMissionIntent(activityId, currentId, status).action === "start";
+}
+
 /** Away URL must match a legal away (or recover). */
 export function visitAwayIntent(
   activityId: string,

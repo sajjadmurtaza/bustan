@@ -20,10 +20,13 @@ import {
 } from "@/domains/missions/model/mission-machine";
 import { traceMissionTransition } from "@/domains/missions/model/mission-trace";
 import { reflectionService } from "@/domains/reflection/reflection-service";
+import { ChildLoading } from "@/components/child/child-shell";
 import { MissingEntity } from "@/components/recovery/missing-entity";
 import { useRouter } from "@/i18n/navigation";
 import { useLocalizedActivity } from "@/i18n/use-localized-activities";
+import { canvasHasInk } from "@/domains/reflection/canvas-ink";
 import { CATEGORY_META, type Completion } from "@/lib/types";
+import { markChildTransition } from "@/components/child/play/child-nav-guard";
 
 const FACE_VALUES = ["loved", "okay", "did_not_enjoy"] as const;
 
@@ -37,13 +40,19 @@ export default function ReflectPage() {
   const activity = useLocalizedActivity(params.id);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [emoji, setEmoji] = useState<Completion["enjoyment"]>("loved");
-  const [saving, setSaving] = useState(false);
+  const savingRef = useRef(false);
   const [reveal, setReveal] = useState<{
     completionId: string;
     drawingUrl?: string;
   } | null>(null);
+  const childCopy = useTranslations("child");
   const childId = child?.id;
   const activityId = activity?.id;
+  const stored = childId ? missionService.get(childId) : null;
+  const fromStatus = fromLegacyStatus(stored?.missionStatus);
+  const visit = activityId
+    ? visitReflectIntent(activityId, stored?.lastActiveMissionId ?? null, fromStatus)
+    : null;
 
   useEffect(() => {
     if (!childId || !activityId || reveal) return;
@@ -62,19 +71,24 @@ export default function ReflectPage() {
     }
   }, [activityId, childId, reveal, router]);
 
-  if (!child || !activity) {
+  if (!activity) {
     return (
       <MissingEntity title={errors("notFoundTitle")} detail={errors("missingReflect")} />
     );
+  }
+  if (!child || (visit?.action === "redirect" && !reveal)) {
+    return <ChildLoading message={childCopy("loadingPath")} />;
   }
   const activeChild = child;
   const currentActivity = activity;
   const character = CATEGORY_META[currentActivity.categoryId].character;
 
   function save() {
-    if (saving) return;
-    setSaving(true);
-    const drawingDataUrl = canvasRef.current?.toDataURL();
+    if (savingRef.current) return;
+    savingRef.current = true;
+    const drawingDataUrl = canvasHasInk(canvasRef.current)
+      ? canvasRef.current?.toDataURL()
+      : undefined;
     const completion = reflectionService.record({
       childId: activeChild.id,
       activityId: currentActivity.id,
@@ -106,20 +120,23 @@ export default function ReflectPage() {
         category={currentActivity.categoryId}
         completionId={reveal.completionId}
         drawingUrl={reveal.drawingUrl}
-        onContinue={() => router.push("/child")}
+        onContinue={() => {
+          markChildTransition();
+          router.push("/child/garden");
+        }}
       />
     );
   }
 
   return (
-    <div className="mx-auto max-w-xl">
+    <div className="mx-auto flex max-w-xl flex-col">
       <div className="flex items-end gap-3">
-        <Character id={character} state="wave" />
+        <Character id={character} state="wave" size={80} />
         <SpeechBubble speaker={characters(`${character}.name`)}>
           {t("howWasIt")}
         </SpeechBubble>
       </div>
-      <div className="mt-5 grid grid-cols-3 gap-2">
+      <div className="mt-3 grid grid-cols-3 gap-2">
         {FACE_VALUES.map((value) => (
           <ReflectionChoice
             key={value}
@@ -132,13 +149,14 @@ export default function ReflectPage() {
           />
         ))}
       </div>
-      <p className="mt-6 text-[length:var(--child-min)] font-extrabold">{t("drawIt")}</p>
+      <p className="mt-3 text-[length:var(--child-min)] font-extrabold">{t("drawIt")}</p>
+      <p className="mt-1 text-sm font-semibold leading-snug text-navy/65">{t("drawHint")}</p>
       <div className="mt-2">
         <DrawingCanvas canvasRef={canvasRef} />
       </div>
       <ChildActionStack pin>
-        <ChildPrimaryAction onClick={save} disabled={saving}>
-          {saving ? t("growing") : t("grow")}
+        <ChildPrimaryAction arrivalGuard onClick={save}>
+          {t("grow")}
         </ChildPrimaryAction>
       </ChildActionStack>
     </div>

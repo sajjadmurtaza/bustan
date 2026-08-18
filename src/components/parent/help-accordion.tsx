@@ -16,7 +16,10 @@ export function HelpAccordion({
   const [openId, setOpenId] = useState<string | null>(null);
 
   return (
-    <div id={id} className="divide-y divide-[#e2d4b5] rounded-[1.6rem] bg-white">
+    <div
+      id={id}
+      className="divide-y divide-[#e2d4b5] overflow-hidden rounded-[1.6rem] bg-white shadow-[0_10px_24px_rgba(27,43,75,0.06)]"
+    >
       {topics.map((topic) => {
         const open = openId === topic.id;
         return (

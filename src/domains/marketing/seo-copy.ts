@@ -19,9 +19,9 @@ export const FAQ_HEADING: Record<SupportedLocale, string> = {
 
 export const HOME_COPY: Record<SupportedLocale, SeoCopy> = {
   en: {
-    title: "Bustan | Real-world missions for Muslim children",
+    title: "Bustan: Real-World Activities for Muslim Children",
     description:
-      "A living garden for Muslim families. Short illustrated play, then a real activity at home. No ads, no streaks, no public profiles. Data stays on this device.",
+      "Short, practical activities that help Muslim children think, build, move, create, grow life skills and strengthen Islamic character, with less passive screen time.",
   },
   ar: {
     title: "بستان | مهمات واقعية للأطفال المسلمين",

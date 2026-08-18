@@ -8,7 +8,9 @@ import { ParentGateModal } from "@/components/parent-gate-modal";
 import { missionService } from "@/domains/mission/mission-service";
 import { useAmbientWorld } from "@/components/child/play/use-ambient-world";
 import { useExplorerProfile } from "@/i18n/use-explorer-profile";
+import { ChildPrimaryAction } from "@/components/child/play/child-primary-action";
 import { Link, usePathname, useRouter } from "@/i18n/navigation";
+import { markChildTransition } from "@/components/child/play/child-nav-guard";
 
 export function ChildLoading({ message }: { message?: string }) {
   const t = useTranslations("child");
@@ -46,10 +48,14 @@ function ChildChromeFrame({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     lockParent();
-  }, [lockParent]);
+    // Entering Child Mode locks the parent tab once. Do not re-lock when
+    // Parents unlocks while this shell is still mounted.
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- mount only
+  }, []);
 
   function goHome() {
     setHomeAsk(false);
+    markChildTransition();
     router.push("/child");
   }
 
@@ -101,20 +107,25 @@ function ChildChromeFrame({ children }: { children: ReactNode }) {
       </header>
       <main className="px-4 pb-12">{children}</main>
       {homeAsk ? (
-        <div className="fixed inset-0 z-40 flex items-end justify-center bg-[#1b2b4b]/40 p-4 sm:items-center">
-          <div className="w-full max-w-sm rounded-[2rem] bg-white p-6 text-center shadow-xl">
-            <p className="font-[family-name:var(--font-display)] text-[length:var(--child-title)] font-extrabold">
+        <div className="fixed inset-0 z-50 flex items-end justify-center bg-[#1b2b4b]/40 p-4 sm:items-center">
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="go-home-title"
+            className="w-full max-w-sm min-w-0 rounded-[1.6rem] bg-white p-5 text-center shadow-[0_10px_24px_rgba(27,43,75,0.12)]"
+            onPointerDown={(event) => event.stopPropagation()}
+          >
+            <p
+              id="go-home-title"
+              className="font-[family-name:var(--font-display)] text-[length:var(--child-title)] font-extrabold"
+            >
               {chrome("goHomeTitle")}
             </p>
             <p className="mt-2 text-navy/70">{chrome("goHomeBody")}</p>
             <div className="mt-5 flex flex-col gap-2">
-              <button
-                type="button"
-                className="inline-flex min-h-14 items-center justify-center rounded-full bg-emerald font-extrabold text-white"
-                onClick={goHome}
-              >
+              <ChildPrimaryAction arrivalGuard={false} onClick={goHome}>
                 {chrome("goHome")}
-              </button>
+              </ChildPrimaryAction>
               <button
                 type="button"
                 className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#fff4d6] font-extrabold"

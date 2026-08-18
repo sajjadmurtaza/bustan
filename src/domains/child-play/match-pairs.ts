@@ -11,20 +11,43 @@ export const DEFAULT_MATCH_PAIRS: MatchPairDef[] = [
   { id: "moon", picture: "moon" },
 ];
 
+export type MatchFace = "object" | "shadow";
+
 export type MatchCard = {
   key: string;
   pairId: string;
   picture: MatchPictureId;
+  face: MatchFace;
 };
 
 export function dealMatchCards(
   pairs: readonly MatchPairDef[] = DEFAULT_MATCH_PAIRS,
 ): MatchCard[] {
-  const cards = pairs.flatMap((pair) => [
-    { key: `${pair.id}-a`, pairId: pair.id, picture: pair.picture },
-    { key: `${pair.id}-b`, pairId: pair.id, picture: pair.picture },
+  return pairs.flatMap((pair) => [
+    { key: `${pair.id}-a`, pairId: pair.id, picture: pair.picture, face: "object" },
+    { key: `${pair.id}-b`, pairId: pair.id, picture: pair.picture, face: "object" },
   ]);
-  return cards;
+}
+
+export function dealShadowCards(
+  pairs: readonly MatchPairDef[] = DEFAULT_MATCH_PAIRS,
+): MatchCard[] {
+  const objects = pairs.map((pair) => ({
+    key: `${pair.id}-object`,
+    pairId: pair.id,
+    picture: pair.picture,
+    face: "object" as const,
+  }));
+  const shadows = pairs.map((pair) => ({
+    key: `${pair.id}-shadow`,
+    pairId: pair.id,
+    picture: pair.picture,
+    face: "shadow" as const,
+  }));
+  return objects.flatMap((object, index) => [
+    object,
+    shadows[(index + 1) % shadows.length]!,
+  ]);
 }
 
 export function isMatch(a: MatchCard, b: MatchCard): boolean {

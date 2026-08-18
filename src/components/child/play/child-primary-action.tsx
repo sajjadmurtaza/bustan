@@ -12,10 +12,9 @@ import { useExplorerProfile } from "@/i18n/use-explorer-profile";
 import { useSafeReducedMotion } from "@/shared/lib/use-safe-reduced-motion";
 import { Link } from "@/i18n/navigation";
 import { touchTarget } from "@/shared/design/tokens";
-import {
-  CHILD_COMMAND_LOCK_MS,
-  createChildActivationGuard,
-} from "./child-activation";
+import { usePlaySound } from "./use-play-sound";
+import { createChildActivationGuard } from "./child-activation";
+import { markChildTransition } from "./child-nav-guard";
 
 const TONES = {
   emerald: "bg-emerald text-white shadow-lg",
@@ -31,6 +30,8 @@ const SIZES = {
     "inline-flex min-h-12 items-center justify-center px-5 py-2.5 text-[length:var(--child-min)] font-bold leading-none",
 } as const;
 
+const RECOVER_MS = 8000;
+
 export function ChildActionStack({
   children,
   pin = false,
@@ -42,7 +43,7 @@ export function ChildActionStack({
     <div
       className={`mx-auto mt-5 flex w-full max-w-md flex-col items-stretch gap-3 ${
         pin
-          ? "sticky bottom-0 z-20 bg-gradient-to-t from-cream via-cream to-transparent pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3"
+          ? "sticky bottom-0 z-30 bg-gradient-to-t from-cream via-cream to-transparent pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3"
           : ""
       }`}
     >
@@ -74,40 +75,57 @@ export function ChildPrimaryAction({
 }) {
   const profile = useExplorerProfile();
   const reduce = useSafeReducedMotion();
+  const play = usePlaySound();
   const guard = useRef(createChildActivationGuard({ arrivalGuard }));
-  const [busy, setBusy] = useState(false);
+  const [pressed, setPressed] = useState(false);
+  const [accepted, setAccepted] = useState(false);
   const minHeight = size === "primary" ? profile.primaryTarget : touchTarget.minimum;
+  const acknowledged = pressed || accepted;
   const className = [
     "child-cta inline-flex items-center justify-center rounded-full text-center leading-none text-balance",
-    "transition-transform duration-100 ease-out",
-    "active:scale-[0.96] active:shadow-[inset_0_3px_8px_rgba(27,43,75,0.2)]",
+    "transition-transform duration-75 ease-out",
     width === "full" ? "w-full" : "w-auto min-w-[10rem]",
     TONES[tone],
     SIZES[size],
-    pulseOnce && !reduce ? "child-cta-pulse" : "",
+    pulseOnce && !reduce && !acknowledged ? "child-cta-pulse" : "",
     "disabled:opacity-60",
-    busy ? "scale-[0.98] opacity-90" : "",
+    acknowledged && !reduce
+      ? "scale-[0.97] shadow-[inset_0_3px_8px_rgba(27,43,75,0.18)]"
+      : "",
   ].join(" ");
 
   useEffect(() => {
-    if (!busy) return;
+    if (!accepted) return;
     const id = window.setTimeout(() => {
       guard.current.reset();
-      setBusy(false);
-    }, CHILD_COMMAND_LOCK_MS);
+      setAccepted(false);
+      setPressed(false);
+    }, RECOVER_MS);
     return () => window.clearTimeout(id);
-  }, [busy]);
+  }, [accepted]);
+
+  function acknowledge() {
+    setPressed(true);
+    play("micro");
+  }
 
   function activate(): boolean {
     if (disabled) return false;
     if (!guard.current.consume()) return false;
-    setBusy(true);
+    setAccepted(true);
+    setPressed(true);
     onClick?.();
     return true;
   }
 
   function onPointerDown() {
     guard.current.pointerDown();
+    if (disabled) return;
+    acknowledge();
+  }
+
+  function onPointerUp() {
+    if (!accepted) setPressed(false);
   }
 
   function onKeyDown(event: KeyboardEvent<HTMLElement>) {
@@ -122,9 +140,14 @@ export function ChildPrimaryAction({
         href={href}
         className={className}
         style={{ minHeight }}
-        aria-busy={busy}
         data-testid="child-primary-action"
+        data-accepted={accepted ? "true" : undefined}
         onPointerDown={onPointerDown}
+        onPointerUp={onPointerUp}
+        onPointerCancel={() => {
+          guard.current.reset();
+          setPressed(false);
+        }}
         onKeyDown={onKeyDown}
         onClick={(event: MouseEvent<HTMLAnchorElement>) => {
           if (disabled || !guard.current.consume()) {
@@ -132,7 +155,9 @@ export function ChildPrimaryAction({
             event.stopPropagation();
             return;
           }
-          setBusy(true);
+          setAccepted(true);
+          setPressed(true);
+          markChildTransition();
           onClick?.();
         }}
       >
@@ -146,11 +171,15 @@ export function ChildPrimaryAction({
       type="button"
       onClick={activate}
       onPointerDown={onPointerDown}
+      onPointerUp={onPointerUp}
       onKeyDown={onKeyDown}
-      onPointerCancel={() => guard.current.reset()}
+      onPointerCancel={() => {
+        guard.current.reset();
+        setPressed(false);
+      }}
       disabled={disabled}
-      aria-busy={busy}
       data-testid="child-primary-action"
+      data-accepted={accepted ? "true" : undefined}
       className={className}
       style={{ minHeight }}
     >

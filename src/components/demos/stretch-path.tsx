@@ -4,9 +4,8 @@ import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { Character } from "@/components/characters/character";
-import { CurrentTarget, PlayCoach } from "@/components/child/play/current-target";
+import { PlayCoach } from "@/components/child/play/current-target";
 import { MissionCelebration } from "@/components/child/play/mission-celebration";
-import { SpeakerButton } from "@/components/child/play/speaker-button";
 import { SuccessBurst } from "@/components/child/play/success-burst";
 import { useIdleHint } from "@/components/child/play/use-idle-hint";
 import { VoiceInstruction } from "@/components/child/play/voice-instruction";
@@ -62,10 +61,8 @@ export function StretchPathPlay({ onDone }: { onDone: () => void }) {
   const [celebrating, setCelebrating] = useState(false);
   const [finished, setFinished] = useState(() => saved?.complete === true);
   const current = STRETCH_STEPS[index];
-  const upcoming = STRETCH_STEPS[index + 1];
-  const spoken = current ? `${playCopy("tapThis")} ${t(VOICE[current])}` : t("youMadeIt");
+  const spoken = current ? t(VOICE[current]) : t("youMadeIt");
   const idle = useIdleHint(Boolean(current) && !celebrating && !finished, profile.idle);
-  const hintLevel = idle.level > 0 ? idle.level : 1;
   const quiet = celebrating || finished;
 
   useEffect(() => {
@@ -84,13 +81,13 @@ export function StretchPathPlay({ onDone }: { onDone: () => void }) {
 
   useEffect(() => {
     if (!current) return;
-    speak(`${playCopy("tapThis")} ${t(VOICE[current])}`);
-  }, [current, playCopy, speak, t]);
+    speak(spoken);
+  }, [current, speak, spoken]);
 
   function advance(step: StretchStep) {
     if (!current || celebrating) return;
     if (step !== current) {
-      speak(playCopy("lookAgain"));
+      speak(t("notYetStep", { step: t(VOICE[current]) }));
       return;
     }
     play("mission");
@@ -116,79 +113,36 @@ export function StretchPathPlay({ onDone }: { onDone: () => void }) {
           size={96}
           showName={false}
         />
-        {!quiet && hintLevel >= 2 && (
-          <Character id="misk" size={56} motion="attention" showName={false} />
-        )}
         {!quiet && (
-          <PlayCoach
-            prompt={spoken}
-            nextLabel={
-              upcoming ? playCopy("nextIs", { step: t(VOICE[upcoming]) }) : undefined
-            }
-            step={index + 1}
-            total={STRETCH_STEPS.length}
-          />
+          <PlayCoach prompt={spoken} step={index + 1} total={STRETCH_STEPS.length} />
         )}
-        {!quiet && <SpeakerButton onPress={() => speak(spoken, { replay: true })} />}
       </div>
 
-      <div className="relative mx-auto mt-6 max-w-sm">
-        <svg viewBox="0 0 320 72" className="h-16 w-full" aria-hidden>
-          <path
-            d="M16 48 C70 20 120 64 160 40 C200 16 250 56 304 32"
-            fill="none"
-            stroke="#7a4a28"
-            strokeWidth="8"
-            strokeLinecap="round"
-          />
-          {STRETCH_STEPS.map((id, i) => (
-            <circle
-              key={id}
-              cx={24 + i * 68}
-              cy={i % 2 === 0 ? 46 : 34}
-              r="8"
-              fill={i < index ? "#72d572" : i === index ? "#ffd84d" : "#fff9ed"}
-              stroke="#5a3318"
-              strokeWidth="2"
-            />
-          ))}
-        </svg>
-        <motion.div
-          className="absolute top-0"
-          animate={{ left: `${index * 20}%` }}
-          transition={reduce ? { duration: 0 } : { type: "tween", duration: 0.35 }}
-        >
-          <Character id="misk" size={40} motion="attention" showName={false} />
-        </motion.div>
-      </div>
-
-      <div className="mt-6 flex flex-wrap justify-center gap-3">
+      <div className="relative mx-auto mt-5 flex max-w-sm flex-col items-center">
+        <p className="text-[length:var(--child-min)] font-extrabold uppercase tracking-wide text-navy/50">
+          {t("pathStart")}
+        </p>
         {STRETCH_STEPS.map((id, i) => {
           const done = i < index;
           const active = i === index;
           return (
-            <CurrentTarget
-              key={id}
-              active={active}
-              tapLabel={playCopy("tap")}
-              hintLevel={hintLevel}
-            >
+            <div key={id} className="flex w-full flex-col items-center">
+              <Footprints muted={!active && !done} />
               <button
                 type="button"
                 aria-label={t(VOICE[id])}
-                disabled={done}
+                disabled={done || celebrating}
                 onClick={() => advance(id)}
-                className={`relative flex h-28 w-24 flex-col items-center justify-end rounded-[1.6rem] px-1 py-2 shadow-md ${
+                className={`relative flex h-24 w-24 items-center justify-center rounded-[1.8rem] shadow-md ${
                   done ? "bg-[#eaf6ee] ring-2 ring-emerald" : "bg-[#fff9ed]"
-                }`}
+                } ${active ? "ring-4 ring-[#ffd84d]" : "opacity-70"}`}
               >
+                {active ? (
+                  <span className="absolute -top-3 start-1/2 -translate-x-1/2 rounded-full bg-[#ffd84d] px-3 py-1 text-[length:var(--child-min)] font-extrabold text-navy shadow">
+                    {playCopy("tap")}
+                  </span>
+                ) : null}
                 <StretchIcon step={id} />
-                <span
-                  dir="auto"
-                  className="mt-1 text-center text-[length:var(--child-min)] font-extrabold leading-tight"
-                >
-                  {t(id)}
-                </span>
                 {active ? (
                   <SuccessBurst
                     active={burst}
@@ -197,9 +151,22 @@ export function StretchPathPlay({ onDone }: { onDone: () => void }) {
                   />
                 ) : null}
               </button>
-            </CurrentTarget>
+            </div>
           );
         })}
+        <Footprints muted={!finished} />
+        <p className="text-[length:var(--child-min)] font-extrabold uppercase tracking-wide text-navy/50">
+          {t("pathFinish")}
+        </p>
+        {current ? (
+          <motion.div
+            className="pointer-events-none absolute start-2 top-8"
+            animate={{ top: `${12 + index * 18}%` }}
+            transition={reduce ? { duration: 0 } : { type: "tween", duration: 0.35 }}
+          >
+            <Character id="misk" size={36} motion="attention" showName={false} />
+          </motion.div>
+        ) : null}
       </div>
       {celebrating && !finished && (
         <MissionCelebration
@@ -214,6 +181,19 @@ export function StretchPathPlay({ onDone }: { onDone: () => void }) {
         />
       )}
     </div>
+  );
+}
+
+function Footprints({ muted }: { muted: boolean }) {
+  return (
+    <svg
+      viewBox="0 0 40 28"
+      className={`h-7 w-10 ${muted ? "opacity-25" : "opacity-80"}`}
+      aria-hidden
+    >
+      <ellipse cx="12" cy="10" rx="5" ry="8" fill="#7a4a28" />
+      <ellipse cx="28" cy="18" rx="5" ry="8" fill="#7a4a28" />
+    </svg>
   );
 }
 

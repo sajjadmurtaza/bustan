@@ -1,22 +1,29 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import { useReducedMotion } from "framer-motion";
 import { useApp } from "@/components/app-provider";
 import { prefersReducedMotion } from "@/shared/lib/reduced-motion";
 
-const emptySubscribe = () => () => {};
+function subscribeReducedMotion(onChange: () => void) {
+  const media = window.matchMedia("(prefers-reduced-motion: reduce)");
+  media.addEventListener("change", onChange);
+  return () => media.removeEventListener("change", onChange);
+}
 
-/** Reduced-motion must stay false until mount so SSR HTML matches the first client paint. */
+function osPrefersReducedMotion() {
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+/**
+ * OS preference is false during SSR/hydration so the first paint matches.
+ * Framer's useReducedMotion is not used — it can disagree with the server HTML.
+ */
 export function useSafeReducedMotion() {
-  const osReduce = useReducedMotion();
   const { settings } = useApp();
-  const mounted = useSyncExternalStore(
-    emptySubscribe,
-    () => true,
+  const osReduce = useSyncExternalStore(
+    subscribeReducedMotion,
+    osPrefersReducedMotion,
     () => false,
   );
-  return mounted
-    ? prefersReducedMotion(Boolean(osReduce), settings.accessibility.reducedMotion)
-    : false;
+  return prefersReducedMotion(osReduce, settings.accessibility.reducedMotion);
 }

@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { L } from "./helpers/i18n";
-import { seedFamily, STORAGE_KEY } from "./helpers/seed";
+import { familyStore, seedFamily, STORAGE_KEY } from "./helpers/seed";
 
 test("settings persist after reload", async ({ page }) => {
   await seedFamily(page);
@@ -19,6 +19,30 @@ test("settings persist after reload", async ({ page }) => {
     "aria-checked",
     "false",
   );
+});
+
+test("a saved parent stays signed in after reload", async ({ page }) => {
+  await seedFamily(page);
+  await page.goto(L("/parents"));
+  await expect(page.getByRole("heading", { name: /lina's week/i })).toBeVisible();
+  await page.reload();
+  await expect(page.getByRole("heading", { name: /lina's week/i })).toBeVisible();
+  await expect(page.getByRole("button", { name: /create account/i })).toHaveCount(0);
+});
+
+test("a parent record in localStorage is enough even if the session id was cleared", async ({
+  page,
+}) => {
+  await page.addInitScript(
+    ([key, value]) => {
+      const store = JSON.parse(value) as { auth: { sessionParentId: string | null } };
+      store.auth.sessionParentId = null;
+      window.localStorage.setItem(key, JSON.stringify(store));
+    },
+    [STORAGE_KEY, JSON.stringify(familyStore())] as const,
+  );
+  await page.goto(L("/parents"));
+  await expect(page.getByRole("heading", { name: /lina's week/i })).toBeVisible();
 });
 
 test("malformed localStorage does not crash the homepage", async ({ page }) => {

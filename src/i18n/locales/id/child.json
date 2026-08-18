@@ -1,6 +1,6 @@
 {
   "loadingWorld": "Membuka duniamu…",
-  "loadingPath": "Mencari jalan…",
+  "loadingPath": "Misk mencari petualanganmu…",
   "loadingGarden": "Mencari tamanmu…",
   "home": {
     "welcome": "Hai {name}!",
@@ -76,6 +76,8 @@
     "addPiece": "Tambah potongan",
     "testIt": "Coba",
     "findPair": "Cari pasangannya.",
+    "findShadow": "Cari bayangannya.",
+    "shadowOf": "bayangan {picture}",
     "notice": "Apa yang kamu lihat?",
     "stand": "Berdiri",
     "reach": "Raih",
@@ -104,7 +106,22 @@
     "longCloud": "Awan panjang",
     "tinyCloud": "Awan kecil",
     "cardBack": "Kartu",
-    "tryThePot": "Coba potnya."
+    "tryThePot": "Coba potnya.",
+    "pathStart": "Mulai",
+    "pathFinish": "Selesai",
+    "notYetStep": "Belum. {step}",
+    "towerVoice": "Bangun tinggi!",
+    "bottomBlock": "Balok bawah",
+    "middleBlock": "Balok tengah",
+    "topBlock": "Balok atas",
+    "testTower": "Ketuk",
+    "towerHeld": "Berdiri!",
+    "carVoice": "Buat mobil!",
+    "carBody": "Badan mobil",
+    "leftWheel": "Roda kiri",
+    "rightWheel": "Roda kanan",
+    "testCar": "Dorong",
+    "carRolled": "Menggelinding!"
   },
   "play": {
     "prompt": "Dari besar ke kecil",
@@ -149,7 +166,7 @@
   "grow": {
     "look": "Lihat! Tumbuh!",
     "tapPlant": "Tanaman baru di taman",
-    "seeWorld": "Lihat dunianya"
+    "seeWorld": "Lihat kebunmu"
   },
   "away": {
     "finished": "Sekarang KAMU!",
@@ -177,7 +194,7 @@
     "sentence": "Satu kalimat, kalau mau",
     "didIt": "Aku sudah mengerjakannya",
     "notThisTime": "Tidak kali ini",
-    "grow": "Lihat! Tumbuh!",
+    "grow": "Sudah!",
     "growing": "Sedang tumbuh…",
     "parentNotes": "Catatan orang tua",
     "parentHint": "Biarkan anak mencoba dulu. Tanyakan apa yang mereka pikirkan sebelum membantu.",
@@ -197,7 +214,9 @@
     "clear": "Bersihkan",
     "color": "Warna {hex}",
     "howWasIt": "Bagaimana rasanya?",
-    "drawIt": "Gambarlah!"
+    "drawIt": "Gambar untuk kebun!",
+    "drawHint": "Gambar apa yang baru kamu lakukan. Bisa tinggal di kebun. Boleh dilewati.",
+    "drawPlaceholder": "Gambar di sini"
   },
   "garden": {
     "title": "Lihat! Tumbuh!",

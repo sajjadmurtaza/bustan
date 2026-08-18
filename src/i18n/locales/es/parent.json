@@ -151,11 +151,11 @@
     "lead": "Misiones cortas en el mundo real que ayudan a los niños musulmanes a pensar, crear, explorar, moverse, construir habilidades prácticas y desarrollar un carácter hermoso.",
     "start": "Empezar la aventura de hoy",
     "lessWatching": "Menos ver pasivo. Más hacer de verdad.",
-    "lessWatchingBody": "Los niños aprenden al moverse, conversar, construir, explorar, ayudar y crear — no con vídeos sin fin.",
+    "lessWatchingBody": "Los niños aprenden al moverse, conversar, construir, explorar, ayudar y crear, no con vídeos sin fin.",
     "oneAdventure": "Una pequeña aventura cada día",
     "wholeChild": "Desarrollar al niño entero",
     "rooted": "Arraigado en el carácter islámico",
-    "rootedBody": "La gratitud, la paciencia, la amabilidad, la responsabilidad, la limpieza, la honestidad y el amor por aprender se tejen en los días ordinarios — no se pegan como un adorno.",
+    "rootedBody": "La gratitud, la paciencia, la amabilidad, la responsabilidad, la limpieza, la honestidad y el amor por aprender se tejen en los días ordinarios, no se pegan como un adorno.",
     "realLife": "Hecho para la vida real",
     "realLifeBody": "Unos 5 minutos en línea, luego una actividad real, luego una reflexión opcional. El sitio existe para devolver a los niños al mundo.",
     "gardenGrows": "El jardín de su hijo crece con él",
@@ -173,9 +173,9 @@
       "grow": "Ver crecer Bustan"
     },
     "howBody": {
-      "see": "Un personaje muestra un juego ilustrado breve — sin vídeo largo.",
+      "see": "Un personaje muestra un juego ilustrado breve. Sin vídeo largo.",
       "try": "El niño toca, arrastra o copia un movimiento. Un siguiente paso claro.",
-      "outside": "Dejan la pantalla y hacen la misión de verdad — plantar, saltar, construir o ayudar.",
+      "outside": "Dejan la pantalla y hacen la misión de verdad: plantar, saltar, construir o ayudar.",
       "back": "Al volver pueden contar cómo se sintió. Opcional, sin presión.",
       "grow": "Una planta, un dibujo o un puente se queda en su Bustan. Los días perdidos no lo borran."
     },
@@ -230,11 +230,12 @@
     "help": "Ayuda",
     "questions": "Preguntas frecuentes",
     "privacy": "Privacidad",
-    "about": "Acerca de"
+    "about": "Acerca de",
+    "helpAndQuestions": "Ayuda y preguntas frecuentes"
   },
   "help": {
     "title": "Ayuda y preguntas",
-    "lead": "Respuestas cortas para padres. El niño ve Inicio, Oír otra vez y Padres — no esta página.",
+    "lead": "Respuestas cortas para padres. El niño ve Inicio, Oír otra vez y Padres, no esta página.",
     "commonTitle": "Preguntas frecuentes",
     "categories": {
       "getting-started": "Primeros pasos",

@@ -68,20 +68,18 @@ function activeChild(store: LocalStore): Child | null {
 }
 
 function currentParent(store: LocalStore): ParentAccount | null {
-  if (!store.auth.parent || store.auth.sessionParentId !== store.auth.parent.id) {
-    return null;
-  }
-  return store.auth.parent;
+  return store.auth.parent ?? null;
 }
 
 export function AppProvider({ children }: { children: React.ReactNode }) {
   const store = useSyncExternalStore(subscribe, readClientStore, () => serverStore);
   const hydrated = useHydrated();
-  const parentUnlocked = useSyncExternalStore(
+  const sessionUnlocked = useSyncExternalStore(
     parentSession.subscribe,
     parentSession.isUnlocked,
     () => true,
   );
+  const parentUnlocked = hydrated ? sessionUnlocked : true;
 
   const refresh = useCallback(() => {
     snapshotRaw = "";
@@ -89,6 +87,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       window.dispatchEvent(new Event("bustan:update"));
     }
   }, []);
+  const unlockParent = useCallback(() => parentSession.unlock(), []);
+  const lockParent = useCallback(() => parentSession.lock(), []);
 
   // Serve the empty snapshot until mount so SSR HTML matches the first client paint.
   const view = hydrated ? store : serverStore;
@@ -103,10 +103,10 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       children: view.family.children,
       settings: view.settings,
       parentUnlocked,
-      unlockParent: () => parentSession.unlock(),
-      lockParent: () => parentSession.lock(),
+      unlockParent,
+      lockParent,
     }),
-    [hydrated, view, refresh, parentUnlocked],
+    [hydrated, view, refresh, parentUnlocked, unlockParent, lockParent],
   );
 
   const a11y = view.settings.accessibility;

@@ -9,6 +9,7 @@ import {
   visitAwayIntent,
   visitMissionIntent,
   visitReflectIntent,
+  mayRenderVisitedMission,
   type MissionCommand,
   type MissionLifecycle,
 } from "./mission-machine";
@@ -64,6 +65,12 @@ describe("mission state machine", () => {
       action: "redirect",
       path: "/child/mission/move-obstacle/reflect",
     });
+    expect(
+      mayRenderVisitedMission("build-tower-challenge", "think-count-spoons", "digital_demo"),
+    ).toBe(false);
+    expect(
+      mayRenderVisitedMission("build-tower-challenge", "build-tower-challenge", "digital_demo"),
+    ).toBe(true);
   });
 
   it("recovers away and reflect URLs to the legal phase", () => {

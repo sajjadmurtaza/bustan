@@ -18,6 +18,7 @@ import {
   visitAwayIntent,
 } from "@/domains/missions/model/mission-machine";
 import { traceMissionTransition } from "@/domains/missions/model/mission-trace";
+import { ChildLoading } from "@/components/child/child-shell";
 import { MissingEntity } from "@/components/recovery/missing-entity";
 import { useRouter } from "@/i18n/navigation";
 import { useLocalizedActivity } from "@/i18n/use-localized-activities";
@@ -34,8 +35,14 @@ export default function AwayPage() {
   const { child } = useApp();
   const activity = useLocalizedActivity(params.id);
   const profile = useExplorerProfile();
+  const childCopy = useTranslations("child");
   const childId = child?.id;
   const activityId = activity?.id;
+  const stored = childId ? missionService.get(childId) : null;
+  const fromStatus = fromLegacyStatus(stored?.missionStatus);
+  const visit = activityId
+    ? visitAwayIntent(activityId, stored?.lastActiveMissionId ?? null, fromStatus)
+    : null;
   const [started, setStarted] = useState(false);
   const [showReturn, setShowReturn] = useState(false);
   const returnTimer = useRef<number | null>(null);
@@ -91,6 +98,9 @@ export default function AwayPage() {
       />
     );
   }
+  if (!child || visit?.action === "redirect") {
+    return <ChildLoading message={childCopy("loadingPath")} />;
+  }
   const currentActivity = activity;
   const character = CATEGORY_META[currentActivity.categoryId].character;
   const materials = currentActivity.materials.slice(0, 3);
@@ -134,7 +144,7 @@ export default function AwayPage() {
               label={currentActivity.childTitle || currentActivity.title}
             />
           </div>
-          <div className="mt-5 rounded-[2rem] bg-[#fffaf0] p-5">
+          <div className="mt-5 min-w-0 rounded-[1.6rem] bg-[#fffaf0] p-5 shadow-[0_10px_24px_rgba(27,43,75,0.06)]">
             <div className="flex justify-center gap-4">
               {(materials.length ? materials : [t("noMaterials")]).map((item) => (
                 <div key={item} className="flex flex-col items-center gap-1">
@@ -178,7 +188,7 @@ export default function AwayPage() {
           {showReturn && (
             <div className="mx-auto mt-16 max-w-xs">
               <Character id="misk" size={72} motion="still" />
-              <ChildPrimaryAction tone="clay" arrivalGuard={false} onClick={goReflect}>
+              <ChildPrimaryAction tone="clay" arrivalGuard onClick={goReflect}>
                 {t("imBack")}
               </ChildPrimaryAction>
             </div>

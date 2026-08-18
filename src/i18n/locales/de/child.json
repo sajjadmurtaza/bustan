@@ -1,6 +1,6 @@
 {
   "loadingWorld": "Deine Welt öffnet sich…",
-  "loadingPath": "Der Weg wird gesucht…",
+  "loadingPath": "Misk sucht dein Abenteuer…",
   "loadingGarden": "Dein Garten wird gesucht…",
   "home": {
     "welcome": "Hallo {name}!",
@@ -76,6 +76,8 @@
     "addPiece": "Teil dazu",
     "testIt": "Prüfen",
     "findPair": "Finde das Paar.",
+    "findShadow": "Finde den Schatten.",
+    "shadowOf": "{picture}-Schatten",
     "notice": "Was merkst du?",
     "stand": "Stehen",
     "reach": "Strecken",
@@ -104,7 +106,22 @@
     "longCloud": "Lange Wolke",
     "tinyCloud": "Kleine Wolke",
     "cardBack": "Karte",
-    "tryThePot": "Versuch den Topf."
+    "tryThePot": "Versuch den Topf.",
+    "pathStart": "Los",
+    "pathFinish": "Ziel",
+    "notYetStep": "Noch nicht. {step}",
+    "towerVoice": "Bau ihn hoch!",
+    "bottomBlock": "Unterer Stein",
+    "middleBlock": "Mittlerer Stein",
+    "topBlock": "Oberer Stein",
+    "testTower": "Tipp ihn an",
+    "towerHeld": "Er steht!",
+    "carVoice": "Bau ein Auto!",
+    "carBody": "Autokarosserie",
+    "leftWheel": "Linkes Rad",
+    "rightWheel": "Rechtes Rad",
+    "testCar": "Roll es",
+    "carRolled": "Es rollt!"
   },
   "play": {
     "prompt": "Vom Größten zum Kleinsten",
@@ -149,7 +166,7 @@
   "grow": {
     "look": "Schau! Es wuchs!",
     "tapPlant": "Neue Pflanze im Garten",
-    "seeWorld": "Die Welt ansehen"
+    "seeWorld": "Schau in den Garten"
   },
   "away": {
     "finished": "Jetzt DU!",
@@ -177,7 +194,7 @@
     "sentence": "Ein Satz, wenn du magst",
     "didIt": "Ich hab's gemacht",
     "notThisTime": "Diesmal nicht",
-    "grow": "Schau! Es wuchs!",
+    "grow": "Fertig!",
     "growing": "Wächst…",
     "parentNotes": "Elternnotizen",
     "parentHint": "Lass dein Kind zuerst selbst versuchen. Frag, was es denkt, bevor du hilfst.",
@@ -197,7 +214,9 @@
     "clear": "Leeren",
     "color": "Farbe {hex}",
     "howWasIt": "Wie war’s?",
-    "drawIt": "Mal es!"
+    "drawIt": "Mal es für den Garten!",
+    "drawHint": "Mal, was du gerade gemacht hast. Es kann im Garten bleiben. Du kannst auslassen.",
+    "drawPlaceholder": "Hier malen"
   },
   "garden": {
     "title": "Schau! Es wuchs!",

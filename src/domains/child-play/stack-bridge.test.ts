@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { bridgePhase, canPlaceBridgePiece, nextBridgePiece } from "./stack-bridge";
+import {
+  bridgePhase,
+  canPlaceBridgePiece,
+  nextBridgePiece,
+  stackBuildMode,
+} from "./stack-bridge";
 
 describe("stack-bridge", () => {
   it("asks for books before the plank", () => {
@@ -12,6 +17,12 @@ describe("stack-bridge", () => {
   it("only accepts the next piece", () => {
     expect(canPlaceBridgePiece([], "plank")).toBe(false);
     expect(canPlaceBridgePiece(["left"], "right")).toBe(true);
+  });
+
+  it("maps tower and car away from the bridge scene", () => {
+    expect(stackBuildMode("build-tower-challenge")).toBe("tower");
+    expect(stackBuildMode("build-toy-car")).toBe("car");
+    expect(stackBuildMode("build-cardboard-bridge")).toBe("bridge");
   });
 
   it("reaches test then held after the coin", () => {

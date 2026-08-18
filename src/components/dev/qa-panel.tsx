@@ -55,7 +55,7 @@ export function DevQaPanel() {
                 )
               }
             >
-              {id} — {QA_PROFILE_LABELS[id]}
+              {id}: {QA_PROFILE_LABELS[id]}
             </button>
           ))}
           <button

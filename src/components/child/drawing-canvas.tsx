@@ -3,17 +3,10 @@
 import { useTranslations } from "next-intl";
 import { useRef, useState } from "react";
 
-const COLORS = [
-  "#1b2b4b",
-  "#1f8a6e",
-  "#e07a3d",
-  "#c45c7a",
-  "#f4c95d",
-  "#6ec4e0",
-  "#7a4a28",
-  "#ffffff",
-] as const;
+const COLORS = ["#1b2b4b", "#1f8a6e", "#e07a3d", "#f4c95d"] as const;
 const DEFAULT_COLOR = COLORS[0];
+const CANVAS_W = 400;
+const CANVAS_H = 280;
 
 export function DrawingCanvas({
   canvasRef,
@@ -23,53 +16,87 @@ export function DrawingCanvas({
   const t = useTranslations("child.reflect");
   const [color, setColor] = useState<string>(DEFAULT_COLOR);
   const [erasing, setErasing] = useState(false);
+  const [hasInk, setHasInk] = useState(false);
   const history = useRef<ImageData[]>([]);
 
-  function ctx() {
-    return canvasRef.current?.getContext("2d") ?? null;
+  function context() {
+    return canvasRef.current?.getContext("2d", { willReadFrequently: true }) ?? null;
   }
 
   function snapshot() {
     const canvas = canvasRef.current;
-    const context = ctx();
-    if (!canvas || !context) return;
-    history.current.push(context.getImageData(0, 0, canvas.width, canvas.height));
+    const ctx = context();
+    if (!canvas || !ctx) return;
+    history.current.push(ctx.getImageData(0, 0, canvas.width, canvas.height));
+    if (history.current.length > 24) history.current.shift();
+  }
+
+  function paintAt(
+    event: React.PointerEvent<HTMLCanvasElement>,
+    mode: "start" | "move",
+  ) {
+    const ctx = context();
+    if (!ctx) return;
+    const rect = event.currentTarget.getBoundingClientRect();
+    const x = ((event.clientX - rect.left) / rect.width) * CANVAS_W;
+    const y = ((event.clientY - rect.top) / rect.height) * CANVAS_H;
+    if (mode === "start") {
+      snapshot();
+      ctx.beginPath();
+      ctx.moveTo(x, y);
+      return;
+    }
+    ctx.lineTo(x, y);
+    ctx.strokeStyle = erasing ? "#ffffff" : color;
+    ctx.lineWidth = erasing ? 22 : 12;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    ctx.stroke();
+    setHasInk(true);
+  }
+
+  function undo() {
+    const canvas = canvasRef.current;
+    const ctx = context();
+    const previous = history.current.pop();
+    if (!canvas || !ctx) return;
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    if (previous) ctx.putImageData(previous, 0, 0);
+    setHasInk(Boolean(previous && previous.data.some((value) => value !== 0)));
+  }
+
+  function clear() {
+    const canvas = canvasRef.current;
+    const ctx = context();
+    if (!canvas || !ctx) return;
+    snapshot();
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    setHasInk(false);
   }
 
   return (
     <div>
-      <canvas
-        ref={canvasRef}
-        width={400}
-        height={280}
-        className="w-full touch-none rounded-[1.6rem] bg-white"
-        onPointerDown={(e) => {
-          const context = ctx();
-          if (!context) return;
-          e.currentTarget.setPointerCapture(e.pointerId);
-          snapshot();
-          const rect = e.currentTarget.getBoundingClientRect();
-          context.beginPath();
-          context.moveTo(
-            ((e.clientX - rect.left) / rect.width) * 400,
-            ((e.clientY - rect.top) / rect.height) * 280,
-          );
-        }}
-        onPointerMove={(e) => {
-          if (e.buttons !== 1) return;
-          const context = ctx();
-          if (!context) return;
-          const rect = e.currentTarget.getBoundingClientRect();
-          context.lineTo(
-            ((e.clientX - rect.left) / rect.width) * 400,
-            ((e.clientY - rect.top) / rect.height) * 280,
-          );
-          context.strokeStyle = erasing ? "#ffffff" : color;
-          context.lineWidth = erasing ? 22 : 12;
-          context.lineCap = "round";
-          context.stroke();
-        }}
-      />
+      <div className="relative mx-auto w-full max-w-md">
+        <canvas
+          ref={canvasRef}
+          width={CANVAS_W}
+          height={CANVAS_H}
+          className="aspect-[10/7] h-auto min-h-[13rem] w-full touch-none rounded-[1.6rem] bg-white shadow-[0_10px_24px_rgba(27,43,75,0.06)]"
+          onPointerDown={(event) => {
+            event.currentTarget.setPointerCapture(event.pointerId);
+            paintAt(event, "start");
+          }}
+          onPointerMove={(event) => {
+            if (event.buttons !== 1) return;
+            paintAt(event, "move");
+          }}
+        />
+        {!hasInk ? (
+          <p className="pointer-events-none absolute inset-0 flex items-center justify-center px-6 text-center text-[length:var(--child-min)] font-extrabold text-navy/35">
+            {t("drawPlaceholder")}
+          </p>
+        ) : null}
+      </div>
       <div className="mt-3 flex flex-wrap items-center gap-2">
         {COLORS.map((item) => (
           <button
@@ -97,14 +124,16 @@ export function DrawingCanvas({
         <button
           type="button"
           className="min-h-14 rounded-full bg-white px-5 text-lg font-extrabold"
-          onClick={() => {
-            const canvas = canvasRef.current;
-            const context = ctx();
-            const last = history.current.pop();
-            if (canvas && context && last) context.putImageData(last, 0, 0);
-          }}
+          onClick={undo}
         >
           {t("undo")}
+        </button>
+        <button
+          type="button"
+          className="min-h-14 rounded-full bg-white px-5 text-lg font-extrabold"
+          onClick={clear}
+        >
+          {t("clear")}
         </button>
       </div>
     </div>

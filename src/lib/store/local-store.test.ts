@@ -44,6 +44,21 @@ describe("local store", () => {
     expect(again.family.children[0]?.nickname).toBe("Lina");
   });
 
+  it("keeps a parent signed in when the stored session was cleared", () => {
+    const migrated = migrateStore({
+      auth: {
+        parent: {
+          id: "parent_1",
+          email: "parent@example.com",
+          passwordHash: "x",
+        },
+        sessionParentId: null,
+      },
+    });
+    expect(migrated.auth.parent?.id).toBe("parent_1");
+    expect(migrated.auth.sessionParentId).toBe("parent_1");
+  });
+
   it("migrates missing schema without dropping children", () => {
     const raw = {
       family: {

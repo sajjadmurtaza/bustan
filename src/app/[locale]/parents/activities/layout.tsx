@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { buildMetadata } from "@/domains/marketing/seo-metadata";
+import { noindexMetadata } from "@/domains/marketing/seo-metadata";
 
 export async function generateMetadata({
   params,
@@ -8,7 +8,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  return buildMetadata(locale, "parents/activities");
+  return noindexMetadata(locale, "parents/activities");
 }
 
 export default function Layout({ children }: { children: ReactNode }) {

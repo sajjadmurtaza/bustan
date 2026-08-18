@@ -17,6 +17,7 @@ import { Link, useRouter } from "@/i18n/navigation";
 import { CategoryScene, ListMark } from "@/components/parent/list-picture";
 import { useLocalizedActivities } from "@/i18n/use-localized-activities";
 import { systemClock } from "@/shared/lib/clock";
+import { surface } from "@/shared/design/tokens";
 
 export default function ParentHomePage() {
   const t = useTranslations("parent.home");
@@ -36,7 +37,18 @@ export default function ParentHomePage() {
   }, [ready, parent, child, router]);
 
   if (!child) {
-    return <p>{t("loadingFamily")}</p>;
+    return (
+      <>
+        <p className="text-sm font-semibold uppercase tracking-[0.18em] text-emerald">
+          {t("eyebrow")}
+        </p>
+        <h1 className="mt-1 font-[family-name:var(--font-display)] text-4xl font-extrabold">
+          {t("eyebrow")}
+        </h1>
+        <p className="mt-2 max-w-xl text-navy/70">{t("calm")}</p>
+        <div className={`mt-8 h-40 ${surface.card}`} aria-hidden />
+      </>
+    );
   }
 
   const completions = reflectionService.listForChild(child.id);
@@ -81,7 +93,7 @@ export default function ParentHomePage() {
 
       {rec && (
         <section className="mt-8 grid gap-6 lg:grid-cols-[1.2fr_0.8fr]">
-          <div className="rounded-[2rem] bg-[#fffaf0] p-6">
+          <div className={surface.warm}>
             <div className="flex items-start gap-3">
               <CategoryScene id={rec.activity.categoryId} />
               <div className="min-w-0">
@@ -130,7 +142,7 @@ export default function ParentHomePage() {
               </button>
             </div>
           </div>
-          <div className="rounded-[2rem] bg-white p-6">
+          <div className={surface.card}>
             <h3 className="font-[family-name:var(--font-display)] text-2xl font-bold">
               {t("growthMap")}
             </h3>

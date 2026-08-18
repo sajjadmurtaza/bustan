@@ -10,7 +10,6 @@ import {
   ChildPrimaryAction,
 } from "@/components/child/play/child-primary-action";
 import { isKindnessActivity } from "@/domains/celebration/config";
-import { resolveCelebration } from "@/domains/celebration/resolve";
 import type { CelebrationRequest } from "@/domains/celebration/types";
 import { useSafeReducedMotion } from "@/shared/lib/use-safe-reduced-motion";
 
@@ -28,19 +27,12 @@ export function GrowthReveal({
   drawingUrl?: string | null;
 }) {
   const t = useTranslations("child.grow");
-  const celebrate = useTranslations("child.celebration");
   const characters = useTranslations("common.characters");
   const reduce = useSafeReducedMotion();
-  const resolved = resolveCelebration({
-    intensity: "real-world",
-    achievement: completionId,
-    category,
-    activityId,
-  });
-  const line = celebrate(resolved.messageKey);
+  const line = t("look");
 
   return (
-    <div className="fixed inset-0 z-[45] flex flex-col items-center justify-center overflow-hidden bg-[#eaf6ee] px-6">
+    <div className="fixed inset-0 z-[45] flex flex-col bg-[#eaf6ee]">
       <Celebration
         intensity="real-world"
         achievement={completionId}
@@ -59,33 +51,37 @@ export function GrowthReveal({
           <Character id="misk" size={80} motion="attention" />
         </motion.div>
       )}
-      <motion.button
-        type="button"
-        aria-label={t("tapPlant")}
-        onClick={onContinue}
-        className="relative mt-8"
-        initial={reduce ? false : { scale: 0.7, y: 24 }}
-        animate={{ scale: 1, y: 0 }}
-        transition={{ type: "spring", stiffness: 220, damping: 18 }}
-      >
-        <WorldSouvenir activityId={activityId} drawingUrl={drawingUrl} />
-      </motion.button>
-      <div className="relative mt-4 flex items-end gap-3">
-        <Character
-          id={activityId === "nature-grow-bean" ? "lina" : "noor"}
-          state="celebrate"
-          size={100}
-        />
-        {!reduce && activityId === "nature-grow-bean" && (
-          <Character id="noor" state="celebrate" size={88} showName={false} />
-        )}
-        <SpeechBubble speaker={characters("noor.name")}>{line}</SpeechBubble>
+      <div className="relative flex min-h-0 flex-1 flex-col items-center justify-center gap-4 overflow-y-auto px-4 py-6">
+        <motion.button
+          type="button"
+          aria-label={t("tapPlant")}
+          onClick={onContinue}
+          className="relative shrink-0"
+          initial={reduce ? false : { scale: 0.7, y: 24 }}
+          animate={{ scale: 1, y: 0 }}
+          transition={{ type: "spring", stiffness: 220, damping: 18 }}
+        >
+          <WorldSouvenir activityId={activityId} drawingUrl={drawingUrl} />
+        </motion.button>
+        <div className="relative flex w-full max-w-md min-w-0 items-end gap-3">
+          <Character
+            id={activityId === "nature-grow-bean" ? "lina" : "noor"}
+            state="celebrate"
+            size={88}
+          />
+          {!reduce && activityId === "nature-grow-bean" && (
+            <Character id="noor" state="celebrate" size={72} showName={false} />
+          )}
+          <SpeechBubble speaker={characters("noor.name")}>{line}</SpeechBubble>
+        </div>
       </div>
-      <ChildActionStack pin>
-        <ChildPrimaryAction onClick={onContinue} tone="sun">
-          {t("seeWorld")}
-        </ChildPrimaryAction>
-      </ChildActionStack>
+      <div className="relative shrink-0 px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-2">
+        <ChildActionStack>
+          <ChildPrimaryAction arrivalGuard onClick={onContinue} tone="sun">
+            {t("seeWorld")}
+          </ChildPrimaryAction>
+        </ChildActionStack>
+      </div>
     </div>
   );
 }
@@ -99,7 +95,7 @@ function WorldSouvenir({
 }) {
   if (isKindnessActivity(activityId)) {
     return (
-      <svg viewBox="0 0 180 160" className="h-44 w-48" aria-hidden>
+      <svg viewBox="0 0 180 160" className="h-36 w-40 sm:h-44 sm:w-48" aria-hidden>
         <ellipse cx="90" cy="140" rx="70" ry="14" fill="#2f7a46" />
         <circle cx="50" cy="88" r="14" fill="#c45c7a" />
         <circle cx="90" cy="70" r="16" fill="#e07a3d" />
@@ -110,7 +106,7 @@ function WorldSouvenir({
   }
   if (activityId === "build-cardboard-bridge") {
     return (
-      <svg viewBox="0 0 180 160" className="h-44 w-48" aria-hidden>
+      <svg viewBox="0 0 180 160" className="h-36 w-40 sm:h-44 sm:w-48" aria-hidden>
         <ellipse cx="90" cy="140" rx="70" ry="14" fill="#6ec4e0" />
         <path
           d="M20 110 C60 70 120 70 160 110"
@@ -125,7 +121,7 @@ function WorldSouvenir({
   }
   if (drawingUrl) {
     return (
-      <div className="h-44 w-48 rounded-[1.4rem] border-8 border-[#c9844a] bg-[#fff9ed] shadow-lg">
+      <div className="h-36 w-40 rounded-[1.6rem] border-8 border-[#c9844a] bg-[#fff9ed] shadow-lg sm:h-44 sm:w-48">
         <div
           className="h-full w-full bg-cover bg-center"
           style={{ backgroundImage: `url(${drawingUrl})` }}
@@ -134,7 +130,7 @@ function WorldSouvenir({
     );
   }
   return (
-    <svg viewBox="0 0 180 160" className="h-44 w-48" aria-hidden>
+    <svg viewBox="0 0 180 160" className="h-36 w-40 sm:h-44 sm:w-48" aria-hidden>
       <ellipse cx="90" cy="140" rx="70" ry="14" fill="#2f7a46" />
       <rect x="86" y="70" width="8" height="70" fill="#2f8a4c" />
       <ellipse cx="90" cy="68" rx="28" ry="16" fill="#3fa05c" />

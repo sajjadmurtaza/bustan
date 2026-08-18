@@ -115,7 +115,7 @@
   },
   "settings": {
     "title": "Einstellungen",
-    "subtitle": "Sprache, Ton und eine ruhige PIN — mehr nicht.",
+    "subtitle": "Sprache, Ton und eine ruhige PIN. Mehr nicht.",
     "soundTitle": "Ton",
     "lookTitle": "Darstellung",
     "safetyTitle": "PIN und Erinnerung",
@@ -151,11 +151,11 @@
     "lead": "Kurze echte Missionen, die muslimischen Kindern helfen zu denken, zu erschaffen, zu entdecken, sich zu bewegen, praktische Fähigkeiten zu bauen und schönen Charakter zu entwickeln.",
     "start": "Heutiges Abenteuer starten",
     "lessWatching": "Weniger passiv schauen. Mehr wirklich tun.",
-    "lessWatchingBody": "Kinder lernen durch Bewegung, Gespräch, Bauen, Entdecken, Helfen und Erschaffen — nicht durch endlose Videos.",
+    "lessWatchingBody": "Kinder lernen durch Bewegung, Gespräch, Bauen, Entdecken, Helfen und Erschaffen, nicht durch endlose Videos.",
     "oneAdventure": "Jeden Tag ein kleines Abenteuer",
     "wholeChild": "Das ganze Kind fördern",
     "rooted": "Verwurzelt in islamischem Charakter",
-    "rootedBody": "Dankbarkeit, Geduld, Freundlichkeit, Verantwortung, Sauberkeit, Ehrlichkeit und Lernfreude weben sich in ganz normale Tage — sie werden nicht als Dekoration draufgeklebt.",
+    "rootedBody": "Dankbarkeit, Geduld, Freundlichkeit, Verantwortung, Sauberkeit, Ehrlichkeit und Lernfreude weben sich in ganz normale Tage. Sie werden nicht als Dekoration draufgeklebt.",
     "realLife": "Fürs echte Leben gebaut",
     "realLifeBody": "Etwa 5 Minuten online, dann eine echte Aktivität, dann eine optionale Rückschau. Die Website soll Kinder zurück in die Welt schicken.",
     "gardenGrows": "Der Garten eures Kindes wächst mit",
@@ -173,9 +173,9 @@
       "grow": "Bustan wachsen sehen"
     },
     "howBody": {
-      "see": "Eine Figur zeigt ein kurzes Bilderspiel — kein langes Video.",
+      "see": "Eine Figur zeigt ein kurzes Bilderspiel. Kein langes Video.",
       "try": "Das Kind tippt, zieht oder ahmt eine Bewegung nach. Ein klarer nächster Schritt.",
-      "outside": "Sie lassen den Bildschirm und machen die echte Mission — pflanzen, springen, bauen oder helfen.",
+      "outside": "Sie lassen den Bildschirm und machen die echte Mission: pflanzen, springen, bauen oder helfen.",
       "back": "Wenn sie zurückkommen, können sie erzählen, wie es sich anfühlte. Freiwillig, ohne Druck.",
       "grow": "Eine Pflanze, Zeichnung oder Brücke bleibt in ihrem Bustan. Verpasste Tage setzen nichts zurück."
     },
@@ -230,11 +230,12 @@
     "help": "Hilfe",
     "questions": "Häufige Fragen",
     "privacy": "Datenschutz",
-    "about": "Über uns"
+    "about": "Über uns",
+    "helpAndQuestions": "Hilfe & häufige Fragen"
   },
   "help": {
     "title": "Hilfe & Fragen",
-    "lead": "Kurze Antworten für Eltern. Kinder sehen Start, Nochmal hören und Eltern — nicht diese Seite.",
+    "lead": "Kurze Antworten für Eltern. Kinder sehen Start, Nochmal hören und Eltern, nicht diese Seite.",
     "commonTitle": "Häufige Fragen",
     "categories": {
       "getting-started": "Erste Schritte",
@@ -264,7 +265,7 @@
       },
       "garden-grow": {
         "q": "Wie wächst der Garten?",
-        "a": "Abgeschlossene echte Aktivitäten werden zu sichtbaren Erinnerungen — eine Bohne wird zur Pflanze, eine Zeichnung erscheint, eine Brücke bleibt, Blumen wachsen."
+        "a": "Abgeschlossene echte Aktivitäten werden zu sichtbaren Erinnerungen: eine Bohne wird zur Pflanze, eine Zeichnung erscheint, eine Brücke bleibt, Blumen wachsen."
       },
       "how-voice": {
         "q": "Wie funktionieren die Stimmen?",
@@ -304,7 +305,7 @@
       },
       "stuck": {
         "q": "Ein Bildschirm hängt. Was tun?",
-        "a": "Geh im Kindermodus nach Hause — die Mission bleibt. Im Elternmodus dasselbe Menü nutzen. Dann erneut Hilfe öffnen."
+        "a": "Geh im Kindermodus nach Hause. Die Mission bleibt. Im Elternmodus dasselbe Menü nutzen. Dann erneut Hilfe öffnen."
       }
     }
   }

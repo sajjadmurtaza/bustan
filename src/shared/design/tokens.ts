@@ -30,6 +30,12 @@ export const radius = {
   speech: "1.6rem",
 } as const;
 
+/** One box for parent tabs, public catalog, and celebration messages. */
+export const surface = {
+  card: "min-w-0 rounded-[1.6rem] bg-white p-5 shadow-[0_10px_24px_rgba(27,43,75,0.06)]",
+  warm: "min-w-0 rounded-[1.6rem] bg-[#fffaf0] p-5 shadow-[0_10px_24px_rgba(27,43,75,0.06)]",
+} as const;
+
 export const childScale = {
   characterGuide: 120,
   characterHint: 88,
