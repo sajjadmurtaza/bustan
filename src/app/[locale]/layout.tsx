@@ -5,17 +5,21 @@ import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { AppProvider } from "@/components/app-provider";
 import { DevTools } from "@/components/dev/dev-tools";
+import { buildMetadata } from "@/domains/marketing/seo-metadata";
 import { bodyFont, displayFont, scriptFont } from "@/i18n/fonts";
 import { LocaleSync } from "@/i18n/locale-sync";
 import { localeDirection } from "@/i18n/config";
 import { routing } from "@/i18n/routing";
 import "../globals.css";
 
-export const metadata: Metadata = {
-  title: "Bustan",
-  description:
-    "Short real-world missions that help Muslim children think, create, explore, move, and grow beautiful character.",
-};
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  return buildMetadata(locale, "");
+}
 
 export const viewport: Viewport = {
   width: "device-width",

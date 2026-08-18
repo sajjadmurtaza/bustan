@@ -1,22 +1,33 @@
 "use client";
 
-import { useEffect, useRef } from "react";
-import { motion, useReducedMotion } from "framer-motion";
+import { useEffect, useId, useRef } from "react";
+import { motion } from "framer-motion";
 import { Character } from "@/components/characters/character";
+import { Celebration } from "@/components/child/celebration/celebration";
 import { SpeakerButton } from "@/components/child/play/speaker-button";
+import type { CelebrationRequest } from "@/domains/celebration/types";
 import { useNarration } from "@/i18n/use-narration";
+import { useSafeReducedMotion } from "@/shared/lib/use-safe-reduced-motion";
 import { motion as motionTokens } from "@/shared/design/tokens";
 
 export function MissionCelebration({
   message,
   onDone,
+  achievement = "digital-mission",
+  category,
+  activityId,
 }: {
   message: string;
   onDone: () => void;
+  achievement?: string;
+  category?: CelebrationRequest["category"];
+  activityId?: string;
 }) {
-  const reduce = useReducedMotion();
+  const reduce = useSafeReducedMotion();
   const { speak } = useNarration();
   const done = useRef(false);
+  const runId = useId();
+  const burstKey = `${activityId ?? "play"}:${achievement}:${runId}`;
 
   useEffect(() => {
     const id = window.setTimeout(
@@ -32,25 +43,19 @@ export function MissionCelebration({
 
   return (
     <motion.div
-      className="relative z-10 mt-4 flex flex-col items-center"
+      className="relative z-10 mt-4 flex flex-col items-center overflow-hidden"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: reduce ? 0 : motionTokens.duration.fast }}
     >
-      {!reduce && (
-        <motion.div
-          className="mb-1 flex justify-center gap-6"
-          aria-hidden
-          initial={{ opacity: 0 }}
-          animate={{ opacity: [0, 1, 0] }}
-          transition={{ type: "tween", duration: motionTokens.duration.celebration }}
-        >
-          <span className="h-3 w-3 rounded-full bg-[#f4c95d]" />
-          <span className="h-3 w-3 rounded-full bg-[#8fcd7d]" />
-          <span className="h-3 w-3 rounded-full bg-[#6ec4e0]" />
-        </motion.div>
-      )}
-      <div className="flex items-end justify-center gap-2">
+      <Celebration
+        intensity="mission"
+        achievement={burstKey}
+        category={category}
+        activityId={activityId}
+        playSound={false}
+      />
+      <div className="relative flex items-end justify-center gap-2">
         <Character id="noor" state="celebrate" size={96} showName={false} />
         {!reduce && (
           <motion.div
@@ -62,7 +67,7 @@ export function MissionCelebration({
           </motion.div>
         )}
       </div>
-      <div className="mt-1 flex items-center justify-center gap-3">
+      <div className="relative mt-1 flex items-center justify-center gap-3">
         <p className="font-[family-name:var(--font-display)] text-3xl font-extrabold leading-none text-navy">
           {message}
         </p>

@@ -1,9 +1,19 @@
 export function SeedPicture({ className = "h-28 w-28" }: { className?: string }) {
   return (
     <svg viewBox="0 0 120 120" className={className} aria-hidden>
-      <ellipse cx="60" cy="68" rx="34" ry="22" fill="#6b3b1f" />
-      <ellipse cx="52" cy="62" rx="10" ry="6" fill="#8a5330" />
-      <path d="M60 46 C62 38 70 34 74 40" fill="none" stroke="#3fa05c" strokeWidth="4" />
+      <ellipse cx="60" cy="96" rx="28" ry="8" fill="#2f6a32" opacity="0.22" />
+      <ellipse cx="62" cy="70" rx="36" ry="24" fill="#4a2c18" />
+      <ellipse cx="60" cy="66" rx="32" ry="21" fill="#7a4a28" />
+      <ellipse cx="60" cy="64" rx="26" ry="16" fill="#9a6234" />
+      <ellipse cx="50" cy="58" rx="10" ry="7" fill="#d4a06a" opacity="0.7" />
+      <path
+        d="M60 46 C58 32 72 26 78 38"
+        fill="none"
+        stroke="#3fa05c"
+        strokeWidth="5"
+        strokeLinecap="round"
+      />
+      <path d="M72 36 C78 28 88 34 80 42" fill="#4fb86a" />
     </svg>
   );
 }

@@ -104,6 +104,13 @@
       "small": "The little one is last."
     }
   },
+  "celebration": {
+    "youDidIt": "तुमने कर दिखाया!",
+    "greatJob": "बहुत बढ़िया!",
+    "lookItGrew": "देखो! उग आया!",
+    "youBuiltIt": "तुमने बनाया!",
+    "thatWasKind": "यह दयालु था!"
+  },
   "grow": {
     "look": "देखो! उग आया!",
     "tapPlant": "New plant in the garden",

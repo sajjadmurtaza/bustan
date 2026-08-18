@@ -33,7 +33,10 @@ export default function ReflectPage() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [emoji, setEmoji] = useState<Completion["enjoyment"]>("loved");
   const [saving, setSaving] = useState(false);
-  const [reveal, setReveal] = useState(false);
+  const [reveal, setReveal] = useState<{
+    completionId: string;
+    drawingUrl?: string;
+  } | null>(null);
 
   if (!child || !activity) {
     return (
@@ -52,13 +55,14 @@ export default function ReflectPage() {
   function save() {
     if (saving) return;
     setSaving(true);
-    reflectionService.record({
+    const drawingDataUrl = canvasRef.current?.toDataURL();
+    const completion = reflectionService.record({
       childId: activeChild.id,
       activityId: currentActivity.id,
       outcome: "completed",
       enjoyment: emoji,
       reflectionText: "",
-      drawingDataUrl: canvasRef.current?.toDataURL(),
+      drawingDataUrl,
       difficultyFeedback: "good",
       independence: "independent",
       parentEffort: "easy",
@@ -66,11 +70,19 @@ export default function ReflectPage() {
       notes: "",
     });
     refresh();
-    setReveal(true);
+    setReveal({ completionId: completion.id, drawingUrl: drawingDataUrl });
   }
 
   if (reveal) {
-    return <GrowthReveal onContinue={() => router.push("/child")} />;
+    return (
+      <GrowthReveal
+        activityId={currentActivity.id}
+        category={currentActivity.categoryId}
+        completionId={reveal.completionId}
+        drawingUrl={reveal.drawingUrl}
+        onContinue={() => router.push("/child")}
+      />
+    );
   }
 
   return (

@@ -104,6 +104,13 @@
       "small": "The little one is last."
     }
   },
+  "celebration": {
+    "youDidIt": "Du hast es geschafft!",
+    "greatJob": "Super gemacht!",
+    "lookItGrew": "Schau! Es ist gewachsen!",
+    "youBuiltIt": "Du hast es gebaut!",
+    "thatWasKind": "Das war freundlich!"
+  },
   "grow": {
     "look": "Schau! Es wuchs!",
     "tapPlant": "New plant in the garden",

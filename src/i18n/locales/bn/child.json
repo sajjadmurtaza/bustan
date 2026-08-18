@@ -104,6 +104,13 @@
       "small": "The little one is last."
     }
   },
+  "celebration": {
+    "youDidIt": "তুমি করে দেখালে!",
+    "greatJob": "দারুণ!",
+    "lookItGrew": "দেখো! বেড়েছে!",
+    "youBuiltIt": "তুমি বানিয়েছ!",
+    "thatWasKind": "এটা দয়া ছিল!"
+  },
   "grow": {
     "look": "দেখো! বেড়েছে!",
     "tapPlant": "New plant in the garden",

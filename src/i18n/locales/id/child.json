@@ -104,6 +104,13 @@
       "small": "The little one is last."
     }
   },
+  "celebration": {
+    "youDidIt": "Kamu berhasil!",
+    "greatJob": "Hebat!",
+    "lookItGrew": "Lihat! Tumbuh!",
+    "youBuiltIt": "Kamu membuatnya!",
+    "thatWasKind": "Itu baik sekali!"
+  },
   "grow": {
     "look": "Lihat! Tumbuh!",
     "tapPlant": "New plant in the garden",

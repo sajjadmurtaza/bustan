@@ -25,6 +25,7 @@ Single source of truth: `src/i18n/config.ts`.
 - `next-intl` with App Router
 - Locale-prefixed routes: `/en/child`, `/ar/child`
 - `src/proxy.ts` negotiates locale (URL → cookie → `Accept-Language` → `en`)
+- Search metadata, hreflang, sitemap, and FAQ schema: [`docs/seo.md`](seo.md)
 - Parent Settings stores `preferredLocale` and must not override an explicit parent choice
 
 ## Files

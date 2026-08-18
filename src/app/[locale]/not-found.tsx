@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
+import { buildMetadata } from "@/domains/marketing/seo-metadata";
+
+export const metadata: Metadata = {
+  ...buildMetadata("en", "missing"),
+  robots: "noindex, nofollow",
+};
 
 export default async function NotFound() {
   const t = await getTranslations("common.errors");

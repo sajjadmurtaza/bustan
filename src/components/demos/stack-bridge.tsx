@@ -120,7 +120,7 @@ export function StackBridgePlay({ onDone }: { onDone: () => void }) {
             transition={{ type: "tween", duration: 0.35 }}
           >
             <PlankPicture className="h-8 w-full" />
-            <SuccessBurst active={glow === "plank"} />
+            <SuccessBurst active={glow === "plank"} achievement="plank" type="sparkles" />
           </motion.div>
         )}
         {tested && (
@@ -172,6 +172,9 @@ export function StackBridgePlay({ onDone }: { onDone: () => void }) {
       {phase === "held" && !celebrated && (
         <MissionCelebration
           message={playCopy("youDidIt")}
+          category="build"
+          activityId="build-cardboard-bridge"
+          achievement="stack-bridge"
           onDone={() => {
             setCelebrated(true);
             onDone();
@@ -208,6 +211,7 @@ function Bank({
       } ${ready ? "opacity-100" : "opacity-35"}`}
     >
       <BookPicture tone={tone} className="h-24 w-24" />
+      <SuccessBurst active={glow} achievement={`book-${tone}`} type="sparkles" />
     </div>
   );
 }

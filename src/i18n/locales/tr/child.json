@@ -104,6 +104,13 @@
       "small": "The little one is last."
     }
   },
+  "celebration": {
+    "youDidIt": "Başardın!",
+    "greatJob": "Aferin!",
+    "lookItGrew": "Bak! Büyüdü!",
+    "youBuiltIt": "Sen yaptın!",
+    "thatWasKind": "Bu çok nazikti!"
+  },
   "grow": {
     "look": "Bak! Büyüdü!",
     "tapPlant": "New plant in the garden",

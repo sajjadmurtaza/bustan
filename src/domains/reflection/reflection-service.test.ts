@@ -37,4 +37,17 @@ describe("reflectionService", () => {
     });
     expect(reflectionService.listForChild("child_1")).toHaveLength(1);
   });
+
+  it("keeps the completion even if a celebration never finishes", () => {
+    missionService.start("child_1", "nature-grow-bean");
+    missionService.setStatus("child_1", "away");
+    const completion = reflectionService.record({
+      childId: "child_1",
+      activityId: "nature-grow-bean",
+      outcome: "completed",
+    });
+    expect(completion.id).toBeTruthy();
+    expect(missionService.get("child_1").missionStatus).toBe("completed");
+    expect(reflectionService.listForChild("child_1")[0]?.id).toBe(completion.id);
+  });
 });

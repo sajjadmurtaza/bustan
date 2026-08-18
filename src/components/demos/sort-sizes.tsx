@@ -338,7 +338,10 @@ export function SortSizesPlay({ onDone }: { onDone: () => void }) {
                 {held && (
                   <div className="pointer-events-none absolute inset-0 flex items-end justify-center">
                     <SizeFigure id={held} huge={profile.band === "little"} />
-                    <SuccessBurst active={burst && glowSlot === slot} />
+                    <SuccessBurst
+                      active={burst && glowSlot === slot}
+                      achievement={`size-${slot}`}
+                    />
                   </div>
                 )}
                 {!held && nearSlot === slot && (drag || selected) && (
@@ -369,6 +372,8 @@ export function SortSizesPlay({ onDone }: { onDone: () => void }) {
       {play.phase === "celebrating" && (
         <MissionCelebration
           message={t("youDidIt")}
+          category="think"
+          achievement="sort-sizes"
           onDone={() => {
             dispatch({ type: "celebration_done" });
             onDone();

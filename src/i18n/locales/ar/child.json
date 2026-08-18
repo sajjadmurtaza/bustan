@@ -104,6 +104,13 @@
       "small": "الصغيرة في الآخر."
     }
   },
+  "celebration": {
+    "youDidIt": "نجحت!",
+    "greatJob": "أحسنت!",
+    "lookItGrew": "انظر! نمت!",
+    "youBuiltIt": "بنيته!",
+    "thatWasKind": "كان ذلك لطيفاً!"
+  },
   "grow": {
     "look": "انظر! نمت!",
     "tapPlant": "نبتة جديدة في الحديقة",

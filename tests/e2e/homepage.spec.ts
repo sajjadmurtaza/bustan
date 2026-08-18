@@ -9,6 +9,9 @@ test("homepage explains the product and offers a parent path", async ({ page }) 
   await expect(page.getByRole("link", { name: /start today's adventure/i })).toHaveCount(
     0,
   );
+  await expect(page).toHaveTitle(/bustan/i);
+  await expect(page.getByRole("heading", { name: /common questions/i })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /what is bustan/i })).toBeVisible();
 });
 
 test("Arabic homepage uses localized activity titles", async ({ page }) => {

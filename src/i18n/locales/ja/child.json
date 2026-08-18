@@ -104,6 +104,13 @@
       "small": "The little one is last."
     }
   },
+  "celebration": {
+    "youDidIt": "できたよ！",
+    "greatJob": "すごい！",
+    "lookItGrew": "みて！そだったよ！",
+    "youBuiltIt": "つくれたよ！",
+    "thatWasKind": "やさしかったね！"
+  },
   "grow": {
     "look": "みて！そだったよ！",
     "tapPlant": "New plant in the garden",

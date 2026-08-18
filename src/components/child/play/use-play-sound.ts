@@ -40,15 +40,24 @@ export function usePlaySound() {
   const last = useRef(0);
 
   const play = useCallback(
-    (kind: "micro" | "mission") => {
+    (kind: "micro" | "mission" | "realWorld") => {
       if (!enabled) return;
       const ctx = context();
       if (ctx?.state === "suspended") void ctx.resume();
       const now = Date.now();
       if (now - last.current < 120) return;
       last.current = now;
-      if (kind === "micro") tone(540, 0.16, 0.06);
-      else tone(620, 0.22, 0.05);
+      if (kind === "micro") {
+        tone(540, 0.16, 0.06);
+        return;
+      }
+      if (kind === "mission") {
+        tone(620, 0.22, 0.05);
+        return;
+      }
+      tone(392, 0.18, 0.04);
+      window.setTimeout(() => tone(523, 0.2, 0.05), 90);
+      window.setTimeout(() => tone(659, 0.28, 0.045), 180);
     },
     [enabled],
   );

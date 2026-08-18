@@ -22,31 +22,31 @@ flowchart LR
   G --> W
 ```
 
-| When                                 | What you see                                      | What to do                                                         |
-| ------------------------------------ | ------------------------------------------------- | ------------------------------------------------------------------ |
-| First visit to the child world       | “Hi {name}!” and **Grow a bean!**                 | Tap **YES!**                                                       |
-| Coming back mid-mission              | The same mission card (bean says **Keep Growing!**) | Tap **YES!** — it resumes the step they left                       |
-| During picture play                  | A picture, a short line, a speaker                | Touch what you see. Tap the speaker to hear it again               |
-| Play just finished                   | **You did it!** then **Now YOU try!**             | Tap **Now YOU try!**                                               |
-| Ready to leave the screen            | 3 materials and 3 steps                           | Tap **Go do it!** (bean: **Go grow your bean!**)                   |
-| Doing the real thing                 | A quiet waiting screen                            | Put the device down and do it                                      |
-| After a short wait                   | **I'm Back!**                                     | Tap when you return                                                |
-| After “I'm Back!”                    | **How was it?** plus **Draw it!**                 | Pick a face, draw, tap **Look! It grew!**                          |
-| Left mid-drawing                     | Resume card                                       | **YES!** opens the same drawing screen                             |
-| Want another place (ages 6–8)        | **Explore**                                       | Tap a place on the map, then a mission                             |
-| Child is restless (ages 6–8)         | **I'm Bored!**                                    | Pick a vibe; Bustan offers one mission                             |
-| See the garden                       | **My Garden**                                     | Tap it anytime from the child world                                |
-| Parent needs settings or the library | **Parents** in the child header                   | Enter the 4-digit PIN, or answer the math question if no PIN       |
+| When                                 | What you see                                        | What to do                                                   |
+| ------------------------------------ | --------------------------------------------------- | ------------------------------------------------------------ |
+| First visit to the child world       | “Hi {name}!” and **Grow a bean!**                   | Tap **YES!**                                                 |
+| Coming back mid-mission              | The same mission card (bean says **Keep Growing!**) | Tap **YES!** — it resumes the step they left                 |
+| During picture play                  | A picture, a short line, a speaker                  | Touch what you see. Tap the speaker to hear it again         |
+| Play just finished                   | **You did it!** then **Now YOU try!**               | Tap **Now YOU try!**                                         |
+| Ready to leave the screen            | 3 materials and 3 steps                             | Tap **Go do it!** (bean: **Go grow your bean!**)             |
+| Doing the real thing                 | A quiet waiting screen                              | Put the device down and do it                                |
+| After a short wait                   | **I'm Back!**                                       | Tap when you return                                          |
+| After “I'm Back!”                    | **How was it?** plus **Draw it!**                   | Pick a face, draw, tap **Look! It grew!**                    |
+| Left mid-drawing                     | Resume card                                         | **YES!** opens the same drawing screen                       |
+| Want another place (ages 6–8)        | **Explore**                                         | Tap a place on the map, then a mission                       |
+| Child is restless (ages 6–8)         | **I'm Bored!**                                      | Pick a vibe; Bustan offers one mission                       |
+| See the garden                       | **My Garden**                                       | Tap it anytime from the child world                          |
+| Parent needs settings or the library | **Parents** in the child header                     | Enter the 4-digit PIN, or answer the math question if no PIN |
 
 The house icon always returns to the child world.
 
 ### First-visit play vs later missions
 
-| Mission              | Child title          | How they usually get there                         |
-| -------------------- | -------------------- | -------------------------------------------------- |
-| Grow a Bean          | **Grow a bean!**     | First **YES!**                                     |
-| Find the Biggest     | **Find the Biggest!** | Think place on the map, or a later recommendation |
-| Build a Bridge       | **Build a bridge!**  | Build place on the map, or a later recommendation |
+| Mission          | Child title           | How they usually get there                        |
+| ---------------- | --------------------- | ------------------------------------------------- |
+| Grow a Bean      | **Grow a bean!**      | First **YES!**                                    |
+| Find the Biggest | **Find the Biggest!** | Think place on the map, or a later recommendation |
+| Build a Bridge   | **Build a bridge!**   | Build place on the map, or a later recommendation |
 
 Other catalog missions use the same loop. Some still have a simpler on-screen step.
 
@@ -114,9 +114,9 @@ Spoken prompts follow the family language in Settings. Play still works if speec
 
 Age changes the UX, not just the wording:
 
-| Band             | Ages | What changes                                                                 |
-| ---------------- | ---- | ---------------------------------------------------------------------------- |
-| Little Explorer  | 3–5  | Larger type and targets, one primary action, visual-first play               |
+| Band             | Ages | What changes                                                                |
+| ---------------- | ---- | --------------------------------------------------------------------------- |
+| Little Explorer  | 3–5  | Larger type and targets, one primary action, visual-first play              |
 | Growing Explorer | 6–8  | More choices, slot words, **Explore** and **I'm Bored!**, slower idle hints |
 
 Give a child the device without explaining the UI. Observation notes: [docs/child-play-test.md](docs/child-play-test.md).
@@ -128,6 +128,16 @@ Routes are locale-prefixed. Opening `/` sends you to a locale path such as `/en`
 Supported: English, Arabic, Urdu, Japanese, German, French, Hindi, Bengali, Turkish, Spanish, Indonesian. Arabic and Urdu are RTL.
 
 Change language in Parent Settings. Rules and glossary: [docs/localization.md](docs/localization.md).
+
+## Search (SEO)
+
+The marketing home, parent landing, and activity library are indexable. Child Mode, onboarding, parent dashboards, and `/dev` are `noindex`.
+
+Set `NEXT_PUBLIC_SITE_URL` to the live origin before deploying so sitemap, canonical, Open Graph, and hreflang use the real host. Optional `NEXT_PUBLIC_GSC_VERIFICATION` is the Search Console HTML-tag token.
+
+- Sitemap: `/sitemap.xml`
+- Robots: `/robots.txt`
+- Notes: [docs/seo.md](docs/seo.md)
 
 ## Quality commands
 
