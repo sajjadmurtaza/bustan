@@ -18,7 +18,8 @@
     },
     "explore": "Explorer",
     "myGarden": "Mon jardin",
-    "keepGrowing": "Continue à pousser !"
+    "keepGrowing": "Continue à pousser !",
+    "keepGoing": "On continue !"
   },
   "world": {
     "tapPlace": "Entre",
@@ -48,10 +49,10 @@
     "yesSoil": "Oui ! De la terre !",
     "yesSun": "Oui ! Du soleil !",
     "hearAgain": "Écouter encore",
-    "bean": "Trouve la graine.",
-    "soil": "Pose-le ici.",
-    "water": "Ajoute de l’eau.",
-    "sun": "Trouve la lumière.",
+    "bean": "Mets la graine dans le pot.",
+    "soil": "Couvre-la de terre.",
+    "water": "Donne-lui de l'eau.",
+    "sun": "Amène le soleil.",
     "done": "Maintenant ça peut pousser.",
     "waterChoice": "Eau",
     "soilChoice": "Terre",
@@ -78,43 +79,66 @@
     "rightBook": "Livre de droite",
     "plank": "Planche",
     "testCoin": "Tester avec une pièce",
-    "bridgeHeld": "Ça tient !"
+    "bridgeHeld": "Ça tient !",
+    "youFoundThem": "Tu les as trouvés !",
+    "youFoundAMatch": "Une paire !",
+    "youFoundOne": "Tu en as trouvé un !",
+    "youMadeIt": "Bravo !",
+    "standTall": "Tiens-toi droit !",
+    "reachUp": "Haut les bras !",
+    "lookAtTheClouds": "Regarde les nuages.",
+    "whatDoYouSee": "Que vois-tu ?",
+    "findFluffy": "Trouve un nuage tout doux.",
+    "nowLookOutside": "Maintenant, dehors !",
+    "fluffyCloud": "Nuage doux",
+    "longCloud": "Nuage long",
+    "tinyCloud": "Petit nuage",
+    "cardBack": "Carte"
   },
   "play": {
-    "prompt": "Biggest to smallest",
+    "prompt": "Du plus grand au plus petit",
     "findBiggest": "Trouve le plus grand.",
-    "nowOrder": "Now in order!",
+    "nowOrder": "Maintenant dans l’ordre !",
     "lookAgain": "Hmm… encore.",
     "dropHere": "Dépose-le ici !",
-    "youDidIt": "You did it!",
-    "comeAlong": "This way",
+    "youDidIt": "Tu as réussi !",
+    "comeAlong": "Par ici",
     "objects": {
-      "large": "Big tree",
-      "medium": "Medium bush",
-      "small": "Little sprout"
+      "large": "Grand arbre",
+      "medium": "Buisson moyen",
+      "small": "Petite pousse"
     },
     "slots": {
-      "big": "Biggest place",
-      "mid": "Middle place",
-      "tiny": "Smallest place"
+      "big": "Place du plus grand",
+      "mid": "Place du milieu",
+      "tiny": "Place du plus petit"
     },
     "found": {
       "large": "Tu as trouvé le plus grand !",
       "medium": "Celui-ci va ici.",
-      "small": "The little one is last."
-    }
+      "small": "Le petit va à la fin."
+    },
+    "tap": "Touche !",
+    "tapThis": "Touche ceci :",
+    "nextIs": "Ensuite : {step}"
   },
   "celebration": {
     "youDidIt": "Tu as réussi !",
     "greatJob": "Bravo !",
     "lookItGrew": "Regarde ! Ça a poussé !",
     "youBuiltIt": "Tu l'as construit !",
-    "thatWasKind": "C'était gentil !"
+    "thatWasKind": "C'était gentil !",
+    "yourBridgeHeld": "Ton pont a tenu !",
+    "youFoundAMatch": "Tu as trouvé une paire !",
+    "youPutThemInOrder": "Tu les as mis en ordre !",
+    "youFoundACloud": "Tu as trouvé un nuage !",
+    "youMadeIt": "Tu es arrivé !",
+    "youDidItForReal": "Tu l'as fait pour de vrai !"
   },
   "grow": {
     "look": "Regarde ! Ça a poussé !",
-    "tapPlant": "New plant in the garden",
-    "seeWorld": "See the world"
+    "tapPlant": "Nouvelle plante dans le jardin",
+    "seeWorld": "Voir le monde"
   },
   "away": {
     "finished": "À toi maintenant !",
@@ -125,10 +149,10 @@
     "closeScreen": "Vas-y !",
     "imBack": "Je suis de retour !",
     "nowYou": "À toi maintenant !",
-    "do": "Do",
+    "do": "Fais",
     "ready": "Vas-y !",
     "startMine": "Vas-y !",
-    "waiting": "Misk is waiting.",
+    "waiting": "Misk t’attend.",
     "goDoIt": "Vas-y !",
     "goGrowBean": "Va faire pousser ton haricot !"
   },
@@ -191,5 +215,12 @@
     "retry": "On réessaie, tout doucement.",
     "continue": "Continuer",
     "back": "Retour"
+  },
+  "chrome": {
+    "hearAgain": "Réécouter",
+    "goHomeTitle": "Rentrer ?",
+    "goHomeBody": "Ton aventure reste ici.",
+    "goHome": "Rentrer",
+    "stay": "Rester"
   }
 }

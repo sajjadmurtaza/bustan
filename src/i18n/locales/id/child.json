@@ -18,7 +18,8 @@
     },
     "explore": "Jelajah",
     "myGarden": "Kebunku",
-    "keepGrowing": "Terus tumbuh!"
+    "keepGrowing": "Terus tumbuh!",
+    "keepGoing": "Lanjut!"
   },
   "world": {
     "tapPlace": "Masuk",
@@ -48,10 +49,10 @@
     "yesSoil": "Ya! Tanah!",
     "yesSun": "Ya! Matahari!",
     "hearAgain": "Dengar lagi",
-    "bean": "Temukan bijinya.",
-    "soil": "Taruh di sini.",
+    "bean": "Masukkan biji ke pot.",
+    "soil": "Tutup dengan tanah.",
     "water": "Sekarang beri air.",
-    "sun": "Cari cahaya.",
+    "sun": "Sekarang bawa matahari.",
     "done": "Sekarang bisa tumbuh.",
     "waterChoice": "Air",
     "soilChoice": "Tanah",
@@ -78,43 +79,66 @@
     "rightBook": "Buku kanan",
     "plank": "Papan kayu",
     "testCoin": "Uji dengan koin",
-    "bridgeHeld": "Kuat!"
+    "bridgeHeld": "Kuat!",
+    "youFoundThem": "Kamu menemukannya!",
+    "youFoundAMatch": "Cocok!",
+    "youFoundOne": "Kamu menemukan satu!",
+    "youMadeIt": "Sampai!",
+    "standTall": "Berdiri tegak!",
+    "reachUp": "Raih ke atas!",
+    "lookAtTheClouds": "Lihat awan.",
+    "whatDoYouSee": "Apa yang kamu lihat?",
+    "findFluffy": "Cari yang empuk.",
+    "nowLookOutside": "Sekarang lihat ke luar!",
+    "fluffyCloud": "Awan empuk",
+    "longCloud": "Awan panjang",
+    "tinyCloud": "Awan kecil",
+    "cardBack": "Kartu"
   },
   "play": {
-    "prompt": "Biggest to smallest",
+    "prompt": "Dari besar ke kecil",
     "findBiggest": "Cari yang terbesar.",
-    "nowOrder": "Now in order!",
+    "nowOrder": "Sekarang berurutan!",
     "lookAgain": "Hmm… coba lagi.",
     "dropHere": "Taruh di sini!",
-    "youDidIt": "You did it!",
-    "comeAlong": "This way",
+    "youDidIt": "Kamu berhasil!",
+    "comeAlong": "Ke sini",
     "objects": {
-      "large": "Big tree",
-      "medium": "Medium bush",
-      "small": "Little sprout"
+      "large": "Pohon besar",
+      "medium": "Semak sedang",
+      "small": "Tunas kecil"
     },
     "slots": {
-      "big": "Biggest place",
-      "mid": "Middle place",
-      "tiny": "Smallest place"
+      "big": "Tempat terbesar",
+      "mid": "Tempat tengah",
+      "tiny": "Tempat terkecil"
     },
     "found": {
       "large": "Kamu menemukan yang terbesar!",
       "medium": "Itu di sini.",
-      "small": "The little one is last."
-    }
+      "small": "Yang kecil di akhir."
+    },
+    "tap": "Ketuk!",
+    "tapThis": "Ketuk ini:",
+    "nextIs": "Berikutnya: {step}"
   },
   "celebration": {
     "youDidIt": "Kamu berhasil!",
     "greatJob": "Hebat!",
     "lookItGrew": "Lihat! Tumbuh!",
     "youBuiltIt": "Kamu membuatnya!",
-    "thatWasKind": "Itu baik sekali!"
+    "thatWasKind": "Itu baik sekali!",
+    "yourBridgeHeld": "Jembatanmu kuat!",
+    "youFoundAMatch": "Kamu menemukan pasangan!",
+    "youPutThemInOrder": "Kamu menyusunnya!",
+    "youFoundACloud": "Kamu menemukan awan!",
+    "youMadeIt": "Kamu sampai!",
+    "youDidItForReal": "Kamu benar-benar berhasil!"
   },
   "grow": {
     "look": "Lihat! Tumbuh!",
-    "tapPlant": "New plant in the garden",
-    "seeWorld": "See the world"
+    "tapPlant": "Tanaman baru di taman",
+    "seeWorld": "Lihat dunianya"
   },
   "away": {
     "finished": "Sekarang KAMU!",
@@ -125,10 +149,10 @@
     "closeScreen": "Pergi dan coba!",
     "imBack": "Aku sudah kembali!",
     "nowYou": "Sekarang KAMU!",
-    "do": "Do",
+    "do": "Lakukan",
     "ready": "Pergi dan coba!",
     "startMine": "Pergi dan coba!",
-    "waiting": "Misk is waiting.",
+    "waiting": "Misk sedang menunggu.",
     "goDoIt": "Pergi dan coba!",
     "goGrowBean": "Pergi tanam kacangmu!"
   },
@@ -191,5 +215,12 @@
     "retry": "Ayo coba lagi, pelan-pelan.",
     "continue": "Lanjut",
     "back": "Kembali"
+  },
+  "chrome": {
+    "hearAgain": "Dengar lagi",
+    "goHomeTitle": "Pulang?",
+    "goHomeBody": "Petualanganmu tetap di sini.",
+    "goHome": "Pulang",
+    "stay": "Tetap di sini"
   }
 }

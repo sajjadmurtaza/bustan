@@ -27,9 +27,13 @@ describe("SEO QA gates", () => {
         expect(titles.has(key), key).toBe(false);
         titles.set(key, rest);
         const alts = alternateUrls(localePath(locale, rest));
-        expect(alts.map((item) => item.hreflang).sort()).toEqual([...SUPPORTED_LOCALES].sort());
+        expect(alts.map((item) => item.hreflang).sort()).toEqual(
+          [...SUPPORTED_LOCALES].sort(),
+        );
         expect(alts.every((item) => item.href.startsWith("http"))).toBe(true);
-        expect(new Set(alts.map((item) => item.href)).size).toBe(SUPPORTED_LOCALES.length);
+        expect(new Set(alts.map((item) => item.href)).size).toBe(
+          SUPPORTED_LOCALES.length,
+        );
       }
     }
     expect(PUBLIC_RESTS).toEqual(indexableRests());
@@ -46,7 +50,9 @@ describe("SEO QA gates", () => {
   it("gives every locale a full FAQ set", () => {
     for (const locale of SUPPORTED_LOCALES) {
       expect(FAQS[locale].length).toBe(FAQS.en.length);
-      expect(FAQS[locale].every((item) => item.q.length > 4 && item.a.length > 16)).toBe(true);
+      expect(FAQS[locale].every((item) => item.q.length > 4 && item.a.length > 16)).toBe(
+        true,
+      );
     }
   });
 });

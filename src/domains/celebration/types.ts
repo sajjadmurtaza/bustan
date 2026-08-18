@@ -17,6 +17,12 @@ export const CELEBRATION_MESSAGE_KEYS = [
   "lookItGrew",
   "youBuiltIt",
   "thatWasKind",
+  "yourBridgeHeld",
+  "youFoundAMatch",
+  "youPutThemInOrder",
+  "youFoundACloud",
+  "youMadeIt",
+  "youDidItForReal",
 ] as const;
 export type CelebrationMessageKey = (typeof CELEBRATION_MESSAGE_KEYS)[number];
 
@@ -31,6 +37,8 @@ export type CelebrationRequest = {
   activityId?: string;
 };
 
+export type CelebrationCoverage = "local" | "viewport";
+
 export type ResolvedCelebration = {
   key: string;
   intensity: CelebrationIntensity;
@@ -40,4 +48,5 @@ export type ResolvedCelebration = {
   particleCount: number;
   durationMs: number;
   calm: boolean;
+  coverage: CelebrationCoverage;
 };

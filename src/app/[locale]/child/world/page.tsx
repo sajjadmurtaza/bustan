@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { useApp } from "@/components/app-provider";
-import { ChildLoading, ChildShell } from "@/components/child/child-shell";
+import { ChildLoading } from "@/components/child/child-shell";
 import { LivingWorld } from "@/components/world/living-world";
 import { activityService } from "@/domains/activities/activity-service";
 import { gardenForChild } from "@/domains/garden/garden-service";
@@ -27,19 +27,17 @@ export default function ChildWorldPage() {
     activityService.list(),
   );
   return (
-    <ChildShell>
-      <div className="mx-auto max-w-4xl">
-        <LivingWorld
-          interactive
-          allowTravel
-          gardenLevel={gardenSum}
-          childName={child.nickname}
-          memory={memory}
-          childId={child.id}
-          dayKey={systemClock.now().toISOString().slice(0, 10)}
-          highlightGarden={memory.beanPlant}
-        />
-      </div>
-    </ChildShell>
+    <div className="mx-auto max-w-4xl">
+      <LivingWorld
+        interactive
+        allowTravel
+        gardenLevel={gardenSum}
+        childName={child.nickname}
+        memory={memory}
+        childId={child.id}
+        dayKey={systemClock.now().toISOString().slice(0, 10)}
+        highlightGarden={memory.beanPlant}
+      />
+    </div>
   );
 }

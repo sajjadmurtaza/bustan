@@ -11,6 +11,19 @@ describe("activity seed", () => {
     }
   });
 
+  it("covers every onboarding age with at least one low-or-medium activity", () => {
+    for (const age of [3, 4, 5, 6, 7, 8]) {
+      expect(
+        ACTIVITIES.some(
+          (activity) =>
+            activity.ageMin <= age &&
+            activity.ageMax >= age &&
+            activity.safetyLevel !== "high",
+        ),
+      ).toBe(true);
+    }
+  });
+
   it("requires structural safety fields", () => {
     for (const activity of ACTIVITIES) {
       expect(activity.safetyLevel).toMatch(/low|medium|high/);

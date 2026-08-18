@@ -4,7 +4,7 @@ import { useTranslations } from "next-intl";
 import { useParams } from "next/navigation";
 import { useApp } from "@/components/app-provider";
 import { Character } from "@/components/characters/character";
-import { ChildLoading, ChildShell } from "@/components/child/child-shell";
+import { ChildLoading } from "@/components/child/child-shell";
 import { CategoryIcon } from "@/components/child/icons/category-icon";
 import { SpeechBubble } from "@/components/child/speech-bubble";
 import { missionService } from "@/domains/mission/mission-service";
@@ -31,14 +31,12 @@ export default function PlacePage() {
   if (!child) return <ChildLoading />;
   if (!meta) {
     return (
-      <ChildShell>
-        <MissingEntity
-          title={errors("notFoundTitle")}
-          detail={errors("missingPlace")}
-          homeHref="/child/world"
-          homeLabel={errors("backToWorld")}
-        />
-      </ChildShell>
+      <MissingEntity
+        title={errors("notFoundTitle")}
+        detail={errors("missingPlace")}
+        homeHref="/child/world"
+        homeLabel={errors("backToWorld")}
+      />
     );
   }
   const missions = recommendForPlace(
@@ -58,36 +56,34 @@ export default function PlacePage() {
   }
 
   return (
-    <ChildShell>
-      <div className="mx-auto max-w-xl">
-        <div className="flex items-end gap-3">
-          <Character id={meta.character} state="wave" size={140} />
-          <SpeechBubble speaker={characters(`${meta.character}.name`)}>
-            {t(category)}
-          </SpeechBubble>
-        </div>
-        {featured && (
-          <button
-            type="button"
-            className="mt-6 flex min-h-24 w-full items-center gap-4 rounded-[2rem] bg-[#f4c95d] px-5 py-4 text-left shadow-lg"
-            onClick={() => start(featured.id)}
-          >
-            <CategoryIcon id={category} size={64} />
-            <span className="text-2xl font-extrabold">
-              {featured.childTitle || featured.title}
-            </span>
-          </button>
-        )}
-        {extra && (
-          <button
-            type="button"
-            className="mt-4 min-h-14 w-full rounded-[1.4rem] bg-[#fffaf0] px-4 text-left font-extrabold"
-            onClick={() => start(extra.id)}
-          >
-            {placeCopy("another")}
-          </button>
-        )}
+    <div className="mx-auto max-w-xl">
+      <div className="flex items-end gap-3">
+        <Character id={meta.character} state="wave" size={140} />
+        <SpeechBubble speaker={characters(`${meta.character}.name`)}>
+          {t(category)}
+        </SpeechBubble>
       </div>
-    </ChildShell>
+      {featured && (
+        <button
+          type="button"
+          className="mt-6 flex min-h-24 w-full items-center gap-4 rounded-[2rem] bg-[#f4c95d] px-5 py-4 text-left shadow-lg"
+          onClick={() => start(featured.id)}
+        >
+          <CategoryIcon id={category} size={64} />
+          <span className="text-2xl font-extrabold">
+            {featured.childTitle || featured.title}
+          </span>
+        </button>
+      )}
+      {extra && (
+        <button
+          type="button"
+          className="mt-4 min-h-14 w-full rounded-[1.4rem] bg-[#fffaf0] px-4 text-left font-extrabold"
+          onClick={() => start(extra.id)}
+        >
+          {placeCopy("another")}
+        </button>
+      )}
+    </div>
   );
 }

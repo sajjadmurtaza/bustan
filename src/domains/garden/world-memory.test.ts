@@ -50,6 +50,28 @@ describe("worldMemory", () => {
     );
     expect(memory.latestDrawingUrl).toBe("data:image/png;base64,new");
   });
+
+  it("raises a think flag after a Think mission, not from other categories", () => {
+    const activitiesWithThink = [
+      ...activities,
+      createActivity({ id: "think-count-spoons", categoryId: "think" }),
+    ];
+    expect(worldMemory("child_1", [], activitiesWithThink).thinkFlag).toBe(false);
+    expect(
+      worldMemory(
+        "child_1",
+        [createCompletion({ childId: "child_1", activityId: "nature-grow-bean" })],
+        activitiesWithThink,
+      ).thinkFlag,
+    ).toBe(false);
+    expect(
+      worldMemory(
+        "child_1",
+        [createCompletion({ childId: "child_1", activityId: "think-count-spoons" })],
+        activitiesWithThink,
+      ).thinkFlag,
+    ).toBe(true);
+  });
 });
 
 describe("gardenLook", () => {

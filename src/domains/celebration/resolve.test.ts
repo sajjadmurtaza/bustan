@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, it } from "vitest";
 import { celebrationConfig } from "./config";
+import { celebrationCoverage } from "./coverage";
 import { celebrationAudio, celebrationReduceMotion } from "./motion";
 import { resolveCelebration } from "./resolve";
 import {
@@ -22,6 +23,7 @@ describe("resolveCelebration", () => {
     expect(resolved.types).toContain("flowers");
     expect(resolved.types).toContain("sprout");
     expect(resolved.particleCount).toBe(celebrationConfig["real-world"].particleCount);
+    expect(resolved.coverage).toBe("viewport");
     expect(resolved.calm).toBe(false);
     expect(resolved.key).toBe("real-world:done_1");
   });
@@ -56,7 +58,7 @@ describe("resolveCelebration", () => {
         category: "build",
         activityId: "build-cardboard-bridge",
       }).messageKey,
-    ).toBe("youBuiltIt");
+    ).toBe("yourBridgeHeld");
   });
 
   it("keeps micro smaller than mission", () => {
@@ -72,6 +74,8 @@ describe("resolveCelebration", () => {
     });
     expect(micro.particleCount).toBeLessThan(mission.particleCount);
     expect(micro.durationMs).toBeLessThan(mission.durationMs);
+    expect(micro.coverage).toBe("local");
+    expect(mission.coverage).toBe("viewport");
     expect(micro.types).toEqual(["sparkles"]);
   });
 });
@@ -95,6 +99,14 @@ describe("celebration session", () => {
     expect(beginCelebration("micro:b")).toBe("start");
     expect(finishCelebration("micro:a")).toBe(true);
     expect(celebrationStatus("micro:b")).toBe("playing");
+  });
+});
+
+describe("celebrationCoverage", () => {
+  it("keeps micro local and fills the viewport after a lesson", () => {
+    expect(celebrationCoverage("micro")).toBe("local");
+    expect(celebrationCoverage("mission")).toBe("viewport");
+    expect(celebrationCoverage("real-world")).toBe("viewport");
   });
 });
 

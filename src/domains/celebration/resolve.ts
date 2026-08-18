@@ -1,4 +1,5 @@
 import { celebrationConfig, isWorshipActivity } from "./config";
+import { celebrationCoverage } from "./coverage";
 import {
   celebrationMessageKey,
   celebrationTone,
@@ -32,5 +33,6 @@ export function resolveCelebration(request: CelebrationRequest): ResolvedCelebra
     particleCount,
     durationMs: preset.durationMs,
     calm,
+    coverage: celebrationCoverage(request.intensity),
   };
 }

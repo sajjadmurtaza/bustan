@@ -5,7 +5,6 @@ import { useParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { Character } from "@/components/characters/character";
-import { ChildShell } from "@/components/child/child-shell";
 import { CategoryIcon } from "@/components/child/icons/category-icon";
 import {
   ChildActionStack,
@@ -57,12 +56,10 @@ export default function AwayPage() {
 
   if (!activity) {
     return (
-      <ChildShell>
-        <MissingEntity
-          title={errors("notFoundTitle")}
-          detail={errors("missingAdventure")}
-        />
-      </ChildShell>
+      <MissingEntity
+        title={errors("notFoundTitle")}
+        detail={errors("missingAdventure")}
+      />
     );
   }
   const currentActivity = activity;
@@ -79,80 +76,76 @@ export default function AwayPage() {
   }
 
   return (
-    <ChildShell>
-      <div className="mx-auto max-w-xl text-center">
-        {!started ? (
-          <>
-            <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold sm:text-5xl">
-              {t("nowYou")}
-            </h1>
-            <div className="mx-auto mt-4 flex w-fit items-end gap-3">
-              <Character id={character} state="point" size={120} />
-              <SpeechBubble speaker={characters(`${character}.name`)}>
-                {currentActivity.childTitle || currentActivity.title}
-              </SpeechBubble>
+    <div className="mx-auto max-w-xl text-center">
+      {!started ? (
+        <>
+          <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold sm:text-5xl">
+            {t("nowYou")}
+          </h1>
+          <div className="mx-auto mt-4 flex w-fit items-end gap-3">
+            <Character id={character} state="point" size={120} />
+            <SpeechBubble speaker={characters(`${character}.name`)}>
+              {currentActivity.childTitle || currentActivity.title}
+            </SpeechBubble>
+          </div>
+          <div className="mt-5 flex justify-center">
+            <CategoryIcon
+              id={currentActivity.categoryId}
+              size={88}
+              label={currentActivity.childTitle || currentActivity.title}
+            />
+          </div>
+          <div className="mt-5 rounded-[2rem] bg-[#fffaf0] p-5">
+            <div className="flex justify-center gap-4">
+              {(materials.length ? materials : [t("noMaterials")]).map((item) => (
+                <div key={item} className="flex flex-col items-center gap-1">
+                  <MaterialIcon name={item} />
+                  <span className="max-w-20 text-sm font-semibold">{item}</span>
+                </div>
+              ))}
             </div>
-            <div className="mt-5 flex justify-center">
-              <CategoryIcon
-                id={currentActivity.categoryId}
-                size={88}
-                label={currentActivity.childTitle || currentActivity.title}
-              />
-            </div>
-            <div className="mt-5 rounded-[2rem] bg-[#fffaf0] p-5">
-              <div className="flex justify-center gap-4">
-                {(materials.length ? materials : [t("noMaterials")]).map((item) => (
-                  <div key={item} className="flex flex-col items-center gap-1">
-                    <MaterialIcon name={item} />
-                    <span className="max-w-20 text-sm font-semibold">{item}</span>
-                  </div>
-                ))}
-              </div>
-              <ol className="mt-5 space-y-3 text-left">
-                {steps.map((step, index) => (
-                  <li key={step} className="flex items-start gap-3 text-lg font-semibold">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#f4c95d]">
-                      {index + 1}
-                    </span>
-                    <span>{step}</span>
-                  </li>
-                ))}
-              </ol>
-            </div>
-            <ChildActionStack>
-              <ChildPrimaryAction tone="clay" onClick={beginAway}>
-                {currentActivity.id === "nature-grow-bean"
-                  ? t("goGrowBean")
-                  : t("goDoIt")}
-              </ChildPrimaryAction>
-            </ChildActionStack>
-          </>
-        ) : (
-          <>
-            <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold text-navy/80">
+            <ol className="mt-5 space-y-3 text-left">
+              {steps.map((step, index) => (
+                <li key={step} className="flex items-start gap-3 text-lg font-semibold">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#f4c95d]">
+                    {index + 1}
+                  </span>
+                  <span>{step}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+          <ChildActionStack>
+            <ChildPrimaryAction tone="clay" onClick={beginAway}>
               {currentActivity.id === "nature-grow-bean" ? t("goGrowBean") : t("goDoIt")}
-            </h1>
-            <div className="mx-auto mt-8 flex w-fit flex-col items-center gap-3 opacity-80">
-              <CategoryIcon
-                id={currentActivity.categoryId}
-                size={72}
-                label={currentActivity.childTitle || currentActivity.title}
-              />
-              <p className="text-xl font-extrabold">
-                {currentActivity.childTitle || currentActivity.title}
-              </p>
+            </ChildPrimaryAction>
+          </ChildActionStack>
+        </>
+      ) : (
+        <>
+          <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold text-navy/80">
+            {currentActivity.id === "nature-grow-bean" ? t("goGrowBean") : t("goDoIt")}
+          </h1>
+          <div className="mx-auto mt-8 flex w-fit flex-col items-center gap-3 opacity-80">
+            <CategoryIcon
+              id={currentActivity.categoryId}
+              size={72}
+              label={currentActivity.childTitle || currentActivity.title}
+            />
+            <p className="text-xl font-extrabold">
+              {currentActivity.childTitle || currentActivity.title}
+            </p>
+          </div>
+          {showReturn && (
+            <div className="mx-auto mt-16 max-w-xs">
+              <Character id="misk" size={72} motion="still" />
+              <ChildPrimaryAction tone="cream" size="secondary" onClick={goReflect}>
+                {t("imBack")}
+              </ChildPrimaryAction>
             </div>
-            {showReturn && (
-              <div className="mx-auto mt-16 max-w-xs">
-                <Character id="misk" size={72} motion="still" />
-                <ChildPrimaryAction tone="cream" size="secondary" onClick={goReflect}>
-                  {t("imBack")}
-                </ChildPrimaryAction>
-              </div>
-            )}
-          </>
-        )}
-      </div>
-    </ChildShell>
+          )}
+        </>
+      )}
+    </div>
   );
 }

@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 import { useApp } from "@/components/app-provider";
 import { Character } from "@/components/characters/character";
-import { ChildLoading, ChildShell } from "@/components/child/child-shell";
+import { ChildLoading } from "@/components/child/child-shell";
 import { SpeechBubble } from "@/components/child/speech-bubble";
 import { LivingWorld } from "@/components/world/living-world";
 import { activityService } from "@/domains/activities/activity-service";
@@ -29,27 +29,25 @@ export default function ChildGardenPage() {
   const grew = gardenSum > 0 || memory.beanPlant || Boolean(memory.latestDrawingUrl);
 
   return (
-    <ChildShell>
-      <div className="mx-auto max-w-3xl">
-        <div className="mb-4 flex items-end gap-3">
-          <Character id="lina" state="celebrate" size={110} />
-          <SpeechBubble speaker={characters("lina.name")}>
-            {grew ? t("title") : t("empty")}
-          </SpeechBubble>
-        </div>
-        <LivingWorld
-          interactive
-          gardenLevel={gardenSum}
-          childName={child.nickname}
-          memory={memory}
-          childId={child.id}
-          dayKey={systemClock.now().toISOString().slice(0, 10)}
-          highlightGarden={grew}
-        />
-        <div className="mx-auto mt-8 w-full max-w-md">
-          <ChildPrimaryAction href="/child">{common("home")}</ChildPrimaryAction>
-        </div>
+    <div className="mx-auto max-w-3xl">
+      <div className="mb-4 flex items-end gap-3">
+        <Character id="lina" state="celebrate" size={110} />
+        <SpeechBubble speaker={characters("lina.name")}>
+          {grew ? t("title") : t("empty")}
+        </SpeechBubble>
       </div>
-    </ChildShell>
+      <LivingWorld
+        interactive
+        gardenLevel={gardenSum}
+        childName={child.nickname}
+        memory={memory}
+        childId={child.id}
+        dayKey={systemClock.now().toISOString().slice(0, 10)}
+        highlightGarden={grew}
+      />
+      <div className="mx-auto mt-8 w-full max-w-md">
+        <ChildPrimaryAction href="/child">{common("home")}</ChildPrimaryAction>
+      </div>
+    </div>
   );
 }

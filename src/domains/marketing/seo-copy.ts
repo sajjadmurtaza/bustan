@@ -210,11 +210,13 @@ export const NOT_FOUND_COPY: Record<SupportedLocale, SeoCopy> = {
   },
   de: {
     title: "Seite nicht gefunden | Bustan",
-    description: "Diese Adresse gibt es nicht. Gehen Sie zur Startseite oder zur Aktivitätsbibliothek.",
+    description:
+      "Diese Adresse gibt es nicht. Gehen Sie zur Startseite oder zur Aktivitätsbibliothek.",
   },
   fr: {
     title: "Page introuvable | Bustan",
-    description: "Cette adresse n’existe pas. Retournez à l’accueil ou à la bibliothèque.",
+    description:
+      "Cette adresse n’existe pas. Retournez à l’accueil ou à la bibliothèque.",
   },
   hi: {
     title: "पृष्ठ नहीं मिला | बुस्तान",

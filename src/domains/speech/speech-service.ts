@@ -1,5 +1,7 @@
 import { logger } from "@/shared/lib/logger";
 import { createBrowserSpeechProvider } from "./browser-speech-provider";
+import { createCloudSpeechProvider } from "./cloud-speech-provider";
+import { createCompositeSpeechProvider } from "./composite-provider";
 import type { SpeakRequest, SpeechProvider } from "./types";
 
 /**
@@ -32,4 +34,9 @@ export function createSpeechService(provider: SpeechProvider) {
   };
 }
 
-export const speechService = createSpeechService(createBrowserSpeechProvider());
+export const speechService = createSpeechService(
+  createCompositeSpeechProvider([
+    createCloudSpeechProvider(),
+    createBrowserSpeechProvider(),
+  ]),
+);

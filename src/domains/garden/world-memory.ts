@@ -8,6 +8,7 @@ export type WorldMemory = {
   kindnessFlowers: boolean;
   birdVisit: boolean;
   workshopGear: boolean;
+  thinkFlag: boolean;
   natureLevel: number;
   createLevel: number;
   gardenSum: number;
@@ -35,6 +36,10 @@ export function worldMemory(
     workshopGear: own.some((item) => {
       const activity = activities.find((entry) => entry.id === item.activityId);
       return item.outcome === "completed" && activity?.categoryId === "build";
+    }),
+    thinkFlag: own.some((item) => {
+      const activity = activities.find((entry) => entry.id === item.activityId);
+      return item.outcome === "completed" && activity?.categoryId === "think";
     }),
     natureLevel: levels.nature,
     createLevel: levels.create,

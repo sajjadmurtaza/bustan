@@ -128,7 +128,7 @@ export const ACTIVITIES: Activity[] = [
   make("think-count-spoons", "think", {
     title: "Count the Spoons",
     description: "Find spoons at home, count them, then sort them by size.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 15,
     difficulty: "easy",
@@ -159,7 +159,7 @@ export const ACTIVITIES: Activity[] = [
   make("think-memory-tray", "think", {
     title: "Memory Tray",
     description: "Look at five objects, cover them, then remember what was there.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 20,
     difficulty: "good",
@@ -183,13 +183,20 @@ export const ACTIVITIES: Activity[] = [
       "What did you remember first?",
       "What would you change next time?",
     ],
-    digitalDemo: { kind: "match-pairs", prompt: "Find the matching pairs." },
+    digitalDemo: {
+      kind: "match-pairs",
+      prompt: "Find the matching pairs.",
+      pairs: [
+        { id: "leaf", picture: "leaf" },
+        { id: "moon", picture: "moon" },
+      ],
+    },
     islamicConnection: null,
   }),
   make("think-pattern-blocks", "think", {
     title: "Pattern Blocks",
     description: "Copy and continue a color pattern with toys or socks.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 7,
     durationMinutes: 15,
     difficulty: "easy",
@@ -250,7 +257,7 @@ export const ACTIVITIES: Activity[] = [
   make("think-footstep-measure", "think", {
     title: "Measure With Footsteps",
     description: "Measure a room by walking heel-to-toe and counting steps.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 15,
     difficulty: "easy",
@@ -277,7 +284,7 @@ export const ACTIVITIES: Activity[] = [
   make("think-sort-laundry", "think", {
     title: "Sort the Laundry Colors",
     description: "Help sort clean clothes into color groups.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 20,
     difficulty: "easy",
@@ -339,7 +346,7 @@ export const ACTIVITIES: Activity[] = [
   make("build-cup-phone", "build", {
     title: "Paper Cup Phone",
     description: "Connect two cups with string and try to hear a whisper.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 20,
     difficulty: "good",
@@ -397,7 +404,7 @@ export const ACTIVITIES: Activity[] = [
   make("build-tape-book", "build", {
     title: "Mend a Torn Page",
     description: "Practice a careful repair on a scrap paper book.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 15,
     difficulty: "easy",
@@ -429,7 +436,7 @@ export const ACTIVITIES: Activity[] = [
   make("build-tower-challenge", "build", {
     title: "Tower Challenge",
     description: "Build the tallest stable tower you can from cups or blocks.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 15,
     difficulty: "good",
@@ -492,7 +499,7 @@ export const ACTIVITIES: Activity[] = [
   make("nature-grow-bean", "nature", {
     title: "Grow Your First Bean",
     description: "Plant a bean and give it water, light, and daily care.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 20,
     difficulty: "easy",
@@ -524,7 +531,7 @@ export const ACTIVITIES: Activity[] = [
   make("nature-cloud-watch", "nature", {
     title: "Cloud Watch",
     description: "Lie back or sit safely and notice cloud shapes with a parent.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 15,
     difficulty: "easy",
@@ -556,7 +563,7 @@ export const ACTIVITIES: Activity[] = [
   make("nature-leaf-detective", "nature", {
     title: "Leaf Detective",
     description: "Collect three fallen leaves and compare their edges and veins.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 20,
     difficulty: "easy",
@@ -651,7 +658,7 @@ export const ACTIVITIES: Activity[] = [
   make("nature-rock-collection", "nature", {
     title: "Rock Collection",
     description: "Find three rocks, wash them, and sort by size or smoothness.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 20,
     difficulty: "easy",
@@ -678,7 +685,7 @@ export const ACTIVITIES: Activity[] = [
   make("move-obstacle", "move", {
     title: "Living Room Obstacle Path",
     description: "Build a safe indoor path: over cushions, around chairs, under a table.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 20,
     difficulty: "good",
@@ -706,7 +713,7 @@ export const ACTIVITIES: Activity[] = [
   make("move-balance-line", "move", {
     title: "Balance Line",
     description: "Walk a tape line or garden edge with arms out.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 10,
     difficulty: "easy",
@@ -732,7 +739,7 @@ export const ACTIVITIES: Activity[] = [
   make("move-family-walk", "move", {
     title: "Family Walk",
     description: "Walk outside with a parent and notice five living things.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 25,
     difficulty: "easy",
@@ -764,7 +771,7 @@ export const ACTIVITIES: Activity[] = [
   make("move-tree-stretch", "move", {
     title: "Stretch Like a Tree",
     description: "A short stretch story: roots, trunk, branches, leaves.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 10,
     difficulty: "easy",
@@ -791,7 +798,7 @@ export const ACTIVITIES: Activity[] = [
   make("move-ball-goal", "move", {
     title: "Soft Ball Goal",
     description: "Roll or toss a soft ball into a laundry-basket goal.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 15,
     difficulty: "easy",
@@ -818,7 +825,7 @@ export const ACTIVITIES: Activity[] = [
   make("move-sock-river", "move", {
     title: "Jump the Sock River",
     description: "Make two sock lines and jump across a growing 'river'.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 15,
     difficulty: "good",
@@ -845,7 +852,7 @@ export const ACTIVITIES: Activity[] = [
   make("create-thankful-drawing", "create", {
     title: "Thankful Drawing",
     description: "Draw three things you are thankful for today.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 20,
     difficulty: "easy",
@@ -876,7 +883,7 @@ export const ACTIVITIES: Activity[] = [
   make("create-tiny-book", "create", {
     title: "Three-Page Picture Book",
     description: "Fold paper into a tiny book and tell a short story.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 25,
     difficulty: "good",
@@ -906,7 +913,7 @@ export const ACTIVITIES: Activity[] = [
   make("create-sock-puppet", "create", {
     title: "Sock Puppet Friend",
     description: "Turn a spare sock into a puppet and act a short kind scene.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 25,
     difficulty: "good",
@@ -932,7 +939,7 @@ export const ACTIVITIES: Activity[] = [
   make("create-color-mix", "create", {
     title: "Color Mixing Cups",
     description: "Mix two washable colors and name the new color.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 7,
     durationMinutes: 15,
     difficulty: "easy",
@@ -990,7 +997,7 @@ export const ACTIVITIES: Activity[] = [
   make("create-window-story", "create", {
     title: "Window Nature Sketch",
     description: "Sit at a window and sketch one thing you can see outside.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 15,
     difficulty: "easy",
@@ -1021,7 +1028,7 @@ export const ACTIVITIES: Activity[] = [
   make("deen-gratitude-dua", "deen", {
     title: "A Short Thank-You Dua",
     description: "Learn a short phrase of thanks and use it after a snack.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 10,
     difficulty: "easy",
@@ -1052,7 +1059,7 @@ export const ACTIVITIES: Activity[] = [
   make("deen-set-table", "deen", {
     title: "Set the Table With Care",
     description: "Set places for the family and add one extra kindness.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 15,
     difficulty: "easy",
@@ -1083,7 +1090,7 @@ export const ACTIVITIES: Activity[] = [
   make("deen-clean-space", "deen", {
     title: "Clean a Small Space",
     description: "Pick a tiny area and leave it cleaner than you found it.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 15,
     difficulty: "easy",
@@ -1120,7 +1127,7 @@ export const ACTIVITIES: Activity[] = [
   make("deen-kindness-jar", "deen", {
     title: "Kindness Jar",
     description: "Write or draw one kind act and place it in a jar.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 15,
     difficulty: "easy",
@@ -1156,7 +1163,7 @@ export const ACTIVITIES: Activity[] = [
   make("deen-salah-practice", "deen", {
     title: "Quiet Salah Practice",
     description: "Practice standing, bowing, and sitting calmly with a parent.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 10,
     difficulty: "easy",
@@ -1189,7 +1196,7 @@ export const ACTIVITIES: Activity[] = [
   make("deen-share-snack", "deen", {
     title: "Share a Snack",
     description: "Prepare a small snack and share part of it with someone.",
-    ageMin: 5,
+    ageMin: 3,
     ageMax: 8,
     durationMinutes: 15,
     difficulty: "easy",

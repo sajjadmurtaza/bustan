@@ -34,7 +34,15 @@
     "settings": "Einstellungen",
     "activeChild": "Aktives Kind: {name}",
     "activeChildLabel": "Aktives Kind",
-    "familyMenu": "Family"
+    "familyMenu": "Familie",
+    "help": "Hilfe",
+    "more": "Mehr",
+    "menu": "Elternmenü",
+    "startChild": "Kindermodus starten",
+    "startChildNamed": "{name}s Bustan starten",
+    "backToChild": "Zurück in den Kindermodus",
+    "childAge": " · {age} Jahre",
+    "switchChild": "Kind wechseln"
   },
   "home": {
     "eyebrow": "Familienbegleiter",
@@ -98,11 +106,11 @@
     "level": "Stufe {level}",
     "loading": "Der Garten wird geladen…",
     "stage": {
-      "not_explored": "Not explored yet",
-      "just_beginning": "Just beginning",
-      "growing": "Growing",
-      "practicing": "Practicing",
-      "confident": "Confident"
+      "not_explored": "Noch nicht erkundet",
+      "just_beginning": "Gerade am Anfang",
+      "growing": "Wächst",
+      "practicing": "Übt",
+      "confident": "Sicher"
     }
   },
   "settings": {
@@ -117,15 +125,24 @@
     "sound": "Sanfte Töne erlauben",
     "voice": "Gesprochene Hinweise später erlauben",
     "voiceHelp": "Nutzt die Familiensprache. Missionen funktionieren auch ohne Stimme.",
-    "ambientSound": "Soft world sounds",
-    "muteAll": "Mute all child audio",
+    "ambientSound": "Sanfte Weltgeräusche",
+    "muteAll": "Allen Kinderton stumm schalten",
     "highContrast": "Höherer Kontrast",
     "largerText": "Größerer Kindertext",
     "screenTime": "Sanfte Bildschirmzeit-Erinnerung (Minuten, optional)",
     "pin": "4-stellige PIN setzen oder ersetzen",
     "savePin": "PIN speichern",
     "logout": "Von dieser Gerätesitzung abmelden",
-    "childAudio": "Child audio"
+    "childAudio": "Kinder-Audio",
+    "unmuteAll": "Kinder-Audio wieder an",
+    "hearSample": "Beispielstimme hören",
+    "sampleLine": "Los geht's!",
+    "speechRate": "Sprechtempo",
+    "rateNormal": "Mittel",
+    "rateSlower": "Langsamer",
+    "soundHelp": "Kleine Töne bei Tippen und Erfolg.",
+    "ambientHelp": "Vögel, Wasser und leise Umgebungsgeräusche.",
+    "muteHelp": "Schaltet alle Kindertöne aus."
   },
   "marketing": {
     "forParents": "Für Eltern",
@@ -144,25 +161,33 @@
     "gardenGrows": "Der Garten eures Kindes wächst mit",
     "gardenGrowsBody": "Kleine Schritte wachsen zu etwas Schönem. Verpasste Tage setzen den Fortschritt nicht zurück.",
     "childMode": "Starte {name}s Abenteuer",
-    "startFamily": "Start Your Family",
-    "parentSpace": "Parent Space",
-    "howTitle": "How Bustan works",
+    "startFamily": "Familie starten",
+    "parentSpace": "Elternraum",
+    "howTitle": "So funktioniert Bustan",
+    "howLead": "Fünf Minuten am Bildschirm. Dann die echte Welt. Dann merkt sich der Garten das.",
     "how": {
-      "see": "See",
-      "try": "Try",
-      "outside": "Go outside",
-      "back": "Come back",
-      "grow": "Watch Bustan grow"
+      "see": "Sehen",
+      "try": "Versuchen",
+      "outside": "Hinausgehen",
+      "back": "Zurückkommen",
+      "grow": "Bustan wachsen sehen"
     },
-    "exampleTitle": "A real activity",
-    "exampleJourney": "{title}: a short picture game, then the real thing at home, then your garden remembers it.",
-    "trustTitle": "Built for families",
+    "howBody": {
+      "see": "Eine Figur zeigt ein kurzes Bilderspiel — kein langes Video.",
+      "try": "Das Kind tippt, zieht oder ahmt eine Bewegung nach. Ein klarer nächster Schritt.",
+      "outside": "Sie lassen den Bildschirm und machen die echte Mission — pflanzen, springen, bauen oder helfen.",
+      "back": "Wenn sie zurückkommen, können sie erzählen, wie es sich anfühlte. Freiwillig, ohne Druck.",
+      "grow": "Eine Pflanze, Zeichnung oder Brücke bleibt in ihrem Bustan. Verpasste Tage setzen nichts zurück."
+    },
+    "exampleTitle": "Eine echte Aktivität",
+    "exampleJourney": "{title}: ein kurzes Bilderspiel, dann das Echte zu Hause, dann merkt sich der Garten das.",
+    "trustTitle": "Für Familien gebaut",
     "trust": {
-      "noAds": "No ads",
-      "noProfiles": "No public profiles",
-      "noStreaks": "No streak pressure",
-      "parent": "Parent controlled",
-      "realWorld": "Real-world first"
+      "noAds": "Keine Werbung",
+      "noProfiles": "Keine öffentlichen Profile",
+      "noStreaks": "Kein Seriendruck",
+      "parent": "Eltern steuern",
+      "realWorld": "Zuerst die echte Welt"
     }
   },
   "recommend": {
@@ -200,5 +225,87 @@
     "deen": "Deen",
     "quran": "Qur'an-Verbindung",
     "independence": "Selbstständigkeit"
+  },
+  "footer": {
+    "help": "Hilfe",
+    "questions": "Häufige Fragen",
+    "privacy": "Datenschutz",
+    "about": "Über uns"
+  },
+  "help": {
+    "title": "Hilfe & Fragen",
+    "lead": "Kurze Antworten für Eltern. Kinder sehen Start, Nochmal hören und Eltern — nicht diese Seite.",
+    "commonTitle": "Häufige Fragen",
+    "categories": {
+      "getting-started": "Erste Schritte",
+      "child-mode": "Kindermodus",
+      "real-world": "Echte Aktivitäten",
+      "parent-mode": "Elternmodus",
+      "garden": "Garten & Wachstum",
+      "language": "Sprache",
+      "voice": "Stimme & Ton",
+      "accessibility": "Barrierefreiheit",
+      "pin": "PIN & Elternsperre",
+      "islamic": "Islamische Inhalte",
+      "privacy": [
+        "Wo liegen unsere Familiendaten?",
+        "Diese Demo speichert Familiendaten auf diesem Gerät. Gib keine privaten Notizen in Cloud-Stimmen ein."
+      ],
+      "troubleshooting": "Probleme lösen"
+    },
+    "topics": {
+      "how-works": {
+        "q": "Wie funktioniert Bustan?",
+        "a": "Ein kurzes digitales Spiel startet eine echte Mission. Das Kind verlässt den Bildschirm und kann später das Wachstum feiern."
+      },
+      "why-leave": {
+        "q": "Warum schickt Bustan mein Kind weg?",
+        "a": "Bustan nutzt ein kurzes Spiel, um eine echte Mission zu starten. Das Verlassen des Bildschirms ist Teil des Produkts, keine Unterbrechung."
+      },
+      "garden-grow": {
+        "q": "Wie wächst der Garten?",
+        "a": "Abgeschlossene echte Aktivitäten werden zu sichtbaren Erinnerungen — eine Bohne wird zur Pflanze, eine Zeichnung erscheint, eine Brücke bleibt, Blumen wachsen."
+      },
+      "how-voice": {
+        "q": "Wie funktionieren die Stimmen?",
+        "a": "Die Kindersprache kommt aus deiner Auswahl. Sprache kann wiederholt werden. Du kannst sie ausstellen. Bustan funktioniert auch ohne Ton."
+      },
+      "change-language": {
+        "q": "Wie ändere ich die Sprache?",
+        "a": "Öffne die Einstellungen und wähle die Familiensprache. Der Kindermodus folgt dieser Sprache, nicht dem Standort."
+      },
+      "enter-parent": {
+        "q": "Wie komme ich in den Elternmodus?",
+        "a": "Tippe im Kindermodus auf Eltern und gib die PIN ein oder löse die kurze Prüfung."
+      },
+      "start-child": {
+        "q": "Wie komme ich zurück in den Kindermodus?",
+        "a": "Nutze auf jeder Elternseite „Bustan starten“. Der Browser-Zurück-Knopf ist nicht nötig."
+      },
+      "pin-lock": {
+        "q": "Wozu dient die PIN?",
+        "a": "Sie schützt den Elternmodus, damit ein Kind Sprache, Stimme oder Familie nicht ändert."
+      },
+      "spoken-prompts": {
+        "q": "Was sind gesprochene Hinweise?",
+        "a": "Bustan liest kurze Anweisungen vor. Tippe auf Nochmal hören. Missionen funktionieren auch ohne Sprache."
+      },
+      "mute-audio": {
+        "q": "Wie stelle ich allen Kinderton stumm?",
+        "a": "Unter Einstellungen gibt es „Alles stumm“. Das schaltet Sprache, Tipptöne und Weltgeräusche aus."
+      },
+      "islamic-content": {
+        "q": "Wie funktionieren islamische Inhalte?",
+        "a": "Aktivitäten können geprüfte Quellen enthalten. Die normale Stimme rezitiert keinen Koran. Rezitation nutzt nur lizenziertes Audio."
+      },
+      "privacy": {
+        "q": "Wo liegen unsere Familiendaten?",
+        "a": "Diese Demo speichert Familiendaten auf diesem Gerät. Gib keine privaten Notizen in Cloud-Stimmen ein."
+      },
+      "stuck": {
+        "q": "Ein Bildschirm hängt. Was tun?",
+        "a": "Geh im Kindermodus nach Hause — die Mission bleibt. Im Elternmodus dasselbe Menü nutzen. Dann erneut Hilfe öffnen."
+      }
+    }
   }
 }

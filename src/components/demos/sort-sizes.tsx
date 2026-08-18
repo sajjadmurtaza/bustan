@@ -43,6 +43,7 @@ type Drag = {
 
 export function SortSizesPlay({ onDone }: { onDone: () => void }) {
   const t = useTranslations("child.play");
+  const celebration = useTranslations("child.celebration");
   const reduce = useReducedMotion();
   const profile = useExplorerProfile();
   const playSound = usePlaySound();
@@ -371,7 +372,7 @@ export function SortSizesPlay({ onDone }: { onDone: () => void }) {
 
       {play.phase === "celebrating" && (
         <MissionCelebration
-          message={t("youDidIt")}
+          message={celebration("youPutThemInOrder")}
           category="think"
           achievement="sort-sizes"
           onDone={() => {

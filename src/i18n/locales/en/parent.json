@@ -34,7 +34,15 @@
     "settings": "Settings",
     "activeChild": "Active child: {name}",
     "activeChildLabel": "Active child",
-    "familyMenu": "Family"
+    "familyMenu": "Family",
+    "help": "Help",
+    "more": "More",
+    "menu": "Parent menu",
+    "startChild": "Start Child Mode",
+    "startChildNamed": "Start {name}'s Bustan",
+    "backToChild": "Back to Child Mode",
+    "childAge": " · Age {age}",
+    "switchChild": "Switch child"
   },
   "home": {
     "eyebrow": "Family companion",
@@ -119,13 +127,22 @@
     "voiceHelp": "Uses the family language. Missions still work if speech is off or a voice is missing.",
     "ambientSound": "Soft world sounds",
     "muteAll": "Mute all child audio",
+    "unmuteAll": "Turn child audio back on",
     "highContrast": "Higher contrast",
     "largerText": "Larger child text",
     "screenTime": "Soft screen-time reminder (minutes, optional)",
     "pin": "Set or replace 4-digit PIN",
     "savePin": "Save PIN",
     "logout": "Log out of this device session",
-    "childAudio": "Child audio"
+    "childAudio": "Child audio",
+    "hearSample": "Hear sample voice",
+    "sampleLine": "Let's start!",
+    "speechRate": "Voice speed",
+    "rateNormal": "Normal",
+    "rateSlower": "Slower",
+    "soundHelp": "Small sounds for taps and success.",
+    "ambientHelp": "Birds, water and quiet environment sounds.",
+    "muteHelp": "Turns all child audio off."
   },
   "marketing": {
     "forParents": "For Parents",
@@ -147,12 +164,20 @@
     "startFamily": "Start Your Family",
     "parentSpace": "Parent Space",
     "howTitle": "How Bustan works",
+    "howLead": "Five minutes on the screen. Then the real world. Then the garden remembers.",
     "how": {
       "see": "See",
       "try": "Try",
       "outside": "Go outside",
       "back": "Come back",
       "grow": "Watch Bustan grow"
+    },
+    "howBody": {
+      "see": "A character shows a short picture game — no long video.",
+      "try": "The child taps, drags, or copies a move. One clear next step.",
+      "outside": "They leave the screen and do the real mission — plant, jump, build, or help.",
+      "back": "When they return, they can tell how it felt. Optional, never pressured.",
+      "grow": "A plant, drawing, or bridge stays in their Bustan. Missed days never reset it."
     },
     "exampleTitle": "A real activity",
     "exampleJourney": "{title}: a short picture game, then the real thing at home, then your garden remembers it.",
@@ -200,5 +225,84 @@
     "deen": "Deen",
     "quran": "Qur'an connection",
     "independence": "Independence"
+  },
+  "footer": {
+    "help": "Help",
+    "questions": "Common questions",
+    "privacy": "Privacy",
+    "about": "About"
+  },
+  "help": {
+    "title": "Help & questions",
+    "lead": "Short answers for parents. Children see Home, Hear again, and Parents — not this page.",
+    "commonTitle": "Common questions",
+    "categories": {
+      "getting-started": "Getting started",
+      "child-mode": "Child Mode",
+      "real-world": "Real-world activities",
+      "parent-mode": "Parent Mode",
+      "garden": "Garden & progress",
+      "language": "Language",
+      "voice": "Voice & sound",
+      "accessibility": "Accessibility",
+      "pin": "PIN & parent lock",
+      "islamic": "Islamic content",
+      "privacy": "Privacy",
+      "troubleshooting": "Troubleshooting"
+    },
+    "topics": {
+      "how-works": {
+        "q": "How does Bustan work?",
+        "a": "A short digital play starts a real-world mission. The child leaves the screen, then may return to celebrate growth."
+      },
+      "why-leave": {
+        "q": "Why does Bustan send my child away?",
+        "a": "Bustan uses a short digital activity to start a real-world mission. Leaving the screen is part of the product, not an interruption."
+      },
+      "garden-grow": {
+        "q": "How does the garden grow?",
+        "a": "Completed real-world activities create visible memories in the child's Bustan — a bean becomes a plant, a drawing appears, a bridge stays, flowers grow."
+      },
+      "how-voice": {
+        "q": "How do voices work?",
+        "a": "Child language comes from your selection. Narration can be replayed. You can turn narration off. The child can use Bustan without sound."
+      },
+      "change-language": {
+        "q": "How do I change language?",
+        "a": "Open Settings and choose the family language. Child Mode follows that language, not the device location."
+      },
+      "enter-parent": {
+        "q": "How do I enter Parent Mode?",
+        "a": "Tap Parents in Child Mode, then enter your PIN or solve the short check."
+      },
+      "start-child": {
+        "q": "How do I return to Child Mode?",
+        "a": "Use Start [child]'s Bustan on every Parent page. You do not need the browser Back button."
+      },
+      "pin-lock": {
+        "q": "What does the parent PIN do?",
+        "a": "It keeps Parent Mode behind a gate so a child cannot change language, voice, or family settings."
+      },
+      "spoken-prompts": {
+        "q": "What are spoken prompts?",
+        "a": "Bustan reads short instructions aloud. Tap Hear again to replay. Missions still work if speech is off."
+      },
+      "mute-audio": {
+        "q": "How do I mute all child audio?",
+        "a": "Settings has Mute all. That turns off narration, tap sounds, and world sounds together."
+      },
+      "islamic-content": {
+        "q": "How does Islamic content work?",
+        "a": "Activities may include reviewed sources. Ordinary voice never recites Qur'an. Recitation, if present, uses licensed audio only."
+      },
+      "privacy": {
+        "q": "Where is our family data?",
+        "a": "This demo keeps family data on this device. Do not type private notes into cloud voice tools."
+      },
+      "stuck": {
+        "q": "A screen looks stuck. What should I try?",
+        "a": "Go Home from Child Mode — the mission stays. In Parent Mode use the same menu. Then open Help again if needed."
+      }
+    }
   }
 }

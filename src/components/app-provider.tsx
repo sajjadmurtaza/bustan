@@ -5,11 +5,11 @@ import {
   useCallback,
   useContext,
   useMemo,
-  useState,
   useSyncExternalStore,
 } from "react";
 import { emptyStore } from "@/lib/store/migrate";
 import { loadStore, localStorageAdapter, setStoreAdapter } from "@/lib/store/local-store";
+import { parentSession } from "@/domains/settings/parent-session";
 import type { Child, LocalStore, ParentAccount, SettingsState } from "@/lib/types";
 
 type AppContextValue = {
@@ -77,7 +77,11 @@ function currentParent(store: LocalStore): ParentAccount | null {
 export function AppProvider({ children }: { children: React.ReactNode }) {
   const store = useSyncExternalStore(subscribe, readClientStore, () => serverStore);
   const hydrated = useHydrated();
-  const [parentUnlocked, setParentUnlocked] = useState(false);
+  const parentUnlocked = useSyncExternalStore(
+    parentSession.subscribe,
+    parentSession.isUnlocked,
+    () => true,
+  );
 
   const refresh = useCallback(() => {
     snapshotRaw = "";
@@ -99,8 +103,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       children: view.family.children,
       settings: view.settings,
       parentUnlocked,
-      unlockParent: () => setParentUnlocked(true),
-      lockParent: () => setParentUnlocked(false),
+      unlockParent: () => parentSession.unlock(),
+      lockParent: () => parentSession.lock(),
     }),
     [hydrated, view, refresh, parentUnlocked],
   );

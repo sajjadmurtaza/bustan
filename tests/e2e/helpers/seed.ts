@@ -93,6 +93,7 @@ export function familyStore(options: SeedOptions = {}) {
         textScale: "normal",
       },
       screenTimeReminderMinutes: null,
+      speechRate: "normal",
     },
   };
 }

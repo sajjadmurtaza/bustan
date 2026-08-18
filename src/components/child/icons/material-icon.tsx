@@ -1,21 +1,109 @@
-export function MaterialIcon({ name }: { name: string }) {
+const KINDS: Record<string, readonly string[]> = {
+  spoon: [
+    "spoon",
+    "löffel",
+    "cuill",
+    "cuchar",
+    "スプーン",
+    "ملعق",
+    "چمچ",
+    "चम्मच",
+    "চামচ",
+    "kaşık",
+    "sendok",
+  ],
+  box: [
+    "cardboard",
+    "box",
+    "karton",
+    "carton",
+    "cartón",
+    "schachtel",
+    "ダンボール",
+    "箱",
+    "كرتون",
+    "گتا",
+    "डिब्बा",
+    "বাক্স",
+    "kutu",
+    "kotak",
+  ],
+  tape: [
+    "tape",
+    "klebe",
+    "ruban",
+    "cinta",
+    "テープ",
+    "شريط",
+    "ٹیپ",
+    "टेप",
+    "টেপ",
+    "bant",
+    "selotip",
+  ],
+  water: ["water", "wasser", "eau", "agua", "水", "ماء", "پانی", "पानी", "পানি"],
+  soil: [
+    "soil",
+    "dirt",
+    "erde",
+    "terre",
+    "tierra",
+    "土",
+    "تراب",
+    "مٹی",
+    "मिट्टी",
+    "মাটি",
+    "toprak",
+    "tanah",
+  ],
+  seed: [
+    "bean",
+    "seed",
+    "bohne",
+    "haricot",
+    "frijol",
+    "豆",
+    "فول",
+    "پھلی",
+    "बीन",
+    "বিন",
+    "fasulye",
+    "kacang",
+    "samen",
+  ],
+  cloth: [
+    "cloth",
+    "towel",
+    "tuch",
+    "tissu",
+    "tela",
+    "serviette",
+    "布",
+    "قماش",
+    "كپڑ",
+    "कपड़ा",
+    "কাপড়",
+    "bez",
+    "kain",
+  ],
+};
+
+function materialKind(name: string): keyof typeof KINDS | "thing" {
   const key = name.toLowerCase();
-  const kind =
-    key.includes("spoon") || key.includes("ملعق")
-      ? "spoon"
-      : key.includes("cardboard") || key.includes("box") || key.includes("كرتون")
-        ? "box"
-        : key.includes("tape") || key.includes("شريط")
-          ? "tape"
-          : key.includes("water") || key.includes("ماء")
-            ? "water"
-            : key.includes("soil") || key.includes("dirt") || key.includes("تراب")
-              ? "soil"
-              : key.includes("bean") || key.includes("seed") || key.includes("فول")
-                ? "seed"
-                : key.includes("cloth") || key.includes("towel")
-                  ? "cloth"
-                  : "thing";
+  const words = key.split(/[\s,/]+/);
+  if (key === "su" || key === "air" || words.includes("su") || words.includes("air")) {
+    return "water";
+  }
+  for (const [kind, needles] of Object.entries(KINDS)) {
+    if (needles.some((needle) => key.includes(needle))) {
+      return kind as keyof typeof KINDS;
+    }
+  }
+  return "thing";
+}
+
+export function MaterialIcon({ name }: { name: string }) {
+  const kind = materialKind(name);
 
   return (
     <svg viewBox="0 0 64 64" className="h-14 w-14" aria-hidden>

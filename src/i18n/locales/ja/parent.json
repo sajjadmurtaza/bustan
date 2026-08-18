@@ -34,7 +34,15 @@
     "settings": "設定",
     "activeChild": "アクティブな子ども：{name}",
     "activeChildLabel": "アクティブな子ども",
-    "familyMenu": "Family"
+    "familyMenu": "家族",
+    "help": "ヘルプ",
+    "more": "その他",
+    "menu": "保護者メニュー",
+    "startChild": "こどものモードをはじめる",
+    "startChildNamed": "{name}のブスタンをはじめる",
+    "backToChild": "こどものモードにもどる",
+    "childAge": " · {age}さい",
+    "switchChild": "こどもをきりかえる"
   },
   "home": {
     "eyebrow": "家族の相棒",
@@ -98,11 +106,11 @@
     "level": "レベル {level}",
     "loading": "庭を読み込んでいます…",
     "stage": {
-      "not_explored": "Not explored yet",
-      "just_beginning": "Just beginning",
-      "growing": "Growing",
-      "practicing": "Practicing",
-      "confident": "Confident"
+      "not_explored": "まだ未探索",
+      "just_beginning": "始まったばかり",
+      "growing": "育っている",
+      "practicing": "練習中",
+      "confident": "自信がついてきた"
     }
   },
   "settings": {
@@ -117,15 +125,24 @@
     "sound": "やさしい音を許可",
     "voice": "あとで音声の案内を許可",
     "voiceHelp": "家族の言語を使います。声がなくてもミッションはできます。",
-    "ambientSound": "Soft world sounds",
-    "muteAll": "Mute all child audio",
+    "ambientSound": "やさしい世界の音",
+    "muteAll": "子どもの音をすべて消す",
     "highContrast": "コントラストを高く",
     "largerText": "子どもの文字を大きく",
     "screenTime": "画面時間のやさしいリマインダー（分・任意）",
     "pin": "4桁PINの設定または変更",
     "savePin": "PINを保存",
     "logout": "この端末のセッションからログアウト",
-    "childAudio": "Child audio"
+    "childAudio": "子どもの音",
+    "unmuteAll": "子どもの音を戻す",
+    "hearSample": "サンプルの声をきく",
+    "sampleLine": "はじめよう！",
+    "speechRate": "はなすはやさ",
+    "rateNormal": "ふつう",
+    "rateSlower": "ゆっくり",
+    "soundHelp": "タップやせいこうしたときの小さな音。",
+    "ambientHelp": "とり、みず、しずかなせかいの音。",
+    "muteHelp": "こどもの音をすべて止めます。"
   },
   "marketing": {
     "forParents": "保護者の方へ",
@@ -144,25 +161,33 @@
     "gardenGrows": "お子さんの庭は、いっしょに育ちます",
     "gardenGrowsBody": "小さな一歩が、美しいものに育つ。休んだ日があっても、進捗はリセットされません。",
     "childMode": "{name}の冒険をはじめる",
-    "startFamily": "Start Your Family",
-    "parentSpace": "Parent Space",
-    "howTitle": "How Bustan works",
+    "startFamily": "家族をはじめる",
+    "parentSpace": "保護者スペース",
+    "howTitle": "バスターンの使い方",
+    "howLead": "画面は五分。それから本物の世界。庭がそれを覚えます。",
     "how": {
-      "see": "See",
-      "try": "Try",
-      "outside": "Go outside",
-      "back": "Come back",
-      "grow": "Watch Bustan grow"
+      "see": "見る",
+      "try": "やってみる",
+      "outside": "外へ出る",
+      "back": "戻ってくる",
+      "grow": "バスターンが育つのを見る"
     },
-    "exampleTitle": "A real activity",
-    "exampleJourney": "{title}: a short picture game, then the real thing at home, then your garden remembers it.",
-    "trustTitle": "Built for families",
+    "howBody": {
+      "see": "キャラクターが短い絵の遊びを見せます。長い動画はありません。",
+      "try": "子どもがタップしたり、動かしたり、まねします。次の一歩はひとつだけ。",
+      "outside": "画面を離れて本物のミッションへ。植える、跳ぶ、作る、助ける。",
+      "back": "戻ったら、どんな気持ちだったか話せます。任意で、急かしません。",
+      "grow": "植物、絵、橋はバスターンに残ります。休んだ日でも消えません。"
+    },
+    "exampleTitle": "本物の活動",
+    "exampleJourney": "{title}：短い絵の遊び、それから家で本物、庭がそれを覚えます。",
+    "trustTitle": "家族のために作られています",
     "trust": {
-      "noAds": "No ads",
-      "noProfiles": "No public profiles",
-      "noStreaks": "No streak pressure",
-      "parent": "Parent controlled",
-      "realWorld": "Real-world first"
+      "noAds": "広告なし",
+      "noProfiles": "公開プロフィールなし",
+      "noStreaks": "連続記録のプレッシャーなし",
+      "parent": "保護者が管理",
+      "realWorld": "まず本物の世界"
     }
   },
   "recommend": {
@@ -200,5 +225,87 @@
     "deen": "Deen",
     "quran": "Qur'anとのつながり",
     "independence": "自立"
+  },
+  "footer": {
+    "help": "ヘルプ",
+    "questions": "よくある質問",
+    "privacy": "プライバシー",
+    "about": "ブスタンについて"
+  },
+  "help": {
+    "title": "ヘルプと質問",
+    "lead": "保護者向けの短い答えです。こどもはホーム・もういちどきく・保護者だけを見ます。",
+    "commonTitle": "よくある質問",
+    "categories": {
+      "getting-started": "はじめ方",
+      "child-mode": "こどものモード",
+      "real-world": "ほんものの活動",
+      "parent-mode": "保護者モード",
+      "garden": "にわとせいちょう",
+      "language": "ことば",
+      "voice": "こえとおと",
+      "accessibility": "つかいやすさ",
+      "pin": "PINとロック",
+      "islamic": "イスラムの内容",
+      "privacy": [
+        "家族データはどこ？",
+        "このデモは家族データをこの端末に置きます。プライベートなメモをクラウド音声に送らないでください。"
+      ],
+      "troubleshooting": "こまったとき"
+    },
+    "topics": {
+      "how-works": {
+        "q": "ブスタンはどう動くの？",
+        "a": "みじかいデジタルあそびが、ほんもののミッションを始めます。こどもは画面をはなれ、あとでせいちょうをお祝いできます。"
+      },
+      "why-leave": {
+        "q": "なぜこどもを画面から出すの？",
+        "a": "みじかいあそびでほんもののミッションを始めます。画面をはなれることは、じゃまではなく、このアプリの一部です。"
+      },
+      "garden-grow": {
+        "q": "にわはどう育つの？",
+        "a": "ほんものでやりとげたことが、にわのきおくになります。まめは草に、絵はアトリエに、はしや花も残ります。"
+      },
+      "how-voice": {
+        "q": "こえはどう働くの？",
+        "a": "こどものことばは保護者のせんたくです。もういちどきけます。こえをオフにもできます。おとなしでも使えます。"
+      },
+      "change-language": {
+        "q": "ことばを変えるには？",
+        "a": "設定で家族のことばを選びます。こどものモードはそのことばに従い、場所には従いません。"
+      },
+      "enter-parent": {
+        "q": "保護者モードに入るには？",
+        "a": "こどものモードで保護者をタップし、PINか短い計算をします。"
+      },
+      "start-child": {
+        "q": "こどものモードに戻るには？",
+        "a": "どの保護者ページでも「ブスタンをはじめる」を使います。ブラウザの戻るは不要です。"
+      },
+      "pin-lock": {
+        "q": "PINは何のため？",
+        "a": "こどもがことば・こえ・家族設定を変えないよう、保護者モードを守ります。"
+      },
+      "spoken-prompts": {
+        "q": "はなすヒントとは？",
+        "a": "ブスタンがみじかい指示を読みます。もういちどきくで再生。こえなしでもミッションは進みます。"
+      },
+      "mute-audio": {
+        "q": "おと全部を止めるには？",
+        "a": "設定のすべてミュートで、読み上げ・タップ音・せかいの音を止めます。"
+      },
+      "islamic-content": {
+        "q": "イスラムの内容は？",
+        "a": "活動に確認済みの出典があることがあります。ふつうのTTSはクルアーンを唱えません。"
+      },
+      "privacy": {
+        "q": "家族データはどこ？",
+        "a": "このデモは家族データをこの端末に置きます。プライベートなメモをクラウド音声に送らないでください。"
+      },
+      "stuck": {
+        "q": "画面が止まったら？",
+        "a": "こどものホームへ。ミッションは残ります。保護者では同じメニュー。必要ならヘルプを開き直します。"
+      }
+    }
   }
 }

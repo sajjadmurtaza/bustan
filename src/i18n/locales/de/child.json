@@ -3,7 +3,7 @@
   "loadingPath": "Der Weg wird gesucht…",
   "loadingGarden": "Dein Garten wird gesucht…",
   "home": {
-    "welcome": "Hi {name}!",
+    "welcome": "Hallo {name}!",
     "firstQuestion": "Willst du das tun?",
     "yes": "JA!",
     "todaysAdventure": "Bohne pflanzen",
@@ -18,7 +18,8 @@
     },
     "explore": "Entdecken",
     "myGarden": "Mein Garten",
-    "keepGrowing": "Weiter wachsen!"
+    "keepGrowing": "Weiter wachsen!",
+    "keepGoing": "Weiter geht's!"
   },
   "world": {
     "tapPlace": "Geh hinein",
@@ -48,10 +49,10 @@
     "yesSoil": "Ja! Erde!",
     "yesSun": "Ja! Sonne!",
     "hearAgain": "Noch einmal hören",
-    "bean": "Finde den Samen.",
-    "soil": "Leg es hier hin.",
-    "water": "Jetzt Wasser dazu.",
-    "sun": "Finde das Licht.",
+    "bean": "Leg den Samen in den Topf.",
+    "soil": "Bedecke ihn mit Erde.",
+    "water": "Gib ihm jetzt Wasser.",
+    "sun": "Hol jetzt die Sonne.",
     "done": "Jetzt kann es wachsen.",
     "waterChoice": "Wasser",
     "soilChoice": "Erde",
@@ -69,7 +70,7 @@
     "stand": "Stehen",
     "reach": "Strecken",
     "step": "Schritt",
-    "balance": "Balance",
+    "balance": "Gleichgewicht",
     "rest": "Pause",
     "leaf": "Blatt",
     "moon": "Mond",
@@ -78,43 +79,66 @@
     "rightBook": "Rechtes Buch",
     "plank": "Holzbrett",
     "testCoin": "Mit einer Münze prüfen",
-    "bridgeHeld": "Sie hält!"
+    "bridgeHeld": "Sie hält!",
+    "youFoundThem": "Du hast sie gefunden!",
+    "youFoundAMatch": "Ein Paar!",
+    "youFoundOne": "Du hast eins gefunden!",
+    "youMadeIt": "Geschafft!",
+    "standTall": "Steh groß!",
+    "reachUp": "Greif hoch!",
+    "lookAtTheClouds": "Schau die Wolken an.",
+    "whatDoYouSee": "Was siehst du?",
+    "findFluffy": "Finde eine fluffige.",
+    "nowLookOutside": "Jetzt schau nach draußen!",
+    "fluffyCloud": "Fluffige Wolke",
+    "longCloud": "Lange Wolke",
+    "tinyCloud": "Kleine Wolke",
+    "cardBack": "Karte"
   },
   "play": {
-    "prompt": "Biggest to smallest",
+    "prompt": "Vom Größten zum Kleinsten",
     "findBiggest": "Finde das Größte.",
-    "nowOrder": "Now in order!",
+    "nowOrder": "Jetzt der Reihe nach!",
     "lookAgain": "Hmm… nochmal.",
     "dropHere": "Hier ablegen!",
-    "youDidIt": "You did it!",
-    "comeAlong": "This way",
+    "youDidIt": "Du hast es geschafft!",
+    "comeAlong": "Hier entlang",
     "objects": {
-      "large": "Big tree",
-      "medium": "Medium bush",
-      "small": "Little sprout"
+      "large": "Großer Baum",
+      "medium": "Mittlerer Busch",
+      "small": "Kleiner Spross"
     },
     "slots": {
-      "big": "Biggest place",
-      "mid": "Middle place",
-      "tiny": "Smallest place"
+      "big": "Größter Platz",
+      "mid": "Mittlerer Platz",
+      "tiny": "Kleinster Platz"
     },
     "found": {
       "large": "Du fandest das Größte!",
       "medium": "Das gehört hierher.",
-      "small": "The little one is last."
-    }
+      "small": "Das Kleine kommt zuletzt."
+    },
+    "tap": "Tippen!",
+    "tapThis": "Tippe das:",
+    "nextIs": "Als Nächstes: {step}"
   },
   "celebration": {
     "youDidIt": "Du hast es geschafft!",
     "greatJob": "Super gemacht!",
     "lookItGrew": "Schau! Es ist gewachsen!",
     "youBuiltIt": "Du hast es gebaut!",
-    "thatWasKind": "Das war freundlich!"
+    "thatWasKind": "Das war freundlich!",
+    "yourBridgeHeld": "Deine Brücke hat gehalten!",
+    "youFoundAMatch": "Du hast ein Paar gefunden!",
+    "youPutThemInOrder": "Du hast sie geordnet!",
+    "youFoundACloud": "Du hast eine Wolke gefunden!",
+    "youMadeIt": "Du hast es geschafft!",
+    "youDidItForReal": "Du hast es wirklich getan!"
   },
   "grow": {
     "look": "Schau! Es wuchs!",
-    "tapPlant": "New plant in the garden",
-    "seeWorld": "See the world"
+    "tapPlant": "Neue Pflanze im Garten",
+    "seeWorld": "Die Welt ansehen"
   },
   "away": {
     "finished": "Jetzt DU!",
@@ -125,10 +149,10 @@
     "closeScreen": "Geh und mach’s!",
     "imBack": "Ich bin zurück!",
     "nowYou": "Jetzt DU!",
-    "do": "Do",
+    "do": "Mach",
     "ready": "Geh und mach’s!",
     "startMine": "Geh und mach’s!",
-    "waiting": "Misk is waiting.",
+    "waiting": "Misk wartet.",
     "goDoIt": "Geh und mach’s!",
     "goGrowBean": "Geh und pflanze deine Bohne!"
   },
@@ -191,5 +215,12 @@
     "retry": "Versuch es noch einmal, ganz ruhig.",
     "continue": "Weiter",
     "back": "Zurück"
+  },
+  "chrome": {
+    "hearAgain": "Nochmal hören",
+    "goHomeTitle": "Nach Hause?",
+    "goHomeBody": "Dein Abenteuer bleibt hier.",
+    "goHome": "Nach Hause",
+    "stay": "Bleiben"
   }
 }

@@ -18,7 +18,8 @@
       "misk": "Misk found something!",
       "changed": "Look! It grew!",
       "challenge": "Want to try this?"
-    }
+    },
+    "keepGoing": "Keep Going!"
   },
   "world": {
     "tapPlace": "Go in",
@@ -48,10 +49,10 @@
     "yesSoil": "Yes! Soil!",
     "yesSun": "Yes! Sun!",
     "hearAgain": "Hear again",
-    "bean": "Find the seed.",
-    "soil": "Put it here.",
-    "water": "Now add water.",
-    "sun": "Find the light.",
+    "bean": "Put the seed in the pot.",
+    "soil": "Cover the seed with soil.",
+    "water": "Now give it water.",
+    "sun": "Now bring the sun.",
     "done": "Now it can grow.",
     "waterChoice": "Water",
     "soilChoice": "Soil",
@@ -78,7 +79,21 @@
     "rightBook": "Right book",
     "plank": "Wooden plank",
     "testCoin": "Test with a coin",
-    "bridgeHeld": "It held!"
+    "bridgeHeld": "It held!",
+    "youFoundThem": "You found them!",
+    "youFoundAMatch": "You found a match!",
+    "youFoundOne": "You found one!",
+    "youMadeIt": "You made it!",
+    "standTall": "Stand tall!",
+    "reachUp": "Reach up!",
+    "lookAtTheClouds": "Look at the clouds.",
+    "whatDoYouSee": "What do you see?",
+    "findFluffy": "Find a fluffy one.",
+    "nowLookOutside": "Now look outside!",
+    "fluffyCloud": "Fluffy cloud",
+    "longCloud": "Long cloud",
+    "tinyCloud": "Tiny cloud",
+    "cardBack": "Card"
   },
   "play": {
     "prompt": "Biggest to smallest",
@@ -102,14 +117,23 @@
       "large": "You found the biggest!",
       "medium": "That one goes here.",
       "small": "The little one is last."
-    }
+    },
+    "tap": "Tap!",
+    "tapThis": "Tap this:",
+    "nextIs": "Next: {step}"
   },
   "celebration": {
     "youDidIt": "You did it!",
     "greatJob": "Great job!",
     "lookItGrew": "Look! It grew!",
     "youBuiltIt": "You built it!",
-    "thatWasKind": "That was kind!"
+    "thatWasKind": "That was kind!",
+    "yourBridgeHeld": "Your bridge held!",
+    "youFoundAMatch": "You found a match!",
+    "youPutThemInOrder": "You put them in order!",
+    "youFoundACloud": "You found a cloud!",
+    "youMadeIt": "You made it!",
+    "youDidItForReal": "You did it for real!"
   },
   "grow": {
     "look": "Look! It grew!",
@@ -191,5 +215,12 @@
     "retry": "Let's try again, gently.",
     "continue": "Continue",
     "back": "Back"
+  },
+  "chrome": {
+    "hearAgain": "Hear again",
+    "goHomeTitle": "Go Home?",
+    "goHomeBody": "Your adventure will stay here.",
+    "goHome": "Go Home",
+    "stay": "Stay"
   }
 }

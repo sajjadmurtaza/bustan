@@ -1,0 +1,44 @@
+"use client";
+
+import { useState } from "react";
+import { useTranslations } from "next-intl";
+import { HELP_TOPICS, type HelpTopic } from "@/domains/help/topics";
+
+export function HelpAccordion({
+  topics = HELP_TOPICS,
+  id,
+}: {
+  topics?: readonly HelpTopic[];
+  id?: string;
+}) {
+  const t = useTranslations("parent.help");
+  const [openId, setOpenId] = useState<string | null>(null);
+
+  return (
+    <div id={id} className="divide-y divide-[#e2d4b5] rounded-[1.6rem] bg-white">
+      {topics.map((topic) => {
+        const open = openId === topic.id;
+        return (
+          <div key={topic.id}>
+            <button
+              type="button"
+              aria-expanded={open}
+              className="flex w-full items-center justify-between gap-3 px-5 py-4 text-start font-extrabold"
+              onClick={() => setOpenId(open ? null : topic.id)}
+            >
+              <span dir="auto">{t(`topics.${topic.id}.q`)}</span>
+              <span aria-hidden className="text-navy/40">
+                {open ? "–" : "+"}
+              </span>
+            </button>
+            {open ? (
+              <p dir="auto" className="px-5 pb-4 text-navy/75">
+                {t(`topics.${topic.id}.a`)}
+              </p>
+            ) : null}
+          </div>
+        );
+      })}
+    </div>
+  );
+}

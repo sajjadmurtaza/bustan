@@ -18,7 +18,8 @@
     },
     "explore": "ঘোরা",
     "myGarden": "আমার বাগান",
-    "keepGrowing": "আরও বাড়াও!"
+    "keepGrowing": "আরও বাড়াও!",
+    "keepGoing": "চালিয়ে যাও!"
   },
   "world": {
     "tapPlace": "ঢুকো",
@@ -48,10 +49,10 @@
     "yesSoil": "হ্যাঁ! মাটি!",
     "yesSun": "হ্যাঁ! সূর্য!",
     "hearAgain": "আবার শোনো",
-    "bean": "বীজ খুঁজে নাও।",
-    "soil": "এখানে রাখো.",
-    "water": "এখন জল দাও.",
-    "sun": "আলো খোঁজো.",
+    "bean": "বীজ টবে রাখো.",
+    "soil": "মাটি দিয়ে ঢাকো.",
+    "water": "এবার জল দাও.",
+    "sun": "এবার রোদ আনো.",
     "done": "এখন বাড়তে পারে.",
     "waterChoice": "পানি",
     "soilChoice": "মাটি",
@@ -78,43 +79,66 @@
     "rightBook": "ডান দিকের বই",
     "plank": "কাঠের তক্তা",
     "testCoin": "কয়েন দিয়ে পরীক্ষা",
-    "bridgeHeld": "দাঁড়িয়েছে!"
+    "bridgeHeld": "দাঁড়িয়েছে!",
+    "youFoundThem": "পেয়েছ!",
+    "youFoundAMatch": "জোড়া!",
+    "youFoundOne": "একটা পেয়েছ!",
+    "youMadeIt": "পৌঁছেছ!",
+    "standTall": "সোজা দাঁড়াও!",
+    "reachUp": "হাত ওঠাও!",
+    "lookAtTheClouds": "মেঘগুলো দেখো।",
+    "whatDoYouSee": "কী দেখছ?",
+    "findFluffy": "একটা নরম মেঘ খোঁজো।",
+    "nowLookOutside": "এবার বাইরে দেখো!",
+    "fluffyCloud": "নরম মেঘ",
+    "longCloud": "লম্বা মেঘ",
+    "tinyCloud": "ছোট মেঘ",
+    "cardBack": "কার্ড"
   },
   "play": {
-    "prompt": "Biggest to smallest",
+    "prompt": "বড় থেকে ছোট",
     "findBiggest": "সবচেয়ে বড়টা খোঁজো.",
-    "nowOrder": "Now in order!",
+    "nowOrder": "এখন সাজিয়ে!",
     "lookAgain": "হুম… আবার.",
     "dropHere": "এখানে রাখো!",
-    "youDidIt": "You did it!",
-    "comeAlong": "This way",
+    "youDidIt": "তুমি করে দেখালে!",
+    "comeAlong": "এদিকে এসো",
     "objects": {
-      "large": "Big tree",
-      "medium": "Medium bush",
-      "small": "Little sprout"
+      "large": "বড় গাছ",
+      "medium": "মাঝারি ঝোপ",
+      "small": "ছোট অঙ্কুর"
     },
     "slots": {
-      "big": "Biggest place",
-      "mid": "Middle place",
-      "tiny": "Smallest place"
+      "big": "সবচেয়ে বড় জায়গা",
+      "mid": "মাঝের জায়গা",
+      "tiny": "সবচেয়ে ছোট জায়গা"
     },
     "found": {
       "large": "সবচেয়ে বড়টা পেয়েছ!",
       "medium": "এটা এখানে.",
-      "small": "The little one is last."
-    }
+      "small": "ছোটটা শেষে যায়।"
+    },
+    "tap": "চাপো!",
+    "tapThis": "এটা চাপো:",
+    "nextIs": "পরের: {step}"
   },
   "celebration": {
     "youDidIt": "তুমি করে দেখালে!",
     "greatJob": "দারুণ!",
     "lookItGrew": "দেখো! বেড়েছে!",
     "youBuiltIt": "তুমি বানিয়েছ!",
-    "thatWasKind": "এটা দয়া ছিল!"
+    "thatWasKind": "এটা দয়া ছিল!",
+    "yourBridgeHeld": "তোমার সেতু দাঁড়িয়ে রইল!",
+    "youFoundAMatch": "জোড়া মিলেছে!",
+    "youPutThemInOrder": "সাজিয়ে ফেলেছ!",
+    "youFoundACloud": "মেঘ পেয়েছ!",
+    "youMadeIt": "পৌঁছেছ!",
+    "youDidItForReal": "সত্যি করে দেখিয়েছ!"
   },
   "grow": {
     "look": "দেখো! বেড়েছে!",
-    "tapPlant": "New plant in the garden",
-    "seeWorld": "See the world"
+    "tapPlant": "বাগানে নতুন গাছ",
+    "seeWorld": "দুনিয়া দেখো"
   },
   "away": {
     "finished": "এবার তুমি!",
@@ -125,10 +149,10 @@
     "closeScreen": "গিয়ে করো!",
     "imBack": "আমি ফিরে এসেছি!",
     "nowYou": "এবার তুমি!",
-    "do": "Do",
+    "do": "করো",
     "ready": "গিয়ে করো!",
     "startMine": "গিয়ে করো!",
-    "waiting": "Misk is waiting.",
+    "waiting": "মিস্ক অপেক্ষা করছে।",
     "goDoIt": "গিয়ে করো!",
     "goGrowBean": "গেয়ে শিম গজাও!"
   },
@@ -191,5 +215,12 @@
     "retry": "আস্তে করে, আবার চেষ্টা করি।",
     "continue": "চালিয়ে যান",
     "back": "ফিরে যান"
+  },
+  "chrome": {
+    "hearAgain": "আবার শোনো",
+    "goHomeTitle": "বাড়ি যাবে?",
+    "goHomeBody": "তোমার অভিযান এখানে থাকবে।",
+    "goHome": "বাড়ি যাও",
+    "stay": "থাকো"
   }
 }

@@ -5,11 +5,20 @@ import { seedFamily, STORAGE_KEY } from "./helpers/seed";
 test("settings persist after reload", async ({ page }) => {
   await seedFamily(page);
   await page.goto(L("/parents/settings"));
-  await page.getByLabel("Reduce animation").check();
-  await page.getByLabel("Sound effects").uncheck();
+  await page.getByRole("switch", { name: "Reduce animation" }).click();
+  const sound = page.getByRole("switch", { name: "Sound effects" });
+  if ((await sound.getAttribute("aria-checked")) === "true") {
+    await sound.click();
+  }
   await page.reload();
-  await expect(page.getByLabel("Reduce animation")).toBeChecked();
-  await expect(page.getByLabel("Sound effects")).not.toBeChecked();
+  await expect(page.getByRole("switch", { name: "Reduce animation" })).toHaveAttribute(
+    "aria-checked",
+    "true",
+  );
+  await expect(page.getByRole("switch", { name: "Sound effects" })).toHaveAttribute(
+    "aria-checked",
+    "false",
+  );
 });
 
 test("malformed localStorage does not crash the homepage", async ({ page }) => {

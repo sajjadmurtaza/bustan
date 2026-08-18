@@ -6,12 +6,12 @@ export const celebrationConfig = {
     durationMs: 520,
   },
   mission: {
-    particleCount: 10,
-    durationMs: 1400,
+    particleCount: 28,
+    durationMs: 1600,
   },
   "real-world": {
-    particleCount: 18,
-    durationMs: 1800,
+    particleCount: 40,
+    durationMs: 2000,
   },
 } as const satisfies Record<
   CelebrationIntensity,

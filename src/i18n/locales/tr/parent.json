@@ -34,7 +34,15 @@
     "settings": "Ayarlar",
     "activeChild": "Aktif çocuk: {name}",
     "activeChildLabel": "Aktif çocuk",
-    "familyMenu": "Family"
+    "familyMenu": "Aile",
+    "help": "Yardım",
+    "more": "Daha fazla",
+    "menu": "Ebeveyn menüsü",
+    "startChild": "Çocuk modunu başlat",
+    "startChildNamed": "{name}'in Bustan'ını başlat",
+    "backToChild": "Çocuk moduna dön",
+    "childAge": " · {age} yaş",
+    "switchChild": "Çocuk değiştir"
   },
   "home": {
     "eyebrow": "Aile yoldaşı",
@@ -98,11 +106,11 @@
     "level": "Seviye {level}",
     "loading": "Bahçe yükleniyor…",
     "stage": {
-      "not_explored": "Not explored yet",
-      "just_beginning": "Just beginning",
-      "growing": "Growing",
-      "practicing": "Practicing",
-      "confident": "Confident"
+      "not_explored": "Henüz keşfedilmedi",
+      "just_beginning": "Yeni başlıyor",
+      "growing": "Büyüyor",
+      "practicing": "Çalışıyor",
+      "confident": "Güvenli"
     }
   },
   "settings": {
@@ -117,15 +125,24 @@
     "sound": "Nazik seslere izin ver",
     "voice": "Daha sonra konuşulan yönergelere izin ver",
     "voiceHelp": "Aile dilini kullanır. Ses olmasa da görevler çalışır.",
-    "ambientSound": "Soft world sounds",
-    "muteAll": "Mute all child audio",
+    "ambientSound": "Yumuşak dünya sesleri",
+    "muteAll": "Tüm çocuk sesini kapat",
     "highContrast": "Daha yüksek karşıtlık",
     "largerText": "Daha büyük çocuk metni",
     "screenTime": "Yumuşak ekran süresi hatırlatması (dakika, isteğe bağlı)",
     "pin": "4 haneli PIN belirle veya değiştir",
     "savePin": "PIN'i kaydet",
     "logout": "Bu cihaz oturumundan çık",
-    "childAudio": "Child audio"
+    "childAudio": "Çocuk sesi",
+    "unmuteAll": "Çocuk sesini aç",
+    "hearSample": "Örnek sesi dinle",
+    "sampleLine": "Hadi başlayalım!",
+    "speechRate": "Ses hızı",
+    "rateNormal": "Orta",
+    "rateSlower": "Daha yavaş",
+    "soundHelp": "Dokunuş ve başarı için küçük sesler.",
+    "ambientHelp": "Kuş, su ve sakin bahçe sesleri.",
+    "muteHelp": "Tüm çocuk sesini kapatır."
   },
   "marketing": {
     "forParents": "Ebeveynler için",
@@ -144,25 +161,33 @@
     "gardenGrows": "Çocuğunuzun bahçesi onunla büyür",
     "gardenGrowsBody": "Küçük adımlar güzel bir şeye büyür. Kaçırılan günler ilerlemeyi sıfırlamaz.",
     "childMode": "{name}’in macerasını başlat",
-    "startFamily": "Start Your Family",
-    "parentSpace": "Parent Space",
-    "howTitle": "How Bustan works",
+    "startFamily": "Aileni başlat",
+    "parentSpace": "Ebeveyn alanı",
+    "howTitle": "Bustan nasıl işler",
+    "howLead": "Ekranda beş dakika. Sonra gerçek dünya. Sonra bahçe hatırlar.",
     "how": {
-      "see": "See",
-      "try": "Try",
-      "outside": "Go outside",
-      "back": "Come back",
-      "grow": "Watch Bustan grow"
+      "see": "Gör",
+      "try": "Dene",
+      "outside": "Dışarı çık",
+      "back": "Geri gel",
+      "grow": "Bustan’ın büyüdüğünü izle"
     },
-    "exampleTitle": "A real activity",
-    "exampleJourney": "{title}: a short picture game, then the real thing at home, then your garden remembers it.",
-    "trustTitle": "Built for families",
+    "howBody": {
+      "see": "Bir karakter kısa bir resimli oyun gösterir — uzun video yok.",
+      "try": "Çocuk dokunur, sürükler veya bir hareketi taklit eder. Tek net sonraki adım.",
+      "outside": "Ekranı bırakıp gerçek görevi yaparlar — ekmek, zıplamak, yapmak veya yardım.",
+      "back": "Dönünce nasıl hissettiklerini anlatabilirler. İsteğe bağlı, baskısız.",
+      "grow": "Bir bitki, çizim veya köprü Bustan’larında kalır. Kaçırılan günler onu silmez."
+    },
+    "exampleTitle": "Gerçek bir etkinlik",
+    "exampleJourney": "{title}: kısa resimli oyun, sonra evde gerçeği, sonra bahçe onu hatırlar.",
+    "trustTitle": "Aileler için yapıldı",
     "trust": {
-      "noAds": "No ads",
-      "noProfiles": "No public profiles",
-      "noStreaks": "No streak pressure",
-      "parent": "Parent controlled",
-      "realWorld": "Real-world first"
+      "noAds": "Reklam yok",
+      "noProfiles": "Herkese açık profil yok",
+      "noStreaks": "Seri baskısı yok",
+      "parent": "Ebeveyn denetimli",
+      "realWorld": "Önce gerçek dünya"
     }
   },
   "recommend": {
@@ -200,5 +225,87 @@
     "deen": "Deen",
     "quran": "Qur'an bağlantısı",
     "independence": "Bağımsızlık"
+  },
+  "footer": {
+    "help": "Yardım",
+    "questions": "Sık sorulanlar",
+    "privacy": "Gizlilik",
+    "about": "Hakkında"
+  },
+  "help": {
+    "title": "Yardım ve sorular",
+    "lead": "Ebeveynler için kısa yanıtlar. Çocuk Ana sayfa, Yeniden dinle ve Ebeveynler görür — bu sayfayı değil.",
+    "commonTitle": "Sık sorulanlar",
+    "categories": {
+      "getting-started": "Başlangıç",
+      "child-mode": "Çocuk modu",
+      "real-world": "Gerçek etkinlikler",
+      "parent-mode": "Ebeveyn modu",
+      "garden": "Bahçe ve ilerleme",
+      "language": "Dil",
+      "voice": "Ses",
+      "accessibility": "Erişilebilirlik",
+      "pin": "PIN ve kilit",
+      "islamic": "İslami içerik",
+      "privacy": [
+        "Verilerimiz nerede?",
+        "Bu demo aile verisini bu cihazda tutar. Özel notları bulut sese yazmayın."
+      ],
+      "troubleshooting": "Sorun giderme"
+    },
+    "topics": {
+      "how-works": {
+        "q": "Bustan nasıl çalışır?",
+        "a": "Kısa bir dijital oyun gerçek bir görevi başlatır. Çocuk ekrandan ayrılır, sonra büyümeyi kutlayabilir."
+      },
+      "why-leave": {
+        "q": "Bustan çocuğumu neden gönderir?",
+        "a": "Kısa bir oyun gerçek görevi başlatır. Ekrandan ayrılmak ürünün parçasıdır, kesinti değil."
+      },
+      "garden-grow": {
+        "q": "Bahçe nasıl büyür?",
+        "a": "Bitmiş gerçek etkinlikler anı olur: fasulye bitki olur, çizim görünür, köprü kalır, çiçekler büyür."
+      },
+      "how-voice": {
+        "q": "Sesler nasıl çalışır?",
+        "a": "Çocuk dili sizin seçiminizden gelir. Yeniden dinlenebilir. Kapatabilirsiniz. Sessiz de kullanılabilir."
+      },
+      "change-language": {
+        "q": "Dili nasıl değiştiririm?",
+        "a": "Ayarlar'dan aile dilini seçin. Çocuk modu o dili izler, konumu değil."
+      },
+      "enter-parent": {
+        "q": "Ebeveyn moduna nasıl girerim?",
+        "a": "Çocuk modunda Ebeveynler'e dokunun, PIN veya kısa işlemi girin."
+      },
+      "start-child": {
+        "q": "Çocuk moduna nasıl dönerim?",
+        "a": "Her ebeveyn sayfasında çocuğun Bustan'ını başlatın. Tarayıcı Geri gerekmez."
+      },
+      "pin-lock": {
+        "q": "PIN ne işe yarar?",
+        "a": "Çocuğun dil, ses veya aileyi değiştirmemesi için ebeveyn modunu korur."
+      },
+      "spoken-prompts": {
+        "q": "Konuşulan yönergeler nedir?",
+        "a": "Bustan kısa yönergeleri okur. Yeniden dinle'ye dokunun. Ses kapalıyken de görevler yürür."
+      },
+      "mute-audio": {
+        "q": "Tüm sesi nasıl kapatırım?",
+        "a": "Ayarlar'daki Tümünü sessize al anlatımı, dokunma ve dünya seslerini kapatır."
+      },
+      "islamic-content": {
+        "q": "İslami içerik nasıl?",
+        "a": "Etkinliklerde gözden geçirilmiş kaynaklar olabilir. Sıradan ses Kur'an okumaz."
+      },
+      "privacy": {
+        "q": "Verilerimiz nerede?",
+        "a": "Bu demo aile verisini bu cihazda tutar. Özel notları bulut sese yazmayın."
+      },
+      "stuck": {
+        "q": "Ekran takıldı. Ne yapayım?",
+        "a": "Çocuk Ana sayfasına gidin — görev kalır. Ebeveynde aynı menü. Sonra Yardım'ı açın."
+      }
+    }
   }
 }

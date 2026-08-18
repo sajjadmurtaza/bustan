@@ -31,6 +31,24 @@ describe("settingsService", () => {
     expect(parentGate.verify("0000", challenge)).toBe(false);
   });
 
+  it("mute-all turns off every child audio channel and unmute restores defaults", () => {
+    settingsService.updateAccessibility({ sound: true, voice: true, ambientSound: true });
+    settingsService.updateAccessibility({
+      sound: false,
+      voice: false,
+      ambientSound: false,
+    });
+    const muted = settingsService.get().accessibility;
+    expect(muted.sound).toBe(false);
+    expect(muted.voice).toBe(false);
+    expect(muted.ambientSound).toBe(false);
+    settingsService.updateAccessibility({ sound: true, voice: true, ambientSound: true });
+    const restored = settingsService.get().accessibility;
+    expect(restored.sound).toBe(true);
+    expect(restored.voice).toBe(true);
+    expect(restored.ambientSound).toBe(true);
+  });
+
   it("uses a math challenge when no PIN is set", () => {
     const challenge = parentGate.challenge();
     expect(challenge.type).toBe("math");

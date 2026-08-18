@@ -18,7 +18,8 @@
     },
     "explore": "استكشف",
     "myGarden": "حديقتي",
-    "keepGrowing": "أكمل النمو!"
+    "keepGrowing": "أكمل النمو!",
+    "keepGoing": "كمّل!"
   },
   "world": {
     "tapPlace": "ادخل",
@@ -48,10 +49,10 @@
     "yesSoil": "نعم! تراب!",
     "yesSun": "نعم! شمس!",
     "hearAgain": "اسمع مرة أخرى",
-    "bean": "اعثر على البذرة.",
-    "soil": "ضعها هنا.",
-    "water": "الآن أضف ماء.",
-    "sun": "جد الضوء.",
+    "bean": "ضع البذرة في الوعاء.",
+    "soil": "غطها بالتراب.",
+    "water": "الآن اسقها ماء.",
+    "sun": "الآن أحضر الشمس.",
     "done": "الآن يمكنها أن تنمو.",
     "waterChoice": "ماء",
     "soilChoice": "تراب",
@@ -78,7 +79,21 @@
     "rightBook": "الكتاب الأيمن",
     "plank": "لوح خشبي",
     "testCoin": "جرّب بعملة",
-    "bridgeHeld": "ثَبَت!"
+    "bridgeHeld": "ثَبَت!",
+    "youFoundThem": "وجدتها!",
+    "youFoundAMatch": "زوج!",
+    "youFoundOne": "وجدت واحدة!",
+    "youMadeIt": "وصلت!",
+    "standTall": "قف طويلًا!",
+    "reachUp": "مدّ يدك!",
+    "lookAtTheClouds": "انظر إلى الغيوم.",
+    "whatDoYouSee": "ماذا ترى؟",
+    "findFluffy": "جد غيمة ناعمة.",
+    "nowLookOutside": "الآن انظر للخارج!",
+    "fluffyCloud": "غيمة ناعمة",
+    "longCloud": "غيمة طويلة",
+    "tinyCloud": "غيمة صغيرة",
+    "cardBack": "بطاقة"
   },
   "play": {
     "prompt": "من الأكبر إلى الأصغر",
@@ -102,14 +117,23 @@
       "large": "وجدت الأكبر!",
       "medium": "هذا مكانه هنا.",
       "small": "الصغيرة في الآخر."
-    }
+    },
+    "tap": "اضغط!",
+    "tapThis": "اضغط هذا:",
+    "nextIs": "التالي: {step}"
   },
   "celebration": {
     "youDidIt": "نجحت!",
     "greatJob": "أحسنت!",
     "lookItGrew": "انظر! نمت!",
     "youBuiltIt": "بنيته!",
-    "thatWasKind": "كان ذلك لطيفاً!"
+    "thatWasKind": "كان ذلك لطيفاً!",
+    "yourBridgeHeld": "جسك ثبت!",
+    "youFoundAMatch": "وجدت زوجاً!",
+    "youPutThemInOrder": "رتّبتها!",
+    "youFoundACloud": "وجدت سحابة!",
+    "youMadeIt": "وصلت!",
+    "youDidItForReal": "فعلتها حقاً!"
   },
   "grow": {
     "look": "انظر! نمت!",
@@ -191,5 +215,12 @@
     "retry": "لنحاول مرة أخرى، بلطف.",
     "continue": "متابعة",
     "back": "رجوع"
+  },
+  "chrome": {
+    "hearAgain": "اسمع مرة أخرى",
+    "goHomeTitle": "إلى البيت؟",
+    "goHomeBody": "مغامرتك ستبقى هنا.",
+    "goHome": "إلى البيت",
+    "stay": "ابقَ"
   }
 }

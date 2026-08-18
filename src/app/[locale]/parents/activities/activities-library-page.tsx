@@ -3,7 +3,6 @@
 import { useTranslations } from "next-intl";
 import { useMemo, useState } from "react";
 import { useApp } from "@/components/app-provider";
-import { ParentShell } from "@/components/parent/parent-shell";
 import { activityService } from "@/domains/activities/activity-service";
 import { CATEGORY_IDS } from "@/domains/garden/garden-service";
 import { Link } from "@/i18n/navigation";
@@ -30,15 +29,14 @@ export function ActivitiesLibraryPage() {
           categoryId,
           location,
           query,
-          age: child?.age,
         },
-        catalog,
+        catalog.length > 0 ? catalog : activityService.list(),
       ),
-    [categoryId, location, query, child?.age, catalog],
+    [categoryId, location, query, catalog],
   );
 
   return (
-    <ParentShell childName={child?.nickname}>
+    <>
       <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold">
         {t("title")}
       </h1>
@@ -116,6 +114,6 @@ export function ActivitiesLibraryPage() {
           </Link>
         ))}
       </div>
-    </ParentShell>
+    </>
   );
 }

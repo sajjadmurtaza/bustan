@@ -347,6 +347,12 @@ export function LivingWorld({
             height="12"
             fill={windowOpen || selected === "think" ? "#fff4c2" : "#6ec4e0"}
           />
+          {memory?.thinkFlag ? (
+            <g>
+              <path d="M78 52 V78" stroke="#5a3318" strokeWidth="3" />
+              <path d="M80 52 H98 L92 60 L98 68 H80 Z" fill="#f4c95d" />
+            </g>
+          ) : null}
         </motion.svg>
       </PlaceMark>
 

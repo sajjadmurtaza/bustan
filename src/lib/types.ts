@@ -35,6 +35,7 @@ export type DigitalDemoKind =
 export type DigitalDemo = {
   kind: DigitalDemoKind;
   prompt: string;
+  pairs?: { id: string; picture: "leaf" | "moon" | "seed" | "sun" }[];
 };
 
 export type IslamicConnection = {
@@ -155,11 +156,14 @@ export type AccessibilitySettings = {
   textScale: "normal" | "large";
 };
 
+export type SpeechRate = "normal" | "slower";
+
 export type SettingsState = {
   parentPin: string | null;
   preferredLocale: import("@/i18n/config").SupportedLocale | null;
   accessibility: AccessibilitySettings;
   screenTimeReminderMinutes: number | null;
+  speechRate: SpeechRate;
 };
 
 export type LocalStore = {

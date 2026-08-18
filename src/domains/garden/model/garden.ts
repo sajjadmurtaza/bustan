@@ -24,7 +24,7 @@ export const GARDEN_STAGES = [
 
 export type GardenStage = (typeof GARDEN_STAGES)[number];
 
-/** Parent-facing words. Child Mode must never show these as "Level N". */
+/** Parent-facing words from a visual garden level. Prefer `gardenStageFromCount`. */
 export function gardenStage(level: number): GardenStage {
   if (level <= 0) return "not_explored";
   if (level === 1) return "just_beginning";
@@ -33,12 +33,21 @@ export function gardenStage(level: number): GardenStage {
   return "confident";
 }
 
+/** Parent-facing words from canonical completion counts. One Think mission is explored. */
+export function gardenStageFromCount(count: number): GardenStage {
+  if (count <= 0) return "not_explored";
+  if (count === 1) return "just_beginning";
+  if (count <= 3) return "growing";
+  if (count <= 6) return "practicing";
+  return "confident";
+}
+
 export function gardenLevel(approvedCount: number): number {
   const raw = Math.floor(approvedCount / COMPLETIONS_PER_GARDEN_LEVEL);
   return Math.min(MAX_GARDEN_LEVEL, Math.max(0, raw));
 }
 
-export function gardenForChild(
+export function categoryCompletionCounts(
   childId: string,
   completions: Completion[],
   activities: Activity[],
@@ -59,6 +68,15 @@ export function gardenForChild(
     if (!activity) continue;
     counts[activity.categoryId] += 1;
   }
+  return counts;
+}
+
+export function gardenForChild(
+  childId: string,
+  completions: Completion[],
+  activities: Activity[],
+): Record<CategoryId, number> {
+  const counts = categoryCompletionCounts(childId, completions, activities);
   return Object.fromEntries(
     CATEGORY_IDS.map((id) => [id, gardenLevel(counts[id] ?? 0)]),
   ) as Record<CategoryId, number>;

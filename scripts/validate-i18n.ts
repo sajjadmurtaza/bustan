@@ -111,13 +111,100 @@ const leftoverEnglish = [
   "Start real-world adventure",
   "Today's Adventure",
   "Growing level 0",
+  "Child audio",
+  "Soft world sounds",
+  "Mute all child audio",
+  "Not explored yet",
+  "Start Your Family",
+  "Parent Space",
+  "How Bustan works",
+  "Biggest to smallest",
+  "Now in order!",
+  "See the world",
+  "Misk is waiting.",
+  "Go outside",
+  "No public profiles",
+  "Real-world first",
+  "Count the Spoons",
+  "Grow Your First Bean",
+  "Find the matching pairs.",
 ];
+
+const leftoverAllow = new Set([
+  "Bustan",
+  "PIN",
+  "Misk",
+  "Noor",
+  "Lina",
+  "Samir",
+  "Hana",
+  "Zayd",
+  "Amina",
+  "Deen",
+  "Allah",
+  "Qur'an",
+  "Alhamdulillah",
+  "sadaqah",
+  "salah",
+  "wudu",
+  "Email",
+  "Saheeh International",
+  "Assalamu alaikum, {name}",
+  "approved",
+  "draft",
+]);
+
+const sameAsEnglishAllowByLocale: Record<string, Set<string>> = {
+  fr: new Set([
+    "Parent",
+    "Parents",
+    "Sources",
+    "Communication",
+    "{count, plural, one {# minute} other {# minutes}}",
+    "{count} min",
+    "60+ min",
+  ]),
+  es: new Set(["{count} min", "60+ min", "Color {hex}"]),
+  id: new Set(["Email"]),
+};
+
+function leafStrings(value: unknown): string[] {
+  if (typeof value === "string") return [value];
+  if (Array.isArray(value)) return value.flatMap(leafStrings);
+  if (value && typeof value === "object") {
+    return Object.values(value).flatMap(leafStrings);
+  }
+  return [];
+}
+
 for (const locale of SUPPORTED_LOCALES) {
   if (locale === "en") continue;
-  const child = JSON.stringify(load(locale, "child"));
+  const blob =
+    JSON.stringify(load(locale, "child")) +
+    JSON.stringify(load(locale, "parent")) +
+    JSON.stringify(load(locale, "activities"));
   for (const phrase of leftoverEnglish) {
-    if (child.includes(phrase)) {
-      errors.push(`${locale}/child: leftover English ${JSON.stringify(phrase)}`);
+    if (blob.includes(phrase)) {
+      errors.push(`${locale}: leftover English ${JSON.stringify(phrase)}`);
+    }
+  }
+
+  const allow = sameAsEnglishAllowByLocale[locale] ?? new Set<string>();
+  for (const ns of MESSAGE_NAMESPACES) {
+    const englishLeaves = leafStrings(english[ns]);
+    const actualLeaves = leafStrings(load(locale, ns));
+    const englishSet = new Set(englishLeaves);
+    for (const value of actualLeaves) {
+      if (!value.trim() || leftoverAllow.has(value) || allow.has(value)) continue;
+      if (value.length < 4) continue;
+      if (!/[A-Za-z]{3,}/.test(value)) continue;
+      if (
+        englishSet.has(value) &&
+        /[A-Za-z]/.test(value) &&
+        !/[^\u0000-\u007F]/.test(value)
+      ) {
+        errors.push(`${locale}/${ns}: leftover English copy ${JSON.stringify(value)}`);
+      }
     }
   }
 }

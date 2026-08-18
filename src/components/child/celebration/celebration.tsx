@@ -8,7 +8,11 @@ import { usePlaySound } from "@/components/child/play/use-play-sound";
 import { celebrationReduceMotion } from "@/domains/celebration/motion";
 import { resolveCelebration } from "@/domains/celebration/resolve";
 import { beginCelebration, finishCelebration } from "@/domains/celebration/session";
-import type { CelebrationRequest, CelebrationType } from "@/domains/celebration/types";
+import type {
+  CelebrationCoverage,
+  CelebrationRequest,
+  CelebrationType,
+} from "@/domains/celebration/types";
 import { useNarration } from "@/i18n/use-narration";
 import { useSafeReducedMotion } from "@/shared/lib/use-safe-reduced-motion";
 import { zIndex } from "@/shared/design/tokens";
@@ -45,8 +49,8 @@ export function Celebration({
   const onCompleteRef = useRef(onComplete);
   const durationMs = duration ?? resolved.durationMs;
   const particles = useMemo(
-    () => planParticles(resolved.particleCount, resolved.types, intensity, reduce),
-    [intensity, reduce, resolved.particleCount, resolved.types],
+    () => planParticles(resolved.particleCount, resolved.types, resolved.coverage, reduce),
+    [reduce, resolved.coverage, resolved.particleCount, resolved.types],
   );
 
   useEffect(() => {
@@ -85,13 +89,16 @@ export function Celebration({
       aria-hidden={!showMessage}
     >
       {reduce ? (
-        <div className="absolute inset-x-6 bottom-6 flex justify-center gap-3 opacity-80">
-          {particles.slice(0, 6).map((item) => (
+        <div className="absolute inset-x-6 bottom-[12%] flex flex-wrap justify-center gap-4 opacity-80">
+          {particles.slice(0, resolved.coverage === "viewport" ? 10 : 6).map((item) => (
             <span
               key={item.id}
               className="inline-flex rounded-full bg-[#fff9ed]/70 p-1 shadow-[0_0_18px_rgba(244,201,93,0.45)]"
             >
-              <CelebrationShape type={item.type} className="h-6 w-6" />
+              <CelebrationShape
+                type={item.type}
+                className={resolved.coverage === "viewport" ? "h-10 w-10" : "h-6 w-6"}
+              />
             </span>
           ))}
         </div>
@@ -102,14 +109,15 @@ export function Celebration({
             className="absolute will-change-transform"
             style={{
               left: item.left,
+              top: item.top,
               bottom: item.bottom,
               width: item.size,
               height: item.size,
             }}
-            initial={{ opacity: 0, y: 12, rotate: 0, scale: 0.7 }}
+            initial={{ opacity: 0, y: item.fromY, rotate: 0, scale: 0.7 }}
             animate={{
               opacity: [0, 1, 1, 0],
-              y: -item.rise,
+              y: item.toY,
               x: item.drift,
               rotate: item.rotate,
               scale: 1,
@@ -138,9 +146,11 @@ type Particle = {
   id: string;
   type: CelebrationType;
   left: string;
-  bottom: string;
+  top?: string;
+  bottom?: string;
   size: number;
-  rise: number;
+  fromY: number | string;
+  toY: number | string;
   drift: number;
   rotate: number;
   delay: number;
@@ -149,23 +159,30 @@ type Particle = {
 function planParticles(
   count: number,
   types: readonly CelebrationType[],
-  intensity: CelebrationRequest["intensity"],
+  coverage: CelebrationCoverage,
   reduce: boolean,
 ): Particle[] {
-  const n = reduce ? Math.min(count, 6) : count;
+  const n = reduce ? Math.min(count, coverage === "viewport" ? 10 : 6) : count;
   return Array.from({ length: n }, (_, index) => {
     const type = types[index % types.length] ?? "sparkles";
-    const micro = intensity === "micro";
+    const local = coverage === "local";
+    const fall = !local && index % 3 === 0;
     return {
       id: `${type}-${index}`,
       type,
-      left: micro ? `${42 + (index % 3) * 8}%` : `${6 + ((index * 17) % 88)}%`,
-      bottom: micro ? `${42 + (index % 2) * 10}%` : `${4 + (index % 4) * 5}%`,
-      size: micro ? 16 : 18 + (index % 4) * 6,
-      rise: micro ? 36 : 140 + (index % 5) * 24,
-      drift: (index % 2 === 0 ? 1 : -1) * (10 + (index % 5) * 6),
-      rotate: (index % 2 === 0 ? 1 : -1) * (14 + (index % 4) * 8),
-      delay: (index % 5) * 0.07,
+      left: local ? `${42 + (index % 3) * 8}%` : `${2 + ((index * 11) % 94)}%`,
+      top: fall ? `${2 + (index % 5) * 6}%` : undefined,
+      bottom: fall ? undefined : local ? `${42 + (index % 2) * 10}%` : `${(index % 8) * 10}%`,
+      size: local ? 16 : 36 + (index % 5) * 10,
+      fromY: fall ? -16 : 16,
+      toY: fall
+        ? `${36 + (index % 4) * 12}vh`
+        : local
+          ? -36
+          : `-${52 + (index % 5) * 9}vh`,
+      drift: (index % 2 === 0 ? 1 : -1) * (14 + (index % 6) * 8),
+      rotate: (index % 2 === 0 ? 1 : -1) * (18 + (index % 5) * 10),
+      delay: (index % 6) * 0.05,
     };
   });
 }

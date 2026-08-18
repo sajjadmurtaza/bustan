@@ -33,6 +33,7 @@ export function emptyStore(): LocalStore {
         textScale: "normal",
       },
       screenTimeReminderMinutes: null,
+      speechRate: "normal",
     },
   };
 }
@@ -220,6 +221,7 @@ export function migrateStore(raw: unknown): LocalStore {
         typeof settings?.screenTimeReminderMinutes === "number"
           ? settings.screenTimeReminderMinutes
           : null,
+      speechRate: settings?.speechRate === "slower" ? "slower" : "normal",
     },
   };
 }

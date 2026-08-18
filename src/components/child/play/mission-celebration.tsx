@@ -8,7 +8,7 @@ import { SpeakerButton } from "@/components/child/play/speaker-button";
 import type { CelebrationRequest } from "@/domains/celebration/types";
 import { useNarration } from "@/i18n/use-narration";
 import { useSafeReducedMotion } from "@/shared/lib/use-safe-reduced-motion";
-import { motion as motionTokens } from "@/shared/design/tokens";
+import { motion as motionTokens, zIndex } from "@/shared/design/tokens";
 
 export function MissionCelebration({
   message,
@@ -36,17 +36,16 @@ export function MissionCelebration({
         done.current = true;
         onDone();
       },
-      reduce ? 80 : 1500,
+      reduce ? 80 : 1600,
     );
     return () => window.clearTimeout(id);
   }, [onDone, reduce]);
 
   return (
-    <motion.div
-      className="relative z-10 mt-4 flex flex-col items-center overflow-hidden"
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      transition={{ duration: reduce ? 0 : motionTokens.duration.fast }}
+    <div
+      data-testid="mission-celebration"
+      className="pointer-events-none fixed inset-0 flex flex-col items-center justify-center"
+      style={{ zIndex: zIndex.celebration }}
     >
       <Celebration
         intensity="mission"
@@ -55,24 +54,31 @@ export function MissionCelebration({
         activityId={activityId}
         playSound={false}
       />
-      <div className="relative flex items-end justify-center gap-2">
-        <Character id="noor" state="celebrate" size={96} showName={false} />
-        {!reduce && (
-          <motion.div
-            initial={{ x: -24, y: 12, opacity: 0 }}
-            animate={{ x: 8, y: -8, opacity: 1 }}
-            transition={{ duration: 0.7 }}
-          >
-            <Character id="misk" size={64} motion="attention" showName={false} />
-          </motion.div>
-        )}
-      </div>
-      <div className="relative mt-1 flex items-center justify-center gap-3">
-        <p className="font-[family-name:var(--font-display)] text-3xl font-extrabold leading-none text-navy">
-          {message}
-        </p>
-        <SpeakerButton onPress={() => speak(message, { replay: true })} />
-      </div>
-    </motion.div>
+      <motion.div
+        className="relative flex flex-col items-center"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: reduce ? 0 : motionTokens.duration.fast }}
+      >
+        <div className="relative flex items-end justify-center gap-2">
+          <Character id="noor" state="celebrate" size={96} showName={false} />
+          {!reduce && (
+            <motion.div
+              initial={{ x: -24, y: 12, opacity: 0 }}
+              animate={{ x: 8, y: -8, opacity: 1 }}
+              transition={{ duration: 0.7 }}
+            >
+              <Character id="misk" size={64} motion="attention" showName={false} />
+            </motion.div>
+          )}
+        </div>
+        <div className="relative mt-1 flex items-center justify-center gap-3 pointer-events-auto">
+          <p className="font-[family-name:var(--font-display)] text-3xl font-extrabold leading-none text-navy">
+            {message}
+          </p>
+          <SpeakerButton onPress={() => speak(message, { replay: true })} />
+        </div>
+      </motion.div>
+    </div>
   );
 }

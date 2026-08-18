@@ -18,7 +18,8 @@
     },
     "explore": "Explorar",
     "myGarden": "Mi jardín",
-    "keepGrowing": "¡Sigue creciendo!"
+    "keepGrowing": "¡Sigue creciendo!",
+    "keepGoing": "¡Sigue!"
   },
   "world": {
     "tapPlace": "Entra",
@@ -48,10 +49,10 @@
     "yesSoil": "¡Sí! ¡Tierra!",
     "yesSun": "¡Sí! ¡Sol!",
     "hearAgain": "Escuchar otra vez",
-    "bean": "Encuentra la semilla.",
-    "soil": "Ponlo aquí.",
-    "water": "Ahora echa agua.",
-    "sun": "Busca la luz.",
+    "bean": "Pon la semilla en la maceta.",
+    "soil": "Cúbrela con tierra.",
+    "water": "Ahora dale agua.",
+    "sun": "Ahora trae el sol.",
     "done": "Ahora puede crecer.",
     "waterChoice": "Agua",
     "soilChoice": "Tierra",
@@ -78,43 +79,66 @@
     "rightBook": "Libro derecho",
     "plank": "Tabla de madera",
     "testCoin": "Probar con una moneda",
-    "bridgeHeld": "¡Aguantó!"
+    "bridgeHeld": "¡Aguantó!",
+    "youFoundThem": "¡Los encontraste!",
+    "youFoundAMatch": "¡Una pareja!",
+    "youFoundOne": "¡Encontraste uno!",
+    "youMadeIt": "¡Lo lograste!",
+    "standTall": "¡Ponte alto!",
+    "reachUp": "¡Estira arriba!",
+    "lookAtTheClouds": "Mira las nubes.",
+    "whatDoYouSee": "¿Qué ves?",
+    "findFluffy": "Busca una esponjosa.",
+    "nowLookOutside": "¡Ahora mira afuera!",
+    "fluffyCloud": "Nube esponjosa",
+    "longCloud": "Nube larga",
+    "tinyCloud": "Nube chica",
+    "cardBack": "Carta"
   },
   "play": {
-    "prompt": "Biggest to smallest",
+    "prompt": "De mayor a menor",
     "findBiggest": "Encuentra el más grande.",
-    "nowOrder": "Now in order!",
+    "nowOrder": "¡Ahora en orden!",
     "lookAgain": "Hmm… otra vez.",
     "dropHere": "¡Suéltalo aquí!",
-    "youDidIt": "You did it!",
-    "comeAlong": "This way",
+    "youDidIt": "¡Lo lograste!",
+    "comeAlong": "Por aquí",
     "objects": {
-      "large": "Big tree",
-      "medium": "Medium bush",
-      "small": "Little sprout"
+      "large": "Árbol grande",
+      "medium": "Arbusto mediano",
+      "small": "Brote pequeño"
     },
     "slots": {
-      "big": "Biggest place",
-      "mid": "Middle place",
-      "tiny": "Smallest place"
+      "big": "Sitio del más grande",
+      "mid": "Sitio del medio",
+      "tiny": "Sitio del más pequeño"
     },
     "found": {
       "large": "¡Encontraste el más grande!",
       "medium": "Ese va aquí.",
-      "small": "The little one is last."
-    }
+      "small": "El pequeño va al final."
+    },
+    "tap": "¡Toca!",
+    "tapThis": "Toca esto:",
+    "nextIs": "Siguiente: {step}"
   },
   "celebration": {
     "youDidIt": "¡Lo lograste!",
     "greatJob": "¡Muy bien!",
     "lookItGrew": "¡Mira! ¡Creció!",
     "youBuiltIt": "¡Lo construiste!",
-    "thatWasKind": "¡Eso fue amable!"
+    "thatWasKind": "¡Eso fue amable!",
+    "yourBridgeHeld": "¡Tu puente aguantó!",
+    "youFoundAMatch": "¡Encontraste una pareja!",
+    "youPutThemInOrder": "¡Los pusiste en orden!",
+    "youFoundACloud": "¡Encontraste una nube!",
+    "youMadeIt": "¡Lo lograste!",
+    "youDidItForReal": "¡Lo hiciste de verdad!"
   },
   "grow": {
     "look": "¡Mira! ¡Creció!",
-    "tapPlant": "New plant in the garden",
-    "seeWorld": "See the world"
+    "tapPlant": "Nueva planta en el jardín",
+    "seeWorld": "Ver el mundo"
   },
   "away": {
     "finished": "¡Ahora TÚ!",
@@ -125,10 +149,10 @@
     "closeScreen": "¡Ve y hazlo!",
     "imBack": "¡Ya volví!",
     "nowYou": "¡Ahora TÚ!",
-    "do": "Do",
+    "do": "Haz",
     "ready": "¡Ve y hazlo!",
     "startMine": "¡Ve y hazlo!",
-    "waiting": "Misk is waiting.",
+    "waiting": "Misk te espera.",
     "goDoIt": "¡Ve y hazlo!",
     "goGrowBean": "¡Ve a cultivar tu frijol!"
   },
@@ -191,5 +215,12 @@
     "retry": "Intentémoslo otra vez, con calma.",
     "continue": "Continuar",
     "back": "Atrás"
+  },
+  "chrome": {
+    "hearAgain": "Oír otra vez",
+    "goHomeTitle": "¿Ir a casa?",
+    "goHomeBody": "Tu aventura se queda aquí.",
+    "goHome": "Ir a casa",
+    "stay": "Quedarse"
   }
 }

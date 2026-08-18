@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { useApp } from "@/components/app-provider";
-import { ChildLoading, ChildShell } from "@/components/child/child-shell";
+import { ChildLoading } from "@/components/child/child-shell";
 import { CategoryIcon } from "@/components/child/icons/category-icon";
 import { Character } from "@/components/characters/character";
 import { SpeechBubble } from "@/components/child/speech-bubble";
@@ -30,36 +30,34 @@ export default function BoredPage() {
   if (!child) return <ChildLoading />;
 
   return (
-    <ChildShell>
-      <div className="mx-auto max-w-xl">
-        <div className="flex items-end gap-3">
-          <Character id="noor" state="wave" />
-          <SpeechBubble speaker={characters("noor.name")}>{t("title")}</SpeechBubble>
-        </div>
-        <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
-          {CHOICES.map((choice) => (
-            <button
-              key={choice.vibe}
-              type="button"
-              className="flex min-h-28 flex-col items-center justify-center gap-2 rounded-[1.8rem] bg-[#fffaf0] px-3 py-4 text-xl font-extrabold"
-              onClick={() => {
-                const rec = recommendBored(
-                  child,
-                  catalog,
-                  reflectionService.listForChild(child.id),
-                  choice.vibe,
-                );
-                missionService.start(child.id, rec.activity.id);
-                refresh();
-                router.push(`/child/mission/${rec.activity.id}`);
-              }}
-            >
-              <CategoryIcon id={choice.icon as CategoryId} size={56} />
-              {t(choice.label)}
-            </button>
-          ))}
-        </div>
+    <div className="mx-auto max-w-xl">
+      <div className="flex items-end gap-3">
+        <Character id="noor" state="wave" />
+        <SpeechBubble speaker={characters("noor.name")}>{t("title")}</SpeechBubble>
       </div>
-    </ChildShell>
+      <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        {CHOICES.map((choice) => (
+          <button
+            key={choice.vibe}
+            type="button"
+            className="flex min-h-28 flex-col items-center justify-center gap-2 rounded-[1.8rem] bg-[#fffaf0] px-3 py-4 text-xl font-extrabold"
+            onClick={() => {
+              const rec = recommendBored(
+                child,
+                catalog,
+                reflectionService.listForChild(child.id),
+                choice.vibe,
+              );
+              missionService.start(child.id, rec.activity.id);
+              refresh();
+              router.push(`/child/mission/${rec.activity.id}`);
+            }}
+          >
+            <CategoryIcon id={choice.icon as CategoryId} size={56} />
+            {t(choice.label)}
+          </button>
+        ))}
+      </div>
+    </div>
   );
 }

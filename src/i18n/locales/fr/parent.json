@@ -34,7 +34,15 @@
     "settings": "Réglages",
     "activeChild": "Enfant actif : {name}",
     "activeChildLabel": "Enfant actif",
-    "familyMenu": "Family"
+    "familyMenu": "Famille",
+    "help": "Aide",
+    "more": "Plus",
+    "menu": "Menu parent",
+    "startChild": "Lancer le mode enfant",
+    "startChildNamed": "Lancer le Bustan de {name}",
+    "backToChild": "Retour au mode enfant",
+    "childAge": " · {age} ans",
+    "switchChild": "Changer d'enfant"
   },
   "home": {
     "eyebrow": "Compagnon familial",
@@ -98,11 +106,11 @@
     "level": "Niveau {level}",
     "loading": "Chargement du jardin…",
     "stage": {
-      "not_explored": "Not explored yet",
-      "just_beginning": "Just beginning",
-      "growing": "Growing",
-      "practicing": "Practicing",
-      "confident": "Confident"
+      "not_explored": "Pas encore exploré",
+      "just_beginning": "Tout juste commencé",
+      "growing": "En croissance",
+      "practicing": "En pratique",
+      "confident": "Confiant"
     }
   },
   "settings": {
@@ -117,15 +125,24 @@
     "sound": "Autoriser des sons doux",
     "voice": "Autoriser plus tard les consignes parlées",
     "voiceHelp": "Utilise la langue de la famille. Les missions marchent même sans voix.",
-    "ambientSound": "Soft world sounds",
-    "muteAll": "Mute all child audio",
+    "ambientSound": "Sons doux du monde",
+    "muteAll": "Couper tout l’audio enfant",
     "highContrast": "Contraste plus élevé",
     "largerText": "Texte enfant plus grand",
     "screenTime": "Rappel doux du temps d'écran (minutes, facultatif)",
     "pin": "Définir ou remplacer le PIN à 4 chiffres",
     "savePin": "Enregistrer le PIN",
     "logout": "Se déconnecter de cette session sur l'appareil",
-    "childAudio": "Child audio"
+    "childAudio": "Audio enfant",
+    "unmuteAll": "Rétablir l’audio enfant",
+    "hearSample": "Écouter un extrait",
+    "sampleLine": "C'est parti !",
+    "speechRate": "Vitesse de la voix",
+    "rateNormal": "Normale",
+    "rateSlower": "Plus lente",
+    "soundHelp": "Petits sons pour les tapotements et les réussites.",
+    "ambientHelp": "Oiseaux, eau et bruits calmes du jardin.",
+    "muteHelp": "Coupe tout l'audio enfant."
   },
   "marketing": {
     "forParents": "Pour les parents",
@@ -144,25 +161,33 @@
     "gardenGrows": "Le jardin de votre enfant grandit avec lui",
     "gardenGrowsBody": "Les petits pas deviennent quelque chose de beau. Les jours manqués ne remettent jamais les progrès à zéro.",
     "childMode": "Lance l’aventure de {name}",
-    "startFamily": "Start Your Family",
-    "parentSpace": "Parent Space",
-    "howTitle": "How Bustan works",
+    "startFamily": "Commencer votre famille",
+    "parentSpace": "Espace parents",
+    "howTitle": "Comment Bustan marche",
+    "howLead": "Cinq minutes à l’écran. Puis le monde réel. Puis le jardin s’en souvient.",
     "how": {
-      "see": "See",
-      "try": "Try",
-      "outside": "Go outside",
-      "back": "Come back",
-      "grow": "Watch Bustan grow"
+      "see": "Voir",
+      "try": "Essayer",
+      "outside": "Sortir",
+      "back": "Revenir",
+      "grow": "Voir Bustan grandir"
     },
-    "exampleTitle": "A real activity",
-    "exampleJourney": "{title}: a short picture game, then the real thing at home, then your garden remembers it.",
-    "trustTitle": "Built for families",
+    "howBody": {
+      "see": "Un personnage montre un court jeu illustré — pas de longue vidéo.",
+      "try": "L’enfant appuie, glisse ou copie un geste. Une prochaine étape claire.",
+      "outside": "Ils quittent l’écran et font la vraie mission — planter, sauter, construire ou aider.",
+      "back": "Au retour, ils peuvent dire ce qu’ils ont ressenti. Facultatif, sans pression.",
+      "grow": "Une plante, un dessin ou un pont reste dans leur Bustan. Les jours manqués ne l’effacent pas."
+    },
+    "exampleTitle": "Une vraie activité",
+    "exampleJourney": "{title} : un court jeu illustré, puis le vrai à la maison, puis le jardin s’en souvient.",
+    "trustTitle": "Fait pour les familles",
     "trust": {
-      "noAds": "No ads",
-      "noProfiles": "No public profiles",
-      "noStreaks": "No streak pressure",
-      "parent": "Parent controlled",
-      "realWorld": "Real-world first"
+      "noAds": "Sans pub",
+      "noProfiles": "Pas de profils publics",
+      "noStreaks": "Pas de pression de série",
+      "parent": "Contrôlé par les parents",
+      "realWorld": "Le vrai monde d’abord"
     }
   },
   "recommend": {
@@ -200,5 +225,87 @@
     "deen": "Deen",
     "quran": "Lien avec le Qur'an",
     "independence": "Autonomie"
+  },
+  "footer": {
+    "help": "Aide",
+    "questions": "Questions fréquentes",
+    "privacy": "Confidentialité",
+    "about": "À propos"
+  },
+  "help": {
+    "title": "Aide et questions",
+    "lead": "Réponses courtes pour les parents. L'enfant voit Accueil, Réécouter et Parents — pas cette page.",
+    "commonTitle": "Questions fréquentes",
+    "categories": {
+      "getting-started": "Pour commencer",
+      "child-mode": "Mode enfant",
+      "real-world": "Activités réelles",
+      "parent-mode": "Mode parent",
+      "garden": "Jardin et progrès",
+      "language": "Langue",
+      "voice": "Voix et son",
+      "accessibility": "Accessibilité",
+      "pin": "Code PIN et verrou parent",
+      "islamic": "Contenu islamique",
+      "privacy": [
+        "Où sont nos données ?",
+        "Cette démo garde les données sur cet appareil. N'envoyez pas de notes privées vers une voix en ligne."
+      ],
+      "troubleshooting": "Dépannage"
+    },
+    "topics": {
+      "how-works": {
+        "q": "Comment fonctionne Bustan ?",
+        "a": "Un court jeu lance une mission réelle. L'enfant quitte l'écran, puis peut revenir célébrer."
+      },
+      "why-leave": {
+        "q": "Pourquoi Bustan envoie-t-il mon enfant ailleurs ?",
+        "a": "Bustan utilise un court jeu pour lancer une mission réelle. Quitter l'écran fait partie du produit, ce n'est pas une interruption."
+      },
+      "garden-grow": {
+        "q": "Comment le jardin grandit-il ?",
+        "a": "Les activités réelles terminées deviennent des souvenirs visibles — un haricot devient plante, un dessin apparaît, un pont reste, des fleurs poussent."
+      },
+      "how-voice": {
+        "q": "Comment marchent les voix ?",
+        "a": "La langue enfant vient de votre choix. On peut réécouter. Vous pouvez couper la voix. L'enfant peut jouer sans son."
+      },
+      "change-language": {
+        "q": "Comment changer de langue ?",
+        "a": "Ouvrez Réglages et choisissez la langue familiale. Le mode enfant suit cette langue, pas le lieu."
+      },
+      "enter-parent": {
+        "q": "Comment entrer en mode parent ?",
+        "a": "Touchez Parents dans le mode enfant, puis le code PIN ou le petit calcul."
+      },
+      "start-child": {
+        "q": "Comment revenir au mode enfant ?",
+        "a": "Utilisez Lancer le Bustan de l'enfant sur chaque page parent. Pas besoin du bouton Retour."
+      },
+      "pin-lock": {
+        "q": "À quoi sert le code PIN ?",
+        "a": "Il protège le mode parent pour qu'un enfant ne change pas la langue, la voix ou la famille."
+      },
+      "spoken-prompts": {
+        "q": "Que sont les consignes parlées ?",
+        "a": "Bustan lit de courtes consignes. Touchez Réécouter. Les missions marchent aussi sans voix."
+      },
+      "mute-audio": {
+        "q": "Comment tout couper ?",
+        "a": "Réglages propose Tout couper : voix, sons de tap et sons du monde."
+      },
+      "islamic-content": {
+        "q": "Comment marche le contenu islamique ?",
+        "a": "Les activités peuvent citer des sources relues. La voix ordinaire ne récite pas le Coran."
+      },
+      "privacy": {
+        "q": "Où sont nos données ?",
+        "a": "Cette démo garde les données sur cet appareil. N'envoyez pas de notes privées vers une voix en ligne."
+      },
+      "stuck": {
+        "q": "L'écran bloque. Que faire ?",
+        "a": "Allez à l'accueil enfant — la mission reste. En mode parent, le même menu. Puis rouvrez l'aide."
+      }
+    }
   }
 }

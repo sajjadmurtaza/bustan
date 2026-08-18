@@ -3,8 +3,6 @@
 import { useTranslations } from "next-intl";
 import { useEffect } from "react";
 import { useApp } from "@/components/app-provider";
-import { ParentShell } from "@/components/parent/parent-shell";
-import { familyService } from "@/domains/family/family-service";
 import { missionService } from "@/domains/mission/mission-service";
 import { recommend } from "@/domains/recommendations/recommend";
 import { reflectionService } from "@/domains/reflection/reflection-service";
@@ -21,7 +19,6 @@ import { systemClock } from "@/shared/lib/clock";
 
 export default function ParentHomePage() {
   const t = useTranslations("parent.home");
-  const nav = useTranslations("parent.nav");
   const growthT = useTranslations("parent.growth");
   const involvement = useTranslations("common.involvement");
   const loc = useTranslations("common.location");
@@ -29,7 +26,7 @@ export default function ParentHomePage() {
   const format = useFormatRecommend();
   const catalog = useLocalizedActivities();
   const router = useRouter();
-  const { ready, parent, child, children, refresh } = useApp();
+  const { ready, parent, child, refresh } = useApp();
 
   useEffect(() => {
     if (!ready) return;
@@ -38,11 +35,7 @@ export default function ParentHomePage() {
   }, [ready, parent, child, router]);
 
   if (!child) {
-    return (
-      <ParentShell>
-        <p>{t("loadingFamily")}</p>
-      </ParentShell>
-    );
+    return <p>{t("loadingFamily")}</p>;
   }
 
   const completions = reflectionService.listForChild(child.id);
@@ -58,7 +51,7 @@ export default function ParentHomePage() {
   const growth = growthMap(child.id, completions, catalog);
 
   return (
-    <ParentShell childName={child.nickname}>
+    <>
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-emerald">
@@ -69,29 +62,12 @@ export default function ParentHomePage() {
           </h1>
           <p className="mt-2 max-w-xl text-navy/70">{t("calm")}</p>
         </div>
-        <div className="flex flex-wrap gap-2">
-          <select
-            aria-label={nav("activeChildLabel")}
-            value={child.id}
-            onChange={(e) => {
-              familyService.setActive(e.target.value);
-              refresh();
-            }}
-            className="min-h-12 rounded-full bg-[#fffaf0] px-4"
-          >
-            {children.map((item) => (
-              <option key={item.id} value={item.id}>
-                {item.nickname}
-              </option>
-            ))}
-          </select>
-          <Link
-            href="/parents/now"
-            className="min-h-12 rounded-full bg-navy px-5 py-3 font-semibold text-cream"
-          >
-            {t("giveUs")}
-          </Link>
-        </div>
+        <Link
+          href="/parents/now"
+          className="min-h-12 rounded-full bg-navy px-5 py-3 font-semibold text-cream"
+        >
+          {t("giveUs")}
+        </Link>
       </div>
 
       <section className="mt-8 overflow-hidden rounded-[2rem] bg-[#1b2b4b] p-6 text-cream sm:p-8">
@@ -189,6 +165,6 @@ export default function ParentHomePage() {
           {t("browse")}
         </Link>
       </div>
-    </ParentShell>
+    </>
   );
 }

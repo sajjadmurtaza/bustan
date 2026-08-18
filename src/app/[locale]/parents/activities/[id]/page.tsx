@@ -3,7 +3,6 @@
 import { useTranslations } from "next-intl";
 import { useParams } from "next/navigation";
 import { useApp } from "@/components/app-provider";
-import { ParentShell } from "@/components/parent/parent-shell";
 import { missionService } from "@/domains/mission/mission-service";
 import { MissingEntity } from "@/components/recovery/missing-entity";
 import { Link, useRouter } from "@/i18n/navigation";
@@ -27,22 +26,20 @@ export default function ActivityDetailPage() {
   const activity = useLocalizedActivity(params.id);
   if (!activity) {
     return (
-      <ParentShell childName={child?.nickname}>
-        <MissingEntity
-          title={errors("notFoundTitle")}
-          detail={errors("missingMission")}
-          homeHref="/parents/activities"
-          homeLabel={library("title")}
-          secondaryHref="/parents/home"
-          secondaryLabel={nav("home")}
-        />
-      </ParentShell>
+      <MissingEntity
+        title={errors("notFoundTitle")}
+        detail={errors("missingMission")}
+        homeHref="/parents/activities"
+        homeLabel={library("title")}
+        secondaryHref="/parents/home"
+        secondaryLabel={nav("home")}
+      />
     );
   }
   const islam = activity.islamicConnection;
 
   return (
-    <ParentShell childName={child?.nickname}>
+    <>
       <p className="text-emerald">{categories(`${activity.categoryId}.label`)}</p>
       <h1 className="mt-2 font-[family-name:var(--font-display)] text-4xl font-extrabold">
         {activity.title}
@@ -143,7 +140,7 @@ export default function ActivityDetailPage() {
           </button>
         )}
       </div>
-    </ParentShell>
+    </>
   );
 }
 

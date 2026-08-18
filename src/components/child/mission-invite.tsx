@@ -26,7 +26,10 @@ export function MissionInvite({
     <div className="w-full rounded-[2rem] bg-[#fff9ed] p-5 shadow-[0_16px_40px_rgba(27,43,75,0.12)]">
       <div className="flex flex-col items-center text-center">
         <CategoryIcon id={categoryId} size={128} label={title} />
-        <h2 className="mt-3 font-[family-name:var(--font-display)] text-[length:var(--child-title)] font-extrabold leading-tight text-balance">
+        <h2
+          dir="auto"
+          className="mt-3 font-[family-name:var(--font-display)] text-[length:var(--child-title)] font-extrabold leading-tight text-balance"
+        >
           {title}
         </h2>
         <Character id={character} state="encourage" size={104} showName={false} />

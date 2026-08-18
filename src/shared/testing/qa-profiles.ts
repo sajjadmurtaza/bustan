@@ -200,6 +200,7 @@ export const QA_PROFILES: Record<QaProfileId, LocalStore> = {
         textScale: "normal",
       },
       screenTimeReminderMinutes: 20,
+      speechRate: "normal",
     },
   }),
 };

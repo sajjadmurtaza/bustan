@@ -5,7 +5,6 @@ import { useParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { Character } from "@/components/characters/character";
-import { ChildShell } from "@/components/child/child-shell";
 import { ContinuePath } from "@/components/child/play/continue-path";
 import { SpeechBubble } from "@/components/child/speech-bubble";
 import { DigitalDemoPlay } from "@/components/demos/digital-demo";
@@ -35,14 +34,12 @@ export default function MissionPage() {
 
   if (!child || !activity) {
     return (
-      <ChildShell>
-        <MissingEntity
-          title={errors("notFoundTitle")}
-          detail={activity ? errors("missingChild") : errors("missingMission")}
-          homeHref="/child"
-          homeLabel={errors("goHome")}
-        />
-      </ChildShell>
+      <MissingEntity
+        title={errors("notFoundTitle")}
+        detail={activity ? errors("missingChild") : errors("missingMission")}
+        homeHref="/child"
+        homeLabel={errors("goHome")}
+      />
     );
   }
 
@@ -50,10 +47,7 @@ export default function MissionPage() {
   const name = characters(`${character}.name`);
   const needsAdult =
     activity.safetyLevel === "high" || activity.supervisionRequired === "hands-on";
-  const visualFirst =
-    activity.digitalDemo.kind === "sort-sizes" ||
-    activity.digitalDemo.kind === "plant-bean" ||
-    activity.digitalDemo.kind === "stack-bridge";
+  const visualFirst = true;
 
   const activeChild = child;
   const currentActivity = activity;
@@ -65,30 +59,32 @@ export default function MissionPage() {
   }
 
   return (
-    <ChildShell>
-      <div className="mx-auto max-w-2xl">
-        {!visualFirst && (
-          <div className="mb-4 flex items-end gap-3">
-            <Character id={character} state={ready ? "celebrate" : "think"} />
-            <SpeechBubble speaker={name}>
-              {ready ? t("tryForReal") : activity.thinkAboutIt[0]}
-            </SpeechBubble>
-          </div>
-        )}
-        {ready && visualFirst && (
-          <div className="mb-3 flex items-end gap-3">
-            <Character id={character} state="celebrate" />
-            <SpeechBubble speaker={name}>{t("tryForReal")}</SpeechBubble>
-          </div>
-        )}
-        {needsAdult && (
-          <p className="mb-3 rounded-2xl bg-[#f4c95d]/70 p-3 font-semibold">
-            {t("betterWithParent")}
-          </p>
-        )}
-        <DigitalDemoPlay demo={activity.digitalDemo} onReady={() => setReady(true)} />
-        {ready && <ContinuePath label={t("tryForReal")} onClick={leaveScreen} />}
-      </div>
-    </ChildShell>
+    <div className="mx-auto max-w-2xl">
+      {!visualFirst && (
+        <div className="mb-4 flex items-end gap-3">
+          <Character id={character} state={ready ? "celebrate" : "think"} />
+          <SpeechBubble speaker={name}>
+            {ready ? t("tryForReal") : activity.thinkAboutIt[0]}
+          </SpeechBubble>
+        </div>
+      )}
+      {ready && visualFirst && (
+        <div className="mb-3 flex items-end gap-3">
+          <Character id={character} state="celebrate" />
+          <SpeechBubble speaker={name}>{t("tryForReal")}</SpeechBubble>
+        </div>
+      )}
+      {needsAdult && (
+        <p className="mb-3 rounded-2xl bg-[#f4c95d]/70 p-3 font-semibold">
+          {t("betterWithParent")}
+        </p>
+      )}
+      <DigitalDemoPlay
+        demo={activity.digitalDemo}
+        activityId={activity.id}
+        onReady={() => setReady(true)}
+      />
+      {ready && <ContinuePath label={t("tryForReal")} onClick={leaveScreen} />}
+    </div>
   );
 }

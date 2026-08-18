@@ -48,7 +48,7 @@ The house icon always returns to the child world.
 | Find the Biggest | **Find the Biggest!** | Think place on the map, or a later recommendation |
 | Build a Bridge   | **Build a bridge!**   | Build place on the map, or a later recommendation |
 
-Other catalog missions use the same loop. Some still have a simpler on-screen step.
+Other catalog missions use the same loop. Memory, movement, and cloud-watch now use the same picture-first play grammar as spoons, bean, and bridge.
 
 ## Set up a family (parents first)
 
@@ -60,7 +60,17 @@ npm run verify
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). You land on `/en`.
+For a clean local demo (no Next.js compile overlay, no `/dev` playground, no QA child controls):
+
+```bash
+npm ci
+npm run build
+npm run start
+```
+
+Then open [http://localhost:3000](http://localhost:3000). You land on `/en`.
+
+`npm run start` is the production server. Use that for final QA, not `npm run dev`.
 
 Child Mode opens only after a parent account and a child profile exist **in this browser**.
 

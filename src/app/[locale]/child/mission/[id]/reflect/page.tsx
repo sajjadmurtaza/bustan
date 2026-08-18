@@ -5,7 +5,6 @@ import { useParams } from "next/navigation";
 import { useRef, useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { Character } from "@/components/characters/character";
-import { ChildShell } from "@/components/child/child-shell";
 import { DrawingCanvas } from "@/components/child/drawing-canvas";
 import {
   ChildActionStack,
@@ -40,12 +39,7 @@ export default function ReflectPage() {
 
   if (!child || !activity) {
     return (
-      <ChildShell>
-        <MissingEntity
-          title={errors("notFoundTitle")}
-          detail={errors("missingReflect")}
-        />
-      </ChildShell>
+      <MissingEntity title={errors("notFoundTitle")} detail={errors("missingReflect")} />
     );
   }
   const activeChild = child;
@@ -86,39 +80,35 @@ export default function ReflectPage() {
   }
 
   return (
-    <ChildShell>
-      <div className="mx-auto max-w-xl">
-        <div className="flex items-end gap-3">
-          <Character id={character} state="wave" />
-          <SpeechBubble speaker={characters(`${character}.name`)}>
-            {t("howWasIt")}
-          </SpeechBubble>
-        </div>
-        <div className="mt-5 grid grid-cols-3 gap-2">
-          {FACE_VALUES.map((value) => (
-            <ReflectionChoice
-              key={value}
-              value={value}
-              selected={emoji === value}
-              label={
-                value === "loved" ? t("loved") : value === "okay" ? t("okay") : t("hard")
-              }
-              onSelect={setEmoji}
-            />
-          ))}
-        </div>
-        <p className="mt-6 text-[length:var(--child-min)] font-extrabold">
-          {t("drawIt")}
-        </p>
-        <div className="mt-2">
-          <DrawingCanvas canvasRef={canvasRef} />
-        </div>
-        <ChildActionStack>
-          <ChildPrimaryAction onClick={save} disabled={saving}>
-            {saving ? t("growing") : t("grow")}
-          </ChildPrimaryAction>
-        </ChildActionStack>
+    <div className="mx-auto max-w-xl">
+      <div className="flex items-end gap-3">
+        <Character id={character} state="wave" />
+        <SpeechBubble speaker={characters(`${character}.name`)}>
+          {t("howWasIt")}
+        </SpeechBubble>
       </div>
-    </ChildShell>
+      <div className="mt-5 grid grid-cols-3 gap-2">
+        {FACE_VALUES.map((value) => (
+          <ReflectionChoice
+            key={value}
+            value={value}
+            selected={emoji === value}
+            label={
+              value === "loved" ? t("loved") : value === "okay" ? t("okay") : t("hard")
+            }
+            onSelect={setEmoji}
+          />
+        ))}
+      </div>
+      <p className="mt-6 text-[length:var(--child-min)] font-extrabold">{t("drawIt")}</p>
+      <div className="mt-2">
+        <DrawingCanvas canvasRef={canvasRef} />
+      </div>
+      <ChildActionStack>
+        <ChildPrimaryAction onClick={save} disabled={saving}>
+          {saving ? t("growing") : t("grow")}
+        </ChildPrimaryAction>
+      </ChildActionStack>
+    </div>
   );
 }

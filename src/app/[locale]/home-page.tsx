@@ -1,10 +1,11 @@
 "use client";
 
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
 import { useApp } from "@/components/app-provider";
-import { FAQS } from "@/domains/marketing/seo";
-import { FAQ_HEADING } from "@/domains/marketing/seo-copy";
-import { parseLocale } from "@/i18n/config";
+import { HowStepArt, type HowStep } from "@/components/marketing/how-step-art";
+import { HelpAccordion } from "@/components/parent/help-accordion";
+import { SiteFooter } from "@/components/parent/site-footer";
+import { featuredHelpTopics } from "@/domains/help/topics";
 import { LivingWorld } from "@/components/world/living-world";
 import { activityService } from "@/domains/activities/activity-service";
 import { heroCtaKind } from "@/domains/marketing/hero-cta";
@@ -16,13 +17,12 @@ import { Link } from "@/i18n/navigation";
 import { CATEGORY_IDS } from "@/domains/garden/garden-service";
 import { systemClock } from "@/shared/lib/clock";
 
-const HOW_STEPS = ["see", "try", "outside", "back", "grow"] as const;
+const HOW_STEPS: HowStep[] = ["see", "try", "outside", "back", "grow"];
 const TRUST_KEYS = ["noAds", "noProfiles", "noStreaks", "parent", "realWorld"] as const;
 
 export function HomePage() {
   const t = useTranslations("parent.marketing");
-  const locale = parseLocale(useLocale());
-  const faqs = FAQS[locale];
+  const help = useTranslations("parent.help");
   const categories = useTranslations("common.categories");
   const activities = useLocalizedActivities();
   const { child, ready } = useApp();
@@ -107,12 +107,22 @@ export function HomePage() {
           <h2 className="font-[family-name:var(--font-display)] text-3xl font-extrabold">
             {t("howTitle")}
           </h2>
+          <p className="mt-3 max-w-2xl text-lg text-navy/75">{t("howLead")}</p>
           <ol className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {HOW_STEPS.map((step, index) => (
-              <li key={step} className="rounded-[1.6rem] bg-cream p-4">
-                <p className="text-sm font-bold text-emerald">{index + 1}</p>
-                <p className="mt-2 font-[family-name:var(--font-display)] text-xl font-extrabold">
+              <li
+                key={step}
+                className="flex flex-col rounded-[1.6rem] bg-cream p-4 shadow-[0_10px_24px_rgba(27,43,75,0.06)]"
+              >
+                <p className="text-sm font-extrabold text-emerald">{index + 1}</p>
+                <div className="mt-2 overflow-hidden rounded-[1.2rem]">
+                  <HowStepArt step={step} />
+                </div>
+                <h3 className="mt-3 font-[family-name:var(--font-display)] text-xl font-extrabold">
                   {t(`how.${step}`)}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-navy/75">
+                  {t(`howBody.${step}`)}
                 </p>
               </li>
             ))}
@@ -219,23 +229,17 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className="bg-white py-16">
+      <section id="about" className="bg-white py-16">
         <div className="mx-auto max-w-3xl px-4">
           <h2 className="font-[family-name:var(--font-display)] text-3xl font-extrabold">
-            {FAQ_HEADING[locale]}
+            {help("commonTitle")}
           </h2>
-          <dl className="mt-8 space-y-6">
-            {faqs.map((item) => (
-              <div key={item.q}>
-                <dt className="font-[family-name:var(--font-display)] text-xl font-extrabold">
-                  {item.q}
-                </dt>
-                <dd className="mt-2 text-navy/75">{item.a}</dd>
-              </div>
-            ))}
-          </dl>
+          <div className="mt-8">
+            <HelpAccordion topics={featuredHelpTopics()} />
+          </div>
         </div>
       </section>
+      <SiteFooter />
     </div>
   );
 }

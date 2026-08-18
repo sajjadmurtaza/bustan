@@ -18,7 +18,8 @@
     },
     "explore": "گھومو",
     "myGarden": "میرا باغ",
-    "keepGrowing": "اگتے رہو!"
+    "keepGrowing": "اگتے رہو!",
+    "keepGoing": "جاری رکھو!"
   },
   "world": {
     "tapPlace": "اندر جاؤ",
@@ -48,10 +49,10 @@
     "yesSoil": "ہاں! مٹی!",
     "yesSun": "ہاں! سورج!",
     "hearAgain": "دوبارہ سنو",
-    "bean": "بیج ڈھونڈو۔",
-    "soil": "یہاں رکھو.",
-    "water": "اب پانی ڈالو.",
-    "sun": "روشنی ڈھونڈو.",
+    "bean": "بیج برتن میں رکھو.",
+    "soil": "اسے مٹی سے ڈھانپو.",
+    "water": "اب اسے پانی دو.",
+    "sun": "اب سورج لاؤ.",
     "done": "اب یہ اگ سکتا ہے.",
     "waterChoice": "پانی",
     "soilChoice": "مٹی",
@@ -78,43 +79,66 @@
     "rightBook": "دایاں کتاب",
     "plank": "لکڑی کا تختہ",
     "testCoin": "سکہ سے آزماؤ",
-    "bridgeHeld": "رک گیا!"
+    "bridgeHeld": "رک گیا!",
+    "youFoundThem": "مل گئے!",
+    "youFoundAMatch": "جوڑا!",
+    "youFoundOne": "ایک مل گیا!",
+    "youMadeIt": "پہنچ گئے!",
+    "standTall": "سیدھے کھڑے ہو!",
+    "reachUp": "اوپر ہاتھ!",
+    "lookAtTheClouds": "بادلوں کو دیکھو۔",
+    "whatDoYouSee": "کیا دیکھتے ہو؟",
+    "findFluffy": "ایک نرم بادل ڈھونڈو۔",
+    "nowLookOutside": "اب باہر دیکھو!",
+    "fluffyCloud": "نرم بادل",
+    "longCloud": "لمبا بادل",
+    "tinyCloud": "چھوٹا بادل",
+    "cardBack": "کارڈ"
   },
   "play": {
-    "prompt": "Biggest to smallest",
+    "prompt": "بڑے سے چھوٹے کی طرف",
     "findBiggest": "سب سے بڑا ڈھونڈو.",
-    "nowOrder": "Now in order!",
+    "nowOrder": "اب ترتیب سے!",
     "lookAgain": "ہمم… دوبارہ۔",
     "dropHere": "یہاں رکھو!",
-    "youDidIt": "You did it!",
-    "comeAlong": "This way",
+    "youDidIt": "تم نے کر دکھایا!",
+    "comeAlong": "ادھر آؤ",
     "objects": {
-      "large": "Big tree",
-      "medium": "Medium bush",
-      "small": "Little sprout"
+      "large": "بڑا درخت",
+      "medium": "درمیانہ جھاڑی",
+      "small": "چھوٹی کونپل"
     },
     "slots": {
-      "big": "Biggest place",
-      "mid": "Middle place",
-      "tiny": "Smallest place"
+      "big": "سب سے بڑی جگہ",
+      "mid": "درمیانی جگہ",
+      "tiny": "سب سے چھوٹی جگہ"
     },
     "found": {
       "large": "سب سے بڑا مل گیا!",
       "medium": "یہ یہاں ہے۔",
-      "small": "The little one is last."
-    }
+      "small": "چھوٹا آخر میں آتا ہے۔"
+    },
+    "tap": "یہ دباؤ!",
+    "tapThis": "یہ دباؤ:",
+    "nextIs": "اگلا: {step}"
   },
   "celebration": {
     "youDidIt": "تم نے کر دکھایا!",
     "greatJob": "بہت خوب!",
     "lookItGrew": "دیکھو! اگ آیا!",
     "youBuiltIt": "تم نے بنایا!",
-    "thatWasKind": "یہ مہربانی تھی!"
+    "thatWasKind": "یہ مہربانی تھی!",
+    "yourBridgeHeld": "تمہارا پل کھڑا رہا!",
+    "youFoundAMatch": "جوڑا مل گیا!",
+    "youPutThemInOrder": "ترتیب دے دی!",
+    "youFoundACloud": "بادل مل گیا!",
+    "youMadeIt": "پہنچ گئے!",
+    "youDidItForReal": "سچ میں کر دکھایا!"
   },
   "grow": {
     "look": "دیکھو! اگ آیا!",
-    "tapPlant": "New plant in the garden",
-    "seeWorld": "See the world"
+    "tapPlant": "باغ میں نیا پودا",
+    "seeWorld": "دنیا دیکھو"
   },
   "away": {
     "finished": "اب تم کرو!",
@@ -125,10 +149,10 @@
     "closeScreen": "جا کر کرو!",
     "imBack": "میں واپس آ گیا!",
     "nowYou": "اب تم کرو!",
-    "do": "Do",
+    "do": "کرو",
     "ready": "جا کر کرو!",
     "startMine": "جا کر کرو!",
-    "waiting": "Misk is waiting.",
+    "waiting": "مسک انتظار کر رہا ہے۔",
     "goDoIt": "جا کر کرو!",
     "goGrowBean": "جاؤ، پھلی اگاؤ!"
   },
@@ -191,5 +215,12 @@
     "retry": "آہستہ سے، ایک بار پھر کوشش کریں۔",
     "continue": "جاری رکھیں",
     "back": "واپس"
+  },
+  "chrome": {
+    "hearAgain": "دوبارہ سنو",
+    "goHomeTitle": "گھر جائیں؟",
+    "goHomeBody": "تمہارا سفر یہاں رہے گا۔",
+    "goHome": "گھر جاؤ",
+    "stay": "رہو"
   }
 }

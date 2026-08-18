@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { ChildShell } from "@/components/child/child-shell";
 import { noindexMetadata } from "@/domains/marketing/seo-metadata";
 
 export async function generateMetadata({
@@ -12,5 +13,5 @@ export async function generateMetadata({
 }
 
 export default function ChildLayout({ children }: { children: ReactNode }) {
-  return children;
+  return <ChildShell>{children}</ChildShell>;
 }

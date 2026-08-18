@@ -96,6 +96,50 @@ describe("recommend", () => {
     expect(result.activity.categoryId).toBe("create");
   });
 
+  it("recommends for a 3-year-old with empty materials", () => {
+    const toddler = createChild({
+      age: 3,
+      interests: ["nature"],
+      availableMaterials: [],
+      locationPreference: "either",
+    });
+    expect(
+      recommendNow(toddler, ACTIVITIES, [], {
+        minutes: 15,
+        location: "indoor",
+        energy: "calm",
+        together: true,
+        materials: "household",
+      })?.activity.ageMin,
+    ).toBeLessThanOrEqual(3);
+  });
+
+  it("returns null instead of throwing when nothing is age-safe", () => {
+    expect(
+      recommendNow(createChild({ age: 3 }), [], [], {
+        minutes: 15,
+        location: "indoor",
+        energy: "calm",
+        together: true,
+        materials: "household",
+      }),
+    ).toBeNull();
+  });
+
+  it("recommends for every onboarding age", () => {
+    for (const age of [3, 4, 5, 6, 7, 8]) {
+      expect(
+        recommendNow(createChild({ id: "child_1", age }), ACTIVITIES, [], {
+          minutes: 15,
+          location: "indoor",
+          energy: "calm",
+          together: true,
+          materials: "household",
+        })?.activity.id,
+      ).toBeTruthy();
+    }
+  });
+
   it("honors a parent 'now' filter without relaxing age or safety", () => {
     const result = recommendNow(baseChild, ACTIVITIES, [], {
       minutes: 15,
@@ -104,9 +148,9 @@ describe("recommend", () => {
       together: true,
       materials: "household",
     });
-    expect(result.activity.ageMin).toBeLessThanOrEqual(7);
-    expect(result.activity.ageMax).toBeGreaterThanOrEqual(7);
-    expect(result.activity.durationMinutes).toBeLessThanOrEqual(25);
+    expect(result?.activity.ageMin).toBeLessThanOrEqual(7);
+    expect(result?.activity.ageMax).toBeGreaterThanOrEqual(7);
+    expect(result?.activity.durationMinutes).toBeLessThanOrEqual(25);
   });
 
   it("still recommends when a child has no interests or materials", () => {

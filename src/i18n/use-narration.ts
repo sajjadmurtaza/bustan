@@ -30,9 +30,10 @@ export function useNarration() {
         text,
         locale,
         voiceRole: options.voiceRole ?? "guide",
+        rate: settings.speechRate === "slower" ? 0.78 : 0.88,
       });
     },
-    [enabled, locale],
+    [enabled, locale, settings.speechRate],
   );
 
   const stop = useCallback(() => {

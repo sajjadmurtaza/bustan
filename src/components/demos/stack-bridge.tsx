@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { Character } from "@/components/characters/character";
+import { CurrentTarget } from "@/components/child/play/current-target";
 import {
   BookPicture,
   CoinPicture,
@@ -33,6 +34,7 @@ const PIECE_VOICE = {
 export function StackBridgePlay({ onDone }: { onDone: () => void }) {
   const t = useTranslations("child.demo");
   const playCopy = useTranslations("child.play");
+  const celebration = useTranslations("child.celebration");
   const reduce = useSafeReducedMotion();
   const play = usePlaySound();
   const { speak } = useNarration();
@@ -138,24 +140,27 @@ export function StackBridgePlay({ onDone }: { onDone: () => void }) {
 
       {phase === "build" && (
         <div className="mt-4 grid grid-cols-3 gap-3">
-          <VisualChoice
-            label={t("leftBook")}
-            state={choiceState(placed, "left", next)}
-            illustration={<BookPicture tone="clay" />}
-            onSelect={() => add("left")}
-          />
-          <VisualChoice
-            label={t("rightBook")}
-            state={choiceState(placed, "right", next)}
-            illustration={<BookPicture tone="teal" />}
-            onSelect={() => add("right")}
-          />
-          <VisualChoice
-            label={t("plank")}
-            state={choiceState(placed, "plank", next)}
-            illustration={<PlankPicture className="h-12 w-20" />}
-            onSelect={() => add("plank")}
-          />
+          {(
+            [
+              ["left", t("leftBook"), <BookPicture key="l" tone="clay" />],
+              ["right", t("rightBook"), <BookPicture key="r" tone="teal" />],
+              ["plank", t("plank"), <PlankPicture key="p" className="h-12 w-20" />],
+            ] as const
+          ).map(([piece, label, illustration]) => (
+            <CurrentTarget
+              key={piece}
+              active={next === piece}
+              tapLabel={playCopy("tap")}
+              hintLevel={idle ? 2 : 1}
+            >
+              <VisualChoice
+                label={label}
+                state={choiceState(placed, piece, next)}
+                illustration={illustration}
+                onSelect={() => add(piece)}
+              />
+            </CurrentTarget>
+          ))}
         </div>
       )}
 
@@ -171,7 +176,7 @@ export function StackBridgePlay({ onDone }: { onDone: () => void }) {
 
       {phase === "held" && !celebrated && (
         <MissionCelebration
-          message={playCopy("youDidIt")}
+          message={celebration("yourBridgeHeld")}
           category="build"
           activityId="build-cardboard-bridge"
           achievement="stack-bridge"

@@ -34,7 +34,15 @@
     "settings": "Pengaturan",
     "activeChild": "Anak aktif: {name}",
     "activeChildLabel": "Anak aktif",
-    "familyMenu": "Family"
+    "familyMenu": "Keluarga",
+    "help": "Bantuan",
+    "more": "Lainnya",
+    "menu": "Menu orang tua",
+    "startChild": "Mulai mode anak",
+    "startChildNamed": "Mulai Bustan {name}",
+    "backToChild": "Kembali ke mode anak",
+    "childAge": " · Usia {age}",
+    "switchChild": "Ganti anak"
   },
   "home": {
     "eyebrow": "Teman keluarga",
@@ -98,11 +106,11 @@
     "level": "Tingkat {level}",
     "loading": "Memuat taman…",
     "stage": {
-      "not_explored": "Not explored yet",
-      "just_beginning": "Just beginning",
-      "growing": "Growing",
-      "practicing": "Practicing",
-      "confident": "Confident"
+      "not_explored": "Belum dijelajahi",
+      "just_beginning": "Baru mulai",
+      "growing": "Tumbuh",
+      "practicing": "Berlatih",
+      "confident": "Yakin"
     }
   },
   "settings": {
@@ -117,15 +125,24 @@
     "sound": "Izinkan suara lembut",
     "voice": "Izinkan petunjuk lisan nanti",
     "voiceHelp": "Memakai bahasa keluarga. Misi tetap jalan jika suara tidak ada.",
-    "ambientSound": "Soft world sounds",
-    "muteAll": "Mute all child audio",
+    "ambientSound": "Suara dunia yang lembut",
+    "muteAll": "Bisukan semua audio anak",
     "highContrast": "Kontras lebih tinggi",
     "largerText": "Teks anak lebih besar",
     "screenTime": "Pengingat lembut waktu layar (menit, opsional)",
     "pin": "Atur atau ganti PIN 4 digit",
     "savePin": "Simpan PIN",
     "logout": "Keluar dari sesi perangkat ini",
-    "childAudio": "Child audio"
+    "childAudio": "Audio anak",
+    "unmuteAll": "Nyalakan lagi audio anak",
+    "hearSample": "Dengar sampel suara",
+    "sampleLine": "Ayo mulai!",
+    "speechRate": "Kecepatan suara",
+    "rateNormal": "Biasa",
+    "rateSlower": "Lebih pelan",
+    "soundHelp": "Suara kecil saat ketuk dan berhasil.",
+    "ambientHelp": "Burung, air, dan suara taman yang tenang.",
+    "muteHelp": "Mematikan semua audio anak."
   },
   "marketing": {
     "forParents": "Untuk Orang Tua",
@@ -144,25 +161,33 @@
     "gardenGrows": "Taman anak Anda tumbuh bersama mereka",
     "gardenGrowsBody": "Langkah kecil tumbuh menjadi sesuatu yang indah. Hari yang terlewat tidak pernah mereset kemajuan.",
     "childMode": "Mulai petualangan {name}",
-    "startFamily": "Start Your Family",
-    "parentSpace": "Parent Space",
-    "howTitle": "How Bustan works",
+    "startFamily": "Mulai keluargamu",
+    "parentSpace": "Ruang orang tua",
+    "howTitle": "Cara Bustan bekerja",
+    "howLead": "Lima menit di layar. Lalu dunia nyata. Lalu taman mengingatnya.",
     "how": {
-      "see": "See",
-      "try": "Try",
-      "outside": "Go outside",
-      "back": "Come back",
-      "grow": "Watch Bustan grow"
+      "see": "Lihat",
+      "try": "Coba",
+      "outside": "Keluar",
+      "back": "Kembali",
+      "grow": "Lihat Bustan tumbuh"
     },
-    "exampleTitle": "A real activity",
-    "exampleJourney": "{title}: a short picture game, then the real thing at home, then your garden remembers it.",
-    "trustTitle": "Built for families",
+    "howBody": {
+      "see": "Seorang tokoh menunjukkan permainan bergambar singkat — tanpa video panjang.",
+      "try": "Anak mengetuk, menyeret, atau meniru gerakan. Satu langkah berikutnya yang jelas.",
+      "outside": "Mereka meninggalkan layar dan melakukan misi nyata — menanam, meloncat, membangun, atau membantu.",
+      "back": "Saat kembali, mereka boleh cerita rasanya. Pilihan saja, tanpa tekanan.",
+      "grow": "Tanaman, gambar, atau jembatan tetap di Bustan mereka. Hari yang terlewat tidak menghapusnya."
+    },
+    "exampleTitle": "Kegiatan nyata",
+    "exampleJourney": "{title}: permainan bergambar singkat, lalu yang nyata di rumah, lalu taman mengingatnya.",
+    "trustTitle": "Dibuat untuk keluarga",
     "trust": {
-      "noAds": "No ads",
-      "noProfiles": "No public profiles",
-      "noStreaks": "No streak pressure",
-      "parent": "Parent controlled",
-      "realWorld": "Real-world first"
+      "noAds": "Tanpa iklan",
+      "noProfiles": "Tanpa profil publik",
+      "noStreaks": "Tanpa tekanan streak",
+      "parent": "Dikendalikan orang tua",
+      "realWorld": "Dunia nyata dulu"
     }
   },
   "recommend": {
@@ -200,5 +225,87 @@
     "deen": "Deen",
     "quran": "Kaitan Qur'an",
     "independence": "Kemandirian"
+  },
+  "footer": {
+    "help": "Bantuan",
+    "questions": "Pertanyaan umum",
+    "privacy": "Privasi",
+    "about": "Tentang"
+  },
+  "help": {
+    "title": "Bantuan dan pertanyaan",
+    "lead": "Jawaban singkat untuk orang tua. Anak melihat Beranda, Dengar lagi, dan Orang tua — bukan halaman ini.",
+    "commonTitle": "Pertanyaan umum",
+    "categories": {
+      "getting-started": "Mulai",
+      "child-mode": "Mode anak",
+      "real-world": "Kegiatan nyata",
+      "parent-mode": "Mode orang tua",
+      "garden": "Kebun dan progres",
+      "language": "Bahasa",
+      "voice": "Suara",
+      "accessibility": "Aksesibilitas",
+      "pin": "PIN dan kunci",
+      "islamic": "Konten Islam",
+      "privacy": [
+        "Data keluarga di mana?",
+        "Demo ini menyimpan data di perangkat ini. Jangan kirim catatan pribadi ke suara awan."
+      ],
+      "troubleshooting": "Kendala"
+    },
+    "topics": {
+      "how-works": {
+        "q": "Bagaimana Bustan bekerja?",
+        "a": "Permainan singkat memulai misi nyata. Anak meninggalkan layar, lalu bisa merayakan pertumbuhan."
+      },
+      "why-leave": {
+        "q": "Mengapa Bustan menyuruh anak pergi?",
+        "a": "Permainan singkat memulai misi nyata. Meninggalkan layar adalah bagian produk, bukan gangguan."
+      },
+      "garden-grow": {
+        "q": "Bagaimana kebun tumbuh?",
+        "a": "Kegiatan nyata yang selesai menjadi kenangan: kacang jadi tanaman, gambar muncul, jembatan tetap, bunga tumbuh."
+      },
+      "how-voice": {
+        "q": "Bagaimana suara bekerja?",
+        "a": "Bahasa anak dari pilihan Anda. Bisa diputar ulang. Bisa dimatikan. Bisa dipakai tanpa suara."
+      },
+      "change-language": {
+        "q": "Bagaimana ganti bahasa?",
+        "a": "Buka Pengaturan dan pilih bahasa keluarga. Mode anak mengikuti bahasa itu, bukan lokasi."
+      },
+      "enter-parent": {
+        "q": "Bagaimana masuk mode orang tua?",
+        "a": "Ketuk Orang tua di mode anak, lalu PIN atau soal singkat."
+      },
+      "start-child": {
+        "q": "Bagaimana kembali ke mode anak?",
+        "a": "Gunakan Mulai Bustan anak di setiap halaman orang tua. Tombol Kembali tidak perlu."
+      },
+      "pin-lock": {
+        "q": "PIN untuk apa?",
+        "a": "Menjaga mode orang tua agar anak tidak mengubah bahasa, suara, atau keluarga."
+      },
+      "spoken-prompts": {
+        "q": "Apa itu petunjuk bicara?",
+        "a": "Bustan membaca instruksi singkat. Ketuk Dengar lagi. Misi tetap jalan tanpa suara."
+      },
+      "mute-audio": {
+        "q": "Bagaimana senyapkan semua?",
+        "a": "Di Pengaturan, Senyapkan semua mematikan narasi, ketukan, dan suara dunia."
+      },
+      "islamic-content": {
+        "q": "Bagaimana konten Islam?",
+        "a": "Kegiatan bisa memuat sumber yang ditinjau. Suara biasa tidak membaca Quran."
+      },
+      "privacy": {
+        "q": "Data keluarga di mana?",
+        "a": "Demo ini menyimpan data di perangkat ini. Jangan kirim catatan pribadi ke suara awan."
+      },
+      "stuck": {
+        "q": "Layar macet. Apa yang dilakukan?",
+        "a": "Ke Beranda anak — misi tetap. Di orang tua, menu yang sama. Lalu buka Bantuan."
+      }
+    }
   }
 }

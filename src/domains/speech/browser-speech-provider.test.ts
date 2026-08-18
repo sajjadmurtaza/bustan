@@ -51,7 +51,8 @@ describe("browser speech provider", () => {
     expect(synth.speak).toHaveBeenCalledOnce();
     const spoken = synth.speak.mock.calls[0]?.[0] as FakeUtterance;
     expect(spoken.pitch).toBeGreaterThan(1);
-    expect(spoken.rate).toBeGreaterThan(0.9);
+    expect(spoken.rate).toBeGreaterThan(0.8);
+    expect(spoken.rate).toBeLessThan(0.95);
   });
 
   it("uses a clear child-like voice instead of Whisper", async () => {

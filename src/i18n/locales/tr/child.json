@@ -18,7 +18,8 @@
     },
     "explore": "Keşfet",
     "myGarden": "Bahçem",
-    "keepGrowing": "Büyümeye devam!"
+    "keepGrowing": "Büyümeye devam!",
+    "keepGoing": "Devam!"
   },
   "world": {
     "tapPlace": "Gir",
@@ -48,10 +49,10 @@
     "yesSoil": "Evet! Toprak!",
     "yesSun": "Evet! Güneş!",
     "hearAgain": "Bir daha dinle",
-    "bean": "Tohumu bul.",
-    "soil": "Buraya koy.",
-    "water": "Şimdi su ekle.",
-    "sun": "Işığı bul.",
+    "bean": "Tohumu saksıya koy.",
+    "soil": "Üstünü toprakla kapat.",
+    "water": "Şimdi su ver.",
+    "sun": "Şimdi güneşi getir.",
     "done": "Artık büyüyebilir.",
     "waterChoice": "Su",
     "soilChoice": "Toprak",
@@ -78,43 +79,66 @@
     "rightBook": "Sağ kitap",
     "plank": "Tahta",
     "testCoin": "Madeni parayla dene",
-    "bridgeHeld": "Tuttu!"
+    "bridgeHeld": "Tuttu!",
+    "youFoundThem": "Buldun!",
+    "youFoundAMatch": "Eşleşti!",
+    "youFoundOne": "Birini buldun!",
+    "youMadeIt": "Başardın!",
+    "standTall": "Dik dur!",
+    "reachUp": "Uzan!",
+    "lookAtTheClouds": "Bulutlara bak.",
+    "whatDoYouSee": "Ne görüyorsun?",
+    "findFluffy": "Tüylü bir tane bul.",
+    "nowLookOutside": "Şimdi dışarı bak!",
+    "fluffyCloud": "Tüylü bulut",
+    "longCloud": "Uzun bulut",
+    "tinyCloud": "Küçük bulut",
+    "cardBack": "Kart"
   },
   "play": {
-    "prompt": "Biggest to smallest",
+    "prompt": "Büyükten küçüğe",
     "findBiggest": "En büyüğü bul.",
-    "nowOrder": "Now in order!",
+    "nowOrder": "Şimdi sırayla!",
     "lookAgain": "Hmm… tekrar dene.",
     "dropHere": "Buraya bırak!",
-    "youDidIt": "You did it!",
-    "comeAlong": "This way",
+    "youDidIt": "Başardın!",
+    "comeAlong": "Bu taraftan",
     "objects": {
-      "large": "Big tree",
-      "medium": "Medium bush",
-      "small": "Little sprout"
+      "large": "Büyük ağaç",
+      "medium": "Orta boy çalı",
+      "small": "Küçük filiz"
     },
     "slots": {
-      "big": "Biggest place",
-      "mid": "Middle place",
-      "tiny": "Smallest place"
+      "big": "En büyük yer",
+      "mid": "Ortadaki yer",
+      "tiny": "En küçük yer"
     },
     "found": {
       "large": "En büyüğü buldun!",
       "medium": "Bu buraya.",
-      "small": "The little one is last."
-    }
+      "small": "Küçük olan en sonda."
+    },
+    "tap": "Dokun!",
+    "tapThis": "Buna dokun:",
+    "nextIs": "Sırada: {step}"
   },
   "celebration": {
     "youDidIt": "Başardın!",
     "greatJob": "Aferin!",
     "lookItGrew": "Bak! Büyüdü!",
     "youBuiltIt": "Sen yaptın!",
-    "thatWasKind": "Bu çok nazikti!"
+    "thatWasKind": "Bu çok nazikti!",
+    "yourBridgeHeld": "Köprün dayandı!",
+    "youFoundAMatch": "Eşini buldun!",
+    "youPutThemInOrder": "Sıraladın!",
+    "youFoundACloud": "Bir bulut buldun!",
+    "youMadeIt": "Başardın!",
+    "youDidItForReal": "Gerçekten yaptın!"
   },
   "grow": {
     "look": "Bak! Büyüdü!",
-    "tapPlant": "New plant in the garden",
-    "seeWorld": "See the world"
+    "tapPlant": "Bahçede yeni bitki",
+    "seeWorld": "Dünyayı gör"
   },
   "away": {
     "finished": "Şimdi SEN!",
@@ -125,10 +149,10 @@
     "closeScreen": "Git ve yap!",
     "imBack": "Döndüm!",
     "nowYou": "Şimdi SEN!",
-    "do": "Do",
+    "do": "Yap",
     "ready": "Git ve yap!",
     "startMine": "Git ve yap!",
-    "waiting": "Misk is waiting.",
+    "waiting": "Misk bekliyor.",
     "goDoIt": "Git ve yap!",
     "goGrowBean": "Git fasulyeni büyüt!"
   },
@@ -191,5 +215,12 @@
     "retry": "Yavaşça, bir kez daha deneyelim.",
     "continue": "Devam",
     "back": "Geri"
+  },
+  "chrome": {
+    "hearAgain": "Yeniden dinle",
+    "goHomeTitle": "Eve git?",
+    "goHomeBody": "Maceran burada kalır.",
+    "goHome": "Eve git",
+    "stay": "Kal"
   }
 }

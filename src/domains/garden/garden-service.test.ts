@@ -1,5 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { gardenForChild, gardenLevel, gardenStage, weekBalance } from "./garden-service";
+import {
+  categoryCompletionCounts,
+  gardenForChild,
+  gardenLevel,
+  gardenStage,
+  gardenStageFromCount,
+  weekBalance,
+} from "./garden-service";
 import { ACTIVITIES } from "@/domains/activities/seed";
 import type { Completion } from "@/lib/types";
 
@@ -17,6 +24,33 @@ describe("garden", () => {
     expect(gardenStage(3)).toBe("growing");
     expect(gardenStage(6)).toBe("practicing");
     expect(gardenStage(7)).toBe("confident");
+  });
+
+  it("marks a category explored after the first real completion", () => {
+    expect(gardenStageFromCount(0)).toBe("not_explored");
+    expect(gardenStageFromCount(1)).toBe("just_beginning");
+    expect(gardenStageFromCount(2)).toBe("growing");
+    expect(gardenStageFromCount(3)).toBe("growing");
+    expect(gardenStageFromCount(6)).toBe("practicing");
+    const oneThink: Completion[] = [
+      {
+        id: "1",
+        childId: "a",
+        activityId: "think-count-spoons",
+        completedAt: "2026-08-01T00:00:00.000Z",
+        outcome: "completed",
+      },
+    ];
+    expect(categoryCompletionCounts("a", oneThink, ACTIVITIES).think).toBe(1);
+    expect(
+      gardenStageFromCount(categoryCompletionCounts("a", oneThink, ACTIVITIES).think),
+    ).toBe("just_beginning");
+    expect(gardenForChild("a", oneThink, ACTIVITIES).think).toBe(0);
+    expect(
+      gardenStageFromCount(categoryCompletionCounts("a", oneThink, ACTIVITIES).think),
+    ).toBe(
+      gardenStageFromCount(categoryCompletionCounts("a", oneThink, ACTIVITIES).think),
+    );
   });
 
   it("does not count other children or incomplete missions", () => {

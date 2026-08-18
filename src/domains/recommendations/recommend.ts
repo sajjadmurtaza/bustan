@@ -203,6 +203,10 @@ export function recommendForPlace(
     .slice(0, count);
 }
 
+function isNoSafeActivity(error: unknown): boolean {
+  return error instanceof Error && error.name === "NoSafeActivityError";
+}
+
 export function recommendNow(
   child: Child,
   activities: Activity[],
@@ -214,38 +218,45 @@ export function recommendNow(
     together: boolean;
     materials: "none" | "household";
   },
-): RecommendResult {
-  const calm: Activity["categoryId"][] = ["think", "create", "deen", "nature"];
-  const active: Activity["categoryId"][] = ["move", "build"];
-  const energyCats = filters.energy === "calm" ? calm : active;
-  const soft = activities.filter((activity) => {
-    if (!passesHard(activity, child)) return false;
-    if (activity.durationMinutes > filters.minutes + 10) return false;
-    if (
-      filters.location !== "either" &&
-      activity.location !== "either" &&
-      activity.location !== filters.location
-    ) {
-      return false;
-    }
-    if (!energyCats.includes(activity.categoryId)) return false;
-    if (!filters.together && activity.supervisionRequired === "hands-on") return false;
-    if (filters.materials === "none" && activity.materials.length > 0) return false;
-    return true;
-  });
-  const pool =
-    soft.length > 0 ? soft : activities.filter((activity) => passesHard(activity, child));
-  return recommend(
-    {
-      ...child,
-      typicalMinutes: filters.minutes,
-      locationPreference: filters.location,
-      parentAvailable: filters.together || child.parentAvailable,
-      availableMaterials: filters.materials === "none" ? [] : child.availableMaterials,
-    },
-    pool.length ? pool : activities,
-    completions,
-  );
+): RecommendResult | null {
+  try {
+    const calm: Activity["categoryId"][] = ["think", "create", "deen", "nature"];
+    const active: Activity["categoryId"][] = ["move", "build"];
+    const energyCats = filters.energy === "calm" ? calm : active;
+    const soft = activities.filter((activity) => {
+      if (!passesHard(activity, child)) return false;
+      if (activity.durationMinutes > filters.minutes + 10) return false;
+      if (
+        filters.location !== "either" &&
+        activity.location !== "either" &&
+        activity.location !== filters.location
+      ) {
+        return false;
+      }
+      if (!energyCats.includes(activity.categoryId)) return false;
+      if (!filters.together && activity.supervisionRequired === "hands-on") return false;
+      if (filters.materials === "none" && activity.materials.length > 0) return false;
+      return true;
+    });
+    const pool =
+      soft.length > 0
+        ? soft
+        : activities.filter((activity) => passesHard(activity, child));
+    return recommend(
+      {
+        ...child,
+        typicalMinutes: filters.minutes,
+        locationPreference: filters.location,
+        parentAvailable: filters.together || child.parentAvailable,
+        availableMaterials: filters.materials === "none" ? [] : child.availableMaterials,
+      },
+      pool.length ? pool : activities,
+      completions,
+    );
+  } catch (error) {
+    if (isNoSafeActivity(error)) return null;
+    throw error;
+  }
 }
 
 export function recommendBored(

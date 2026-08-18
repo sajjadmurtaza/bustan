@@ -37,8 +37,14 @@ export function celebrationMessageKey(
   activityId?: string,
 ): CelebrationMessageKey {
   if (activityId === "nature-grow-bean") return "lookItGrew";
-  if (activityId === "build-cardboard-bridge") return "youBuiltIt";
+  if (activityId === "build-cardboard-bridge") return "yourBridgeHeld";
+  if (activityId === "think-match-pairs" || activityId?.includes("match")) {
+    return "youFoundAMatch";
+  }
+  if (activityId === "nature-cloud-watch") return "youFoundACloud";
   if (tone === "kind") return "thatWasKind";
+  if (tone === "move") return "youMadeIt";
+  if (tone === "think") return "youPutThemInOrder";
   if (tone === "calm") return "youDidIt";
   if (tone === "garden") return "lookItGrew";
   return "youDidIt";

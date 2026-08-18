@@ -34,7 +34,15 @@
     "settings": "Ajustes",
     "activeChild": "Niño activo: {name}",
     "activeChildLabel": "Niño activo",
-    "familyMenu": "Family"
+    "familyMenu": "Familia",
+    "help": "Ayuda",
+    "more": "Más",
+    "menu": "Menú de padres",
+    "startChild": "Empezar modo niño",
+    "startChildNamed": "Empezar el Bustan de {name}",
+    "backToChild": "Volver al modo niño",
+    "childAge": " · {age} años",
+    "switchChild": "Cambiar de niño"
   },
   "home": {
     "eyebrow": "Compañero familiar",
@@ -98,11 +106,11 @@
     "level": "Nivel {level}",
     "loading": "Cargando el jardín…",
     "stage": {
-      "not_explored": "Not explored yet",
-      "just_beginning": "Just beginning",
-      "growing": "Growing",
-      "practicing": "Practicing",
-      "confident": "Confident"
+      "not_explored": "Aún no explorado",
+      "just_beginning": "Recién empezando",
+      "growing": "Creciendo",
+      "practicing": "Practicando",
+      "confident": "Con confianza"
     }
   },
   "settings": {
@@ -117,15 +125,24 @@
     "sound": "Permitir sonidos suaves",
     "voice": "Permitir más adelante indicaciones habladas",
     "voiceHelp": "Usa el idioma de la familia. Las misiones siguen si no hay voz.",
-    "ambientSound": "Soft world sounds",
-    "muteAll": "Mute all child audio",
+    "ambientSound": "Sonidos suaves del mundo",
+    "muteAll": "Silenciar todo el audio infantil",
     "highContrast": "Mayor contraste",
     "largerText": "Texto más grande para el niño",
     "screenTime": "Recordatorio suave de tiempo de pantalla (minutos, opcional)",
     "pin": "Establecer o cambiar el PIN de 4 dígitos",
     "savePin": "Guardar PIN",
     "logout": "Cerrar la sesión de este dispositivo",
-    "childAudio": "Child audio"
+    "childAudio": "Audio infantil",
+    "unmuteAll": "Volver a oír al niño",
+    "hearSample": "Oír voz de muestra",
+    "sampleLine": "¡Vamos!",
+    "speechRate": "Velocidad de voz",
+    "rateNormal": "Media",
+    "rateSlower": "Más lenta",
+    "soundHelp": "Sonidos suaves al tocar y al acertar.",
+    "ambientHelp": "Pájaros, agua y sonidos tranquilos.",
+    "muteHelp": "Apaga todo el audio infantil."
   },
   "marketing": {
     "forParents": "Para padres",
@@ -144,25 +161,33 @@
     "gardenGrows": "El jardín de su hijo crece con él",
     "gardenGrowsBody": "Los pasos pequeños crecen hasta algo hermoso. Los días perdidos nunca reinician el progreso.",
     "childMode": "Empieza la aventura de {name}",
-    "startFamily": "Start Your Family",
-    "parentSpace": "Parent Space",
-    "howTitle": "How Bustan works",
+    "startFamily": "Empieza tu familia",
+    "parentSpace": "Espacio de padres",
+    "howTitle": "Cómo funciona Bustan",
+    "howLead": "Cinco minutos en la pantalla. Luego el mundo real. Luego el jardín lo recuerda.",
     "how": {
-      "see": "See",
-      "try": "Try",
-      "outside": "Go outside",
-      "back": "Come back",
-      "grow": "Watch Bustan grow"
+      "see": "Ver",
+      "try": "Probar",
+      "outside": "Salir",
+      "back": "Volver",
+      "grow": "Ver crecer Bustan"
     },
-    "exampleTitle": "A real activity",
-    "exampleJourney": "{title}: a short picture game, then the real thing at home, then your garden remembers it.",
-    "trustTitle": "Built for families",
+    "howBody": {
+      "see": "Un personaje muestra un juego ilustrado breve — sin vídeo largo.",
+      "try": "El niño toca, arrastra o copia un movimiento. Un siguiente paso claro.",
+      "outside": "Dejan la pantalla y hacen la misión de verdad — plantar, saltar, construir o ayudar.",
+      "back": "Al volver pueden contar cómo se sintió. Opcional, sin presión.",
+      "grow": "Una planta, un dibujo o un puente se queda en su Bustan. Los días perdidos no lo borran."
+    },
+    "exampleTitle": "Una actividad de verdad",
+    "exampleJourney": "{title}: un juego ilustrado breve, luego lo real en casa, y el jardín lo recuerda.",
+    "trustTitle": "Hecho para familias",
     "trust": {
-      "noAds": "No ads",
-      "noProfiles": "No public profiles",
-      "noStreaks": "No streak pressure",
-      "parent": "Parent controlled",
-      "realWorld": "Real-world first"
+      "noAds": "Sin anuncios",
+      "noProfiles": "Sin perfiles públicos",
+      "noStreaks": "Sin presión de rachas",
+      "parent": "Controlado por los padres",
+      "realWorld": "Primero el mundo real"
     }
   },
   "recommend": {
@@ -200,5 +225,87 @@
     "deen": "Deen",
     "quran": "Vínculo con el Qur'an",
     "independence": "Independencia"
+  },
+  "footer": {
+    "help": "Ayuda",
+    "questions": "Preguntas frecuentes",
+    "privacy": "Privacidad",
+    "about": "Acerca de"
+  },
+  "help": {
+    "title": "Ayuda y preguntas",
+    "lead": "Respuestas cortas para padres. El niño ve Inicio, Oír otra vez y Padres — no esta página.",
+    "commonTitle": "Preguntas frecuentes",
+    "categories": {
+      "getting-started": "Primeros pasos",
+      "child-mode": "Modo niño",
+      "real-world": "Actividades reales",
+      "parent-mode": "Modo padres",
+      "garden": "Jardín y progreso",
+      "language": "Idioma",
+      "voice": "Voz y sonido",
+      "accessibility": "Accesibilidad",
+      "pin": "PIN y bloqueo",
+      "islamic": "Contenido islámico",
+      "privacy": [
+        "¿Dónde están nuestros datos?",
+        "Esta demo guarda la familia en este aparato. No envíes notas privadas a voces en la nube."
+      ],
+      "troubleshooting": "Problemas"
+    },
+    "topics": {
+      "how-works": {
+        "q": "¿Cómo funciona Bustan?",
+        "a": "Un juego corto inicia una misión real. El niño deja la pantalla y luego puede celebrar."
+      },
+      "why-leave": {
+        "q": "¿Por qué Bustan manda a mi hijo fuera?",
+        "a": "Bustan usa un juego corto para iniciar una misión real. Salir de la pantalla es parte del producto, no una interrupción."
+      },
+      "garden-grow": {
+        "q": "¿Cómo crece el jardín?",
+        "a": "Las misiones reales completadas dejan recuerdos visibles: el frijol es planta, un dibujo aparece, un puente queda, crecen flores."
+      },
+      "how-voice": {
+        "q": "¿Cómo funcionan las voces?",
+        "a": "El idioma del niño sale de tu elección. Se puede oír otra vez. Puedes apagar la narración. Se puede jugar sin sonido."
+      },
+      "change-language": {
+        "q": "¿Cómo cambio el idioma?",
+        "a": "Abre Ajustes y elige el idioma familiar. El modo niño sigue ese idioma, no la ubicación."
+      },
+      "enter-parent": {
+        "q": "¿Cómo entro al modo padres?",
+        "a": "Toca Padres en el modo niño y escribe el PIN o resuelve la suma."
+      },
+      "start-child": {
+        "q": "¿Cómo vuelvo al modo niño?",
+        "a": "Usa Empezar el Bustan del niño en cada página de padres. No hace falta el botón Atrás."
+      },
+      "pin-lock": {
+        "q": "¿Para qué es el PIN?",
+        "a": "Mantiene el modo padres cerrado para que un niño no cambie idioma, voz o familia."
+      },
+      "spoken-prompts": {
+        "q": "¿Qué son las consignas habladas?",
+        "a": "Bustan lee instrucciones cortas. Toca Oír otra vez. Las misiones siguen sin voz."
+      },
+      "mute-audio": {
+        "q": "¿Cómo silencio todo?",
+        "a": "En Ajustes, Silenciar todo apaga narración, toques y sonidos del mundo."
+      },
+      "islamic-content": {
+        "q": "¿Cómo es el contenido islámico?",
+        "a": "Las actividades pueden incluir fuentes revisadas. La voz normal no recita el Corán."
+      },
+      "privacy": {
+        "q": "¿Dónde están nuestros datos?",
+        "a": "Esta demo guarda la familia en este aparato. No envíes notas privadas a voces en la nube."
+      },
+      "stuck": {
+        "q": "La pantalla se trabó. ¿Qué hago?",
+        "a": "Ve a Inicio en modo niño: la misión sigue. En padres, el mismo menú. Luego abre Ayuda."
+      }
+    }
   }
 }

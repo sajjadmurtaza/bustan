@@ -5,7 +5,7 @@ import { seedFamily } from "./helpers/seed";
 test("parent home is reachable by keyboard through the header", async ({ page }) => {
   await seedFamily(page);
   await page.goto(L("/parents/home"));
-  await page.getByRole("link", { name: "Bustan" }).focus();
+  await page.getByRole("link", { name: "Bustan", exact: true }).focus();
   await page.keyboard.press("Tab");
   await expect(page.getByRole("link", { name: "Home" })).toBeFocused();
   await page.keyboard.press("Enter");
