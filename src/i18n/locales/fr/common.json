@@ -1,0 +1,136 @@
+{
+  "brand": "Bustan",
+  "home": "Accueil",
+  "parents": "Parents",
+  "loading": "Chargement…",
+  "tryAgain": "Réessayer",
+  "continue": "Continuer",
+  "back": "Retour",
+  "language": "Langue",
+  "minutes": "{count, plural, one {# minute} other {# minutes}}",
+  "minutesShort": "{count} min",
+  "minutesPlus": "60+ min",
+  "categories": {
+    "think": {
+      "label": "Réfléchir et résoudre",
+      "short": "Réfléchir",
+      "place": "Cabane à penser",
+      "growth": "La cabane devient plus solide.",
+      "verb": "Réfléchir"
+    },
+    "build": {
+      "label": "Construire et fabriquer",
+      "short": "Construire",
+      "place": "Atelier de l'inventeur",
+      "growth": "De nouveaux outils apparaissent dans l'atelier.",
+      "verb": "Construire"
+    },
+    "nature": {
+      "label": "Explorer la création",
+      "short": "Pousser",
+      "place": "Jardin de la création",
+      "growth": "Oiseaux et plantes visitent le jardin.",
+      "verb": "Pousser"
+    },
+    "move": {
+      "label": "Bouger et grandir",
+      "short": "Bouger",
+      "place": "Terrain d'aventure",
+      "growth": "Le sentier et la rivière s'étoffent.",
+      "verb": "Bouger"
+    },
+    "create": {
+      "label": "Créer et imaginer",
+      "short": "Dessiner",
+      "place": "Studio d'imagination",
+      "growth": "Le studio se remplit de couleurs.",
+      "verb": "Dessiner"
+    },
+    "deen": {
+      "label": "Deen et caractère",
+      "short": "Aider",
+      "place": "Jardin Deen",
+      "growth": "Des lanternes éclairent le jardin paisible.",
+      "verb": "Aider"
+    }
+  },
+  "characters": {
+    "noor": {
+      "name": "Noor",
+      "role": "exploratrice et guide de la pensée"
+    },
+    "samir": {
+      "name": "Samir",
+      "role": "bâtisseur et réparateur"
+    },
+    "lina": {
+      "name": "Lina",
+      "role": "exploratrice de la nature"
+    },
+    "hana": {
+      "name": "Hana",
+      "role": "artiste et conteuse"
+    },
+    "zayd": {
+      "name": "Zayd",
+      "role": "ami du mouvement"
+    },
+    "amina": {
+      "name": "Amina",
+      "role": "compagne du caractère"
+    },
+    "misk": {
+      "name": "Misk",
+      "role": "petit oiseau ami"
+    }
+  },
+  "involvement": {
+    "child-try": "L'enfant peut essayer",
+    "better-together": "Mieux ensemble",
+    "supervision": "Surveillance d'un parent",
+    "family": "Mission familiale"
+  },
+  "location": {
+    "indoor": "Intérieur",
+    "outdoor": "Extérieur",
+    "either": "Intérieur ou extérieur",
+    "mostlyIndoor": "Surtout à l'intérieur",
+    "mostlyOutdoor": "Surtout à l'extérieur"
+  },
+  "world": {
+    "river": "Ondulations de la rivière",
+    "rock": "Un rocher tranquille",
+    "leaf": "Une feuille",
+    "cloud": "Un nuage qui passe",
+    "treehouse": "Cabane à penser",
+    "deenLanterns": "Lanternes du jardin Deen",
+    "workshop": "Atelier de l'inventeur",
+    "creationGarden": "Jardin de la création",
+    "creationGardenGrew": "Jardin de la création, ton plant de haricot pousse",
+    "studio": "Studio d'imagination",
+    "playground": "Terrain d'aventure",
+    "greeting": "Assalamu alaikum, {name}",
+    "framedDrawing": "Ton dessin, encadré dans l'atelier",
+    "goIn": "Entrer",
+    "flower": "Une fleur",
+    "bird": "Un oiseau",
+    "miskHop": "Misk vole vers un autre perchoir"
+  },
+  "errors": {
+    "genericTitle": "Quelque chose s'est mal passé",
+    "genericBody": "Tu peux réessayer, ou rentrer à la maison.",
+    "notFoundTitle": "Misk a pris le mauvais chemin !",
+    "notFoundBody": "Rentrons à la maison.",
+    "childTrailTitle": "On réessaie.",
+    "childTrailBody": "On peut rentrer.",
+    "returnHome": "Retour à la maison",
+    "goHome": "Aller à la maison",
+    "missingChild": "Il nous faut un enfant actif avant de commencer cette mission.",
+    "missingMission": "Cette mission n'est pas dans le jardin.",
+    "missingAdventure": "Cette aventure n'est pas dans le jardin.",
+    "missingPlace": "Cet endroit ne fait pas partie de ce jardin.",
+    "missingReflect": "Cette réflexion ne peut s'ouvrir sans un enfant et une vraie mission.",
+    "backToWorld": "Retour au monde",
+    "tryAgain": "Réessayer"
+  }
+}

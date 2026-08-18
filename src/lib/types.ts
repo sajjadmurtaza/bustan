@@ -12,7 +12,17 @@ export type MissionStatus =
   "not_started" | "digital_demo" | "away" | "ready_to_reflect" | "completed";
 export type CharacterId = "noor" | "samir" | "lina" | "hana" | "zayd" | "amina" | "misk";
 export type CharacterState =
-  "idle" | "wave" | "point" | "think" | "celebrate" | "build" | "plant" | "draw" | "move";
+  | "idle"
+  | "wave"
+  | "point"
+  | "think"
+  | "encourage"
+  | "happy"
+  | "celebrate"
+  | "build"
+  | "plant"
+  | "draw"
+  | "move";
 
 export type DigitalDemoKind =
   | "plant-bean"
@@ -50,6 +60,8 @@ export type IslamicConnection = {
 export type Activity = {
   id: string;
   title: string;
+  /** Short action language for Child Mode. Parent Mode uses `title`. */
+  childTitle: string;
   description: string;
   categoryId: CategoryId;
   ageMin: number;
@@ -138,12 +150,14 @@ export type AccessibilitySettings = {
   reducedMotion: boolean;
   sound: boolean;
   voice: boolean;
+  ambientSound: boolean;
   highContrast: boolean;
   textScale: "normal" | "large";
 };
 
 export type SettingsState = {
   parentPin: string | null;
+  preferredLocale: import("@/i18n/config").SupportedLocale | null;
   accessibility: AccessibilitySettings;
   screenTimeReminderMinutes: number | null;
 };

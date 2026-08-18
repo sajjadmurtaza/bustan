@@ -1,0 +1,8 @@
+{
+  "pinDigits": "يجب أن يكون رمز PIN من 4 أرقام.",
+  "activityNotFound": "لم يُعثر على النشاط {id}.",
+  "invalidTransition": "لا يمكن نقل مهمة من {from} إلى {to}.",
+  "unapprovedIslamic": "وضع الطفل لا يعرض إلا المحتوى الإسلامي المعتمد.",
+  "noSafeActivity": "لا نشاط آمن يطابق عمر هذا الطفل وإعدادات السلامة.",
+  "useApp": "يجب استخدام useApp داخل AppProvider"
+}

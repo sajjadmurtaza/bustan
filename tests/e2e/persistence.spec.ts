@@ -1,14 +1,15 @@
 import { expect, test } from "@playwright/test";
-import { STORAGE_KEY, seedFamily } from "./helpers/seed";
+import { L } from "./helpers/i18n";
+import { seedFamily, STORAGE_KEY } from "./helpers/seed";
 
 test("settings persist after reload", async ({ page }) => {
   await seedFamily(page);
-  await page.goto("/parents/settings");
+  await page.goto(L("/parents/settings"));
   await page.getByLabel("Reduce animation").check();
-  await page.getByLabel("Allow gentle sounds").uncheck();
+  await page.getByLabel("Sound effects").uncheck();
   await page.reload();
   await expect(page.getByLabel("Reduce animation")).toBeChecked();
-  await expect(page.getByLabel("Allow gentle sounds")).not.toBeChecked();
+  await expect(page.getByLabel("Sound effects")).not.toBeChecked();
 });
 
 test("malformed localStorage does not crash the homepage", async ({ page }) => {
@@ -17,7 +18,7 @@ test("malformed localStorage does not crash the homepage", async ({ page }) => {
   }, STORAGE_KEY);
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
-  await page.goto("/");
+  await page.goto(L("/"));
   await expect(page.getByRole("heading", { name: /grow curious/i })).toBeVisible();
   expect(errors).toEqual([]);
 });
@@ -34,10 +35,10 @@ test("switching children keeps completions separate", async ({ page }) => {
       { id: "done_3", childId: "child_1", activityId: "think-pattern-blocks" },
     ],
   });
-  await page.goto("/child/garden");
-  await expect(page.getByText(/growing level 1/i).first()).toBeVisible();
-  await page.goto("/parents/home");
+  await page.goto(L("/child/garden"));
+  await expect(page.getByText(/look! it grew/i).first()).toBeVisible();
+  await page.goto(L("/parents/home"));
   await page.getByLabel("Active child").selectOption({ label: "Yusuf" });
-  await page.goto("/child/garden");
-  await expect(page.getByText(/growing level 0/i).first()).toBeVisible();
+  await page.goto(L("/child/garden"));
+  await expect(page.getByText(/nothing grew yet/i).first()).toBeVisible();
 });

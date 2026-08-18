@@ -1,0 +1,8 @@
+{
+  "pinDigits": "El PIN debe tener 4 dígitos.",
+  "activityNotFound": "No se encontró la actividad {id}.",
+  "invalidTransition": "No se puede mover una misión de {from} a {to}.",
+  "unapprovedIslamic": "El modo niño solo puede mostrar contenido islámico aprobado.",
+  "noSafeActivity": "Ninguna actividad segura coincide con la edad y los ajustes de seguridad de este niño.",
+  "useApp": "useApp debe usarse dentro de AppProvider"
+}

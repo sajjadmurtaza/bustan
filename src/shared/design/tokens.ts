@@ -2,22 +2,63 @@ export const motion = {
   duration: {
     fast: 0.18,
     normal: 0.35,
-    celebration: 1.8,
+    pop: 0.28,
+    wiggle: 0.42,
+    celebration: 1.6,
     ambient: 18,
+    attention: 0.7,
+  },
+  spring: {
+    snap: { type: "spring" as const, stiffness: 420, damping: 28 },
+    lift: { type: "spring" as const, stiffness: 260, damping: 22 },
+    return: { type: "spring" as const, stiffness: 320, damping: 26 },
   },
 } as const;
 
 export const touchTarget = {
   minimum: 48,
   childPrimary: 64,
+  childHuge: 88,
+  dropForgiveness: 48,
+  magneticRadius: 96,
 } as const;
 
 export const radius = {
   card: "1.6rem",
   childButton: "999px",
+  playObject: "1.8rem",
+  speech: "1.6rem",
+} as const;
+
+export const childScale = {
+  characterGuide: 120,
+  characterHint: 88,
+  icon: 56,
+  speechMax: "20rem",
+} as const;
+
+export const childIdle = {
+  level1Ms: 4000,
+  level2Ms: 7000,
+  level3Ms: 11000,
+  hintAfterMisses: 2,
+} as const;
+
+export const childColor = {
+  background: "#FFF9ED",
+  text: "#263238",
+  action: "#FF786B",
+  think: "#FFD84D",
+  build: "#FFA94D",
+  nature: "#72D572",
+  move: "#59C7F2",
+  create: "#A98BEF",
+  deen: "#F58BB5",
 } as const;
 
 export const zIndex = {
   header: 20,
+  dragged: 40,
   modal: 50,
+  celebration: 45,
 } as const;

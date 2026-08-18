@@ -190,10 +190,12 @@ export const QA_PROFILES: Record<QaProfileId, LocalStore> = {
     },
     settings: {
       parentPin: "1357",
+      preferredLocale: "en",
       accessibility: {
         reducedMotion: false,
         sound: false,
         voice: false,
+        ambientSound: false,
         highContrast: false,
         textScale: "normal",
       },

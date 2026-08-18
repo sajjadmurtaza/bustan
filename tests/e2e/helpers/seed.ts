@@ -21,6 +21,7 @@ export type SeedOptions = {
     childId: string;
     activityId: string;
     completedAt?: string;
+    drawingDataUrl?: string;
   }>;
   reducedMotion?: boolean;
   sound?: boolean;
@@ -77,14 +78,17 @@ export function familyStore(options: SeedOptions = {}) {
         activityId: item.activityId,
         completedAt: item.completedAt ?? "2026-08-17T00:00:00.000Z",
         outcome: "completed",
+        drawingDataUrl: item.drawingDataUrl,
       })),
     },
     settings: {
       parentPin: options.pin ?? null,
+      preferredLocale: "en",
       accessibility: {
         reducedMotion: options.reducedMotion ?? false,
         sound: options.sound ?? false,
         voice: false,
+        ambientSound: false,
         highContrast: false,
         textScale: "normal",
       },

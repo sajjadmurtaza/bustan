@@ -1,0 +1,8 @@
+{
+  "pinDigits": "PIN چار ہندسوں کا ہونا چاہیے۔",
+  "activityNotFound": "سرگرمی {id} نہیں ملی۔",
+  "invalidTransition": "مشن کو {from} سے {to} نہیں لے جایا جا سکتا۔",
+  "unapprovedIslamic": "بچے کا موڈ صرف منظور شدہ اسلامی مواد دکھا سکتا ہے۔",
+  "noSafeActivity": "اس بچے کی عمر اور حفاظتی ترتیبات سے کوئی محفوظ سرگرمی نہیں ملتی۔",
+  "useApp": "useApp کو AppProvider کے اندر استعمال کرنا چاہیے"
+}

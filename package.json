@@ -21,12 +21,14 @@
     "test:e2e:prod": "CI=1 playwright test",
     "validate:seed": "tsx --tsconfig tsconfig.json scripts/validate-seed-data.ts",
     "validate:islamic-content": "tsx --tsconfig tsconfig.json scripts/check-islamic-content.ts",
-    "verify": "npm run format:check && npm run lint && npm run typecheck && npm run test:coverage && npm run validate:seed && npm run validate:islamic-content && npm run build",
+    "validate:i18n": "tsx --tsconfig tsconfig.json scripts/validate-i18n.ts",
+    "verify": "npm run format:check && npm run lint && npm run typecheck && npm run test:coverage && npm run validate:seed && npm run validate:islamic-content && npm run validate:i18n && npm run build",
     "verify:full": "npm run verify && npm run test:e2e"
   },
   "dependencies": {
     "framer-motion": "^13.1.0",
     "next": "16.3.1",
+    "next-intl": "^4.13.7",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "zod": "^4.4.3"

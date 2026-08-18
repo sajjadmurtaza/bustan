@@ -24,19 +24,19 @@ npm run build
 CI=1 npx playwright test
 ```
 
-| Check                      | Result                                                                              |
-| -------------------------- | ----------------------------------------------------------------------------------- |
-| `npm ci`                   | Passed (424 packages)                                                               |
-| Format                     | Passed                                                                              |
-| Lint                       | Passed, zero warnings                                                               |
-| TypeScript                 | Passed                                                                              |
-| Unit tests                 | **71 passed**                                                                       |
-| Coverage                   | 87.5% statements / 91.21% lines on measured modules (thresholds 70/60/70/70)        |
-| Seed validation            | 36 activities valid                                                                 |
-| Islamic content validation | Passed                                                                              |
-| Production build           | Passed                                                                              |
+| Check                      | Result                                                                               |
+| -------------------------- | ------------------------------------------------------------------------------------ |
+| `npm ci`                   | Passed (424 packages)                                                                |
+| Format                     | Passed                                                                               |
+| Lint                       | Passed, zero warnings                                                                |
+| TypeScript                 | Passed                                                                               |
+| Unit tests                 | **71 passed**                                                                        |
+| Coverage                   | 87.5% statements / 91.21% lines on measured modules (thresholds 70/60/70/70)         |
+| Seed validation            | 36 activities valid                                                                  |
+| Islamic content validation | Passed                                                                               |
+| Production build           | Passed                                                                               |
 | Production E2E (`CI=1`)    | Prior suite 54 passed; this Pre-QA pass re-ran `tests/e2e/pre-qa.spec.ts` (5 passed) |
-| Dev-server homepage E2E    | Ran separately with `npm run dev` via Playwright `webServer`                        |
+| Dev-server homepage E2E    | Ran separately with `npm run dev` via Playwright `webServer`                         |
 
 ## Browser profiles actually used
 

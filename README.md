@@ -1,49 +1,58 @@
 # Bustan
 
-A Muslim childhood growth companion: a short illustrated session that sends children into a real-world mission, then grows a garden from what they actually did.
+A local-first companion for Muslim families. Children ages 3–8 spend a few minutes in an illustrated world, then leave the screen to do something real. Completing a mission can grow their garden. Missed days never reset it.
 
-## Why it exists
+**See → Touch → React → Discover → Succeed → Celebrate → Do it for real**
 
-Most children’s products keep them watching. Bustan does the opposite.
+Use Bustan when you want a short on-screen warm-up that sends a child into a real activity — not another thing to watch.
 
-**See → Think → Do → Explore → Reflect → Grow**
+## How a day works
 
-About five minutes on screen, then a practical activity with family, then an optional reflection. The garden never dies because a child was away.
+The child should not type URLs or learn menus. After a parent creates a family in this browser, the loop is automatic:
 
-## Product principles
-
-- Real-world learning over screen time
-- Progressive, age-safe challenges
-- Islamic values when they fit naturally, never invented rulings
-- Parent-child connection
-- Non-addictive design: no streaks, loot, rankings, or FOMO
-- Privacy: nickname-only, local-first, no child ads
-
-## Technology
-
-Next.js App Router, React, TypeScript, Tailwind CSS, Framer Motion, Zod, Vitest, Playwright. Persistence is local-first.
-
-## Architecture
-
-```text
-UI
- ↓
-Features
- ↓
-Domain / use cases
- ↓
-Repository interfaces
- ↓
-LocalStorage adapter (versioned + validated)
+```mermaid
+flowchart LR
+  W["Child world"] --> Y["YES!"]
+  Y --> P["Picture play"]
+  P --> R["Now YOU try!"]
+  R --> D["Go do it"]
+  D --> B["I'm Back!"]
+  B --> F["Faces + draw"]
+  F --> G["Look! It grew!"]
+  G --> W
 ```
 
-A later Supabase adapter can replace storage without rewriting recommendation, garden, or mission rules. See [docs/architecture.md](docs/architecture.md).
+| When                                 | What you see                                      | What to do                                                         |
+| ------------------------------------ | ------------------------------------------------- | ------------------------------------------------------------------ |
+| First visit to the child world       | “Hi {name}!” and **Grow a bean!**                 | Tap **YES!**                                                       |
+| Coming back mid-mission              | The same mission card (bean says **Keep Growing!**) | Tap **YES!** — it resumes the step they left                       |
+| During picture play                  | A picture, a short line, a speaker                | Touch what you see. Tap the speaker to hear it again               |
+| Play just finished                   | **You did it!** then **Now YOU try!**             | Tap **Now YOU try!**                                               |
+| Ready to leave the screen            | 3 materials and 3 steps                           | Tap **Go do it!** (bean: **Go grow your bean!**)                   |
+| Doing the real thing                 | A quiet waiting screen                            | Put the device down and do it                                      |
+| After a short wait                   | **I'm Back!**                                     | Tap when you return                                                |
+| After “I'm Back!”                    | **How was it?** plus **Draw it!**                 | Pick a face, draw, tap **Look! It grew!**                          |
+| Left mid-drawing                     | Resume card                                       | **YES!** opens the same drawing screen                             |
+| Want another place (ages 6–8)        | **Explore**                                       | Tap a place on the map, then a mission                             |
+| Child is restless (ages 6–8)         | **I'm Bored!**                                    | Pick a vibe; Bustan offers one mission                             |
+| See the garden                       | **My Garden**                                     | Tap it anytime from the child world                                |
+| Parent needs settings or the library | **Parents** in the child header                   | Enter the 4-digit PIN, or answer the math question if no PIN       |
 
-## Getting started
+The house icon always returns to the child world.
 
-Requires Node 20+ and npm 10+ (the lockfile is committed).
+### First-visit play vs later missions
 
-From a clean checkout:
+| Mission              | Child title          | How they usually get there                         |
+| -------------------- | -------------------- | -------------------------------------------------- |
+| Grow a Bean          | **Grow a bean!**     | First **YES!**                                     |
+| Find the Biggest     | **Find the Biggest!** | Think place on the map, or a later recommendation |
+| Build a Bridge       | **Build a bridge!**  | Build place on the map, or a later recommendation |
+
+Other catalog missions use the same loop. Some still have a simpler on-screen step.
+
+## Set up a family (parents first)
+
+Requires Node 20+ and npm 10+. Run from the repo root. No environment variables are required. See `.env.example`.
 
 ```bash
 npm ci
@@ -51,11 +60,74 @@ npm run verify
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open [http://localhost:3000](http://localhost:3000). You land on `/en`.
 
-No environment variables are required. See `.env.example`.
+Child Mode opens only after a parent account and a child profile exist **in this browser**.
 
-In development only, a **QA tools** control can load deterministic family fixtures (profiles A–H), reset local state, or simulate old/corrupt storage. It is not shown in production.
+```mermaid
+flowchart TD
+  A["Homepage /en"] --> B{"Child already on this device?"}
+  B -->|No| C["Start Your Family"]
+  B -->|Yes| D["Start {name}'s Adventure"]
+  C --> E["For parents"]
+  E --> F{"Account on this device?"}
+  F -->|No| G["Create account<br/>email + password 6+"]
+  F -->|Yes| H["Log in"]
+  G --> I["Create a child profile"]
+  H --> J{"Child profile exists?"}
+  J -->|No| I
+  J -->|Yes| K["Parent home"]
+  I --> L["Create adventure world"]
+  L --> M["Child world"]
+  K --> N["Start {name}'s adventure"]
+  N --> M
+  D --> M
+```
+
+**First time on this browser**
+
+1. Homepage → green **Start Your Family** (or header **For Parents**).
+2. Keep **Create account**, enter email and a password of 6+ characters, **Continue**.
+3. **Create a child profile**: nickname (required), age 3–8, interests, time, place. Optional 4-digit PIN.
+4. **Create adventure world** → illustrated child world → **YES!**.
+
+**Already signed up on this browser**
+
+1. Homepage → **For Parents** → **Log in** (this device holds one parent account).
+2. **Continue** → parent home if a child exists.
+3. **Start {name}'s adventure**, or homepage **Start {name}'s Adventure**.
+
+A private window has no family yet — use the first-time path.
+
+### Parent screens after setup
+
+| You want                         | Where                                      |
+| -------------------------------- | ------------------------------------------ |
+| Start the child’s world          | Parent home → **Start {name}'s adventure** |
+| Language, voice, motion, PIN     | Parent **Settings**                        |
+| Browse all 36 activities         | Parent **Library**                         |
+| A one-off “right now” suggestion | Parent **Right now**                       |
+
+Spoken prompts follow the family language in Settings. Play still works if speech is off.
+
+## Child Mode
+
+Age changes the UX, not just the wording:
+
+| Band             | Ages | What changes                                                                 |
+| ---------------- | ---- | ---------------------------------------------------------------------------- |
+| Little Explorer  | 3–5  | Larger type and targets, one primary action, visual-first play               |
+| Growing Explorer | 6–8  | More choices, slot words, **Explore** and **I'm Bored!**, slower idle hints |
+
+Give a child the device without explaining the UI. Observation notes: [docs/child-play-test.md](docs/child-play-test.md).
+
+## Locales
+
+Routes are locale-prefixed. Opening `/` sends you to a locale path such as `/en`. English is the default when the browser language is not one of the eleven below.
+
+Supported: English, Arabic, Urdu, Japanese, German, French, Hindi, Bengali, Turkish, Spanish, Indonesian. Arabic and Urdu are RTL.
+
+Change language in Parent Settings. Rules and glossary: [docs/localization.md](docs/localization.md).
 
 ## Quality commands
 
@@ -65,51 +137,70 @@ npm run typecheck
 npm run test:coverage
 npm run validate:seed
 npm run validate:islamic-content
+npm run validate:i18n
 npm run test:e2e
 npm run test:e2e:prod
 npm run verify
 npm run verify:full
 ```
 
-Runtime QA notes live in [docs/qa-checklist.md](docs/qa-checklist.md), the Pre-QA gate in [docs/pre-qa-readiness.md](docs/pre-qa-readiness.md), and the dated [docs/qa-report.md](docs/qa-report.md).
+For child demos that match production (no QA panel), use `npm run build && npm run start`.
 
-`/child/away` recovers to the active child's away mission, or explains that none is waiting. The mission-specific screen remains `/child/mission/[id]/away`.
+In `npm run dev` only, **QA tools** sits bottom-right on parent and marketing pages (hidden on every `/child` route). It can load family fixtures A–H (profile B is Lina, age 5), reset local state, or simulate old storage.
 
-## Testing philosophy
+QA notes: [docs/qa-checklist.md](docs/qa-checklist.md), [docs/pre-qa-readiness.md](docs/pre-qa-readiness.md), [docs/qa-report.md](docs/qa-report.md).
 
-Domain rules are pure functions with behavioral tests. Storage is validated and migrated. Playwright covers the homepage smoke path. Accessibility is part of Child and Parent UI (labels, buttons, reduced motion, contrast).
+`/en/child/away` recovers to the active child's away mission, or explains that none is waiting. The mission screen is `/en/child/mission/[id]/away`.
+
+## Architecture
+
+```text
+UI (src/app/[locale])
+ ↓
+Screens / play components
+ ↓
+Domain (mission, garden, recommend, child-play)
+ ↓
+Repositories
+ ↓
+localStorage (Zod-validated, schema v4, key bustan.local.v1)
+```
+
+A later Supabase adapter can replace storage without rewriting recommendation, garden, or mission rules. See [docs/architecture.md](docs/architecture.md).
 
 ## Project structure
 
-- `src/app` — Next.js routes
-- `src/domains` — business rules, seeds, use cases
-- `src/shared` — errors, clock, tokens, storage helpers, test factories
-- `src/config` — routes, feature flags, env
-- `docs/decisions` — architecture decision records
+- `src/app/[locale]` — App Router pages
+- `src/i18n` — locales, routing, fonts
+- `src/domains` — business rules, including `child-play` (age band + play machines)
+- `src/components/child/play` — reusable child interactions
+- `src/shared` — tokens, storage schema, test factories
+- `src/config` — routes, flags, env
+- `docs/decisions` — ADRs
 
-## Accessibility
+## Testing
 
-Parents can reduce motion, raise contrast, and enlarge text. Child Mode uses large targets and real buttons. Reduced motion keeps a complete static world.
+Domain rules are pure functions with Vitest. Storage is migrated and validated. Playwright covers mission flow, persistence, reduced motion, and locale paths (`/en/...`).
+
+## Accessibility and audio
+
+Parents can reduce motion, raise contrast, enlarge text, and mute spoken prompts or sound effects. Child Mode uses large targets and real buttons. Reduced motion still completes the loop. Audio is never required to understand a task.
 
 ## Privacy
 
-Child data stays in this browser. There are no public profiles, no chat, and no advertising identifiers.
+Child data stays in this browser (`localStorage`). Nickname only. No public profiles, child chat, or ads.
 
-## Islamic content safety
+## Islamic content
 
 Child Mode shows Islamic copy only when `contentReviewStatus === "approved"` and sources are present. CI runs `npm run validate:islamic-content`.
 
-## Architecture decisions
-
-See [docs/decisions](docs/decisions).
-
 ## Roadmap
 
-**Implemented:** local parent/child modes, living world, 36 activities, mission state machine, garden, reflection, parent dashboard, Give us something to do, validation, CI.
+**In the repo now:** parent/child modes, living world, 36 activities, mission machine, garden, reflection, i18n + RTL, Little/Growing Explorer, picture-first play for bean / sizes / bridge, QA fixtures, CI.
 
-**Planned:** Supabase auth, printable cards, Ramadan world, longer projects, audible sound, native WebKit/Firefox CI.
+**Next:** raise the other digital demos to the same quality, human-review non-English activity copy, optional recorded narration, Supabase auth.
 
-**Future:** ages 4–12 tracks, offline kits, teacher accounts.
+**Later:** printable cards, Ramadan world, teacher accounts.
 
 ## Contributing
 
@@ -118,4 +209,3 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## License
 
 MIT. See [LICENSE](LICENSE).
-# bustan

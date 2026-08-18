@@ -20,6 +20,7 @@ export function createActivity(overrides: Partial<Activity> = {}): Activity {
   return {
     id: "activity-test-001",
     title: "Test mission",
+    childTitle: "Try it!",
     description: "A safe indoor test.",
     categoryId: "think",
     ageMin: 5,

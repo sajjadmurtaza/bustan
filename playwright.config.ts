@@ -3,6 +3,8 @@ import { defineConfig, devices } from "@playwright/test";
 const critical =
   /.*(parent-onboarding|mission-flow|garden-permanence|reduced-motion|routes-smoke).*\.spec\.ts/;
 
+const port = process.env.PORT ?? "3000";
+
 export default defineConfig({
   testDir: "tests/e2e",
   fullyParallel: true,
@@ -10,7 +12,7 @@ export default defineConfig({
   retries: 0,
   reporter: process.env.CI ? [["github"], ["html", { open: "never" }]] : "list",
   use: {
-    baseURL: "http://localhost:3000",
+    baseURL: `http://localhost:${port}`,
     trace: "retain-on-failure",
     screenshot: "only-on-failure",
     video: "retain-on-failure",
@@ -46,8 +48,9 @@ export default defineConfig({
   ],
   webServer: {
     command: process.env.CI ? "npm run start" : "npm run dev",
-    url: "http://localhost:3000",
+    url: `http://localhost:${port}`,
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,
+    env: { PORT: port },
   },
 });

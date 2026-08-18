@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { L } from "./helpers/i18n";
 import { seedFamily } from "./helpers/seed";
 
 test("garden growth survives reload and a later date", async ({ page }) => {
@@ -24,8 +25,8 @@ test("garden growth survives reload and a later date", async ({ page }) => {
       },
     ],
   });
-  await page.goto("/child/garden");
-  await expect(page.getByText(/growing level 1/i).first()).toBeVisible();
+  await page.goto(L("/child/garden"));
+  await expect(page.getByText(/look! it grew/i).first()).toBeVisible();
   await page.reload();
-  await expect(page.getByText(/growing level 1/i).first()).toBeVisible();
+  await expect(page.getByText(/look! it grew/i).first()).toBeVisible();
 });

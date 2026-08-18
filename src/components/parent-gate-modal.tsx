@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslations } from "next-intl";
 import { useMemo, useState } from "react";
 import { parentGate, type GateChallenge } from "@/domains/settings/parent-gate";
 
@@ -7,13 +8,14 @@ export function ParentGateModal({
   open,
   onClose,
   onSuccess,
-  title = "Parent check",
+  title,
 }: {
   open: boolean;
   onClose: () => void;
   onSuccess: () => void;
   title?: string;
 }) {
+  const t = useTranslations("child.gate");
   const challenge = useMemo<GateChallenge | null>(
     () => (open ? parentGate.challenge() : null),
     [open],
@@ -45,12 +47,12 @@ export function ParentGateModal({
           id="parent-gate-title"
           className="font-[family-name:var(--font-display)] text-2xl font-extrabold"
         >
-          {title}
+          {title ?? t("title")}
         </h2>
         <p className="mt-2 text-navy/80">
           {challenge.type === "pin"
-            ? "Enter the 4-digit parent PIN."
-            : challenge.question}
+            ? t("pinPrompt")
+            : t("mathPrompt", { a: challenge.a, b: challenge.b })}
         </p>
         <input
           className="mt-4 w-full rounded-2xl border border-navy/15 bg-white px-4 py-3 text-lg"
@@ -58,7 +60,7 @@ export function ParentGateModal({
           autoFocus
           value={value}
           onChange={(e) => setValue(e.target.value)}
-          aria-label={challenge.type === "pin" ? "Parent PIN" : "Answer"}
+          aria-label={challenge.type === "pin" ? t("pinLabel") : t("answerLabel")}
         />
         {error && <p className="mt-2 text-coral">{error}</p>}
         <div className="mt-6 flex gap-3">
@@ -71,11 +73,11 @@ export function ParentGateModal({
                 setError("");
                 onSuccess();
               } else {
-                setError("Let's try again, gently.");
+                setError(t("retry"));
               }
             }}
           >
-            Continue
+            {t("continue")}
           </button>
           <button
             type="button"
@@ -86,7 +88,7 @@ export function ParentGateModal({
               onClose();
             }}
           >
-            Back
+            {t("back")}
           </button>
         </div>
       </div>

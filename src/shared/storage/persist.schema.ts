@@ -1,11 +1,12 @@
 import { z } from "zod";
 
-export const CURRENT_SCHEMA_VERSION = 2;
+export const CURRENT_SCHEMA_VERSION = 4;
 
 export const AccessibilitySchema = z.object({
   reducedMotion: z.boolean(),
   sound: z.boolean(),
   voice: z.boolean(),
+  ambientSound: z.boolean(),
   highContrast: z.boolean(),
   textScale: z.enum(["normal", "large"]),
 });
@@ -13,7 +14,7 @@ export const AccessibilitySchema = z.object({
 export const ChildSchema = z.object({
   id: z.string().min(1),
   nickname: z.string().min(1),
-  age: z.number().int().min(4).max(12),
+  age: z.number().int().min(3).max(12),
   avatar: z.object({
     skin: z.string(),
     hair: z.string(),

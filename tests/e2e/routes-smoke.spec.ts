@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { L } from "./helpers/i18n";
 import { noHorizontalOverflow, seedFamily } from "./helpers/seed";
 
 const parentRoutes = [
@@ -23,7 +24,7 @@ const childRoutes = [
 
 test("homepage stays readable at 320px width", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 568 });
-  await page.goto("/");
+  await page.goto(L("/"));
   await expect(page.getByRole("heading", { name: /grow curious/i })).toBeVisible();
   expect(await noHorizontalOverflow(page)).toBe(true);
 });
@@ -31,9 +32,9 @@ test("homepage stays readable at 320px width", async ({ page }) => {
 test("public routes load without page errors", async ({ page }) => {
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
-  await page.goto("/");
+  await page.goto(L("/"));
   await expect(page.getByRole("heading", { name: /grow curious/i })).toBeVisible();
-  await page.goto("/parents");
+  await page.goto(L("/parents"));
   await expect(page.getByRole("heading", { name: /for parents/i })).toBeVisible();
   expect(errors).toEqual([]);
 });
@@ -50,7 +51,7 @@ test("parent and child primary routes load from seeded state", async ({ page }) 
   });
 
   for (const route of [...parentRoutes, ...childRoutes]) {
-    await page.goto(route);
+    await page.goto(L(route));
     await expect(page.locator("body")).toBeVisible();
     await expect(page.getByText(/something went wrong/i)).toHaveCount(0);
     expect(await noHorizontalOverflow(page)).toBe(true);
@@ -60,7 +61,7 @@ test("parent and child primary routes load from seeded state", async ({ page }) 
 
 test("safe parent navigation links resolve", async ({ page }) => {
   await seedFamily(page);
-  await page.goto("/parents/home");
+  await page.goto(L("/parents/home"));
   await page.getByRole("navigation").getByRole("link", { name: "Library" }).click();
   await expect(page).toHaveURL(/\/parents\/activities/);
   await page

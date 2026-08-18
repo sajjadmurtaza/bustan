@@ -24,14 +24,7 @@ export const reflectionService = {
         item.completedAt >= (startedAt ?? ""),
     );
     if (already && mission?.lastActiveMissionId === input.activityId) {
-      if (mission.missionStatus !== "completed") {
-        if (mission.missionStatus === "away") {
-          missionService.setStatus(input.childId, "ready_to_reflect");
-        }
-        if (missionService.get(input.childId).missionStatus !== "completed") {
-          missionService.setStatus(input.childId, "completed");
-        }
-      }
+      missionService.complete(input.childId);
       return already;
     }
     const completion: Completion = {
@@ -44,13 +37,7 @@ export const reflectionService = {
       completions: [...progress.completions, completion],
     });
     if (progress.missions[input.childId]?.lastActiveMissionId === input.activityId) {
-      const status = progress.missions[input.childId]?.missionStatus;
-      if (status === "away") {
-        missionService.setStatus(input.childId, "ready_to_reflect");
-      }
-      if (status !== "completed") {
-        missionService.setStatus(input.childId, "completed");
-      }
+      missionService.complete(input.childId);
     }
     return completion;
   },

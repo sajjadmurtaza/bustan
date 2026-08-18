@@ -1,0 +1,188 @@
+{
+  "loadingWorld": "Membuka duniamu…",
+  "loadingPath": "Mencari jalan…",
+  "loadingGarden": "Mencari tamanmu…",
+  "home": {
+    "welcome": "Hai {name}!",
+    "firstQuestion": "Mau coba ini?",
+    "yes": "YA!",
+    "todaysAdventure": "Tumbuhkan kacang",
+    "continueAdventure": "Terus tumbuh!",
+    "bored": "Aku bosan!",
+    "greetings": {
+      "grew": "Lihat! Tumbuh!",
+      "explore": "Mau coba ini?",
+      "misk": "Misk menemukan sesuatu!",
+      "changed": "Lihat! Tumbuh!",
+      "challenge": "Mau coba ini?"
+    },
+    "explore": "Jelajah",
+    "myGarden": "Kebunku",
+    "keepGrowing": "Terus tumbuh!"
+  },
+  "world": {
+    "tapPlace": "Masuk",
+    "framedDrawing": "Gambarmu"
+  },
+  "place": {
+    "questions": {
+      "think": "Pikir",
+      "build": "Bangun",
+      "nature": "Tumbuh",
+      "move": "Gerak",
+      "create": "Gambar",
+      "deen": "Bantu"
+    },
+    "another": "Satu lagi"
+  },
+  "mission": {
+    "helpSeed": "Bantu bijinya.",
+    "tryForReal": "Sekarang KAMU!",
+    "betterWithParent": "Lebih baik orang tua dekat.",
+    "startReal": "Sekarang KAMU!"
+  },
+  "demo": {
+    "predict": "Butuh apa?",
+    "predictVoice": "Biji kecil ini butuh apa?",
+    "yesWater": "Ya! Air!",
+    "yesSoil": "Ya! Tanah!",
+    "yesSun": "Ya! Matahari!",
+    "hearAgain": "Dengar lagi",
+    "bean": "Temukan bijinya.",
+    "soil": "Taruh di sini.",
+    "water": "Sekarang beri air.",
+    "sun": "Cari cahaya.",
+    "done": "Sekarang bisa tumbuh.",
+    "waterChoice": "Air",
+    "soilChoice": "Tanah",
+    "sunChoice": "Matahari",
+    "addBean": "Tambahkan kacang",
+    "addSoil": "Tambahkan tanah",
+    "addWater": "Tambahkan air",
+    "bringSun": "Bawa matahari",
+    "iHaveAnIdea": "Ayo!",
+    "stronger": "Mana yang lebih kuat?",
+    "addPiece": "Tambah potongan",
+    "testIt": "Coba",
+    "findPair": "Cari pasangannya.",
+    "notice": "Apa yang kamu lihat?",
+    "stand": "Berdiri",
+    "reach": "Raih",
+    "step": "Langkah",
+    "balance": "Keseimbangan",
+    "rest": "Istirahat",
+    "leaf": "daun",
+    "moon": "bulan",
+    "bridgeVoice": "Bangun jembatan kuat!",
+    "leftBook": "Buku kiri",
+    "rightBook": "Buku kanan",
+    "plank": "Papan kayu",
+    "testCoin": "Uji dengan koin",
+    "bridgeHeld": "Kuat!"
+  },
+  "play": {
+    "prompt": "Biggest to smallest",
+    "findBiggest": "Cari yang terbesar.",
+    "nowOrder": "Now in order!",
+    "lookAgain": "Hmm… coba lagi.",
+    "dropHere": "Taruh di sini!",
+    "youDidIt": "You did it!",
+    "comeAlong": "This way",
+    "objects": {
+      "large": "Big tree",
+      "medium": "Medium bush",
+      "small": "Little sprout"
+    },
+    "slots": {
+      "big": "Biggest place",
+      "mid": "Middle place",
+      "tiny": "Smallest place"
+    },
+    "found": {
+      "large": "Kamu menemukan yang terbesar!",
+      "medium": "Itu di sini.",
+      "small": "The little one is last."
+    }
+  },
+  "grow": {
+    "look": "Lihat! Tumbuh!",
+    "tapPlant": "New plant in the garden",
+    "seeWorld": "See the world"
+  },
+  "away": {
+    "finished": "Sekarang KAMU!",
+    "begins": "Sekarang KAMU!",
+    "notice": "Pergi dan coba!",
+    "find": "Temukan",
+    "noMaterials": "Kamu dan orang tua",
+    "closeScreen": "Pergi dan coba!",
+    "imBack": "Aku sudah kembali!",
+    "nowYou": "Sekarang KAMU!",
+    "do": "Do",
+    "ready": "Pergi dan coba!",
+    "startMine": "Pergi dan coba!",
+    "waiting": "Misk is waiting.",
+    "goDoIt": "Pergi dan coba!",
+    "goGrowBean": "Pergi tanam kacangmu!"
+  },
+  "reflect": {
+    "discover": "Bagaimana rasanya?",
+    "whatHappened": "Bagaimana rasanya?",
+    "loved": "Suka sekali",
+    "okay": "Bagus",
+    "hard": "Sulit",
+    "draw": "Gambarlah!",
+    "sentence": "Satu kalimat, kalau mau",
+    "didIt": "Aku sudah mengerjakannya",
+    "notThisTime": "Tidak kali ini",
+    "grow": "Lihat! Tumbuh!",
+    "growing": "Sedang tumbuh…",
+    "parentNotes": "Catatan orang tua",
+    "parentHint": "Biarkan anak mencoba dulu. Tanyakan apa yang mereka pikirkan sebelum membantu.",
+    "tooEasy": "Terlalu mudah",
+    "goodLevel": "Tingkat yang pas",
+    "tooDifficult": "Terlalu sulit",
+    "independent": "Mandiri",
+    "lotsOfHelp": "Butuh banyak bantuan",
+    "prepEasy": "Persiapan mudah",
+    "prepOkay": "Usaha sedang",
+    "prepHeavy": "Lebih banyak usaha",
+    "wouldRepeat": "Kami akan mengulang ini",
+    "privateNote": "Catatan pribadi orang tua",
+    "parentFeedback": "Masukan orang tua",
+    "erase": "Hapus",
+    "undo": "Urungkan",
+    "clear": "Bersihkan",
+    "color": "Warna {hex}",
+    "howWasIt": "Bagaimana rasanya?",
+    "drawIt": "Gambarlah!"
+  },
+  "garden": {
+    "title": "Lihat! Tumbuh!",
+    "empty": "Belum ada yang tumbuh.",
+    "level": "Tingkat tumbuh {level}"
+  },
+  "bored": {
+    "prompt": "Kamu mau apa?",
+    "build": "Bangun",
+    "find": "Pikir",
+    "move": "Lari",
+    "help": "Bantu",
+    "create": "Seni",
+    "explore": "Ke luar",
+    "title": "Kamu mau apa?",
+    "run": "Lari",
+    "art": "Seni",
+    "outside": "Ke luar"
+  },
+  "gate": {
+    "title": "Pemeriksaan orang tua",
+    "pinPrompt": "Masukkan PIN orang tua 4 digit.",
+    "mathPrompt": "Berapa {a} + {b}?",
+    "pinLabel": "PIN orang tua",
+    "answerLabel": "Jawaban",
+    "retry": "Ayo coba lagi, pelan-pelan.",
+    "continue": "Lanjut",
+    "back": "Kembali"
+  }
+}

@@ -41,6 +41,43 @@ describe("storage migrations", () => {
     });
     expect(migrated.family.children[0]?.nickname).toBe("Yusuf");
     expect(migrated.family.children[0]?.locationPreference).toBe("either");
+    expect(migrated.settings.accessibility.sound).toBe(true);
+    expect(migrated.settings.accessibility.voice).toBe(true);
+  });
+
+  it("turns on spoken prompts when upgrading stores that defaulted them off", () => {
+    const migrated = migrateStore({
+      schemaVersion: 3,
+      settings: {
+        accessibility: {
+          reducedMotion: false,
+          sound: false,
+          voice: false,
+          ambientSound: false,
+          highContrast: false,
+          textScale: "normal",
+        },
+      },
+    });
+    expect(migrated.settings.accessibility.voice).toBe(true);
+    expect(migrated.settings.accessibility.sound).toBe(true);
+  });
+
+  it("keeps an explicit mute after the audio default upgrade", () => {
+    const migrated = migrateStore({
+      schemaVersion: CURRENT_SCHEMA_VERSION,
+      settings: {
+        accessibility: {
+          reducedMotion: false,
+          sound: false,
+          voice: false,
+          ambientSound: false,
+          highContrast: false,
+          textScale: "normal",
+        },
+      },
+    });
+    expect(migrated.settings.accessibility.voice).toBe(false);
     expect(migrated.settings.accessibility.sound).toBe(false);
   });
 

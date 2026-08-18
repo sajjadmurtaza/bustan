@@ -1,9 +1,10 @@
 import { expect, test } from "@playwright/test";
+import { L } from "./helpers/i18n";
 import { seedFamily } from "./helpers/seed";
 
 test("parents see review status on a real seeded Islamic activity", async ({ page }) => {
   await seedFamily(page);
-  await page.goto("/parents/activities/nature-grow-bean");
+  await page.goto(L("/parents/activities/nature-grow-bean"));
   await expect(
     page.getByRole("heading", { name: /grow your first bean/i }),
   ).toBeVisible();
@@ -19,7 +20,7 @@ test("child mission does not show draft Islamic copy", async ({ page }) => {
       status: "digital_demo",
     },
   });
-  await page.goto("/child/mission/nature-shadow-sundial");
+  await page.goto(L("/child/mission/nature-shadow-sundial"));
   await expect(page.getByText(/draft/i)).toHaveCount(0);
   await expect(page.getByText(/under_review/i)).toHaveCount(0);
 });

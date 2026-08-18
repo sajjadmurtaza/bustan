@@ -15,6 +15,9 @@ for (const activity of ACTIVITIES) {
     errors.push(`${activity.id || "(missing)"} has an unstable id`);
   }
   if (!activity.title.trim()) errors.push(`${activity.id} is missing a title`);
+  if (!activity.childTitle.trim()) {
+    errors.push(`${activity.id} is missing a child title`);
+  }
   if (!CATEGORY_IDS.includes(activity.categoryId)) {
     errors.push(`${activity.id} has invalid garden category`);
   }

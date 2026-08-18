@@ -1,0 +1,131 @@
+import { readFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { ACTIVITIES } from "../src/domains/activities/seed";
+import {
+  LOCALE_CONFIG,
+  SUPPORTED_LOCALES,
+  type SupportedLocale,
+} from "../src/i18n/config";
+import { MESSAGE_NAMESPACES } from "../src/i18n/load-messages";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const errors: string[] = [];
+
+function load(locale: SupportedLocale, ns: string): unknown {
+  const file = join(root, "src/i18n/locales", locale, `${ns}.json`);
+  try {
+    return JSON.parse(readFileSync(file, "utf8"));
+  } catch (error) {
+    errors.push(
+      `${locale}/${ns}.json: ${error instanceof Error ? error.message : error}`,
+    );
+    return {};
+  }
+}
+
+function keys(value: unknown, prefix = ""): string[] {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return [prefix];
+  return Object.entries(value as Record<string, unknown>).flatMap(([key, child]) =>
+    keys(child, prefix ? `${prefix}.${key}` : key),
+  );
+}
+
+function placeholders(value: unknown): string[] {
+  if (typeof value === "string") {
+    return [...value.matchAll(/\{([a-zA-Z]+)/g)].flatMap((match) =>
+      match[1] ? [match[1]] : [],
+    );
+  }
+  if (Array.isArray(value)) return value.flatMap(placeholders);
+  if (value && typeof value === "object") {
+    return Object.values(value).flatMap(placeholders);
+  }
+  return [];
+}
+
+function emptyLeaves(value: unknown, prefix = ""): string[] {
+  if (typeof value === "string") return value.trim() ? [] : [prefix];
+  if (Array.isArray(value)) {
+    return value.flatMap((item, index) =>
+      typeof item === "string" && !item.trim() ? [`${prefix}[${index}]`] : [],
+    );
+  }
+  if (value && typeof value === "object") {
+    return Object.entries(value as Record<string, unknown>).flatMap(([key, child]) =>
+      emptyLeaves(child, prefix ? `${prefix}.${key}` : key),
+    );
+  }
+  return [];
+}
+
+const english = Object.fromEntries(MESSAGE_NAMESPACES.map((ns) => [ns, load("en", ns)]));
+
+for (const locale of SUPPORTED_LOCALES) {
+  const config = LOCALE_CONFIG[locale];
+  if (config.direction !== (locale === "ar" || locale === "ur" ? "rtl" : "ltr")) {
+    errors.push(`${locale}: unexpected direction ${config.direction}`);
+  }
+  for (const ns of MESSAGE_NAMESPACES) {
+    const actual = load(locale, ns);
+    const expected = new Set(keys(english[ns]));
+    const found = new Set(keys(actual));
+    for (const key of expected) {
+      if (!found.has(key)) errors.push(`${locale}/${ns}: missing ${key}`);
+    }
+    for (const key of found) {
+      if (!expected.has(key)) errors.push(`${locale}/${ns}: extra ${key}`);
+    }
+    for (const leaf of emptyLeaves(actual, `${locale}/${ns}`)) {
+      if (
+        !leaf.includes("quran") &&
+        !leaf.includes("hadith") &&
+        !leaf.includes("islamic")
+      ) {
+        errors.push(`empty: ${leaf}`);
+      }
+    }
+    const expectedPh = placeholders(english[ns]).sort().join(",");
+    const actualPh = placeholders(actual).sort().join(",");
+    if (expectedPh !== actualPh && ns !== "activities") {
+      errors.push(`${locale}/${ns}: interpolation tokens drifted from English`);
+    }
+  }
+
+  const activities = load(locale, "activities") as Record<string, unknown>;
+  for (const activity of ACTIVITIES) {
+    if (!activities[activity.id]) {
+      errors.push(`${locale}/activities: missing ${activity.id}`);
+    }
+  }
+}
+
+const coverage = SUPPORTED_LOCALES.map((locale) => {
+  const missing = errors.filter((item) => item.startsWith(`${locale}/`)).length;
+  return `${locale.padEnd(12)} ${missing === 0 ? "100%" : `gaps:${missing}`}`;
+});
+
+const leftoverEnglish = [
+  "I have an idea",
+  "Start my real adventure",
+  "Start real-world adventure",
+  "Today's Adventure",
+  "Growing level 0",
+];
+for (const locale of SUPPORTED_LOCALES) {
+  if (locale === "en") continue;
+  const child = JSON.stringify(load(locale, "child"));
+  for (const phrase of leftoverEnglish) {
+    if (child.includes(phrase)) {
+      errors.push(`${locale}/child: leftover English ${JSON.stringify(phrase)}`);
+    }
+  }
+}
+
+if (errors.length) {
+  console.error("i18n validation failed:\n" + errors.slice(0, 80).join("\n"));
+  if (errors.length > 80) console.error(`…and ${errors.length - 80} more`);
+  process.exit(1);
+}
+
+console.log("i18n validation passed.\n" + coverage.join("\n"));

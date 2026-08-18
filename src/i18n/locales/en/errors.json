@@ -1,0 +1,8 @@
+{
+  "pinDigits": "PIN must be 4 digits.",
+  "activityNotFound": "Activity {id} was not found.",
+  "invalidTransition": "Cannot move a mission from {from} to {to}.",
+  "unapprovedIslamic": "Child Mode may only show approved Islamic content.",
+  "noSafeActivity": "No safe activity matches this child's age and safety settings.",
+  "useApp": "useApp must be used within AppProvider"
+}

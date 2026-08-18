@@ -3,6 +3,7 @@ import { InvalidMissionTransitionError } from "@/shared/errors/domain-error";
 import {
   canTransition,
   fromLegacyStatus,
+  applyMissionCommand,
   nextMissionState,
   resumePath,
 } from "./mission-machine";
@@ -21,7 +22,7 @@ describe("mission state machine", () => {
     expect(canTransition("not_started", "away")).toBe(false);
     expect(canTransition("digital_demo", "ready_to_reflect")).toBe(false);
     expect(canTransition("away", "completed")).toBe(false);
-    expect(canTransition("ready_to_reflect", "away")).toBe(false);
+    expect(canTransition("ready_to_reflect", "away")).toBe(true);
     expect(() => nextMissionState("digital_demo", "completed")).toThrow(
       InvalidMissionTransitionError,
     );
@@ -52,5 +53,18 @@ describe("mission state machine", () => {
     expect(fromLegacyStatus("reflect")).toBe("ready_to_reflect");
     expect(fromLegacyStatus("complete")).toBe("completed");
     expect(fromLegacyStatus(null)).toBe("not_started");
+  });
+
+  it("applies child events without exploding on repeats", () => {
+    expect(applyMissionCommand("not_started", "start_demo")).toBe("digital_demo");
+    expect(applyMissionCommand("digital_demo", "start_demo")).toBe("digital_demo");
+    expect(applyMissionCommand("digital_demo", "start_real_world")).toBe("away");
+    expect(applyMissionCommand("away", "start_real_world")).toBe("away");
+    expect(applyMissionCommand("away", "return")).toBe("ready_to_reflect");
+    expect(applyMissionCommand("ready_to_reflect", "return")).toBe("ready_to_reflect");
+    expect(applyMissionCommand("ready_to_reflect", "complete")).toBe("completed");
+    expect(applyMissionCommand("completed", "complete")).toBe("completed");
+    expect(applyMissionCommand("completed", "start_demo")).toBe("digital_demo");
+    expect(applyMissionCommand("ready_to_reflect", "start_real_world")).toBe("away");
   });
 });

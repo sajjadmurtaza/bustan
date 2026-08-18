@@ -1,0 +1,188 @@
+{
+  "loadingWorld": "世界を開いています…",
+  "loadingPath": "道を探しています…",
+  "loadingGarden": "庭を探しています…",
+  "home": {
+    "welcome": "{name}、こんにちは！",
+    "firstQuestion": "やってみる？",
+    "yes": "うん！",
+    "todaysAdventure": "まめをそだてる",
+    "continueAdventure": "そだちつづけて！",
+    "bored": "たいくつ！",
+    "greetings": {
+      "grew": "みて！そだったよ！",
+      "explore": "やってみる？",
+      "misk": "ミスクがみつけたよ！",
+      "changed": "みて！そだったよ！",
+      "challenge": "やってみる？"
+    },
+    "explore": "たんけん",
+    "myGarden": "わたしのにわ",
+    "keepGrowing": "そだちつづけて！"
+  },
+  "world": {
+    "tapPlace": "はいる",
+    "framedDrawing": "あなたのえ"
+  },
+  "place": {
+    "questions": {
+      "think": "かんがえる",
+      "build": "つくる",
+      "nature": "そだてる",
+      "move": "うごく",
+      "create": "かく",
+      "deen": "たすける"
+    },
+    "another": "もうひとつ"
+  },
+  "mission": {
+    "helpSeed": "種を助けてあげよう。",
+    "tryForReal": "こんどはきみ！",
+    "betterWithParent": "おとながそばにいると安心。",
+    "startReal": "こんどはきみ！"
+  },
+  "demo": {
+    "predict": "なにがいる？",
+    "predictVoice": "この小さな種に、なにがいるかな？",
+    "yesWater": "そうそう！水！",
+    "yesSoil": "そうそう！土！",
+    "yesSun": "そうそう！太陽！",
+    "hearAgain": "もういちど聞く",
+    "bean": "種を見つけよう。",
+    "soil": "ここに置く。",
+    "water": "みずをあげて。",
+    "sun": "ひかりをさがして。",
+    "done": "これからそだつよ。",
+    "waterChoice": "水",
+    "soilChoice": "土",
+    "sunChoice": "太陽",
+    "addBean": "豆を入れる",
+    "addSoil": "土を入れる",
+    "addWater": "水を入れる",
+    "bringSun": "太陽を連れてくる",
+    "iHaveAnIdea": "いくよ！",
+    "stronger": "どっちがつよい？",
+    "addPiece": "パーツを足す",
+    "testIt": "ためす",
+    "findPair": "ペアをさがして。",
+    "notice": "なにが見える？",
+    "stand": "立つ",
+    "reach": "のばす",
+    "step": "一歩",
+    "balance": "バランス",
+    "rest": "やすむ",
+    "leaf": "はっぱ",
+    "moon": "つき",
+    "bridgeVoice": "じょうぶな はしを つくろう!",
+    "leftBook": "ひだりの ほん",
+    "rightBook": "みぎの ほん",
+    "plank": "いた",
+    "testCoin": "コインで ためす",
+    "bridgeHeld": "もった!"
+  },
+  "play": {
+    "prompt": "Biggest to smallest",
+    "findBiggest": "いちばん大きいのを見つけて。",
+    "nowOrder": "Now in order!",
+    "lookAgain": "うーん…もう一度。",
+    "dropHere": "ここに置いて！",
+    "youDidIt": "You did it!",
+    "comeAlong": "This way",
+    "objects": {
+      "large": "Big tree",
+      "medium": "Medium bush",
+      "small": "Little sprout"
+    },
+    "slots": {
+      "big": "Biggest place",
+      "mid": "Middle place",
+      "tiny": "Smallest place"
+    },
+    "found": {
+      "large": "いちばん大きい！",
+      "medium": "これはここ。",
+      "small": "The little one is last."
+    }
+  },
+  "grow": {
+    "look": "みて！そだったよ！",
+    "tapPlant": "New plant in the garden",
+    "seeWorld": "See the world"
+  },
+  "away": {
+    "finished": "こんどはきみ！",
+    "begins": "こんどはきみ！",
+    "notice": "いってやってみよう！",
+    "find": "さがす",
+    "noMaterials": "きみとおとな",
+    "closeScreen": "いってやってみよう！",
+    "imBack": "もどってきたよ！",
+    "nowYou": "こんどはきみ！",
+    "do": "Do",
+    "ready": "いってやってみよう！",
+    "startMine": "いってやってみよう！",
+    "waiting": "Misk is waiting.",
+    "goDoIt": "いってやってみよう！",
+    "goGrowBean": "まめをそだてにいこう！"
+  },
+  "reflect": {
+    "discover": "どうだった？",
+    "whatHappened": "どうだった？",
+    "loved": "だいすき",
+    "okay": "いいね",
+    "hard": "むずかしい",
+    "draw": "かいてみよう！",
+    "sentence": "一文だけ、書きたければ",
+    "didIt": "できた",
+    "notThisTime": "こんかいはしない",
+    "grow": "みて！そだったよ！",
+    "growing": "育っています…",
+    "parentNotes": "保護者メモ",
+    "parentHint": "まずはお子さんにやらせて。助ける前に、どう思うか聞いてください。",
+    "tooEasy": "やさしすぎた",
+    "goodLevel": "ちょうどよい",
+    "tooDifficult": "むずかしすぎた",
+    "independent": "ひとりでできた",
+    "lotsOfHelp": "たくさん助けが必要だった",
+    "prepEasy": "準備はかんたんだった",
+    "prepOkay": "そこそこの手間",
+    "prepHeavy": "手間がかかった",
+    "wouldRepeat": "またやりたい",
+    "privateNote": "保護者の非公開メモ",
+    "parentFeedback": "保護者のフィードバック",
+    "erase": "消す",
+    "undo": "もどす",
+    "clear": "クリア",
+    "color": "色 {hex}",
+    "howWasIt": "どうだった？",
+    "drawIt": "かいてみよう！"
+  },
+  "garden": {
+    "title": "みて！そだったよ！",
+    "empty": "まだそだっていないよ。",
+    "level": "育ちのレベル {level}"
+  },
+  "bored": {
+    "prompt": "なにがしたい？",
+    "build": "つくる",
+    "find": "かんがえる",
+    "move": "はしる",
+    "help": "たすける",
+    "create": "え",
+    "explore": "そと",
+    "title": "なにがしたい？",
+    "run": "はしる",
+    "art": "え",
+    "outside": "そと"
+  },
+  "gate": {
+    "title": "保護者確認",
+    "pinPrompt": "4桁の保護者PINを入力してください。",
+    "mathPrompt": "{a} + {b} はいくつ？",
+    "pinLabel": "保護者PIN",
+    "answerLabel": "答え",
+    "retry": "やさしく、もう一度やってみましょう。",
+    "continue": "つづける",
+    "back": "もどる"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "brand": "Bustan",
+  "home": "होम",
+  "parents": "अभिभावक",
+  "loading": "लोड हो रहा है…",
+  "tryAgain": "फिर कोशिश करें",
+  "continue": "जारी रखें",
+  "back": "वापस",
+  "language": "भाषा",
+  "minutes": "{count, plural, one {# मिनट} other {# मिनट}}",
+  "minutesShort": "{count} मि",
+  "minutesPlus": "60+ मि",
+  "categories": {
+    "think": {
+      "label": "सोचो और सुलझाओ",
+      "short": "सोचो",
+      "place": "सोच का ट्रीहाउस",
+      "growth": "ट्रीहाउस और मज़बूत होता है।",
+      "verb": "सोचो"
+    },
+    "build": {
+      "label": "बनाओ और तैयार करो",
+      "short": "बनाओ",
+      "place": "आविष्कारक की वर्कशॉप",
+      "growth": "वर्कशॉप में नए औज़ार दिखते हैं।",
+      "verb": "बनाओ"
+    },
+    "nature": {
+      "label": "सृष्टि की खोज",
+      "short": "उगाओ",
+      "place": "सृष्टि का बगीचा",
+      "growth": "पक्षी और पौधे बगीचे में आते हैं।",
+      "verb": "उगाओ"
+    },
+    "move": {
+      "label": "हिलो और बढ़ो",
+      "short": "हिलो",
+      "place": "रोमांच का मैदान",
+      "growth": "रास्ता और नदी और भरपूर हो जाते हैं।",
+      "verb": "हिलो"
+    },
+    "create": {
+      "label": "रचो और कल्पना करो",
+      "short": "चित्र",
+      "place": "कल्पना का स्टूडियो",
+      "growth": "स्टूडियो रंगों से भर जाता है।",
+      "verb": "चित्र"
+    },
+    "deen": {
+      "label": "Deen और चरित्र",
+      "short": "मदद",
+      "place": "Deen का बगीचा",
+      "growth": "लालटेन शांत बगीचे को रोशन करती हैं।",
+      "verb": "मदद"
+    }
+  },
+  "characters": {
+    "noor": {
+      "name": "Noor",
+      "role": "खोजकर्ता और सोच की मार्गदर्शिका"
+    },
+    "samir": {
+      "name": "Samir",
+      "role": "बनाने वाला और ठीक करने वाला"
+    },
+    "lina": {
+      "name": "Lina",
+      "role": "प्रकृति की खोजकर्ता"
+    },
+    "hana": {
+      "name": "Hana",
+      "role": "कलाकार और कहानी सुनाने वाली"
+    },
+    "zayd": {
+      "name": "Zayd",
+      "role": "हलचल का दोस्त"
+    },
+    "amina": {
+      "name": "Amina",
+      "role": "चरित्र की साथी"
+    },
+    "misk": {
+      "name": "Misk",
+      "role": "छोटा पक्षी मित्र"
+    }
+  },
+  "involvement": {
+    "child-try": "बच्चा खुद आज़मा सकता है",
+    "better-together": "साथ में बेहतर",
+    "supervision": "अभिभावक की निगरानी",
+    "family": "परिवार का मिशन"
+  },
+  "location": {
+    "indoor": "घर के अंदर",
+    "outdoor": "बाहर",
+    "either": "घर के अंदर या बाहर",
+    "mostlyIndoor": "ज़्यादातर घर के अंदर",
+    "mostlyOutdoor": "ज़्यादातर बाहर"
+  },
+  "world": {
+    "river": "नदी की लहरें",
+    "rock": "एक शांत पत्थर",
+    "leaf": "एक पत्ता",
+    "cloud": "एक गुज़रता बादल",
+    "treehouse": "सोच का ट्रीहाउस",
+    "deenLanterns": "Deen के बगीचे की लालटेन",
+    "workshop": "आविष्कारक की वर्कशॉप",
+    "creationGarden": "सृष्टि का बगीचा",
+    "creationGardenGrew": "सृष्टि का बगीचा, तुम्हारा सेम का पौधा बढ़ रहा है",
+    "studio": "कल्पना का स्टूडियो",
+    "playground": "रोमांच का मैदान",
+    "greeting": "Assalamu alaikum, {name}",
+    "framedDrawing": "आपकी ड्राइंग, स्टूडियो के फ्रेम में",
+    "goIn": "अंदर जाओ",
+    "flower": "एक फूल",
+    "bird": "एक चिड़िया",
+    "miskHop": "मिस्क दूसरी डाल पर उड़ता है"
+  },
+  "errors": {
+    "genericTitle": "कुछ गलत हो गया",
+    "genericBody": "आप फिर कोशिश कर सकते हैं, या घर लौट सकते हैं।",
+    "notFoundTitle": "Misk गलत दिशा में उड़ गया!",
+    "notFoundBody": "चलो घर चलते हैं।",
+    "childTrailTitle": "फिर से कोशिश करें.",
+    "childTrailBody": "हम घर जा सकते हैं.",
+    "returnHome": "घर लौटें",
+    "goHome": "घर चलें",
+    "missingChild": "यह मिशन शुरू करने से पहले एक सक्रिय बच्चे की ज़रूरत है।",
+    "missingMission": "वह मिशन बगीचे में नहीं है।",
+    "missingAdventure": "वह रोमांच बगीचे में नहीं है।",
+    "missingPlace": "वह जगह इस बगीचे का हिस्सा नहीं है।",
+    "missingReflect": "यह चिंतन बच्चे और असली मिशन के बिना नहीं खुल सकता।",
+    "backToWorld": "दुनिया में वापस",
+    "tryAgain": "फिर से कोशिश करें"
+  }
+}

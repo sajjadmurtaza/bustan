@@ -1,8 +1,10 @@
 import { progressRepository } from "@/repositories/progress-repository";
 import {
+  applyMissionCommand,
   fromLegacyStatus,
   nextMissionState,
   resumePath,
+  type MissionCommand,
   type MissionLifecycle,
 } from "@/domains/missions/model/mission-machine";
 import { systemClock } from "@/shared/lib/clock";
@@ -40,12 +42,35 @@ export const missionService = {
     });
     return mission;
   },
+  apply(childId: string, command: MissionCommand, activityId?: string): ActiveMission {
+    const progress = progressRepository.get();
+    const current = progress.missions[childId] ?? emptyMission();
+    const from = fromLegacyStatus(current.missionStatus);
+    const next = applyMissionCommand(from, command);
+    if (
+      from === next &&
+      current.missionStatus === next &&
+      (!activityId || current.lastActiveMissionId === activityId)
+    ) {
+      return current;
+    }
+    const mission: ActiveMission = {
+      lastActiveMissionId: activityId ?? current.lastActiveMissionId,
+      missionStatus: next,
+      missionStartedAt: current.missionStartedAt ?? systemClock.now().toISOString(),
+    };
+    progressRepository.save({
+      ...progress,
+      missions: { ...progress.missions, [childId]: mission },
+    });
+    return mission;
+  },
   setStatus(childId: string, status: MissionLifecycle): ActiveMission {
     const progress = progressRepository.get();
     const current = progress.missions[childId] ?? emptyMission();
     const from = fromLegacyStatus(current.missionStatus);
-    if (from === status) return current;
     const next = nextMissionState(from, status);
+    if (from === next && current.missionStatus === next) return current;
     const mission: ActiveMission = {
       ...current,
       lastActiveMissionId: current.lastActiveMissionId,
@@ -56,6 +81,18 @@ export const missionService = {
       missions: { ...progress.missions, [childId]: mission },
     });
     return mission;
+  },
+  beginRealWorld(childId: string, activityId: string): ActiveMission {
+    missionService.start(childId, activityId);
+    return missionService.apply(childId, "start_real_world", activityId);
+  },
+  returnFromAway(childId: string): ActiveMission {
+    return missionService.apply(childId, "return");
+  },
+  complete(childId: string): ActiveMission {
+    const from = fromLegacyStatus(missionService.get(childId).missionStatus);
+    if (from === "away") missionService.apply(childId, "return");
+    return missionService.apply(childId, "complete");
   },
   resumePath(childId: string): string | null {
     const mission = missionService.get(childId);

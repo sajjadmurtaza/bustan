@@ -1,0 +1,188 @@
+{
+  "loadingWorld": "তোমার পৃথিবী খুলছে…",
+  "loadingPath": "পথ খুঁজছি…",
+  "loadingGarden": "তোমার বাগান খুঁজছি…",
+  "home": {
+    "welcome": "হাই {name}!",
+    "firstQuestion": "এটা করবে?",
+    "yes": "হ্যাঁ!",
+    "todaysAdventure": "শিম গজাও",
+    "continueAdventure": "আরও বাড়াও!",
+    "bored": "বিরক্ত লাগছে!",
+    "greetings": {
+      "grew": "দেখো! বেড়েছে!",
+      "explore": "এটা করবে?",
+      "misk": "মিস্ক কিছু পেয়েছে!",
+      "changed": "দেখো! বেড়েছে!",
+      "challenge": "এটা করবে?"
+    },
+    "explore": "ঘোরা",
+    "myGarden": "আমার বাগান",
+    "keepGrowing": "আরও বাড়াও!"
+  },
+  "world": {
+    "tapPlace": "ঢুকো",
+    "framedDrawing": "তোমার ছবি"
+  },
+  "place": {
+    "questions": {
+      "think": "ভাবো",
+      "build": "বানাও",
+      "nature": "বাড়াও",
+      "move": "নাড়ো",
+      "create": "আঁকো",
+      "deen": "সাহায্য"
+    },
+    "another": "আরেকটা"
+  },
+  "mission": {
+    "helpSeed": "বীজকে সাহায্য করো।",
+    "tryForReal": "এবার তুমি!",
+    "betterWithParent": "বাবা-মা কাছে থাকলে ভালো.",
+    "startReal": "এবার তুমি!"
+  },
+  "demo": {
+    "predict": "এর কী দরকার?",
+    "predictVoice": "এই ছোট্ট বীজের কী দরকার?",
+    "yesWater": "হ্যাঁ! পানি!",
+    "yesSoil": "হ্যাঁ! মাটি!",
+    "yesSun": "হ্যাঁ! সূর্য!",
+    "hearAgain": "আবার শোনো",
+    "bean": "বীজ খুঁজে নাও।",
+    "soil": "এখানে রাখো.",
+    "water": "এখন জল দাও.",
+    "sun": "আলো খোঁজো.",
+    "done": "এখন বাড়তে পারে.",
+    "waterChoice": "পানি",
+    "soilChoice": "মাটি",
+    "sunChoice": "সূর্য",
+    "addBean": "শিম যোগ করো",
+    "addSoil": "মাটি যোগ করো",
+    "addWater": "পানি যোগ করো",
+    "bringSun": "সূর্য এনে দাও",
+    "iHaveAnIdea": "চলো!",
+    "stronger": "কোনটা শক্ত?",
+    "addPiece": "এক টুকরো দাও",
+    "testIt": "পরীক্ষা",
+    "findPair": "জোড়া খোঁজো.",
+    "notice": "কী দেখছ?",
+    "stand": "দাঁড়াও",
+    "reach": "হাত বাড়াও",
+    "step": "পা",
+    "balance": "ভারসাম্য",
+    "rest": "বিশ্রাম",
+    "leaf": "পাতা",
+    "moon": "চাঁদ",
+    "bridgeVoice": "মজবুত সেতু বানাও!",
+    "leftBook": "বাঁ দিকের বই",
+    "rightBook": "ডান দিকের বই",
+    "plank": "কাঠের তক্তা",
+    "testCoin": "কয়েন দিয়ে পরীক্ষা",
+    "bridgeHeld": "দাঁড়িয়েছে!"
+  },
+  "play": {
+    "prompt": "Biggest to smallest",
+    "findBiggest": "সবচেয়ে বড়টা খোঁজো.",
+    "nowOrder": "Now in order!",
+    "lookAgain": "হুম… আবার.",
+    "dropHere": "এখানে রাখো!",
+    "youDidIt": "You did it!",
+    "comeAlong": "This way",
+    "objects": {
+      "large": "Big tree",
+      "medium": "Medium bush",
+      "small": "Little sprout"
+    },
+    "slots": {
+      "big": "Biggest place",
+      "mid": "Middle place",
+      "tiny": "Smallest place"
+    },
+    "found": {
+      "large": "সবচেয়ে বড়টা পেয়েছ!",
+      "medium": "এটা এখানে.",
+      "small": "The little one is last."
+    }
+  },
+  "grow": {
+    "look": "দেখো! বেড়েছে!",
+    "tapPlant": "New plant in the garden",
+    "seeWorld": "See the world"
+  },
+  "away": {
+    "finished": "এবার তুমি!",
+    "begins": "এবার তুমি!",
+    "notice": "গিয়ে করো!",
+    "find": "খুঁজে নাও",
+    "noMaterials": "তুমি আর বাবা-মা",
+    "closeScreen": "গিয়ে করো!",
+    "imBack": "আমি ফিরে এসেছি!",
+    "nowYou": "এবার তুমি!",
+    "do": "Do",
+    "ready": "গিয়ে করো!",
+    "startMine": "গিয়ে করো!",
+    "waiting": "Misk is waiting.",
+    "goDoIt": "গিয়ে করো!",
+    "goGrowBean": "গেয়ে শিম গজাও!"
+  },
+  "reflect": {
+    "discover": "কেমন ছিল?",
+    "whatHappened": "কেমন ছিল?",
+    "loved": "খুব ভালো",
+    "okay": "ভালো",
+    "hard": "কঠিন",
+    "draw": "এঁকে দেখাও!",
+    "sentence": "একটি বাক্য, চাইলে",
+    "didIt": "আমি করেছি",
+    "notThisTime": "এইবার না",
+    "grow": "দেখো! বেড়েছে!",
+    "growing": "বাড়ছে…",
+    "parentNotes": "অভিভাবকের নোট",
+    "parentHint": "আগে সন্তানকে চেষ্টা করতে দিন। সাহায্যের আগে জিজ্ঞাসা করুন তারা কী ভাবছে।",
+    "tooEasy": "খুব সহজ",
+    "goodLevel": "ভালো স্তর",
+    "tooDifficult": "খুব কঠিন",
+    "independent": "স্বাধীন",
+    "lotsOfHelp": "অনেক সাহায্য লাগেছিল",
+    "prepEasy": "প্রস্তুতি সহজ ছিল",
+    "prepOkay": "মোটামুটি পরিশ্রম",
+    "prepHeavy": "বেশি পরিশ্রম লেগেছে",
+    "wouldRepeat": "আমরা এটি আবার করব",
+    "privateNote": "অভিভাবকের ব্যক্তিগত নোট",
+    "parentFeedback": "অভিভাবকের মতামত",
+    "erase": "মুছে ফেলো",
+    "undo": "আগের অবস্থা",
+    "clear": "খালি করো",
+    "color": "রঙ {hex}",
+    "howWasIt": "কেমন ছিল?",
+    "drawIt": "এঁকে দেখাও!"
+  },
+  "garden": {
+    "title": "দেখো! বেড়েছে!",
+    "empty": "এখনো কিছু গজায়নি.",
+    "level": "বাড়ার স্তর {level}"
+  },
+  "bored": {
+    "prompt": "কী চাও?",
+    "build": "বানাও",
+    "find": "ভাবো",
+    "move": "দৌড়াও",
+    "help": "সাহায্য",
+    "create": "আঁকো",
+    "explore": "বাইরে যাও",
+    "title": "কী চাও?",
+    "run": "দৌড়াও",
+    "art": "আঁকো",
+    "outside": "বাইরে যাও"
+  },
+  "gate": {
+    "title": "অভিভাবক যাচাই",
+    "pinPrompt": "৪ অঙ্কের অভিভাবক PIN লিখুন।",
+    "mathPrompt": "{a} + {b} কত?",
+    "pinLabel": "অভিভাবক PIN",
+    "answerLabel": "উত্তর",
+    "retry": "আস্তে করে, আবার চেষ্টা করি।",
+    "continue": "চালিয়ে যান",
+    "back": "ফিরে যান"
+  }
+}

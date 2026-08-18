@@ -1,0 +1,136 @@
+{
+  "brand": "Bustan",
+  "home": "হোম",
+  "parents": "অভিভাবক",
+  "loading": "লোড হচ্ছে…",
+  "tryAgain": "আবার চেষ্টা করুন",
+  "continue": "চালিয়ে যান",
+  "back": "ফিরে যান",
+  "language": "ভাষা",
+  "minutes": "{count, plural, one {# মিনিট} other {# মিনিট}}",
+  "minutesShort": "{count} মি",
+  "minutesPlus": "60+ মি",
+  "categories": {
+    "think": {
+      "label": "ভাবো ও সমাধান করো",
+      "short": "ভাবো",
+      "place": "ভাবনার ট্রিহাউস",
+      "growth": "ট্রিহাউস আরও মজবুত হয়।",
+      "verb": "ভাবো"
+    },
+    "build": {
+      "label": "বানাও ও তৈরি করো",
+      "short": "বানাও",
+      "place": "আবিষ্কারকের কর্মশালা",
+      "growth": "কর্মশালায় নতুন সরঞ্জাম দেখা যায়।",
+      "verb": "বানাও"
+    },
+    "nature": {
+      "label": "সৃষ্টি ঘুরে দেখো",
+      "short": "বাড়াও",
+      "place": "সৃষ্টির বাগান",
+      "growth": "পাখি ও গাছপালা বাগানে আসে।",
+      "verb": "বাড়াও"
+    },
+    "move": {
+      "label": "নাড়ো ও বেড়ে ওঠো",
+      "short": "নাড়ো",
+      "place": "অ্যাডভেঞ্চার খেলার মাঠ",
+      "growth": "পথ ও নদী আরও পূর্ণ হয়।",
+      "verb": "নাড়ো"
+    },
+    "create": {
+      "label": "সৃষ্টি করো ও কল্পনা করো",
+      "short": "আঁকো",
+      "place": "কল্পনার স্টুডিও",
+      "growth": "স্টুডিও রঙে ভরে ওঠে।",
+      "verb": "আঁকো"
+    },
+    "deen": {
+      "label": "Deen ও চরিত্র",
+      "short": "সাহায্য",
+      "place": "Deen-এর বাগান",
+      "growth": "লণ্ঠন শান্ত বাগান আলো করে।",
+      "verb": "সাহায্য"
+    }
+  },
+  "characters": {
+    "noor": {
+      "name": "Noor",
+      "role": "অভিযাত্রী ও ভাবনার পথপ্রদর্শক"
+    },
+    "samir": {
+      "name": "Samir",
+      "role": "গড়ার মানুষ ও মেরামতকারী"
+    },
+    "lina": {
+      "name": "Lina",
+      "role": "প্রকৃতির অভিযাত্রী"
+    },
+    "hana": {
+      "name": "Hana",
+      "role": "শিল্পী ও গল্পকথক"
+    },
+    "zayd": {
+      "name": "Zayd",
+      "role": "চলাচলের বন্ধু"
+    },
+    "amina": {
+      "name": "Amina",
+      "role": "চরিত্রের সঙ্গী"
+    },
+    "misk": {
+      "name": "Misk",
+      "role": "ছোট পাখি বন্ধু"
+    }
+  },
+  "involvement": {
+    "child-try": "শিশু নিজে চেষ্টা করতে পারে",
+    "better-together": "একসঙ্গে ভালো",
+    "supervision": "অভিভাবকের তত্ত্বাবধান",
+    "family": "পারিবারিক মিশন"
+  },
+  "location": {
+    "indoor": "ঘরের ভিতরে",
+    "outdoor": "বাইরে",
+    "either": "ঘরের ভিতরে বা বাইরে",
+    "mostlyIndoor": "বেশিরভাগ ঘরের ভিতরে",
+    "mostlyOutdoor": "বেশিরভাগ বাইরে"
+  },
+  "world": {
+    "river": "নদীর ঢেউ",
+    "rock": "একটি নিরব পাথর",
+    "leaf": "একটি পাতা",
+    "cloud": "একটি চলে যাওয়া মেঘ",
+    "treehouse": "ভাবনার ট্রিহাউস",
+    "deenLanterns": "Deen বাগানের লণ্ঠন",
+    "workshop": "আবিষ্কারকের কর্মশালা",
+    "creationGarden": "সৃষ্টির বাগান",
+    "creationGardenGrew": "সৃষ্টির বাগান, তোমার শিমের গাছ বাড়ছে",
+    "studio": "কল্পনার স্টুডিও",
+    "playground": "অ্যাডভেঞ্চার খেলার মাঠ",
+    "greeting": "Assalamu alaikum, {name}",
+    "framedDrawing": "তোমার ছবি, স্টুডিওর ফ্রেমে",
+    "goIn": "ঢুকো",
+    "flower": "একটি ফুল",
+    "bird": "একটি পাখি",
+    "miskHop": "মিস্ক অন্য ডালে ওড়ে"
+  },
+  "errors": {
+    "genericTitle": "কিছু ভুল হয়েছে",
+    "genericBody": "আবার চেষ্টা করতে পারো, অথবা বাড়ি ফিরতে পারো।",
+    "notFoundTitle": "Misk ভুল দিকে উড়ে গেছে!",
+    "notFoundBody": "চলো বাড়ি ফিরি।",
+    "childTrailTitle": "আবার চেষ্টা করি.",
+    "childTrailBody": "বাড়ি যেতে পারি.",
+    "returnHome": "বাড়ি ফিরুন",
+    "goHome": "বাড়ি যান",
+    "missingChild": "এই মিশন শুরুর আগে একটি সক্রিয় শিশু দরকার।",
+    "missingMission": "সেই মিশন বাগানে নেই।",
+    "missingAdventure": "সেই অ্যাডভেঞ্চার বাগানে নেই।",
+    "missingPlace": "সেই জায়গা এই বাগানের অংশ নয়।",
+    "missingReflect": "শিশু ও আসল মিশন ছাড়া এই চিন্তা খোলা যায় না।",
+    "backToWorld": "পৃথিবীতে ফিরে যান",
+    "tryAgain": "আবার চেষ্টা করুন"
+  }
+}

@@ -43,6 +43,45 @@ function involvementFrom(supervision: Activity["supervisionRequired"]): Involvem
   return "child-try";
 }
 
+const CHILD_TITLES: Record<string, string> = {
+  "think-count-spoons": "Find the Biggest!",
+  "think-memory-tray": "Look, then remember!",
+  "think-pattern-blocks": "Make a pattern!",
+  "think-shadow-shapes": "Find the shadow!",
+  "think-footstep-measure": "Step and count!",
+  "think-sort-laundry": "Sort the colors!",
+  "build-cardboard-bridge": "Build a bridge!",
+  "build-cup-phone": "Make a phone!",
+  "build-toy-car": "Make a car!",
+  "build-tape-book": "Fix the page!",
+  "build-tower-challenge": "Build it tall!",
+  "build-organize-drawer": "Tidy one drawer!",
+  "nature-grow-bean": "Grow a bean!",
+  "nature-cloud-watch": "Watch the clouds!",
+  "nature-leaf-detective": "Find a leaf!",
+  "nature-insect-sit": "Watch quietly!",
+  "nature-shadow-sundial": "Make a sundial!",
+  "nature-rock-collection": "Collect rocks!",
+  "move-obstacle": "Jump & Crawl!",
+  "move-balance-line": "Walk the line!",
+  "move-family-walk": "Let's walk!",
+  "move-tree-stretch": "Stretch tall!",
+  "move-ball-goal": "Kick the ball!",
+  "move-sock-river": "Jump the river!",
+  "create-thankful-drawing": "Draw thanks!",
+  "create-tiny-book": "Make a book!",
+  "create-sock-puppet": "Make a friend!",
+  "create-color-mix": "Mix colors!",
+  "create-helper-machine": "Invent a helper!",
+  "create-window-story": "Draw outside!",
+  "deen-gratitude-dua": "Say thank you!",
+  "deen-set-table": "Set the table!",
+  "deen-clean-space": "Clean a little!",
+  "deen-kindness-jar": "Fill the jar!",
+  "deen-salah-practice": "Practice quietly!",
+  "deen-share-snack": "Share a snack!",
+};
+
 function make(
   id: string,
   categoryId: CategoryId,
@@ -55,6 +94,7 @@ function make(
     | "toolRestrictions"
     | "involvement"
     | "preparation"
+    | "childTitle"
   > &
     Partial<
       Pick<
@@ -64,11 +104,13 @@ function make(
         | "toolRestrictions"
         | "involvement"
         | "preparation"
+        | "childTitle"
       >
     >,
 ): Activity {
   return {
     ...rest,
+    childTitle: rest.childTitle ?? CHILD_TITLES[id] ?? rest.title,
     allergyConsiderations: rest.allergyConsiderations ?? [],
     outdoorSafetyNotes: rest.outdoorSafetyNotes ?? [],
     toolRestrictions: rest.toolRestrictions ?? [],

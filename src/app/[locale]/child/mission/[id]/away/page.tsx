@@ -1,0 +1,158 @@
+"use client";
+
+import { useTranslations } from "next-intl";
+import { useParams } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
+import { useApp } from "@/components/app-provider";
+import { Character } from "@/components/characters/character";
+import { ChildShell } from "@/components/child/child-shell";
+import { CategoryIcon } from "@/components/child/icons/category-icon";
+import {
+  ChildActionStack,
+  ChildPrimaryAction,
+} from "@/components/child/play/child-primary-action";
+import { MaterialIcon } from "@/components/child/icons/material-icon";
+import { SpeechBubble } from "@/components/child/speech-bubble";
+import { missionService } from "@/domains/mission/mission-service";
+import { MissingEntity } from "@/components/recovery/missing-entity";
+import { useRouter } from "@/i18n/navigation";
+import { useLocalizedActivity } from "@/i18n/use-localized-activities";
+import { useExplorerProfile } from "@/i18n/use-explorer-profile";
+import { CATEGORY_META } from "@/lib/types";
+
+export default function AwayPage() {
+  const params = useParams<{ id: string }>();
+  const t = useTranslations("child.away");
+  const characters = useTranslations("common.characters");
+  const errors = useTranslations("common.errors");
+  const router = useRouter();
+  const { child, refresh } = useApp();
+  const activity = useLocalizedActivity(params.id);
+  const profile = useExplorerProfile();
+  const childId = child?.id;
+  const activityId = activity?.id;
+  const [started, setStarted] = useState(false);
+  const [showReturn, setShowReturn] = useState(false);
+  const returnTimer = useRef<number | null>(null);
+
+  useEffect(() => {
+    if (!childId || !activityId) return;
+    missionService.beginRealWorld(childId, activityId);
+    refresh();
+  }, [childId, activityId, refresh]);
+
+  useEffect(() => {
+    return () => {
+      if (returnTimer.current) window.clearTimeout(returnTimer.current);
+    };
+  }, []);
+
+  function beginAway() {
+    setStarted(true);
+    returnTimer.current = window.setTimeout(
+      () => setShowReturn(true),
+      profile.awayReturnDelayMs,
+    );
+  }
+
+  if (!activity) {
+    return (
+      <ChildShell>
+        <MissingEntity
+          title={errors("notFoundTitle")}
+          detail={errors("missingAdventure")}
+        />
+      </ChildShell>
+    );
+  }
+  const currentActivity = activity;
+  const character = CATEGORY_META[currentActivity.categoryId].character;
+  const materials = currentActivity.materials.slice(0, 3);
+  const steps = currentActivity.instructions.slice(0, 3);
+
+  function goReflect() {
+    if (child) {
+      missionService.returnFromAway(child.id);
+      refresh();
+    }
+    router.push(`/child/mission/${currentActivity.id}/reflect`);
+  }
+
+  return (
+    <ChildShell>
+      <div className="mx-auto max-w-xl text-center">
+        {!started ? (
+          <>
+            <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold sm:text-5xl">
+              {t("nowYou")}
+            </h1>
+            <div className="mx-auto mt-4 flex w-fit items-end gap-3">
+              <Character id={character} state="point" size={120} />
+              <SpeechBubble speaker={characters(`${character}.name`)}>
+                {currentActivity.childTitle || currentActivity.title}
+              </SpeechBubble>
+            </div>
+            <div className="mt-5 flex justify-center">
+              <CategoryIcon
+                id={currentActivity.categoryId}
+                size={88}
+                label={currentActivity.childTitle || currentActivity.title}
+              />
+            </div>
+            <div className="mt-5 rounded-[2rem] bg-[#fffaf0] p-5">
+              <div className="flex justify-center gap-4">
+                {(materials.length ? materials : [t("noMaterials")]).map((item) => (
+                  <div key={item} className="flex flex-col items-center gap-1">
+                    <MaterialIcon name={item} />
+                    <span className="max-w-20 text-sm font-semibold">{item}</span>
+                  </div>
+                ))}
+              </div>
+              <ol className="mt-5 space-y-3 text-left">
+                {steps.map((step, index) => (
+                  <li key={step} className="flex items-start gap-3 text-lg font-semibold">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#f4c95d]">
+                      {index + 1}
+                    </span>
+                    <span>{step}</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+            <ChildActionStack>
+              <ChildPrimaryAction tone="clay" onClick={beginAway}>
+                {currentActivity.id === "nature-grow-bean"
+                  ? t("goGrowBean")
+                  : t("goDoIt")}
+              </ChildPrimaryAction>
+            </ChildActionStack>
+          </>
+        ) : (
+          <>
+            <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold text-navy/80">
+              {currentActivity.id === "nature-grow-bean" ? t("goGrowBean") : t("goDoIt")}
+            </h1>
+            <div className="mx-auto mt-8 flex w-fit flex-col items-center gap-3 opacity-80">
+              <CategoryIcon
+                id={currentActivity.categoryId}
+                size={72}
+                label={currentActivity.childTitle || currentActivity.title}
+              />
+              <p className="text-xl font-extrabold">
+                {currentActivity.childTitle || currentActivity.title}
+              </p>
+            </div>
+            {showReturn && (
+              <div className="mx-auto mt-16 max-w-xs">
+                <Character id="misk" size={72} motion="still" />
+                <ChildPrimaryAction tone="cream" size="secondary" onClick={goReflect}>
+                  {t("imBack")}
+                </ChildPrimaryAction>
+              </div>
+            )}
+          </>
+        )}
+      </div>
+    </ChildShell>
+  );
+}

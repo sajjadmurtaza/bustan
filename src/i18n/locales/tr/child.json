@@ -1,0 +1,188 @@
+{
+  "loadingWorld": "Dünyan açılıyor…",
+  "loadingPath": "Yol bulunuyor…",
+  "loadingGarden": "Bahçen bulunuyor…",
+  "home": {
+    "welcome": "Merhaba {name}!",
+    "firstQuestion": "Bunu dener misin?",
+    "yes": "EVET!",
+    "todaysAdventure": "Fasulye büyüt",
+    "continueAdventure": "Büyümeye devam!",
+    "bored": "Sıkıldım!",
+    "greetings": {
+      "grew": "Bak! Büyüdü!",
+      "explore": "Bunu dener misin?",
+      "misk": "Misk bir şey buldu!",
+      "changed": "Bak! Büyüdü!",
+      "challenge": "Bunu dener misin?"
+    },
+    "explore": "Keşfet",
+    "myGarden": "Bahçem",
+    "keepGrowing": "Büyümeye devam!"
+  },
+  "world": {
+    "tapPlace": "Gir",
+    "framedDrawing": "Resmin"
+  },
+  "place": {
+    "questions": {
+      "think": "Düşün",
+      "build": "Yap",
+      "nature": "Büyüt",
+      "move": "Hareket",
+      "create": "Çiz",
+      "deen": "Yardım et"
+    },
+    "another": "Bir tane daha"
+  },
+  "mission": {
+    "helpSeed": "Tohuma yardım et.",
+    "tryForReal": "Şimdi SEN!",
+    "betterWithParent": "Yanında bir ebeveyn iyi olur.",
+    "startReal": "Şimdi SEN!"
+  },
+  "demo": {
+    "predict": "Neye ihtiyacı var?",
+    "predictVoice": "Bu küçük tohumun neye ihtiyacı var?",
+    "yesWater": "Evet! Su!",
+    "yesSoil": "Evet! Toprak!",
+    "yesSun": "Evet! Güneş!",
+    "hearAgain": "Bir daha dinle",
+    "bean": "Tohumu bul.",
+    "soil": "Buraya koy.",
+    "water": "Şimdi su ekle.",
+    "sun": "Işığı bul.",
+    "done": "Artık büyüyebilir.",
+    "waterChoice": "Su",
+    "soilChoice": "Toprak",
+    "sunChoice": "Güneş",
+    "addBean": "Fasulyeyi ekle",
+    "addSoil": "Toprağı ekle",
+    "addWater": "Suyu ekle",
+    "bringSun": "Güneşi getir",
+    "iHaveAnIdea": "Hadi!",
+    "stronger": "Hangisi daha güçlü?",
+    "addPiece": "Parça ekle",
+    "testIt": "Dene",
+    "findPair": "Eşini bul.",
+    "notice": "Ne görüyorsun?",
+    "stand": "Dur",
+    "reach": "Uzan",
+    "step": "Adım",
+    "balance": "Denge",
+    "rest": "Dinlen",
+    "leaf": "yaprak",
+    "moon": "ay",
+    "bridgeVoice": "Sağlam bir köprü kur!",
+    "leftBook": "Sol kitap",
+    "rightBook": "Sağ kitap",
+    "plank": "Tahta",
+    "testCoin": "Madeni parayla dene",
+    "bridgeHeld": "Tuttu!"
+  },
+  "play": {
+    "prompt": "Biggest to smallest",
+    "findBiggest": "En büyüğü bul.",
+    "nowOrder": "Now in order!",
+    "lookAgain": "Hmm… tekrar dene.",
+    "dropHere": "Buraya bırak!",
+    "youDidIt": "You did it!",
+    "comeAlong": "This way",
+    "objects": {
+      "large": "Big tree",
+      "medium": "Medium bush",
+      "small": "Little sprout"
+    },
+    "slots": {
+      "big": "Biggest place",
+      "mid": "Middle place",
+      "tiny": "Smallest place"
+    },
+    "found": {
+      "large": "En büyüğü buldun!",
+      "medium": "Bu buraya.",
+      "small": "The little one is last."
+    }
+  },
+  "grow": {
+    "look": "Bak! Büyüdü!",
+    "tapPlant": "New plant in the garden",
+    "seeWorld": "See the world"
+  },
+  "away": {
+    "finished": "Şimdi SEN!",
+    "begins": "Şimdi SEN!",
+    "notice": "Git ve yap!",
+    "find": "Bul",
+    "noMaterials": "Sen ve bir ebeveyn",
+    "closeScreen": "Git ve yap!",
+    "imBack": "Döndüm!",
+    "nowYou": "Şimdi SEN!",
+    "do": "Do",
+    "ready": "Git ve yap!",
+    "startMine": "Git ve yap!",
+    "waiting": "Misk is waiting.",
+    "goDoIt": "Git ve yap!",
+    "goGrowBean": "Git fasulyeni büyüt!"
+  },
+  "reflect": {
+    "discover": "Nasıldı?",
+    "whatHappened": "Nasıldı?",
+    "loved": "Bayıldım",
+    "okay": "İyi",
+    "hard": "Zor",
+    "draw": "Çiz!",
+    "sentence": "Bir cümle, istersen",
+    "didIt": "Yaptım",
+    "notThisTime": "Bu sefer değil",
+    "grow": "Bak! Büyüdü!",
+    "growing": "Büyüyor…",
+    "parentNotes": "Ebeveyn notları",
+    "parentHint": "Önce çocuğunuzun denemesine izin verin. Yardım etmeden önce ne düşündüğünü sorun.",
+    "tooEasy": "Çok kolaydı",
+    "goodLevel": "İyi seviye",
+    "tooDifficult": "Çok zordu",
+    "independent": "Bağımsız",
+    "lotsOfHelp": "Çok yardım gerekti",
+    "prepEasy": "Hazırlık kolaydı",
+    "prepOkay": "Makul emek",
+    "prepHeavy": "Daha çok emek aldı",
+    "wouldRepeat": "Bunu tekrar yaparız",
+    "privateNote": "Özel ebeveyn notu",
+    "parentFeedback": "Ebeveyn geri bildirimi",
+    "erase": "Sil",
+    "undo": "Geri al",
+    "clear": "Temizle",
+    "color": "Renk {hex}",
+    "howWasIt": "Nasıldı?",
+    "drawIt": "Çiz!"
+  },
+  "garden": {
+    "title": "Bak! Büyüdü!",
+    "empty": "Henüz bir şey büyümedi.",
+    "level": "Büyüme seviyesi {level}"
+  },
+  "bored": {
+    "prompt": "Ne istiyorsun?",
+    "build": "Yap",
+    "find": "Düşün",
+    "move": "Koş",
+    "help": "Yardım et",
+    "create": "Sanat",
+    "explore": "Dışarı",
+    "title": "Ne istiyorsun?",
+    "run": "Koş",
+    "art": "Sanat",
+    "outside": "Dışarı"
+  },
+  "gate": {
+    "title": "Ebeveyn kontrolü",
+    "pinPrompt": "4 haneli ebeveyn PIN'ini girin.",
+    "mathPrompt": "{a} + {b} kaç eder?",
+    "pinLabel": "Ebeveyn PIN",
+    "answerLabel": "Yanıt",
+    "retry": "Yavaşça, bir kez daha deneyelim.",
+    "continue": "Devam",
+    "back": "Geri"
+  }
+}

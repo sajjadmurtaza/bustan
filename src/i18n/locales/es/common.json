@@ -1,0 +1,136 @@
+{
+  "brand": "Bustan",
+  "home": "Inicio",
+  "parents": "Padres",
+  "loading": "Cargando…",
+  "tryAgain": "Intentar de nuevo",
+  "continue": "Continuar",
+  "back": "Atrás",
+  "language": "Idioma",
+  "minutes": "{count, plural, one {# minuto} other {# minutos}}",
+  "minutesShort": "{count} min",
+  "minutesPlus": "60+ min",
+  "categories": {
+    "think": {
+      "label": "Pensar y resolver",
+      "short": "Pensar",
+      "place": "Casa del árbol para pensar",
+      "growth": "La casa del árbol se vuelve más firme.",
+      "verb": "Pensar"
+    },
+    "build": {
+      "label": "Construir y hacer",
+      "short": "Construir",
+      "place": "Taller del inventor",
+      "growth": "Aparecen herramientas nuevas en el taller.",
+      "verb": "Construir"
+    },
+    "nature": {
+      "label": "Explorar la creación",
+      "short": "Crecer",
+      "place": "Jardín de la creación",
+      "growth": "Aves y plantas visitan el jardín.",
+      "verb": "Crecer"
+    },
+    "move": {
+      "label": "Moverse y crecer",
+      "short": "Mover",
+      "place": "Parque de aventuras",
+      "growth": "El sendero y el río se vuelven más llenos.",
+      "verb": "Mover"
+    },
+    "create": {
+      "label": "Crear e imaginar",
+      "short": "Dibujar",
+      "place": "Estudio de imaginación",
+      "growth": "El estudio se llena de color.",
+      "verb": "Dibujar"
+    },
+    "deen": {
+      "label": "Deen y carácter",
+      "short": "Ayudar",
+      "place": "Jardín Deen",
+      "growth": "Las linternas iluminan el jardín tranquilo.",
+      "verb": "Ayudar"
+    }
+  },
+  "characters": {
+    "noor": {
+      "name": "Noor",
+      "role": "exploradora y guía del pensamiento"
+    },
+    "samir": {
+      "name": "Samir",
+      "role": "constructor y reparador"
+    },
+    "lina": {
+      "name": "Lina",
+      "role": "exploradora de la naturaleza"
+    },
+    "hana": {
+      "name": "Hana",
+      "role": "artista y narradora"
+    },
+    "zayd": {
+      "name": "Zayd",
+      "role": "amigo del movimiento"
+    },
+    "amina": {
+      "name": "Amina",
+      "role": "compañera del carácter"
+    },
+    "misk": {
+      "name": "Misk",
+      "role": "pequeño pájaro amigo"
+    }
+  },
+  "involvement": {
+    "child-try": "El niño puede intentarlo",
+    "better-together": "Mejor juntos",
+    "supervision": "Supervisión de un padre",
+    "family": "Misión familiar"
+  },
+  "location": {
+    "indoor": "Interior",
+    "outdoor": "Exterior",
+    "either": "Interior o exterior",
+    "mostlyIndoor": "Casi siempre interior",
+    "mostlyOutdoor": "Casi siempre exterior"
+  },
+  "world": {
+    "river": "Ondas del río",
+    "rock": "Una roca callada",
+    "leaf": "Una hoja",
+    "cloud": "Una nube que pasa",
+    "treehouse": "Casa del árbol para pensar",
+    "deenLanterns": "Linternas del jardín Deen",
+    "workshop": "Taller del inventor",
+    "creationGarden": "Jardín de la creación",
+    "creationGardenGrew": "Jardín de la creación, tu planta de frijol está creciendo",
+    "studio": "Estudio de imaginación",
+    "playground": "Parque de aventuras",
+    "greeting": "Assalamu alaikum, {name}",
+    "framedDrawing": "Tu dibujo, enmarcado en el estudio",
+    "goIn": "Entrar",
+    "flower": "Una flor",
+    "bird": "Un pájaro",
+    "miskHop": "Misk vuela a otra rama"
+  },
+  "errors": {
+    "genericTitle": "Algo salió mal",
+    "genericBody": "Puedes intentarlo de nuevo o volver a casa.",
+    "notFoundTitle": "¡Misk voló por el camino equivocado!",
+    "notFoundBody": "Volvamos a casa.",
+    "childTrailTitle": "Intentémoslo otra vez.",
+    "childTrailBody": "Podemos ir a casa.",
+    "returnHome": "Volver a casa",
+    "goHome": "Ir a casa",
+    "missingChild": "Necesitamos un niño activo antes de que esta misión pueda empezar.",
+    "missingMission": "Esa misión no está en el jardín.",
+    "missingAdventure": "Esa aventura no está en el jardín.",
+    "missingPlace": "Ese lugar no forma parte de este jardín.",
+    "missingReflect": "Esta reflexión no puede abrirse sin un niño y una misión de verdad.",
+    "backToWorld": "Volver al mundo",
+    "tryAgain": "Intentar de nuevo"
+  }
+}

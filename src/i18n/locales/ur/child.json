@@ -1,0 +1,188 @@
+{
+  "loadingWorld": "تمہاری دنیا کھل رہی ہے…",
+  "loadingPath": "راستہ ڈھونڈ رہے ہیں…",
+  "loadingGarden": "تمہارا باغ ڈھونڈ رہے ہیں…",
+  "home": {
+    "welcome": "سلام {name}!",
+    "firstQuestion": "یہ آزماؤ گے؟",
+    "yes": "ہاں!",
+    "todaysAdventure": "پھلی اگاؤ",
+    "continueAdventure": "اگتے رہو!",
+    "bored": "بور ہو رہا ہوں!",
+    "greetings": {
+      "grew": "دیکھو! اگ آیا!",
+      "explore": "یہ آزماؤ گے؟",
+      "misk": "مسک کو کچھ ملا!",
+      "changed": "دیکھو! اگ آیا!",
+      "challenge": "یہ آزماؤ گے؟"
+    },
+    "explore": "گھومو",
+    "myGarden": "میرا باغ",
+    "keepGrowing": "اگتے رہو!"
+  },
+  "world": {
+    "tapPlace": "اندر جاؤ",
+    "framedDrawing": "تمہاری تصویر"
+  },
+  "place": {
+    "questions": {
+      "think": "سوچو",
+      "build": "بناؤ",
+      "nature": "اگاؤ",
+      "move": "ہلو",
+      "create": "رنگ بھرو",
+      "deen": "مدد کرو"
+    },
+    "another": "ایک اور"
+  },
+  "mission": {
+    "helpSeed": "بیج کی مدد کرو۔",
+    "tryForReal": "اب تم کرو!",
+    "betterWithParent": "والدین قریب ہوں تو اچھا.",
+    "startReal": "اب تم کرو!"
+  },
+  "demo": {
+    "predict": "اسے کیا چاہیے؟",
+    "predictVoice": "اس چھوٹے بیج کو کیا چاہیے؟",
+    "yesWater": "ہاں! پانی!",
+    "yesSoil": "ہاں! مٹی!",
+    "yesSun": "ہاں! سورج!",
+    "hearAgain": "دوبارہ سنو",
+    "bean": "بیج ڈھونڈو۔",
+    "soil": "یہاں رکھو.",
+    "water": "اب پانی ڈالو.",
+    "sun": "روشنی ڈھونڈو.",
+    "done": "اب یہ اگ سکتا ہے.",
+    "waterChoice": "پانی",
+    "soilChoice": "مٹی",
+    "sunChoice": "سورج",
+    "addBean": "پھلی ڈالو",
+    "addSoil": "مٹی ڈالو",
+    "addWater": "پانی ڈالو",
+    "bringSun": "سورج لاؤ",
+    "iHaveAnIdea": "چلو!",
+    "stronger": "کون سا مضبوط ہے؟",
+    "addPiece": "ایک ٹکڑا رکھو",
+    "testIt": "آزماؤ",
+    "findPair": "جوڑا ڈھونڈو.",
+    "notice": "کیا دیکھتے ہو؟",
+    "stand": "کھڑے ہو",
+    "reach": "ہاتھ بڑھاؤ",
+    "step": "قدم",
+    "balance": "توازن",
+    "rest": "آرام",
+    "leaf": "پتہ",
+    "moon": "چاند",
+    "bridgeVoice": "مضبوط پل بناؤ!",
+    "leftBook": "بایاں کتاب",
+    "rightBook": "دایاں کتاب",
+    "plank": "لکڑی کا تختہ",
+    "testCoin": "سکہ سے آزماؤ",
+    "bridgeHeld": "رک گیا!"
+  },
+  "play": {
+    "prompt": "Biggest to smallest",
+    "findBiggest": "سب سے بڑا ڈھونڈو.",
+    "nowOrder": "Now in order!",
+    "lookAgain": "ہمم… دوبارہ۔",
+    "dropHere": "یہاں رکھو!",
+    "youDidIt": "You did it!",
+    "comeAlong": "This way",
+    "objects": {
+      "large": "Big tree",
+      "medium": "Medium bush",
+      "small": "Little sprout"
+    },
+    "slots": {
+      "big": "Biggest place",
+      "mid": "Middle place",
+      "tiny": "Smallest place"
+    },
+    "found": {
+      "large": "سب سے بڑا مل گیا!",
+      "medium": "یہ یہاں ہے۔",
+      "small": "The little one is last."
+    }
+  },
+  "grow": {
+    "look": "دیکھو! اگ آیا!",
+    "tapPlant": "New plant in the garden",
+    "seeWorld": "See the world"
+  },
+  "away": {
+    "finished": "اب تم کرو!",
+    "begins": "اب تم کرو!",
+    "notice": "جا کر کرو!",
+    "find": "ڈھونڈو",
+    "noMaterials": "تم اور والدین",
+    "closeScreen": "جا کر کرو!",
+    "imBack": "میں واپس آ گیا!",
+    "nowYou": "اب تم کرو!",
+    "do": "Do",
+    "ready": "جا کر کرو!",
+    "startMine": "جا کر کرو!",
+    "waiting": "Misk is waiting.",
+    "goDoIt": "جا کر کرو!",
+    "goGrowBean": "جاؤ، پھلی اگاؤ!"
+  },
+  "reflect": {
+    "discover": "کیسا لگا؟",
+    "whatHappened": "کیسا لگا؟",
+    "loved": "بہت اچھا",
+    "okay": "اچھا",
+    "hard": "مشکل",
+    "draw": "اسے بناؤ!",
+    "sentence": "ایک جملہ، اگر چاہو",
+    "didIt": "میں نے کر لیا",
+    "notThisTime": "اس بار نہیں",
+    "grow": "دیکھو! اگ آیا!",
+    "growing": "بڑھ رہا ہے…",
+    "parentNotes": "والدین کی نوٹ",
+    "parentHint": "پہلے بچے کو آزمانے دیں۔ مدد سے پہلے پوچھیں وہ کیا سوچتے ہیں۔",
+    "tooEasy": "بہت آسان",
+    "goodLevel": "اچھا درجہ",
+    "tooDifficult": "بہت مشکل",
+    "independent": "خود سے",
+    "lotsOfHelp": "بہت مدد چاہیے تھی",
+    "prepEasy": "تیاری آسان تھی",
+    "prepOkay": "مناسب محنت",
+    "prepHeavy": "زیادہ محنت لگی",
+    "wouldRepeat": "ہم اسے دہرائیں گے",
+    "privateNote": "والدین کا نجی نوٹ",
+    "parentFeedback": "والدین کی رائے",
+    "erase": "مٹاؤ",
+    "undo": "واپس لو",
+    "clear": "صاف کرو",
+    "color": "رنگ {hex}",
+    "howWasIt": "کیسا لگا؟",
+    "drawIt": "اسے بناؤ!"
+  },
+  "garden": {
+    "title": "دیکھو! اگ آیا!",
+    "empty": "ابھی کچھ نہیں اگا.",
+    "level": "بڑھنے کا درجہ {level}"
+  },
+  "bored": {
+    "prompt": "کیا چاہتے ہو؟",
+    "build": "بناؤ",
+    "find": "سوچو",
+    "move": "دوڑو",
+    "help": "مدد",
+    "create": "فن",
+    "explore": "باہر جاؤ",
+    "title": "کیا چاہتے ہو؟",
+    "run": "دوڑو",
+    "art": "فن",
+    "outside": "باہر جاؤ"
+  },
+  "gate": {
+    "title": "والدین کی تصدیق",
+    "pinPrompt": "4 ہندسی والدین PIN درج کریں۔",
+    "mathPrompt": "{a} + {b} کیا ہے؟",
+    "pinLabel": "والدین PIN",
+    "answerLabel": "جواب",
+    "retry": "آہستہ سے، ایک بار پھر کوشش کریں۔",
+    "continue": "جاری رکھیں",
+    "back": "واپس"
+  }
+}

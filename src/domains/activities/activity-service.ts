@@ -19,14 +19,17 @@ export const activityService = {
   byCategory(categoryId: CategoryId): Activity[] {
     return activityRepository.listByCategory(categoryId);
   },
-  filter(params: {
-    categoryId?: CategoryId | "all";
-    location?: "all" | Activity["location"];
-    maxMinutes?: number;
-    age?: number;
-    query?: string;
-  }): Activity[] {
-    return activityRepository.list().filter((activity) => {
+  filter(
+    params: {
+      categoryId?: CategoryId | "all";
+      location?: "all" | Activity["location"];
+      maxMinutes?: number;
+      age?: number;
+      query?: string;
+    },
+    catalog: Activity[] = activityRepository.list(),
+  ): Activity[] {
+    return catalog.filter((activity) => {
       if (params.categoryId && params.categoryId !== "all") {
         if (activity.categoryId !== params.categoryId) return false;
       }

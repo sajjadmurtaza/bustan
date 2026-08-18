@@ -4,10 +4,16 @@ import type {
   Completion,
   LocalStore,
   MissionStatus,
+  SettingsState,
 } from "@/lib/types";
 import { fromLegacyStatus } from "@/domains/missions/model/mission-machine";
+import { isSupportedLocale } from "@/i18n/config";
 import { CURRENT_SCHEMA_VERSION } from "@/shared/storage/persist.schema";
 import { logger } from "@/shared/lib/logger";
+
+function parsePreferredLocale(value: unknown): SettingsState["preferredLocale"] {
+  return typeof value === "string" && isSupportedLocale(value) ? value : null;
+}
 
 export function emptyStore(): LocalStore {
   return {
@@ -17,10 +23,12 @@ export function emptyStore(): LocalStore {
     progress: { completions: [], missions: {}, welcomedChildIds: [] },
     settings: {
       parentPin: null,
+      preferredLocale: null,
       accessibility: {
         reducedMotion: false,
-        sound: false,
-        voice: false,
+        sound: true,
+        voice: true,
+        ambientSound: false,
         highContrast: false,
         textScale: "normal",
       },
@@ -143,6 +151,11 @@ export function migrateStore(raw: unknown): LocalStore {
   const progress = asRecord(data.progress);
   const settings = asRecord(data.settings);
   const accessibility = asRecord(settings?.accessibility);
+  const priorVersion =
+    typeof data.schemaVersion === "number" && Number.isFinite(data.schemaVersion)
+      ? data.schemaVersion
+      : 0;
+  const enableChildAudio = priorVersion < 4;
   const children = recoverChildren(family?.children);
   const activeChildId =
     typeof family?.activeChildId === "string" &&
@@ -176,20 +189,27 @@ export function migrateStore(raw: unknown): LocalStore {
     },
     settings: {
       parentPin: typeof settings?.parentPin === "string" ? settings.parentPin : null,
+      preferredLocale: parsePreferredLocale(settings?.preferredLocale),
       accessibility: {
         ...fresh.settings.accessibility,
         reducedMotion:
           typeof accessibility?.reducedMotion === "boolean"
             ? accessibility.reducedMotion
             : fresh.settings.accessibility.reducedMotion,
-        sound:
-          typeof accessibility?.sound === "boolean"
+        sound: enableChildAudio
+          ? true
+          : typeof accessibility?.sound === "boolean"
             ? accessibility.sound
             : fresh.settings.accessibility.sound,
-        voice:
-          typeof accessibility?.voice === "boolean"
+        voice: enableChildAudio
+          ? true
+          : typeof accessibility?.voice === "boolean"
             ? accessibility.voice
             : fresh.settings.accessibility.voice,
+        ambientSound:
+          typeof accessibility?.ambientSound === "boolean"
+            ? accessibility.ambientSound
+            : fresh.settings.accessibility.ambientSound,
         highContrast:
           typeof accessibility?.highContrast === "boolean"
             ? accessibility.highContrast

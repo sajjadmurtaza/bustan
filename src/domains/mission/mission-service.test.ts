@@ -47,6 +47,27 @@ describe("mission resume", () => {
     expect(again.missionStartedAt).toBe(first.missionStartedAt);
   });
 
+  it("starts the real-world step from any persisted lifecycle without throwing", () => {
+    expect(
+      missionService.beginRealWorld("child_1", "think-count-spoons").missionStatus,
+    ).toBe("away");
+    missionService.start("child_1", "think-count-spoons");
+    expect(
+      missionService.beginRealWorld("child_1", "think-count-spoons").missionStatus,
+    ).toBe("away");
+    missionService.returnFromAway("child_1");
+    expect(
+      missionService.beginRealWorld("child_1", "think-count-spoons").missionStatus,
+    ).toBe("away");
+    missionService.returnFromAway("child_1");
+    missionService.complete("child_1");
+    expect(
+      missionService.beginRealWorld("child_1", "think-count-spoons").missionStatus,
+    ).toBe("away");
+    const again = missionService.beginRealWorld("child_1", "think-count-spoons");
+    expect(again.missionStatus).toBe("away");
+  });
+
   it("keeps welcome state per child", () => {
     expect(missionService.hasWelcome("child_a")).toBe(false);
     missionService.markWelcome("child_a");

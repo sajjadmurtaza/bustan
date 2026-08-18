@@ -1,0 +1,136 @@
+{
+  "brand": "Bustan",
+  "home": "Ana sayfa",
+  "parents": "Ebeveynler",
+  "loading": "Yükleniyor…",
+  "tryAgain": "Yeniden dene",
+  "continue": "Devam",
+  "back": "Geri",
+  "language": "Dil",
+  "minutes": "{count, plural, one {# dakika} other {# dakika}}",
+  "minutesShort": "{count} dk",
+  "minutesPlus": "60+ dk",
+  "categories": {
+    "think": {
+      "label": "Düşün ve çöz",
+      "short": "Düşün",
+      "place": "Düşünme ağaç evi",
+      "growth": "Ağaç evi daha sağlam olur.",
+      "verb": "Düşün"
+    },
+    "build": {
+      "label": "Yap ve üret",
+      "short": "Yap",
+      "place": "Mucit atölyesi",
+      "growth": "Atölyede yeni aletler görünür.",
+      "verb": "Yap"
+    },
+    "nature": {
+      "label": "Yaratılışı keşfet",
+      "short": "Büyüt",
+      "place": "Yaratılış bahçesi",
+      "growth": "Kuşlar ve bitkiler bahçeyi ziyaret eder.",
+      "verb": "Büyüt"
+    },
+    "move": {
+      "label": "Hareket et ve büyü",
+      "short": "Hareket",
+      "place": "Macera oyun alanı",
+      "growth": "Patika ve nehir daha dolu olur.",
+      "verb": "Hareket"
+    },
+    "create": {
+      "label": "Yarat ve hayal et",
+      "short": "Çiz",
+      "place": "Hayal stüdyosu",
+      "growth": "Stüdyo renkle dolar.",
+      "verb": "Çiz"
+    },
+    "deen": {
+      "label": "Deen ve karakter",
+      "short": "Yardım et",
+      "place": "Deen bahçesi",
+      "growth": "Fenerler sakin bahçeyi aydınlatır.",
+      "verb": "Yardım et"
+    }
+  },
+  "characters": {
+    "noor": {
+      "name": "Noor",
+      "role": "kaşif ve düşünme rehberi"
+    },
+    "samir": {
+      "name": "Samir",
+      "role": "yapıcı ve tamirci"
+    },
+    "lina": {
+      "name": "Lina",
+      "role": "doğa kaşifi"
+    },
+    "hana": {
+      "name": "Hana",
+      "role": "sanatçı ve hikâye anlatıcısı"
+    },
+    "zayd": {
+      "name": "Zayd",
+      "role": "hareket arkadaşı"
+    },
+    "amina": {
+      "name": "Amina",
+      "role": "karakter yoldaşı"
+    },
+    "misk": {
+      "name": "Misk",
+      "role": "küçük kuş dostu"
+    }
+  },
+  "involvement": {
+    "child-try": "Çocuk deneyebilir",
+    "better-together": "Birlikte daha iyi",
+    "supervision": "Ebeveyn gözetimi",
+    "family": "Aile görevi"
+  },
+  "location": {
+    "indoor": "İçeride",
+    "outdoor": "Dışarıda",
+    "either": "İçeride veya dışarıda",
+    "mostlyIndoor": "Çoğunlukla içeride",
+    "mostlyOutdoor": "Çoğunlukla dışarıda"
+  },
+  "world": {
+    "river": "Nehir dalgacıkları",
+    "rock": "Sakin bir kaya",
+    "leaf": "Bir yaprak",
+    "cloud": "Geçen bir bulut",
+    "treehouse": "Düşünme ağaç evi",
+    "deenLanterns": "Deen bahçesi fenerleri",
+    "workshop": "Mucit atölyesi",
+    "creationGarden": "Yaratılış bahçesi",
+    "creationGardenGrew": "Yaratılış bahçesi, fasulye bitkin büyüyor",
+    "studio": "Hayal stüdyosu",
+    "playground": "Macera oyun alanı",
+    "greeting": "Assalamu alaikum, {name}",
+    "framedDrawing": "Stüdyoda çerçevelenmiş çizimin",
+    "goIn": "Gir",
+    "flower": "Bir çiçek",
+    "bird": "Bir kuş",
+    "miskHop": "Misk başka bir dala uçar"
+  },
+  "errors": {
+    "genericTitle": "Bir şey ters gitti",
+    "genericBody": "Yeniden deneyebilir veya eve dönebilirsin.",
+    "notFoundTitle": "Misk yanlış yöne uçtu!",
+    "notFoundBody": "Hadi eve dönelim.",
+    "childTrailTitle": "Bir daha deneyelim.",
+    "childTrailBody": "Eve gidebiliriz.",
+    "returnHome": "Eve dön",
+    "goHome": "Eve git",
+    "missingChild": "Bu görev başlamadan önce aktif bir çocuk gerekir.",
+    "missingMission": "O görev bahçede yok.",
+    "missingAdventure": "O macera bahçede yok.",
+    "missingPlace": "O yer bu bahçenin parçası değil.",
+    "missingReflect": "Bu düşünme, bir çocuk ve gerçek bir görev olmadan açılamaz.",
+    "backToWorld": "Dünyaya dön",
+    "tryAgain": "Tekrar dene"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "brand": "Bustan",
+  "home": "ہوم",
+  "parents": "والدین",
+  "loading": "لوڈ ہو رہا ہے…",
+  "tryAgain": "دوبارہ کوشش کریں",
+  "continue": "جاری رکھیں",
+  "back": "واپس",
+  "language": "زبان",
+  "minutes": "{count, plural, one {# منٹ} other {# منٹ}}",
+  "minutesShort": "{count} منٹ",
+  "minutesPlus": "60+ منٹ",
+  "categories": {
+    "think": {
+      "label": "سوچو اور حل نکالو",
+      "short": "سوچو",
+      "place": "سوچ کا گھروندا",
+      "growth": "گھروندا اور مضبوط ہو جاتا ہے۔",
+      "verb": "سوچو"
+    },
+    "build": {
+      "label": "بناؤ اور تیار کرو",
+      "short": "بناؤ",
+      "place": "ایجاد کار کی ورکشاپ",
+      "growth": "ورکشاپ میں نئے اوزار آتے ہیں۔",
+      "verb": "بناؤ"
+    },
+    "nature": {
+      "label": "تخلیق کی سیر",
+      "short": "اگاؤ",
+      "place": "تخلیق کا باغ",
+      "growth": "پرندے اور پودے باغ میں آتے ہیں۔",
+      "verb": "اگاؤ"
+    },
+    "move": {
+      "label": "چلو اور بڑھو",
+      "short": "ہلو",
+      "place": "ایڈونچر کا کھیل کا میدان",
+      "growth": "راستہ اور دریا بھرپور ہو جاتے ہیں۔",
+      "verb": "ہلو"
+    },
+    "create": {
+      "label": "تخلیق کرو اور تصور کرو",
+      "short": "رنگ بھرو",
+      "place": "تخیل کا اسٹوڈیو",
+      "growth": "اسٹوڈیو رنگوں سے بھر جاتا ہے۔",
+      "verb": "رنگ بھرو"
+    },
+    "deen": {
+      "label": "Deen اور کردار",
+      "short": "مدد کرو",
+      "place": "Deen کا باغ",
+      "growth": "فانوس پرامن باغ کو روشن کرتے ہیں۔",
+      "verb": "مدد کرو"
+    }
+  },
+  "characters": {
+    "noor": {
+      "name": "Noor",
+      "role": "سیاح اور سوچ کی رہنما"
+    },
+    "samir": {
+      "name": "Samir",
+      "role": "بنانے والا اور مرمت کرنے والا"
+    },
+    "lina": {
+      "name": "Lina",
+      "role": "فطرت کی سیاح"
+    },
+    "hana": {
+      "name": "Hana",
+      "role": "فنکارہ اور کہانی سنانے والی"
+    },
+    "zayd": {
+      "name": "Zayd",
+      "role": "حرکت کا دوست"
+    },
+    "amina": {
+      "name": "Amina",
+      "role": "کردار کی ساتھی"
+    },
+    "misk": {
+      "name": "Misk",
+      "role": "چھوٹا پرندہ دوست"
+    }
+  },
+  "involvement": {
+    "child-try": "بچہ خود آزما سکتا ہے",
+    "better-together": "ساتھ میں بہتر",
+    "supervision": "والدین کی نگرانی",
+    "family": "خاندانی مشن"
+  },
+  "location": {
+    "indoor": "گھر کے اندر",
+    "outdoor": "باہر",
+    "either": "گھر کے اندر یا باہر",
+    "mostlyIndoor": "زیادہ تر گھر کے اندر",
+    "mostlyOutdoor": "زیادہ تر باہر"
+  },
+  "world": {
+    "river": "دریا کی لہریں",
+    "rock": "ایک خاموش چٹان",
+    "leaf": "ایک پتی",
+    "cloud": "ایک گزرتا بادل",
+    "treehouse": "سوچ کا گھروندا",
+    "deenLanterns": "Deen کے باغ کے فانوس",
+    "workshop": "ایجاد کار کی ورکشاپ",
+    "creationGarden": "تخلیق کا باغ",
+    "creationGardenGrew": "تخلیق کا باغ، تمہارا پھلی کا پودا بڑھ رہا ہے",
+    "studio": "تخیل کا اسٹوڈیو",
+    "playground": "ایڈونچر کا کھیل کا میدان",
+    "greeting": "Assalamu alaikum، {name}",
+    "framedDrawing": "آپ کی ڈرائنگ، اسٹوڈیو کے فریم میں",
+    "goIn": "اندر جاؤ",
+    "flower": "ایک پھول",
+    "bird": "ایک پرندہ",
+    "miskHop": "مسک دوسرے ٹہنی پر اڑتا ہے"
+  },
+  "errors": {
+    "genericTitle": "کچھ غلط ہو گیا",
+    "genericBody": "آپ دوبارہ کوشش کر سکتے ہیں، یا گھر واپس جا سکتے ہیں۔",
+    "notFoundTitle": "Misk غلط سمت اڑ گیا!",
+    "notFoundBody": "چلو گھر واپس چلیں.",
+    "childTrailTitle": "دوبارہ کوشش کریں.",
+    "childTrailBody": "گھر جا سکتے ہیں.",
+    "returnHome": "گھر واپس جائیں",
+    "goHome": "گھر چلیں",
+    "missingChild": "اس مشن کے شروع ہونے سے پہلے ایک فعال بچہ درکار ہے۔",
+    "missingMission": "یہ مشن باغ میں نہیں ہے۔",
+    "missingAdventure": "یہ ایڈونچر باغ میں نہیں ہے۔",
+    "missingPlace": "یہ جگہ اس باغ کا حصہ نہیں ہے۔",
+    "missingReflect": "یہ غور و فکر بچے اور حقیقی مشن کے بغیر نہیں کھل سکتا۔",
+    "backToWorld": "دنیا کی طرف واپس",
+    "tryAgain": "دوبارہ کوشش کریں"
+  }
+}

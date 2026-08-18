@@ -2,9 +2,20 @@ import { CATEGORY_META } from "@/lib/types";
 import type { Activity, Child, Completion } from "@/lib/types";
 import { NoSafeActivityError } from "@/shared/errors/domain-error";
 
+export type RecommendReasonItem = {
+  id: "likes_category" | "fits_minutes" | "variety" | "safe_age";
+  values: {
+    name?: string;
+    category?: Activity["categoryId"];
+    minutes?: number;
+    age?: number;
+  };
+};
+
 export type RecommendResult = {
   activity: Activity;
   reasons: string[];
+  reasonItems: RecommendReasonItem[];
   why: string;
   relaxed: Array<"materials" | "interest" | "location">;
 };
@@ -128,20 +139,34 @@ export function recommend(
         (key) => !required.includes(key),
       );
       const reasons: string[] = [];
+      const reasonItems: RecommendReasonItem[] = [];
       if (child.interests.includes(activity.categoryId)) {
         reasons.push(
           `${child.nickname} likes ${CATEGORY_META[activity.categoryId].label.toLowerCase()}`,
         );
+        reasonItems.push({
+          id: "likes_category",
+          values: { name: child.nickname, category: activity.categoryId },
+        });
       }
       reasons.push(`this fits your ${child.typicalMinutes}-minute setting`);
+      reasonItems.push({
+        id: "fits_minutes",
+        values: { minutes: child.typicalMinutes },
+      });
       if (recent && recent !== activity.categoryId) {
         reasons.push(
           `${child.nickname} has not done a ${CATEGORY_META[activity.categoryId].label} activity recently`,
         );
+        reasonItems.push({
+          id: "variety",
+          values: { name: child.nickname, category: activity.categoryId },
+        });
       }
       return {
         activity,
         reasons,
+        reasonItems,
         why: whySentence(child, activity, reasons),
         relaxed,
       };
@@ -152,6 +177,7 @@ export function recommend(
   return {
     activity,
     reasons: [`this is a safe fit for age ${child.age}`],
+    reasonItems: [{ id: "safe_age", values: { age: child.age } }],
     why: whySentence(child, activity, [`this is a safe fit for age ${child.age}`]),
     relaxed: ["materials", "interest", "location"],
   };

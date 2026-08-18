@@ -1,9 +1,10 @@
 import { expect, test } from "@playwright/test";
+import { L } from "./helpers/i18n";
 
 test("parent can create a local account, onboard a child, and enter Child Mode", async ({
   page,
 }) => {
-  await page.goto("/");
+  await page.goto(L("/"));
   await page
     .getByRole("link", { name: /for parents/i })
     .first()
@@ -18,11 +19,11 @@ test("parent can create a local account, onboard a child, and enter Child Mode",
   ).toBeVisible();
   await page.getByLabel("Nickname").fill("Lina");
   await page.getByRole("button", { name: /create adventure world/i }).click();
-  await expect(page.getByText(/would you like your first adventure/i)).toBeVisible();
+  await expect(page.getByText(/hi lina/i)).toBeVisible();
 });
 
 test("first adventure starts a mission from Child Mode", async ({ page }) => {
-  await page.goto("/");
+  await page.goto(L("/"));
   await page
     .getByRole("link", { name: /for parents/i })
     .first()

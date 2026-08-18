@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { gardenForChild, gardenLevel, weekBalance } from "./garden-service";
+import { gardenForChild, gardenLevel, gardenStage, weekBalance } from "./garden-service";
 import { ACTIVITIES } from "@/domains/activities/seed";
 import type { Completion } from "@/lib/types";
 
@@ -9,6 +9,14 @@ describe("garden", () => {
     expect(gardenLevel(2)).toBe(0);
     expect(gardenLevel(3)).toBe(1);
     expect(gardenLevel(8)).toBe(2);
+  });
+
+  it("maps levels to parent words instead of Level 0", () => {
+    expect(gardenStage(0)).toBe("not_explored");
+    expect(gardenStage(1)).toBe("just_beginning");
+    expect(gardenStage(3)).toBe("growing");
+    expect(gardenStage(6)).toBe("practicing");
+    expect(gardenStage(7)).toBe("confident");
   });
 
   it("does not count other children or incomplete missions", () => {

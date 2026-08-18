@@ -20,7 +20,7 @@ describe("settingsService", () => {
     settingsService.updateAccessibility({ reducedMotion: true, textScale: "large" });
     expect(settingsService.get().accessibility.reducedMotion).toBe(true);
     expect(settingsService.get().accessibility.textScale).toBe("large");
-    expect(settingsService.get().accessibility.sound).toBe(false);
+    expect(settingsService.get().accessibility.sound).toBe(true);
   });
 
   it("verifies a stored PIN through the parent gate", () => {

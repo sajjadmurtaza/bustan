@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, it } from "vitest";
 import { emptyStore, migrateStore } from "@/lib/store/migrate";
+import { CURRENT_SCHEMA_VERSION } from "@/shared/storage/persist.schema";
 import {
   loadStore,
   memoryAdapter,
@@ -30,8 +31,11 @@ describe("local store", () => {
 
   it("creates an empty versioned store", () => {
     const store = loadStore();
-    expect(store.schemaVersion).toBe(2);
+    expect(store.schemaVersion).toBe(CURRENT_SCHEMA_VERSION);
+    expect(store.settings.preferredLocale).toBeNull();
     expect(store.family.children).toEqual([]);
+    expect(store.settings.accessibility.sound).toBe(true);
+    expect(store.settings.accessibility.voice).toBe(true);
   });
 
   it("round-trips family data", () => {
@@ -48,9 +52,12 @@ describe("local store", () => {
       },
     };
     const migrated = migrateStore(raw);
-    expect(migrated.schemaVersion).toBe(2);
+    expect(migrated.schemaVersion).toBe(CURRENT_SCHEMA_VERSION);
+    expect(migrated.settings.preferredLocale).toBeNull();
     expect(migrated.family.children[0]?.nickname).toBe("Yusuf");
     expect(migrated.settings.accessibility.reducedMotion).toBe(false);
+    expect(migrated.settings.accessibility.voice).toBe(true);
+    expect(migrated.settings.accessibility.sound).toBe(true);
   });
 
   it("falls back to an empty store when persisted JSON is invalid", () => {
@@ -58,7 +65,8 @@ describe("local store", () => {
     setStoreAdapter(memoryAdapter);
     const store = loadStore();
     expect(store.family.children).toEqual([]);
-    expect(store.schemaVersion).toBe(2);
+    expect(store.schemaVersion).toBe(CURRENT_SCHEMA_VERSION);
+    expect(store.settings.preferredLocale).toBeNull();
   });
 
   it("does not throw when a storage write fails", () => {

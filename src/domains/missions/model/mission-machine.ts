@@ -11,12 +11,55 @@ export const MISSION_STATUSES = [
 
 export type MissionLifecycle = (typeof MISSION_STATUSES)[number];
 
+export const MISSION_COMMANDS = [
+  "start_demo",
+  "start_real_world",
+  "return",
+  "complete",
+] as const;
+
+export type MissionCommand = (typeof MISSION_COMMANDS)[number];
+
 const TRANSITIONS: Record<MissionLifecycle, readonly MissionLifecycle[]> = {
   not_started: ["digital_demo"],
   digital_demo: ["away"],
   away: ["ready_to_reflect"],
-  ready_to_reflect: ["completed"],
+  ready_to_reflect: ["completed", "away"],
   completed: ["digital_demo"],
+};
+
+/** Idempotent child events. Repeats and stale persistence must not crash Child Mode. */
+const COMMAND_NEXT: Record<MissionCommand, Record<MissionLifecycle, MissionLifecycle>> = {
+  start_demo: {
+    not_started: "digital_demo",
+    digital_demo: "digital_demo",
+    away: "away",
+    ready_to_reflect: "ready_to_reflect",
+    completed: "digital_demo",
+  },
+  start_real_world: {
+    // Persistence may never have recorded digital_demo (skipped effect, reload).
+    // The child already finished the on-screen demo; leaving must still work.
+    not_started: "away",
+    digital_demo: "away",
+    away: "away",
+    ready_to_reflect: "away",
+    completed: "away",
+  },
+  return: {
+    not_started: "ready_to_reflect",
+    digital_demo: "ready_to_reflect",
+    away: "ready_to_reflect",
+    ready_to_reflect: "ready_to_reflect",
+    completed: "completed",
+  },
+  complete: {
+    not_started: "completed",
+    digital_demo: "completed",
+    away: "completed",
+    ready_to_reflect: "completed",
+    completed: "completed",
+  },
 };
 
 /**
@@ -31,10 +74,18 @@ export function nextMissionState(
   from: MissionLifecycle,
   to: MissionLifecycle,
 ): MissionLifecycle {
+  if (from === to) return to;
   if (!canTransition(from, to)) {
     throw new InvalidMissionTransitionError(from, to);
   }
   return to;
+}
+
+export function applyMissionCommand(
+  from: MissionLifecycle,
+  command: MissionCommand,
+): MissionLifecycle {
+  return COMMAND_NEXT[command][from];
 }
 
 export function resumePath(

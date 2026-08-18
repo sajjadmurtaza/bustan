@@ -3,9 +3,12 @@ import type { ButtonHTMLAttributes } from "react";
 type Variant = "primary" | "secondary" | "childLarge";
 
 const styles: Record<Variant, string> = {
-  primary: "min-h-12 rounded-full bg-emerald px-5 font-bold text-white",
-  secondary: "min-h-12 rounded-full bg-[#fffaf0] px-5 font-semibold text-navy",
-  childLarge: "min-h-16 rounded-full bg-emerald px-8 text-xl font-extrabold text-white",
+  primary:
+    "inline-flex min-h-12 items-center justify-center rounded-full bg-emerald px-5 font-bold leading-none text-white",
+  secondary:
+    "inline-flex min-h-12 items-center justify-center rounded-full bg-[#fffaf0] px-5 font-semibold leading-none text-navy",
+  childLarge:
+    "inline-flex min-h-16 items-center justify-center rounded-full bg-emerald px-8 text-xl font-extrabold leading-none text-white",
 };
 
 export function Button({

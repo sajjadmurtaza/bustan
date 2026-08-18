@@ -1,0 +1,188 @@
+{
+  "loadingWorld": "Abriendo tu mundo…",
+  "loadingPath": "Buscando el camino…",
+  "loadingGarden": "Buscando tu jardín…",
+  "home": {
+    "welcome": "¡Hola {name}!",
+    "firstQuestion": "¿Quieres probar esto?",
+    "yes": "¡SÍ!",
+    "todaysAdventure": "Crece un frijol",
+    "continueAdventure": "¡Sigue creciendo!",
+    "bored": "¡Estoy aburrido!",
+    "greetings": {
+      "grew": "¡Mira! ¡Creció!",
+      "explore": "¿Quieres probar esto?",
+      "misk": "¡Misk encontró algo!",
+      "changed": "¡Mira! ¡Creció!",
+      "challenge": "¿Quieres probar esto?"
+    },
+    "explore": "Explorar",
+    "myGarden": "Mi jardín",
+    "keepGrowing": "¡Sigue creciendo!"
+  },
+  "world": {
+    "tapPlace": "Entra",
+    "framedDrawing": "Tu dibujo"
+  },
+  "place": {
+    "questions": {
+      "think": "Pensar",
+      "build": "Construir",
+      "nature": "Crecer",
+      "move": "Mover",
+      "create": "Dibujar",
+      "deen": "Ayudar"
+    },
+    "another": "Otra más"
+  },
+  "mission": {
+    "helpSeed": "Ayuda a la semilla.",
+    "tryForReal": "¡Ahora TÚ!",
+    "betterWithParent": "Mejor con un padre cerca.",
+    "startReal": "¡Ahora TÚ!"
+  },
+  "demo": {
+    "predict": "¿Qué necesita?",
+    "predictVoice": "¿Qué necesita esta semillita?",
+    "yesWater": "¡Sí! ¡Agua!",
+    "yesSoil": "¡Sí! ¡Tierra!",
+    "yesSun": "¡Sí! ¡Sol!",
+    "hearAgain": "Escuchar otra vez",
+    "bean": "Encuentra la semilla.",
+    "soil": "Ponlo aquí.",
+    "water": "Ahora echa agua.",
+    "sun": "Busca la luz.",
+    "done": "Ahora puede crecer.",
+    "waterChoice": "Agua",
+    "soilChoice": "Tierra",
+    "sunChoice": "Sol",
+    "addBean": "Añadir el frijol",
+    "addSoil": "Añadir la tierra",
+    "addWater": "Añadir el agua",
+    "bringSun": "Traer el sol",
+    "iHaveAnIdea": "¡Vamos!",
+    "stronger": "¿Cuál es más fuerte?",
+    "addPiece": "Añade una pieza",
+    "testIt": "Pruébalo",
+    "findPair": "Encuentra el par.",
+    "notice": "¿Qué notas?",
+    "stand": "Párate",
+    "reach": "Estira",
+    "step": "Paso",
+    "balance": "Equilibrio",
+    "rest": "Descansa",
+    "leaf": "hoja",
+    "moon": "luna",
+    "bridgeVoice": "¡Haz un puente fuerte!",
+    "leftBook": "Libro izquierdo",
+    "rightBook": "Libro derecho",
+    "plank": "Tabla de madera",
+    "testCoin": "Probar con una moneda",
+    "bridgeHeld": "¡Aguantó!"
+  },
+  "play": {
+    "prompt": "Biggest to smallest",
+    "findBiggest": "Encuentra el más grande.",
+    "nowOrder": "Now in order!",
+    "lookAgain": "Hmm… otra vez.",
+    "dropHere": "¡Suéltalo aquí!",
+    "youDidIt": "You did it!",
+    "comeAlong": "This way",
+    "objects": {
+      "large": "Big tree",
+      "medium": "Medium bush",
+      "small": "Little sprout"
+    },
+    "slots": {
+      "big": "Biggest place",
+      "mid": "Middle place",
+      "tiny": "Smallest place"
+    },
+    "found": {
+      "large": "¡Encontraste el más grande!",
+      "medium": "Ese va aquí.",
+      "small": "The little one is last."
+    }
+  },
+  "grow": {
+    "look": "¡Mira! ¡Creció!",
+    "tapPlant": "New plant in the garden",
+    "seeWorld": "See the world"
+  },
+  "away": {
+    "finished": "¡Ahora TÚ!",
+    "begins": "¡Ahora TÚ!",
+    "notice": "¡Ve y hazlo!",
+    "find": "Encontrar",
+    "noMaterials": "Tú y un padre",
+    "closeScreen": "¡Ve y hazlo!",
+    "imBack": "¡Ya volví!",
+    "nowYou": "¡Ahora TÚ!",
+    "do": "Do",
+    "ready": "¡Ve y hazlo!",
+    "startMine": "¡Ve y hazlo!",
+    "waiting": "Misk is waiting.",
+    "goDoIt": "¡Ve y hazlo!",
+    "goGrowBean": "¡Ve a cultivar tu frijol!"
+  },
+  "reflect": {
+    "discover": "¿Qué tal estuvo?",
+    "whatHappened": "¿Qué tal estuvo?",
+    "loved": "Me encantó",
+    "okay": "Bien",
+    "hard": "Difícil",
+    "draw": "¡Dibújalo!",
+    "sentence": "Una frase, si quieres",
+    "didIt": "Lo hice",
+    "notThisTime": "Esta vez no",
+    "grow": "¡Mira! ¡Creció!",
+    "growing": "Creciendo…",
+    "parentNotes": "Notas de los padres",
+    "parentHint": "Deja que tu hijo intente primero. Pregunta qué piensa antes de ayudar.",
+    "tooEasy": "Demasiado fácil",
+    "goodLevel": "Buen nivel",
+    "tooDifficult": "Demasiado difícil",
+    "independent": "Independiente",
+    "lotsOfHelp": "Necesitó mucha ayuda",
+    "prepEasy": "La preparación fue fácil",
+    "prepOkay": "Esfuerzo razonable",
+    "prepHeavy": "Llevó más esfuerzo",
+    "wouldRepeat": "Lo repetiríamos",
+    "privateNote": "Nota privada de los padres",
+    "parentFeedback": "Comentarios de los padres",
+    "erase": "Borrar",
+    "undo": "Deshacer",
+    "clear": "Limpiar",
+    "color": "Color {hex}",
+    "howWasIt": "¿Qué tal estuvo?",
+    "drawIt": "¡Dibújalo!"
+  },
+  "garden": {
+    "title": "¡Mira! ¡Creció!",
+    "empty": "Aún no creció nada.",
+    "level": "Nivel de crecimiento {level}"
+  },
+  "bored": {
+    "prompt": "¿Qué quieres?",
+    "build": "Construir",
+    "find": "Pensar",
+    "move": "Correr",
+    "help": "Ayudar",
+    "create": "Arte",
+    "explore": "Salir",
+    "title": "¿Qué quieres?",
+    "run": "Correr",
+    "art": "Arte",
+    "outside": "Salir"
+  },
+  "gate": {
+    "title": "Comprobación de padres",
+    "pinPrompt": "Introduce el PIN de 4 dígitos de los padres.",
+    "mathPrompt": "¿Cuánto es {a} + {b}?",
+    "pinLabel": "PIN de los padres",
+    "answerLabel": "Respuesta",
+    "retry": "Intentémoslo otra vez, con calma.",
+    "continue": "Continuar",
+    "back": "Atrás"
+  }
+}

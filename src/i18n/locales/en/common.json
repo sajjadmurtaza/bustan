@@ -1,0 +1,136 @@
+{
+  "brand": "Bustan",
+  "home": "Home",
+  "parents": "Parents",
+  "loading": "Loading…",
+  "tryAgain": "Try again",
+  "continue": "Continue",
+  "back": "Back",
+  "language": "Language",
+  "minutes": "{count, plural, one {# minute} other {# minutes}}",
+  "minutesShort": "{count} min",
+  "minutesPlus": "60+ min",
+  "categories": {
+    "think": {
+      "label": "Think & Solve",
+      "short": "Think",
+      "verb": "Think",
+      "place": "Thinking Treehouse",
+      "growth": "The treehouse grows sturdier."
+    },
+    "build": {
+      "label": "Build & Make",
+      "short": "Build",
+      "verb": "Build",
+      "place": "Inventor Workshop",
+      "growth": "New tools appear in the workshop."
+    },
+    "nature": {
+      "label": "Explore Creation",
+      "short": "Grow",
+      "verb": "Grow",
+      "place": "Creation Garden",
+      "growth": "Birds and plants visit the garden."
+    },
+    "move": {
+      "label": "Move & Grow",
+      "short": "Move",
+      "verb": "Move",
+      "place": "Adventure Playground",
+      "growth": "The trail and river grow fuller."
+    },
+    "create": {
+      "label": "Create & Imagine",
+      "short": "Draw",
+      "verb": "Draw",
+      "place": "Imagination Studio",
+      "growth": "The studio fills with color."
+    },
+    "deen": {
+      "label": "Deen & Character",
+      "short": "Help",
+      "verb": "Help",
+      "place": "Deen Garden",
+      "growth": "Lanterns light the peaceful garden."
+    }
+  },
+  "characters": {
+    "noor": {
+      "name": "Noor",
+      "role": "explorer and thinking guide"
+    },
+    "samir": {
+      "name": "Samir",
+      "role": "builder and fixer"
+    },
+    "lina": {
+      "name": "Lina",
+      "role": "nature explorer"
+    },
+    "hana": {
+      "name": "Hana",
+      "role": "artist and storyteller"
+    },
+    "zayd": {
+      "name": "Zayd",
+      "role": "movement friend"
+    },
+    "amina": {
+      "name": "Amina",
+      "role": "character companion"
+    },
+    "misk": {
+      "name": "Misk",
+      "role": "little bird friend"
+    }
+  },
+  "involvement": {
+    "child-try": "Child can try",
+    "better-together": "Better together",
+    "supervision": "Parent supervision",
+    "family": "Family mission"
+  },
+  "location": {
+    "indoor": "Indoor",
+    "outdoor": "Outdoor",
+    "either": "Indoor or outdoor",
+    "mostlyIndoor": "Mostly indoor",
+    "mostlyOutdoor": "Mostly outdoor"
+  },
+  "world": {
+    "river": "River ripples",
+    "rock": "A quiet rock",
+    "leaf": "A leaf",
+    "cloud": "A passing cloud",
+    "treehouse": "Thinking Treehouse",
+    "deenLanterns": "Deen Garden lanterns",
+    "workshop": "Inventor Workshop",
+    "creationGarden": "Creation Garden",
+    "creationGardenGrew": "Creation Garden, your bean plant is growing",
+    "studio": "Imagination Studio",
+    "playground": "Adventure Playground",
+    "framedDrawing": "Your drawing, framed in the studio",
+    "goIn": "Go in",
+    "greeting": "Assalamu alaikum, {name}",
+    "flower": "A flower",
+    "bird": "A bird",
+    "miskHop": "Misk hops to a new perch"
+  },
+  "errors": {
+    "genericTitle": "Something went wrong",
+    "genericBody": "You can try again, or return home.",
+    "notFoundTitle": "Misk flew the wrong way!",
+    "notFoundBody": "Let's go back home.",
+    "childTrailTitle": "Let's try that again.",
+    "childTrailBody": "We can go home.",
+    "returnHome": "Return home",
+    "goHome": "Go home",
+    "tryAgain": "Try again",
+    "missingChild": "We need an active child before this mission can start.",
+    "missingMission": "That mission is not in the garden.",
+    "missingAdventure": "That adventure is not in the garden.",
+    "missingPlace": "That place is not part of this garden.",
+    "missingReflect": "This reflection cannot open without a child and a real mission.",
+    "backToWorld": "Back to the world"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "pinDigits": "PIN 4 haneli olmalıdır.",
+  "activityNotFound": "Etkinlik {id} bulunamadı.",
+  "invalidTransition": "Bir görev {from} konumundan {to} konumuna taşınamaz.",
+  "unapprovedIslamic": "Çocuk Modu yalnızca onaylı İslami içeriği gösterebilir.",
+  "noSafeActivity": "Bu çocuğun yaşı ve güvenlik ayarlarına uyan güvenli bir etkinlik yok.",
+  "useApp": "useApp, AppProvider içinde kullanılmalıdır"
+}

@@ -1,0 +1,136 @@
+{
+  "brand": "Bustan",
+  "home": "ホーム",
+  "parents": "保護者",
+  "loading": "読み込み中…",
+  "tryAgain": "もう一度",
+  "continue": "つづける",
+  "back": "もどる",
+  "language": "言語",
+  "minutes": "{count, plural, one {#分} other {#分}}",
+  "minutesShort": "{count}分",
+  "minutesPlus": "60分以上",
+  "categories": {
+    "think": {
+      "label": "考えて解く",
+      "short": "かんがえる",
+      "place": "考えるツリーハウス",
+      "growth": "ツリーハウスがしっかりしてきます。",
+      "verb": "かんがえる"
+    },
+    "build": {
+      "label": "組み立てて作る",
+      "short": "つくる",
+      "place": "発明ワークショップ",
+      "growth": "工房に新しい道具が現れます。",
+      "verb": "つくる"
+    },
+    "nature": {
+      "label": "創造を探る",
+      "short": "そだてる",
+      "place": "創造の庭",
+      "growth": "鳥や植物が庭を訪れます。",
+      "verb": "そだてる"
+    },
+    "move": {
+      "label": "動いて育つ",
+      "short": "うごく",
+      "place": "冒険の遊び場",
+      "growth": "小道と川がいっそう豊かになります。",
+      "verb": "うごく"
+    },
+    "create": {
+      "label": "想像して創る",
+      "short": "かく",
+      "place": "想像スタジオ",
+      "growth": "スタジオが色でいっぱいになります。",
+      "verb": "かく"
+    },
+    "deen": {
+      "label": "Deenと人柄",
+      "short": "たすける",
+      "place": "Deenの庭",
+      "growth": "ランタンが静かな庭を照らします。",
+      "verb": "たすける"
+    }
+  },
+  "characters": {
+    "noor": {
+      "name": "Noor",
+      "role": "探検家で、考える案内役"
+    },
+    "samir": {
+      "name": "Samir",
+      "role": "工作と修理の達人"
+    },
+    "lina": {
+      "name": "Lina",
+      "role": "自然の探検家"
+    },
+    "hana": {
+      "name": "Hana",
+      "role": "画家で物語り手"
+    },
+    "zayd": {
+      "name": "Zayd",
+      "role": "体を動かす友だち"
+    },
+    "amina": {
+      "name": "Amina",
+      "role": "人柄の仲間"
+    },
+    "misk": {
+      "name": "Misk",
+      "role": "小さな鳥の友だち"
+    }
+  },
+  "involvement": {
+    "child-try": "子どもだけで挑戦できる",
+    "better-together": "いっしょだとより良い",
+    "supervision": "保護者の見守り",
+    "family": "家族ミッション"
+  },
+  "location": {
+    "indoor": "室内",
+    "outdoor": "屋外",
+    "either": "室内でも屋外でも",
+    "mostlyIndoor": "ほとんど室内",
+    "mostlyOutdoor": "ほとんど屋外"
+  },
+  "world": {
+    "river": "川のさざなみ",
+    "rock": "静かな岩",
+    "leaf": "一枚の葉",
+    "cloud": "通り過ぎる雲",
+    "treehouse": "考えるツリーハウス",
+    "deenLanterns": "Deenの庭のランタン",
+    "workshop": "発明ワークショップ",
+    "creationGarden": "創造の庭",
+    "creationGardenGrew": "創造の庭、いんげんが育っています",
+    "studio": "想像スタジオ",
+    "playground": "冒険の遊び場",
+    "greeting": "Assalamu alaikum、{name}",
+    "framedDrawing": "スタジオに飾られたあなたの絵",
+    "goIn": "はいる",
+    "flower": "はな",
+    "bird": "とり",
+    "miskHop": "ミスクが べつの えだへ"
+  },
+  "errors": {
+    "genericTitle": "うまくいきませんでした",
+    "genericBody": "もう一度試すか、ホームに戻れます。",
+    "notFoundTitle": "Miskが違うほうへ飛んでいった！",
+    "notFoundBody": "ホームに戻りましょう。",
+    "childTrailTitle": "もういちどやってみよう。",
+    "childTrailBody": "おうちに戻れるよ。",
+    "returnHome": "ホームに戻る",
+    "goHome": "ホームへ",
+    "missingChild": "このミッションを始める前に、アクティブな子どもが必要です。",
+    "missingMission": "そのミッションは庭にありません。",
+    "missingAdventure": "その冒険は庭にありません。",
+    "missingPlace": "その場所はこの庭の一部ではありません。",
+    "missingReflect": "子どもと本物のミッションがないと、ふりかえりは開けません。",
+    "backToWorld": "世界にもどる",
+    "tryAgain": "もう一度試す"
+  }
+}

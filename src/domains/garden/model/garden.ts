@@ -14,6 +14,25 @@ export const COMPLETIONS_PER_GARDEN_LEVEL = 3;
 export const WEEK_LOOKBACK_DAYS = 6;
 export const MAX_GARDEN_LEVEL = 12;
 
+export const GARDEN_STAGES = [
+  "not_explored",
+  "just_beginning",
+  "growing",
+  "practicing",
+  "confident",
+] as const;
+
+export type GardenStage = (typeof GARDEN_STAGES)[number];
+
+/** Parent-facing words. Child Mode must never show these as "Level N". */
+export function gardenStage(level: number): GardenStage {
+  if (level <= 0) return "not_explored";
+  if (level === 1) return "just_beginning";
+  if (level <= 3) return "growing";
+  if (level <= 6) return "practicing";
+  return "confident";
+}
+
 export function gardenLevel(approvedCount: number): number {
   const raw = Math.floor(approvedCount / COMPLETIONS_PER_GARDEN_LEVEL);
   return Math.min(MAX_GARDEN_LEVEL, Math.max(0, raw));

@@ -1,6 +1,6 @@
 "use client";
 
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/i18n/navigation";
 import { useState } from "react";
 import {
   clearLocalAppState,
@@ -28,7 +28,6 @@ export function DevQaPanel() {
     action();
     refresh();
     router.push(href);
-    router.refresh();
   }
 
   return (

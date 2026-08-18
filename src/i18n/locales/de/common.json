@@ -1,0 +1,136 @@
+{
+  "brand": "Bustan",
+  "home": "Start",
+  "parents": "Eltern",
+  "loading": "Wird geladen…",
+  "tryAgain": "Nochmal versuchen",
+  "continue": "Weiter",
+  "back": "Zurück",
+  "language": "Sprache",
+  "minutes": "{count, plural, one {# Minute} other {# Minuten}}",
+  "minutesShort": "{count} Min.",
+  "minutesPlus": "60+ Min.",
+  "categories": {
+    "think": {
+      "label": "Denken & Lösen",
+      "short": "Denken",
+      "place": "Denk-Baumhaus",
+      "growth": "Das Baumhaus wird fester.",
+      "verb": "Denken"
+    },
+    "build": {
+      "label": "Bauen & Machen",
+      "short": "Bauen",
+      "place": "Erfinderwerkstatt",
+      "growth": "Neue Werkzeuge erscheinen in der Werkstatt.",
+      "verb": "Bauen"
+    },
+    "nature": {
+      "label": "Die Schöpfung erkunden",
+      "short": "Wachsen",
+      "place": "Garten der Schöpfung",
+      "growth": "Vögel und Pflanzen besuchen den Garten.",
+      "verb": "Wachsen"
+    },
+    "move": {
+      "label": "Bewegen & Wachsen",
+      "short": "Bewegen",
+      "place": "Abenteuerspielplatz",
+      "growth": "Pfad und Fluss werden voller.",
+      "verb": "Bewegen"
+    },
+    "create": {
+      "label": "Erschaffen & Vorstellen",
+      "short": "Malen",
+      "place": "Fantasiestudio",
+      "growth": "Das Studio füllt sich mit Farbe.",
+      "verb": "Malen"
+    },
+    "deen": {
+      "label": "Deen & Charakter",
+      "short": "Helfen",
+      "place": "Deen-Garten",
+      "growth": "Laternen erhellen den stillen Garten.",
+      "verb": "Helfen"
+    }
+  },
+  "characters": {
+    "noor": {
+      "name": "Noor",
+      "role": "Entdeckerin und Denkführerin"
+    },
+    "samir": {
+      "name": "Samir",
+      "role": "Baumeister und Reparierer"
+    },
+    "lina": {
+      "name": "Lina",
+      "role": "Naturforscherin"
+    },
+    "hana": {
+      "name": "Hana",
+      "role": "Künstlerin und Geschichtenerzählerin"
+    },
+    "zayd": {
+      "name": "Zayd",
+      "role": "Bewegungsfreund"
+    },
+    "amina": {
+      "name": "Amina",
+      "role": "Charaktergefährtin"
+    },
+    "misk": {
+      "name": "Misk",
+      "role": "kleiner Vogelfreund"
+    }
+  },
+  "involvement": {
+    "child-try": "Kind kann es allein versuchen",
+    "better-together": "Zusammen besser",
+    "supervision": "Elternaufsicht",
+    "family": "Familienmission"
+  },
+  "location": {
+    "indoor": "Drinnen",
+    "outdoor": "Draußen",
+    "either": "Drinnen oder draußen",
+    "mostlyIndoor": "Meist drinnen",
+    "mostlyOutdoor": "Meist draußen"
+  },
+  "world": {
+    "river": "Flusswellen",
+    "rock": "Ein stiller Stein",
+    "leaf": "Ein Blatt",
+    "cloud": "Eine ziehende Wolke",
+    "treehouse": "Denk-Baumhaus",
+    "deenLanterns": "Laternen im Deen-Garten",
+    "workshop": "Erfinderwerkstatt",
+    "creationGarden": "Garten der Schöpfung",
+    "creationGardenGrew": "Garten der Schöpfung, deine Bohnenpflanze wächst",
+    "studio": "Fantasiestudio",
+    "playground": "Abenteuerspielplatz",
+    "greeting": "Assalamu alaikum, {name}",
+    "framedDrawing": "Dein Bild, gerahmt im Atelier",
+    "goIn": "Hinein",
+    "flower": "Eine Blume",
+    "bird": "Ein Vogel",
+    "miskHop": "Misk fliegt zu einem neuen Ast"
+  },
+  "errors": {
+    "genericTitle": "Etwas ist schiefgelaufen",
+    "genericBody": "Du kannst es noch einmal versuchen oder nach Hause gehen.",
+    "notFoundTitle": "Misk ist falsch geflogen!",
+    "notFoundBody": "Lass uns nach Hause gehen.",
+    "childTrailTitle": "Versuch es noch einmal.",
+    "childTrailBody": "Wir können nach Hause.",
+    "returnHome": "Nach Hause",
+    "goHome": "Nach Hause",
+    "missingChild": "Wir brauchen ein aktives Kind, bevor diese Mission starten kann.",
+    "missingMission": "Diese Mission ist nicht im Garten.",
+    "missingAdventure": "Dieses Abenteuer ist nicht im Garten.",
+    "missingPlace": "Dieser Ort gehört nicht zu diesem Garten.",
+    "missingReflect": "Diese Rückschau öffnet sich nur mit einem Kind und einer echten Mission.",
+    "backToWorld": "Zurück in die Welt",
+    "tryAgain": "Erneut versuchen"
+  }
+}

@@ -1,12 +1,23 @@
 @import "tailwindcss";
 
 :root {
-  --cream: #f7f0dd;
-  --navy: #1b2b4b;
-  --emerald: #1f8a6e;
-  --sky: #6ec4e0;
-  --coral: #e07a3d;
-  --sun: #f4c95d;
+  --cream: #fff9ed;
+  --navy: #263238;
+  --emerald: #2f8a4c;
+  --sky: #59c7f2;
+  --coral: #ff786b;
+  --sun: #ffd84d;
+  --think: #ffd84d;
+  --build: #ffa94d;
+  --nature: #72d572;
+  --move: #59c7f2;
+  --create: #a98bef;
+  --deen: #f58bb5;
+  --child-title: 2rem;
+  --child-question: 1.5rem;
+  --child-button: 1.25rem;
+  --child-speech: 1.25rem;
+  --child-min: 1.125rem;
 }
 
 @theme inline {
@@ -16,6 +27,12 @@
   --color-sky: var(--sky);
   --color-coral: var(--coral);
   --color-sun: var(--sun);
+  --color-think: var(--think);
+  --color-build: var(--build);
+  --color-nature: var(--nature);
+  --color-move: var(--move);
+  --color-create: var(--create);
+  --color-deen: var(--deen);
   --font-sans: var(--font-body);
   --font-display: var(--font-display);
 }
@@ -23,13 +40,66 @@
 html,
 body {
   min-height: 100%;
-  padding-left: env(safe-area-inset-left);
-  padding-right: env(safe-area-inset-right);
+  padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
+}
+
+html[lang="ar"],
+html[lang="ur"],
+html[lang="ja"],
+html[lang="hi"],
+html[lang="bn"] {
+  --font-sans: var(--font-script), var(--font-body);
+  --font-display: var(--font-script), var(--font-display);
+}
+
+html[lang="ja"] {
+  letter-spacing: 0;
+  line-break: strict;
+}
+
+html[lang="ar"],
+html[lang="ur"] {
+  line-height: 1.75;
+}
+
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ur"] h1,
+html[lang="ur"] h2 {
+  font-weight: 700;
+  line-height: 1.35;
+  text-wrap: pretty;
 }
 
 body {
-  background: #f4efe2;
+  background: var(--cream);
   color: var(--navy);
+}
+
+button:not([class*="flex-col"]),
+a[class*="min-h-"]:not([class*="flex-col"]),
+a[class*="h-11"]:not([class*="flex-col"]),
+a[class*="h-14"]:not([class*="flex-col"]) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.explorer-little {
+  --child-title: 2.75rem;
+  --child-question: 2rem;
+  --child-button: 1.65rem;
+  --child-speech: 1.5rem;
+  --child-min: 1.25rem;
+}
+
+.explorer-growing {
+  --child-title: 2.25rem;
+  --child-question: 1.75rem;
+  --child-button: 1.35rem;
+  --child-speech: 1.35rem;
+  --child-min: 1.125rem;
 }
 
 .high-contrast {

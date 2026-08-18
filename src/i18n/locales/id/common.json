@@ -1,0 +1,136 @@
+{
+  "brand": "Bustan",
+  "home": "Beranda",
+  "parents": "Orang tua",
+  "loading": "Memuat…",
+  "tryAgain": "Coba lagi",
+  "continue": "Lanjut",
+  "back": "Kembali",
+  "language": "Bahasa",
+  "minutes": "{count, plural, one {# menit} other {# menit}}",
+  "minutesShort": "{count} mnt",
+  "minutesPlus": "60+ mnt",
+  "categories": {
+    "think": {
+      "label": "Pikirkan & pecahkan",
+      "short": "Pikir",
+      "place": "Rumah pohon berpikir",
+      "growth": "Rumah pohon menjadi lebih kokoh.",
+      "verb": "Pikir"
+    },
+    "build": {
+      "label": "Bangun & buat",
+      "short": "Bangun",
+      "place": "Bengkel penemu",
+      "growth": "Alat baru muncul di bengkel.",
+      "verb": "Bangun"
+    },
+    "nature": {
+      "label": "Jelajahi ciptaan",
+      "short": "Tumbuh",
+      "place": "Taman ciptaan",
+      "growth": "Burung dan tumbuhan mengunjungi taman.",
+      "verb": "Tumbuh"
+    },
+    "move": {
+      "label": "Bergerak & tumbuh",
+      "short": "Gerak",
+      "place": "Taman petualangan",
+      "growth": "Jejak dan sungai menjadi lebih penuh.",
+      "verb": "Gerak"
+    },
+    "create": {
+      "label": "Ciptakan & bayangkan",
+      "short": "Gambar",
+      "place": "Studio imajinasi",
+      "growth": "Studio dipenuhi warna.",
+      "verb": "Gambar"
+    },
+    "deen": {
+      "label": "Deen & karakter",
+      "short": "Bantu",
+      "place": "Taman Deen",
+      "growth": "Lentera menerangi taman yang tenang.",
+      "verb": "Bantu"
+    }
+  },
+  "characters": {
+    "noor": {
+      "name": "Noor",
+      "role": "penjelajah dan pemandu berpikir"
+    },
+    "samir": {
+      "name": "Samir",
+      "role": "pembangun dan tukang perbaikan"
+    },
+    "lina": {
+      "name": "Lina",
+      "role": "penjelajah alam"
+    },
+    "hana": {
+      "name": "Hana",
+      "role": "seniman dan pencerita"
+    },
+    "zayd": {
+      "name": "Zayd",
+      "role": "teman bergerak"
+    },
+    "amina": {
+      "name": "Amina",
+      "role": "teman karakter"
+    },
+    "misk": {
+      "name": "Misk",
+      "role": "teman burung kecil"
+    }
+  },
+  "involvement": {
+    "child-try": "Anak bisa mencoba",
+    "better-together": "Lebih baik bersama",
+    "supervision": "Pengawasan orang tua",
+    "family": "Misi keluarga"
+  },
+  "location": {
+    "indoor": "Di dalam",
+    "outdoor": "Di luar",
+    "either": "Di dalam atau di luar",
+    "mostlyIndoor": "Sebagian besar di dalam",
+    "mostlyOutdoor": "Sebagian besar di luar"
+  },
+  "world": {
+    "river": "Riak sungai",
+    "rock": "Sebuah batu yang tenang",
+    "leaf": "Sebuah daun",
+    "cloud": "Awan yang lewat",
+    "treehouse": "Rumah pohon berpikir",
+    "deenLanterns": "Lentera taman Deen",
+    "workshop": "Bengkel penemu",
+    "creationGarden": "Taman ciptaan",
+    "creationGardenGrew": "Taman ciptaan, tanaman kacangmu sedang tumbuh",
+    "studio": "Studio imajinasi",
+    "playground": "Taman petualangan",
+    "greeting": "Assalamu alaikum, {name}",
+    "framedDrawing": "Gambarmu, terbingkai di studio",
+    "goIn": "Masuk",
+    "flower": "Bunga",
+    "bird": "Burung",
+    "miskHop": "Misk terbang ke dahan lain"
+  },
+  "errors": {
+    "genericTitle": "Ada yang tidak beres",
+    "genericBody": "Kamu bisa coba lagi, atau pulang ke rumah.",
+    "notFoundTitle": "Misk terbang ke arah yang salah!",
+    "notFoundBody": "Ayo pulang ke rumah.",
+    "childTrailTitle": "Coba lagi, yuk.",
+    "childTrailBody": "Kita bisa pulang.",
+    "returnHome": "Kembali ke rumah",
+    "goHome": "Ke rumah",
+    "missingChild": "Kami butuh anak yang aktif sebelum misi ini bisa dimulai.",
+    "missingMission": "Misi itu tidak ada di taman.",
+    "missingAdventure": "Petualangan itu tidak ada di taman.",
+    "missingPlace": "Tempat itu bukan bagian dari taman ini.",
+    "missingReflect": "Renungan ini tidak bisa dibuka tanpa anak dan misi yang nyata.",
+    "backToWorld": "Kembali ke dunia",
+    "tryAgain": "Coba lagi"
+  }
+}

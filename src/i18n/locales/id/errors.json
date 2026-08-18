@@ -1,0 +1,8 @@
+{
+  "pinDigits": "PIN harus 4 digit.",
+  "activityNotFound": "Kegiatan {id} tidak ditemukan.",
+  "invalidTransition": "Tidak dapat memindahkan misi dari {from} ke {to}.",
+  "unapprovedIslamic": "Mode Anak hanya boleh menampilkan konten Islam yang disetujui.",
+  "noSafeActivity": "Tidak ada kegiatan aman yang cocok dengan usia dan pengaturan keamanan anak ini.",
+  "useApp": "useApp harus digunakan di dalam AppProvider"
+}

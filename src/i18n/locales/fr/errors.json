@@ -1,0 +1,8 @@
+{
+  "pinDigits": "Le PIN doit comporter 4 chiffres.",
+  "activityNotFound": "L'activité {id} est introuvable.",
+  "invalidTransition": "Impossible de faire passer une mission de {from} à {to}.",
+  "unapprovedIslamic": "Le mode enfant ne peut afficher que du contenu islamique approuvé.",
+  "noSafeActivity": "Aucune activité sûre ne correspond à l'âge et aux réglages de sécurité de cet enfant.",
+  "useApp": "useApp doit être utilisé à l'intérieur d'AppProvider"
+}

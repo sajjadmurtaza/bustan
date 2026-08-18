@@ -1,0 +1,188 @@
+{
+  "loadingWorld": "نفتح عالمك…",
+  "loadingPath": "نبحث عن الطريق…",
+  "loadingGarden": "نبحث عن حديقتك…",
+  "home": {
+    "welcome": "مرحباً {name}!",
+    "firstQuestion": "هل تجرب هذا؟",
+    "yes": "نعم!",
+    "todaysAdventure": "ازرع فاصوليا",
+    "continueAdventure": "أكمل النمو!",
+    "bored": "مللت!",
+    "greetings": {
+      "grew": "انظر! نمت!",
+      "explore": "هل تجرب هذا؟",
+      "misk": "مسك وجد شيئاً!",
+      "changed": "انظر! نمت!",
+      "challenge": "هل تجرب هذا؟"
+    },
+    "explore": "استكشف",
+    "myGarden": "حديقتي",
+    "keepGrowing": "أكمل النمو!"
+  },
+  "world": {
+    "tapPlace": "ادخل",
+    "framedDrawing": "رسمتك"
+  },
+  "place": {
+    "questions": {
+      "think": "فكّر",
+      "build": "ابنِ",
+      "nature": "ازرع",
+      "move": "تحرّك",
+      "create": "ارسم",
+      "deen": "ساعد"
+    },
+    "another": "واحدة أخرى"
+  },
+  "mission": {
+    "helpSeed": "ساعد البذرة.",
+    "tryForReal": "الآن جرّب أنت!",
+    "betterWithParent": "أجمل مع أحد الأهل.",
+    "startReal": "الآن جرّب أنت!"
+  },
+  "demo": {
+    "predict": "ماذا تحتاج؟",
+    "predictVoice": "ماذا تحتاج هذه البذرة الصغيرة؟",
+    "yesWater": "نعم! ماء!",
+    "yesSoil": "نعم! تراب!",
+    "yesSun": "نعم! شمس!",
+    "hearAgain": "اسمع مرة أخرى",
+    "bean": "اعثر على البذرة.",
+    "soil": "ضعها هنا.",
+    "water": "الآن أضف ماء.",
+    "sun": "جد الضوء.",
+    "done": "الآن يمكنها أن تنمو.",
+    "waterChoice": "ماء",
+    "soilChoice": "تراب",
+    "sunChoice": "شمس",
+    "addBean": "أضف الفاصوليا",
+    "addSoil": "أضف التراب",
+    "addWater": "أضف الماء",
+    "bringSun": "أحضر الشمس",
+    "iHaveAnIdea": "هيا!",
+    "stronger": "أيها أقوى؟",
+    "addPiece": "أضف قطعة",
+    "testIt": "جرّبها",
+    "findPair": "جد الزوج.",
+    "notice": "ماذا تلاحظ؟",
+    "stand": "قف",
+    "reach": "مدّ",
+    "step": "خطوة",
+    "balance": "توازن",
+    "rest": "استرح",
+    "leaf": "ورقة",
+    "moon": "قمر",
+    "bridgeVoice": "ابنِ جسراً متيناً!",
+    "leftBook": "الكتاب الأيسر",
+    "rightBook": "الكتاب الأيمن",
+    "plank": "لوح خشبي",
+    "testCoin": "جرّب بعملة",
+    "bridgeHeld": "ثَبَت!"
+  },
+  "play": {
+    "prompt": "من الأكبر إلى الأصغر",
+    "findBiggest": "جد الأكبر.",
+    "nowOrder": "الآن رتّبهم!",
+    "lookAgain": "همم… حاول مرة أخرى.",
+    "dropHere": "ضعه هنا!",
+    "youDidIt": "نجحت!",
+    "comeAlong": "من هنا",
+    "objects": {
+      "large": "الشجرة الكبيرة",
+      "medium": "الشجيرة المتوسطة",
+      "small": "النبتة الصغيرة"
+    },
+    "slots": {
+      "big": "مكان الأكبر",
+      "mid": "مكان الأوسط",
+      "tiny": "مكان الأصغر"
+    },
+    "found": {
+      "large": "وجدت الأكبر!",
+      "medium": "هذا مكانه هنا.",
+      "small": "الصغيرة في الآخر."
+    }
+  },
+  "grow": {
+    "look": "انظر! نمت!",
+    "tapPlant": "نبتة جديدة في الحديقة",
+    "seeWorld": "انظر إلى العالم"
+  },
+  "away": {
+    "finished": "الآن جرّب أنت!",
+    "begins": "الآن جرّب أنت!",
+    "notice": "اذهب وجرّب!",
+    "find": "ابحث عن",
+    "noMaterials": "أنت وأحد الأهل",
+    "closeScreen": "اذهب وجرّب!",
+    "imBack": "عدت!",
+    "nowYou": "الآن جرّب أنت!",
+    "do": "افعل",
+    "ready": "اذهب وجرّب!",
+    "startMine": "اذهب وجرّب!",
+    "waiting": "مسك ينتظرك.",
+    "goDoIt": "اذهب وجرّب!",
+    "goGrowBean": "اذهب وازرع فاصولياك!"
+  },
+  "reflect": {
+    "discover": "كيف كانت؟",
+    "whatHappened": "كيف كانت؟",
+    "loved": "أحببتها",
+    "okay": "جيدة",
+    "hard": "صعبة",
+    "draw": "ارسمها!",
+    "sentence": "جملة واحدة، إن أحببت",
+    "didIt": "فعلتها",
+    "notThisTime": "ليس هذه المرة",
+    "grow": "انظر! نمت!",
+    "growing": "تنمو…",
+    "parentNotes": "ملاحظات الأهل",
+    "parentHint": "دع طفلك يجرّب أولاً. اسأله عمّا يفكّر قبل أن تساعد.",
+    "tooEasy": "سهلة جداً",
+    "goodLevel": "مستوى مناسب",
+    "tooDifficult": "صعبة جداً",
+    "independent": "مستقل",
+    "lotsOfHelp": "احتاج كثيراً من المساعدة",
+    "prepEasy": "التحضير كان سهلاً",
+    "prepOkay": "جهد معتدل",
+    "prepHeavy": "أخذ جهداً أكبر",
+    "wouldRepeat": "نود تكرارها",
+    "privateNote": "ملاحظة خاصة للأهل",
+    "parentFeedback": "ملاحظات الأهل",
+    "erase": "مسح",
+    "undo": "تراجع",
+    "clear": "إفراغ",
+    "color": "اللون {hex}",
+    "howWasIt": "كيف كانت؟",
+    "drawIt": "ارسمها!"
+  },
+  "garden": {
+    "title": "انظر! نمت!",
+    "empty": "لم ينبت شيء بعد.",
+    "level": "مستوى النمو {level}"
+  },
+  "bored": {
+    "prompt": "ماذا تريد؟",
+    "build": "ابنِ",
+    "find": "فكّر",
+    "move": "اركض",
+    "help": "ساعد",
+    "create": "ارسم",
+    "explore": "اخرج",
+    "title": "ماذا تريد؟",
+    "run": "اركض",
+    "art": "ارسم",
+    "outside": "اخرج"
+  },
+  "gate": {
+    "title": "تحقق الأهل",
+    "pinPrompt": "أدخل رمز PIN المكوّن من 4 أرقام.",
+    "mathPrompt": "كم يساوي {a} + {b}؟",
+    "pinLabel": "رمز PIN للأهل",
+    "answerLabel": "الإجابة",
+    "retry": "لنحاول مرة أخرى، بلطف.",
+    "continue": "متابعة",
+    "back": "رجوع"
+  }
+}

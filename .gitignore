@@ -26,6 +26,17 @@
 # misc
 .DS_Store
 *.pem
+*.log
+*.swp
+*.swo
+.idea
+.turbo
+.cache
+
+# editor (keep shared recommendations if added later)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
 
 # debug
 npm-debug.log*
