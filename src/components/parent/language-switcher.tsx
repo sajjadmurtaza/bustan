@@ -12,7 +12,9 @@ export function LanguageSwitcher({ className = "" }: { className?: string }) {
   const router = useRouter();
 
   return (
-    <div className={`relative inline-flex w-full min-w-0 max-w-full md:w-auto ${className}`}>
+    <div
+      className={`relative inline-flex w-full min-w-0 max-w-full md:w-auto ${className}`}
+    >
       <select
         aria-label={t("language")}
         value={locale}

@@ -47,8 +47,7 @@ export default function ChildHomePage() {
 
   if (!child) return <ChildLoading message={childCopy("loadingWorld")} />;
   const welcome =
-    (departing && heldWelcome) ||
-    (!departing && !missionService.hasWelcome(child.id));
+    (departing && heldWelcome) || (!departing && !missionService.hasWelcome(child.id));
 
   const storedResume = missionService.resumePath(child.id);
   const resume = departing ? null : storedResume;

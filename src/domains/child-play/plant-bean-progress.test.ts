@@ -3,7 +3,9 @@ import { parseBeanProgress } from "./plant-bean-progress";
 
 describe("plant-bean-progress", () => {
   it("restores a mid-demo save without reopening soil", () => {
-    const saved = parseBeanProgress(JSON.stringify({ placed: ["soil"], complete: false }));
+    const saved = parseBeanProgress(
+      JSON.stringify({ placed: ["soil"], complete: false }),
+    );
     expect(saved).toEqual({ placed: ["soil"], complete: false });
   });
 

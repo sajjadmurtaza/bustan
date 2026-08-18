@@ -44,14 +44,26 @@ export function PublicHeader() {
           Bustan
         </Link>
         <nav className="flex flex-wrap items-center gap-2">
-          <PublicPill href="/activities" label={nav.activities} active={publicNavActive(path, "/activities")} />
+          <PublicPill
+            href="/activities"
+            label={nav.activities}
+            active={publicNavActive(path, "/activities")}
+          />
           <PublicPill
             href="/guides/screen-free-muslim-kids"
             label={nav.guides}
             active={publicNavActive(path, "/guides/screen-free-muslim-kids")}
           />
-          <PublicPill href="/ramadan" label={nav.ramadan} active={publicNavActive(path, "/ramadan")} />
-          <PublicPill href="/about" label={nav.about} active={publicNavActive(path, "/about")} />
+          <PublicPill
+            href="/ramadan"
+            label={nav.ramadan}
+            active={publicNavActive(path, "/ramadan")}
+          />
+          <PublicPill
+            href="/about"
+            label={nav.about}
+            active={publicNavActive(path, "/about")}
+          />
           <Link href={homeHref} className={`${pill} bg-white text-navy`}>
             {signedIn ? parentNav("home") : nav.parents}
           </Link>

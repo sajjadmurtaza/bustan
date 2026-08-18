@@ -25,7 +25,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default async function ActivitiesIndexPage({ params }: PageProps) {
   const { locale } = await params;
   const lang = parseLocale(locale);
-  const categories = await getTranslations({ locale: lang, namespace: "common.categories" });
+  const categories = await getTranslations({
+    locale: lang,
+    namespace: "common.categories",
+  });
   const common = await getTranslations({ locale: lang, namespace: "common" });
   const library = await getTranslations({ locale: lang, namespace: "parent.library" });
   const featured = await Promise.all(
@@ -80,7 +83,11 @@ export default async function ActivitiesIndexPage({ params }: PageProps) {
               className="inline-flex min-h-11 items-center gap-2 rounded-full bg-white px-4 text-sm font-extrabold shadow-sm"
               href={`/activities/${slug}`}
             >
-              <CategoryScene id={PUBLIC_TO_CATEGORY[slug]} size={22} className="h-6 w-6" />
+              <CategoryScene
+                id={PUBLIC_TO_CATEGORY[slug]}
+                size={22}
+                className="h-6 w-6"
+              />
               {categories(`${PUBLIC_TO_CATEGORY[slug]}.short`)}
             </Link>
           </li>

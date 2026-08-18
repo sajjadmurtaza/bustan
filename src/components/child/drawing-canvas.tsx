@@ -31,10 +31,7 @@ export function DrawingCanvas({
     if (history.current.length > 24) history.current.shift();
   }
 
-  function paintAt(
-    event: React.PointerEvent<HTMLCanvasElement>,
-    mode: "start" | "move",
-  ) {
+  function paintAt(event: React.PointerEvent<HTMLCanvasElement>, mode: "start" | "move") {
     const ctx = context();
     if (!ctx) return;
     const rect = event.currentTarget.getBoundingClientRect();

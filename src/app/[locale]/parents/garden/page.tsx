@@ -45,10 +45,7 @@ export default function ParentGardenPage() {
       </div>
       <div className="mt-6 grid gap-3 sm:grid-cols-2">
         {CATEGORY_IDS.map((id) => (
-          <div
-            key={id}
-            className={`flex items-start gap-3 ${surface.card}`}
-          >
+          <div key={id} className={`flex items-start gap-3 ${surface.card}`}>
             <CategoryScene id={id} />
             <div className="min-w-0">
               <p className="font-[family-name:var(--font-display)] text-xl font-extrabold">

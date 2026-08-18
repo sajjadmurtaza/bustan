@@ -62,10 +62,9 @@ export function DraggableObject({
         y: reduce ? y : lifted && !dragging ? y - 6 : y,
         scale: reduce ? 1 : lifted || liftOnce ? 1.1 : 1,
         rotate: reduce ? 0 : dragging ? 3 : 0,
-        filter:
-          lifted
-            ? "drop-shadow(0 18px 14px rgba(27,43,75,0.32))"
-            : "drop-shadow(0 6px 4px rgba(27,43,75,0.12))",
+        filter: lifted
+          ? "drop-shadow(0 18px 14px rgba(27,43,75,0.32))"
+          : "drop-shadow(0 6px 4px rgba(27,43,75,0.12))",
       }}
       transition={
         dragging

@@ -40,7 +40,10 @@ export function loadStretchProgress(childId: string): SavedStretchProgress | nul
   return parseStretchProgress(localStorage.getItem(stretchProgressKey(childId)));
 }
 
-export function saveStretchProgress(childId: string, progress: SavedStretchProgress): void {
+export function saveStretchProgress(
+  childId: string,
+  progress: SavedStretchProgress,
+): void {
   if (typeof localStorage === "undefined") return;
   localStorage.setItem(stretchProgressKey(childId), JSON.stringify(progress));
 }

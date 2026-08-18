@@ -101,8 +101,7 @@ export function resumePath(
 }
 
 export type VisitMissionIntent =
-  | { action: "start" }
-  | { action: "redirect"; path: string };
+  { action: "start" } | { action: "redirect"; path: string };
 
 /** Opening a mission URL must not steal or replay another mission. */
 export function visitMissionIntent(

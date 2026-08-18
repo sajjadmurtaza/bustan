@@ -49,7 +49,8 @@ export function Celebration({
   const onCompleteRef = useRef(onComplete);
   const durationMs = duration ?? resolved.durationMs;
   const particles = useMemo(
-    () => planParticles(resolved.particleCount, resolved.types, resolved.coverage, reduce),
+    () =>
+      planParticles(resolved.particleCount, resolved.types, resolved.coverage, reduce),
     [reduce, resolved.coverage, resolved.particleCount, resolved.types],
   );
 
@@ -172,7 +173,11 @@ function planParticles(
       type,
       left: local ? `${42 + (index % 3) * 8}%` : `${2 + ((index * 11) % 94)}%`,
       top: fall ? `${2 + (index % 5) * 6}%` : undefined,
-      bottom: fall ? undefined : local ? `${42 + (index % 2) * 10}%` : `${(index % 8) * 10}%`,
+      bottom: fall
+        ? undefined
+        : local
+          ? `${42 + (index % 2) * 10}%`
+          : `${(index % 8) * 10}%`,
       size: local ? 16 : 36 + (index % 5) * 10,
       fromY: fall ? -16 : 16,
       toY: fall

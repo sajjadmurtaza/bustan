@@ -28,14 +28,26 @@ function SeeArt() {
       <rect x="28" y="26" width="60" height="36" rx="8" fill="#c9ecff" />
       <circle cx="48" cy="42" r="7" fill={EMERALD} />
       <circle cx="46" cy="40" r="2" fill="#fff" />
-      <path d="M42 50 C46 47 54 47 58 50" stroke={NAVY} strokeWidth="2.5" fill="none" strokeLinecap="round" />
+      <path
+        d="M42 50 C46 47 54 47 58 50"
+        stroke={NAVY}
+        strokeWidth="2.5"
+        fill="none"
+        strokeLinecap="round"
+      />
       <rect x="46" y="74" width="24" height="8" rx="3" fill="#7a4a28" />
       <circle cx="118" cy="46" r="18" fill={SUN} />
       <circle cx="112" cy="42" r="3.2" fill={NAVY} />
       <circle cx="124" cy="42" r="3.2" fill={NAVY} />
       <circle cx="111" cy="41" r="1" fill="#fff" />
       <circle cx="123" cy="41" r="1" fill="#fff" />
-      <path d="M110 52 Q118 58 126 52" stroke={NAVY} strokeWidth="2.5" fill="none" strokeLinecap="round" />
+      <path
+        d="M110 52 Q118 58 126 52"
+        stroke={NAVY}
+        strokeWidth="2.5"
+        fill="none"
+        strokeLinecap="round"
+      />
       <path d="M132 50 L144 46" stroke="#ff8a3d" strokeWidth="4" strokeLinecap="round" />
     </>
   );
@@ -44,7 +56,16 @@ function SeeArt() {
 function TryArt() {
   return (
     <>
-      <rect x="28" y="28" width="48" height="48" rx="14" fill={SUN} stroke="#e6b82a" strokeWidth="3" />
+      <rect
+        x="28"
+        y="28"
+        width="48"
+        height="48"
+        rx="14"
+        fill={SUN}
+        stroke="#e6b82a"
+        strokeWidth="3"
+      />
       <circle cx="52" cy="52" r="10" fill={EMERALD} />
       <path
         d="M92 34 C108 42 118 54 124 70"
@@ -84,12 +105,24 @@ function BackArt() {
   return (
     <>
       <path d="M30 58 L80 24 L130 58 V94 H30 Z" fill={SKY} />
-      <path d="M30 58 L80 24 L130 58" fill="none" stroke={NAVY} strokeWidth="3.5" strokeLinecap="round" />
+      <path
+        d="M30 58 L80 24 L130 58"
+        fill="none"
+        stroke={NAVY}
+        strokeWidth="3.5"
+        strokeLinecap="round"
+      />
       <rect x="66" y="64" width="28" height="30" rx="6" fill={CREAM} />
       <circle cx="50" cy="70" r="15" fill={SUN} />
       <circle cx="45" cy="67" r="2.4" fill={NAVY} />
       <circle cx="55" cy="67" r="2.4" fill={NAVY} />
-      <path d="M44 74 Q50 79 56 74" stroke={NAVY} strokeWidth="2.2" fill="none" strokeLinecap="round" />
+      <path
+        d="M44 74 Q50 79 56 74"
+        stroke={NAVY}
+        strokeWidth="2.2"
+        fill="none"
+        strokeLinecap="round"
+      />
     </>
   );
 }

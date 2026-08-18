@@ -21,7 +21,14 @@ export function ParentShell({ children }: { children: ReactNode }) {
   const t = useTranslations("parent.nav");
   const path = usePathname();
   const router = useRouter();
-  const { ready, parentUnlocked, unlockParent, child, children: kids, refresh } = useApp();
+  const {
+    ready,
+    parentUnlocked,
+    unlockParent,
+    child,
+    children: kids,
+    refresh,
+  } = useApp();
   const [moreOpen, setMoreOpen] = useState(false);
   const moreActive = moreOpen || parentMoreSectionActive(path);
   const locked = ready && !parentUnlocked;

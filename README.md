@@ -25,23 +25,23 @@ flowchart LR
   G --> W
 ```
 
-| When                                 | What you see                                         | What to do                                                       |
-| ------------------------------------ | ---------------------------------------------------- | ---------------------------------------------------------------- |
-| First visit to the child world       | “Hi {name}!” and **Grow a bean!**                    | Tap **YES!**                                                     |
-| Coming back mid-mission              | **Keep Going!**                                      | Tap **Keep Going!** — it resumes the step they left              |
-| New offer after the bean is saved    | “Want to try this?” and a mission title              | Tap **YES!**                                                     |
-| During picture play                  | A picture, a short line, a speaker                   | Touch what you see. Tap the speaker to hear it again             |
-| Play just finished                   | A short cheer, then **Now YOU try!**                 | Tap **Now YOU try!**                                             |
-| Ready to leave the screen            | 3 materials and 3 steps                              | Tap **Go do it!** (bean: **Go grow your bean!**)                 |
-| Doing the real thing                 | A quiet waiting screen                               | Put the device down and do it                                    |
-| After a short wait                   | **I'm Back!**                                        | Tap when you return                                              |
-| After “I'm Back!”                    | **How was it?** plus **Draw it!**                    | Pick a face, draw, tap **I'm done!**                             |
-| After “I'm done!”                    | **Look! It grew!**                                   | Tap **See your garden**                                          |
-| Left mid-drawing                     | Resume card                                          | **Keep Going!** opens the same drawing screen                    |
-| Want another place (ages 6–8)        | **Explore**                                          | Tap a place on the map, then a mission                           |
-| Child is restless (ages 6–8)         | **I'm Bored!**                                       | Noor asks **What do you want?** — tap Build, Move, Help, Make, or Outside |
-| See the garden                       | **My Garden**                                        | Tap it anytime from the child world                              |
-| Parent needs settings or the library | **Parents** in the child header                      | Enter the 4-digit PIN, or answer the math question if no PIN     |
+| When                                 | What you see                            | What to do                                                                |
+| ------------------------------------ | --------------------------------------- | ------------------------------------------------------------------------- |
+| First visit to the child world       | “Hi {name}!” and **Grow a bean!**       | Tap **YES!**                                                              |
+| Coming back mid-mission              | **Keep Going!**                         | Tap **Keep Going!** — it resumes the step they left                       |
+| New offer after the bean is saved    | “Want to try this?” and a mission title | Tap **YES!**                                                              |
+| During picture play                  | A picture, a short line, a speaker      | Touch what you see. Tap the speaker to hear it again                      |
+| Play just finished                   | A short cheer, then **Now YOU try!**    | Tap **Now YOU try!**                                                      |
+| Ready to leave the screen            | 3 materials and 3 steps                 | Tap **Go do it!** (bean: **Go grow your bean!**)                          |
+| Doing the real thing                 | A quiet waiting screen                  | Put the device down and do it                                             |
+| After a short wait                   | **I'm Back!**                           | Tap when you return                                                       |
+| After “I'm Back!”                    | **How was it?** plus **Draw it!**       | Pick a face, draw, tap **I'm done!**                                      |
+| After “I'm done!”                    | **Look! It grew!**                      | Tap **See your garden**                                                   |
+| Left mid-drawing                     | Resume card                             | **Keep Going!** opens the same drawing screen                             |
+| Want another place (ages 6–8)        | **Explore**                             | Tap a place on the map, then a mission                                    |
+| Child is restless (ages 6–8)         | **I'm Bored!**                          | Noor asks **What do you want?** — tap Build, Move, Help, Make, or Outside |
+| See the garden                       | **My Garden**                           | Tap it anytime from the child world                                       |
+| Parent needs settings or the library | **Parents** in the child header         | Enter the 4-digit PIN, or answer the math question if no PIN              |
 
 The house icon returns to the child world. On an open mission it asks **Go Home?** first.
 
@@ -96,16 +96,16 @@ A private window has no family — use this path again.
 
 These are indexable. They describe missions; they do not open Child Mode.
 
-| Page                         | What it is                                      |
-| ---------------------------- | ----------------------------------------------- |
-| `/en/about`                  | What Bustan is and is not                       |
-| `/en/activities`             | Public catalog                                  |
+| Page                         | What it is                                              |
+| ---------------------------- | ------------------------------------------------------- |
+| `/en/about`                  | What Bustan is and is not                               |
+| `/en/activities`             | Public catalog                                          |
 | `/en/activities/think`       | One place (Think, Build, Grow, Create, Move, Character) |
-| `/en/activities/age-3-5`     | Ages 3–5 (also `/age-6-8`)                      |
-| `/en/activities/grow-a-bean` | One featured mission                            |
-| `/en/guides/…`               | Parent guides                                   |
-| `/en/ramadan`                | Ramadan landing                                 |
-| `/en/ramadan/activities`     | Ramadan activity list                           |
+| `/en/activities/age-3-5`     | Ages 3–5 (also `/age-6-8`)                              |
+| `/en/activities/grow-a-bean` | One featured mission                                    |
+| `/en/guides/…`               | Parent guides                                           |
+| `/en/ramadan`                | Ramadan landing                                         |
+| `/en/ramadan/activities`     | Ramadan activity list                                   |
 
 ![About](docs/readme/04-about.jpg)
 
@@ -242,12 +242,12 @@ When the pot is planted, a short cheer, then **Now YOU try!**.
 
 Other picture plays use the same grammar:
 
-| Mission          | Child title           | What they do on screen                          |
-| ---------------- | --------------------- | ----------------------------------------------- |
-| Grow a Bean      | **Grow a bean!**      | Soil, bean, water into the pot                  |
-| Find the Biggest | **Find the Biggest!** | Biggest to smallest                             |
-| Find the shadow  | **Find the shadow!**  | A colored picture and its dark silhouette       |
-| Build a Bridge   | **Build a bridge!**   | Left book, right book, plank, then test         |
+| Mission          | Child title           | What they do on screen                    |
+| ---------------- | --------------------- | ----------------------------------------- |
+| Grow a Bean      | **Grow a bean!**      | Soil, bean, water into the pot            |
+| Find the Biggest | **Find the Biggest!** | Biggest to smallest                       |
+| Find the shadow  | **Find the shadow!**  | A colored picture and its dark silhouette |
+| Build a Bridge   | **Build a bridge!**   | Left book, right book, plank, then test   |
 
 Also in the catalog: matching pairs, stretches, noticing, cloud-watch. Same loop after play.
 

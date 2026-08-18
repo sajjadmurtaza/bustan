@@ -57,10 +57,7 @@ import {
   reduceBean,
   restoreBeanPlay,
 } from "@/domains/child-play/plant-bean";
-import {
-  deriveDragState,
-  touchLiftOffset,
-} from "@/domains/child-play/play-drag";
+import { deriveDragState, touchLiftOffset } from "@/domains/child-play/play-drag";
 import {
   loadBeanProgress,
   saveBeanProgress,
@@ -230,15 +227,12 @@ export function PlantGarden({ onDone }: { onDone: () => void }) {
     setBean(next);
     setWiggle(tool);
     dispatch({ type: "incorrect" });
-    window.setTimeout(
-      () => {
-        setWiggle(null);
-        const cleared = reduceBean(beanRef.current, { type: "clearMiss" });
-        beanRef.current = cleared;
-        setBean(cleared);
-      },
-      1100,
-    );
+    window.setTimeout(() => {
+      setWiggle(null);
+      const cleared = reduceBean(beanRef.current, { type: "clearMiss" });
+      beanRef.current = cleared;
+      setBean(cleared);
+    }, 1100);
   }
 
   function tryPlace() {
@@ -331,15 +325,12 @@ export function PlantGarden({ onDone }: { onDone: () => void }) {
     setBean(missed);
     setWiggle(current.id);
     dispatch({ type: "incorrect" });
-    window.setTimeout(
-      () => {
-        setWiggle(null);
-        const cleared = reduceBean(beanRef.current, { type: "clearMiss" });
-        beanRef.current = cleared;
-        setBean(cleared);
-      },
-      1100,
-    );
+    window.setTimeout(() => {
+      setWiggle(null);
+      const cleared = reduceBean(beanRef.current, { type: "clearMiss" });
+      beanRef.current = cleared;
+      setBean(cleared);
+    }, 1100);
   }
 
   useLayoutEffect(() => {
@@ -418,11 +409,7 @@ export function PlantGarden({ onDone }: { onDone: () => void }) {
             ) : null}
             <div>
               {feedback.type === "success" || feedback.type === "hint" ? (
-                <StepFeedback
-                  featured
-                  type={feedback.type}
-                  message={t(feedback.key)}
-                />
+                <StepFeedback featured type={feedback.type} message={t(feedback.key)} />
               ) : (
                 <PlayCoach prompt={spoken} />
               )}
@@ -534,10 +521,7 @@ export function PlantGarden({ onDone }: { onDone: () => void }) {
               className="pointer-events-none fixed z-[80] -translate-x-1/2 -translate-y-1/2"
               style={{
                 left: drag.originX + drag.x,
-                top:
-                  drag.originY +
-                  drag.y +
-                  touchLiftOffset(drag.pointerType),
+                top: drag.originY + drag.y + touchLiftOffset(drag.pointerType),
                 transform: `translate(-50%, -50%) scale(${
                   reduce ? 1 : dragState === "over-valid-target" ? 1.14 : 1.1
                 }) rotate(${reduce ? 0 : 3}deg)`,

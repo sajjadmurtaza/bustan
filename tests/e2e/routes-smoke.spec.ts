@@ -136,7 +136,10 @@ test("public catalog marks Activities, not Home", async ({ page }) => {
 test("homepage Activities opens the public catalog", async ({ page }) => {
   await seedFamily(page);
   await page.goto(L("/"));
-  await page.getByRole("link", { name: /^activities$/i }).first().click();
+  await page
+    .getByRole("link", { name: /^activities$/i })
+    .first()
+    .click();
   await expect(page).toHaveURL(/\/en\/activities$/);
   await page.locator('a[href$="/activities/character"]').first().click();
   await expect(page).toHaveURL(/\/activities\/character/);

@@ -1,10 +1,5 @@
 import { describe, expect, it } from "vitest";
-import {
-  deriveDragState,
-  dragCursor,
-  isLifted,
-  touchLiftOffset,
-} from "./play-drag";
+import { deriveDragState, dragCursor, isLifted, touchLiftOffset } from "./play-drag";
 
 describe("play-drag", () => {
   it("starts idle and uses grab", () => {

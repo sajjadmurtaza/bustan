@@ -113,9 +113,7 @@ export default function MissionPage() {
               setReady(true);
             }}
           />
-          {ready && (
-            <ContinuePath label={t("tryForReal")} onClick={leaveScreen} />
-          )}
+          {ready && <ContinuePath label={t("tryForReal")} onClick={leaveScreen} />}
         </>
       )}
     </div>

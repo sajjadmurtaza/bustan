@@ -181,11 +181,7 @@ describe("plant-bean", () => {
       INITIAL_BEAN,
       play({ type: "press", tool: "soil" }),
       play({ type: "press", tool: "soil" }, { type: "place" }),
-      play(
-        { type: "press", tool: "soil" },
-        { type: "place" },
-        { type: "celebrateDone" },
-      ),
+      play({ type: "press", tool: "soil" }, { type: "place" }, { type: "celebrateDone" }),
       play(
         { type: "press", tool: "soil" },
         { type: "place" },
@@ -248,7 +244,9 @@ describe("plant-bean", () => {
       { id: "bean", mark: "now" },
       { id: "water", mark: "later" },
     ]);
-    expect(beanFeedback(play({ type: "press", tool: "soil" }, { type: "place" }))).toEqual({
+    expect(
+      beanFeedback(play({ type: "press", tool: "soil" }, { type: "place" })),
+    ).toEqual({
       type: "success",
       key: "yesSoil",
     });

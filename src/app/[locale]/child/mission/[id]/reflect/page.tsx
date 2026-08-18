@@ -150,7 +150,9 @@ export default function ReflectPage() {
         ))}
       </div>
       <p className="mt-3 text-[length:var(--child-min)] font-extrabold">{t("drawIt")}</p>
-      <p className="mt-1 text-sm font-semibold leading-snug text-navy/65">{t("drawHint")}</p>
+      <p className="mt-1 text-sm font-semibold leading-snug text-navy/65">
+        {t("drawHint")}
+      </p>
       <div className="mt-2">
         <DrawingCanvas canvasRef={canvasRef} />
       </div>

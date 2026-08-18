@@ -8,7 +8,11 @@ import { DevQaPanel } from "@/components/dev/qa-panel";
 const emptySubscribe = () => () => {};
 
 function useMounted() {
-  return useSyncExternalStore(emptySubscribe, () => true, () => false);
+  return useSyncExternalStore(
+    emptySubscribe,
+    () => true,
+    () => false,
+  );
 }
 
 export function DevTools() {

@@ -113,12 +113,7 @@ async function main() {
   await visit(null, DESKTOP, "/en/activities/think", "06-public-category-think");
   await visit(null, DESKTOP, "/en/activities/age-3-5", "07-public-ages-3-5");
   await visit(null, DESKTOP, "/en/activities/grow-a-bean", "08-public-grow-a-bean");
-  await visit(
-    null,
-    DESKTOP,
-    "/en/guides/screen-free-muslim-kids",
-    "09-public-guide",
-  );
+  await visit(null, DESKTOP, "/en/guides/screen-free-muslim-kids", "09-public-guide");
   await visit(null, DESKTOP, "/en/ramadan", "10-ramadan");
   await visit(null, DESKTOP, "/en/ramadan/activities", "11-ramadan-activities");
   await visit(null, DESKTOP, "/ar", "12-home-arabic-rtl");
@@ -141,7 +136,14 @@ async function main() {
   await visit(little, PHONE, "/en/child", "22-child-little-explorer", undefined, false);
   await visit(growing, PHONE, "/en/child", "23-child-growing-explorer", undefined, false);
   await visit(growing, PHONE, "/en/child/garden", "24-child-garden", undefined, false);
-  await visit(growing, PHONE, "/en/child/world", "25-child-explore-map", undefined, false);
+  await visit(
+    growing,
+    PHONE,
+    "/en/child/world",
+    "25-child-explore-map",
+    undefined,
+    false,
+  );
   await visit(
     growing,
     PHONE,
@@ -175,14 +177,20 @@ async function main() {
       await tap(/add the soil/i);
       await page.getByRole("button", { name: /put it in the pot/i }).waitFor();
       await tap(/put it in the pot/i);
-      await page.getByTestId("play-prompt").filter({ hasText: /tap the bean/i }).waitFor({
-        timeout: 8000,
-      });
+      await page
+        .getByTestId("play-prompt")
+        .filter({ hasText: /tap the bean/i })
+        .waitFor({
+          timeout: 8000,
+        });
       await tap(/add the bean/i);
       await tap(/put it in the pot/i);
-      await page.getByTestId("play-prompt").filter({ hasText: /tap the water/i }).waitFor({
-        timeout: 8000,
-      });
+      await page
+        .getByTestId("play-prompt")
+        .filter({ hasText: /tap the water/i })
+        .waitFor({
+          timeout: 8000,
+        });
       await tap(/add the water/i);
       await tap(/put it in the pot/i);
       await page.getByRole("button", { name: /now you try/i }).waitFor({

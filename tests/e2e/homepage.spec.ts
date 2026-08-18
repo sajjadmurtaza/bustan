@@ -13,9 +13,7 @@ test("homepage explains the product and offers a parent path", async ({ page }) 
   await expect(page.getByRole("heading", { name: /how bustan works/i })).toBeVisible();
   await expect(page.getByText(/five minutes on the screen/i)).toBeVisible();
   await expect(page.getByText(/no long video/i)).toBeVisible();
-  await expect(
-    page.getByText(/leave the screen and do the real mission/i),
-  ).toBeVisible();
+  await expect(page.getByText(/leave the screen and do the real mission/i)).toBeVisible();
   await expect(page.getByRole("heading", { name: /common questions/i })).toBeVisible();
   await page.getByRole("button", { name: /why does bustan send/i }).click();
   await expect(

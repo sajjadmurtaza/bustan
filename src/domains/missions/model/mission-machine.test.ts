@@ -41,7 +41,9 @@ describe("mission state machine", () => {
   });
 
   it("does not replay a finished mission or steal an in-progress one", () => {
-    expect(visitMissionIntent("think-count-spoons", "think-count-spoons", "completed")).toEqual({
+    expect(
+      visitMissionIntent("think-count-spoons", "think-count-spoons", "completed"),
+    ).toEqual({
       action: "redirect",
       path: "/child",
     });
@@ -54,32 +56,44 @@ describe("mission state machine", () => {
     expect(visitMissionIntent("move-obstacle", "move-obstacle", "digital_demo")).toEqual({
       action: "start",
     });
-    expect(visitMissionIntent("move-obstacle", "think-count-spoons", "completed")).toEqual({
+    expect(
+      visitMissionIntent("move-obstacle", "think-count-spoons", "completed"),
+    ).toEqual({
       action: "start",
     });
     expect(visitMissionIntent("move-obstacle", "move-obstacle", "away")).toEqual({
       action: "redirect",
       path: "/child/mission/move-obstacle/away",
     });
-    expect(visitMissionIntent("move-obstacle", "move-obstacle", "ready_to_reflect")).toEqual({
+    expect(
+      visitMissionIntent("move-obstacle", "move-obstacle", "ready_to_reflect"),
+    ).toEqual({
       action: "redirect",
       path: "/child/mission/move-obstacle/reflect",
     });
     expect(
-      mayRenderVisitedMission("build-tower-challenge", "think-count-spoons", "digital_demo"),
+      mayRenderVisitedMission(
+        "build-tower-challenge",
+        "think-count-spoons",
+        "digital_demo",
+      ),
     ).toBe(false);
     expect(
-      mayRenderVisitedMission("build-tower-challenge", "build-tower-challenge", "digital_demo"),
+      mayRenderVisitedMission(
+        "build-tower-challenge",
+        "build-tower-challenge",
+        "digital_demo",
+      ),
     ).toBe(true);
   });
 
   it("recovers away and reflect URLs to the legal phase", () => {
-    expect(visitAwayIntent("nature-grow-bean", "nature-grow-bean", "ready_to_reflect")).toEqual(
-      {
-        action: "redirect",
-        path: "/child/mission/nature-grow-bean/reflect",
-      },
-    );
+    expect(
+      visitAwayIntent("nature-grow-bean", "nature-grow-bean", "ready_to_reflect"),
+    ).toEqual({
+      action: "redirect",
+      path: "/child/mission/nature-grow-bean/reflect",
+    });
     expect(visitAwayIntent("nature-grow-bean", "nature-grow-bean", "away")).toEqual({
       action: "start",
     });
@@ -87,12 +101,12 @@ describe("mission state machine", () => {
       action: "redirect",
       path: "/child/mission/nature-grow-bean/away",
     });
-    expect(visitReflectIntent("nature-grow-bean", "nature-grow-bean", "digital_demo")).toEqual(
-      {
-        action: "redirect",
-        path: "/child/mission/nature-grow-bean",
-      },
-    );
+    expect(
+      visitReflectIntent("nature-grow-bean", "nature-grow-bean", "digital_demo"),
+    ).toEqual({
+      action: "redirect",
+      path: "/child/mission/nature-grow-bean",
+    });
   });
 
   it("maps resume routes from lifecycle status", () => {
