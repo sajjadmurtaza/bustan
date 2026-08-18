@@ -68,6 +68,15 @@ describe("mission resume", () => {
     expect(again.missionStatus).toBe("away");
   });
 
+  it("remembers that the picture play is done so resume skips it", () => {
+    missionService.start("child_1", "nature-grow-bean");
+    expect(missionService.get("child_1").demoReady).toBe(false);
+    missionService.markDemoReady("child_1");
+    expect(missionService.get("child_1").demoReady).toBe(true);
+    missionService.start("child_1", "nature-grow-bean");
+    expect(missionService.get("child_1").demoReady).toBe(true);
+  });
+
   it("keeps welcome state per child", () => {
     expect(missionService.hasWelcome("child_a")).toBe(false);
     missionService.markWelcome("child_a");

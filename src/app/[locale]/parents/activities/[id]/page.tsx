@@ -4,6 +4,8 @@ import { useTranslations } from "next-intl";
 import { useParams } from "next/navigation";
 import { useApp } from "@/components/app-provider";
 import { missionService } from "@/domains/mission/mission-service";
+import { MaterialIcon } from "@/components/child/icons/material-icon";
+import { CategoryScene } from "@/components/parent/list-picture";
 import { MissingEntity } from "@/components/recovery/missing-entity";
 import { Link, useRouter } from "@/i18n/navigation";
 import { useLocalizedActivity } from "@/i18n/use-localized-activities";
@@ -40,10 +42,15 @@ export default function ActivityDetailPage() {
 
   return (
     <>
-      <p className="text-emerald">{categories(`${activity.categoryId}.label`)}</p>
-      <h1 className="mt-2 font-[family-name:var(--font-display)] text-4xl font-extrabold">
-        {activity.title}
-      </h1>
+      <div className="flex items-start gap-3">
+        <CategoryScene id={activity.categoryId} size={56} className="h-14 w-14" />
+        <div className="min-w-0">
+          <p className="text-emerald">{categories(`${activity.categoryId}.label`)}</p>
+          <h1 className="mt-1 font-[family-name:var(--font-display)] text-4xl font-extrabold">
+            {activity.title}
+          </h1>
+        </div>
+      </div>
       <p className="mt-3 max-w-2xl text-lg text-navy/75">{activity.description}</p>
       <p className="mt-3 font-semibold text-emerald">
         {involvement(activity.involvement)}
@@ -63,11 +70,23 @@ export default function ActivityDetailPage() {
           label={t("safety")}
           value={`${activity.safetyLevel} · ${activity.supervisionRequired}`}
         />
-        <Info
-          label={t("materials")}
-          value={activity.materials.join(", ") || now("none")}
-        />
       </dl>
+      <h2 className="mt-8 text-xl font-bold">{t("materials")}</h2>
+      {activity.materials.length === 0 ? (
+        <p className="mt-2">{now("none")}</p>
+      ) : (
+        <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+          {activity.materials.map((item) => (
+            <li
+              key={item}
+              className="flex items-center gap-3 rounded-[1.2rem] bg-white p-3"
+            >
+              <MaterialIcon name={item} />
+              <span className="font-semibold">{item}</span>
+            </li>
+          ))}
+        </ul>
+      )}
       {[
         ...activity.materialsWarnings,
         ...activity.allergyConsiderations,
@@ -88,9 +107,14 @@ export default function ActivityDetailPage() {
       <h2 className="mt-6 text-xl font-bold">{t("parentSupport")}</h2>
       <p>{activity.parentSupport}</p>
       <h2 className="mt-6 text-xl font-bold">{t("steps")}</h2>
-      <ol className="mt-2 list-decimal space-y-1 ps-6">
-        {activity.instructions.map((step) => (
-          <li key={step}>{step}</li>
+      <ol className="mt-3 space-y-2">
+        {activity.instructions.map((step, index) => (
+          <li key={step} className="flex items-start gap-3 rounded-[1.2rem] bg-white p-3">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#fff9ed] font-extrabold text-emerald">
+              {index + 1}
+            </span>
+            <span className="min-w-0 pt-1">{step}</span>
+          </li>
         ))}
       </ol>
       {islam && (

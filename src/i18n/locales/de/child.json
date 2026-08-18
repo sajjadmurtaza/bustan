@@ -40,13 +40,15 @@
     "helpSeed": "Hilf dem Samen.",
     "tryForReal": "Jetzt DU!",
     "betterWithParent": "Ein Elternteil hilft gern.",
-    "startReal": "Jetzt DU!"
+    "startReal": "Jetzt DU!",
+    "nextRealWorld": "Als Nächstes: echte Aktivität"
   },
   "demo": {
     "predict": "Was braucht es?",
     "predictVoice": "Was braucht dieses kleine Samenkorn?",
-    "yesWater": "Ja! Wasser!",
-    "yesSoil": "Ja! Erde!",
+    "yesWater": "Wasser ist drin!",
+    "yesSoil": "Erde ist drin!",
+    "yesBean": "Bohne ist drin!",
     "yesSun": "Ja! Sonne!",
     "hearAgain": "Noch einmal hören",
     "bean": "Leg den Samen in den Topf.",
@@ -61,6 +63,14 @@
     "addSoil": "Die Erde dazugeben",
     "addWater": "Das Wasser dazugeben",
     "bringSun": "Die Sonne holen",
+    "tapTheSoil": "Tippe die Erde",
+    "tapTheBean": "Tippe die Bohne",
+    "tapTheWater": "Tippe das Wasser",
+    "putInThePot": "Leg es in den Topf",
+    "notYetSoil": "Noch nicht. Tippe die Erde.",
+    "notYetBean": "Noch nicht. Tippe die Bohne.",
+    "notYetWater": "Noch nicht. Tippe das Wasser.",
+    "putNearLight": "Stell es ins Licht!",
     "iHaveAnIdea": "Los geht’s!",
     "stronger": "Was ist stärker?",
     "addPiece": "Teil dazu",
@@ -93,7 +103,8 @@
     "fluffyCloud": "Fluffige Wolke",
     "longCloud": "Lange Wolke",
     "tinyCloud": "Kleine Wolke",
-    "cardBack": "Karte"
+    "cardBack": "Karte",
+    "tryThePot": "Versuch den Topf."
   },
   "play": {
     "prompt": "Vom Größten zum Kleinsten",

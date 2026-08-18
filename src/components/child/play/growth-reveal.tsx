@@ -51,7 +51,7 @@ export function GrowthReveal({
       />
       {!reduce && (
         <motion.div
-          className="absolute top-16"
+          className="pointer-events-none absolute top-16"
           initial={{ x: -80, y: 20 }}
           animate={{ x: 40, y: -10 }}
           transition={{ duration: 0.9 }}
@@ -81,7 +81,7 @@ export function GrowthReveal({
         )}
         <SpeechBubble speaker={characters("noor.name")}>{line}</SpeechBubble>
       </div>
-      <ChildActionStack>
+      <ChildActionStack pin>
         <ChildPrimaryAction onClick={onContinue} tone="sun">
           {t("seeWorld")}
         </ChildPrimaryAction>

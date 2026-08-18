@@ -85,7 +85,7 @@ export function StackBridgePlay({ onDone }: { onDone: () => void }) {
   }
 
   return (
-    <div className="relative overflow-hidden rounded-[2rem] bg-[#efe4c8] p-4">
+    <div className="relative touch-pan-y overflow-visible rounded-[2rem] bg-[#efe4c8] p-4">
       {phase !== "held" && (
         <>
           <VoiceInstruction text={prompt} />

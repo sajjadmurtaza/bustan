@@ -31,10 +31,14 @@ export function ChildChromeProvider({ children }: { children: ReactNode }) {
   const path = usePathname();
   const [line, setLine] = useState("");
   const [speaking, setSpeaking] = useState(false);
+  const [speakPath, setSpeakPath] = useState(path);
+  if (speakPath !== path) {
+    setSpeakPath(path);
+    setSpeaking(false);
+  }
 
   useEffect(() => {
     speechService.stop();
-    setSpeaking(false);
   }, [path]);
 
   const setLineStable = useCallback((text: string) => {

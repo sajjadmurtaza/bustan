@@ -31,19 +31,8 @@ export function LookNoticePlay({ onDone }: { onDone: () => void }) {
     window.setTimeout(() => setCelebrating(true), 700);
   }
 
-  if (celebrating) {
-    return (
-      <MissionCelebration
-        message={t("youFoundOne")}
-        category="think"
-        achievement="look-notice"
-        onDone={onDone}
-      />
-    );
-  }
-
   return (
-    <div className="relative overflow-hidden rounded-[2rem] bg-[#fff4d6] p-4">
+    <div className="relative touch-pan-y overflow-visible rounded-[2rem] bg-[#fff4d6] p-4">
       <VoiceInstruction text={prompt} />
       <div className="flex items-center gap-3">
         <Character
@@ -69,6 +58,14 @@ export function LookNoticePlay({ onDone }: { onDone: () => void }) {
         </button>
         <SeedPicture className="pointer-events-none h-16 w-16 opacity-40" />
       </div>
+      {celebrating && (
+        <MissionCelebration
+          message={t("youFoundOne")}
+          category="think"
+          achievement="look-notice"
+          onDone={onDone}
+        />
+      )}
     </div>
   );
 }

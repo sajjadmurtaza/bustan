@@ -100,6 +100,79 @@ export function resumePath(
   return routes.childReflect(activityId);
 }
 
+export type VisitMissionIntent =
+  | { action: "start" }
+  | { action: "redirect"; path: string };
+
+/** Opening a mission URL must not steal or replay another mission. */
+export function visitMissionIntent(
+  activityId: string,
+  currentId: string | null,
+  status: MissionLifecycle | null,
+): VisitMissionIntent {
+  if (!currentId || !status || status === "not_started") {
+    return { action: "start" };
+  }
+  if (status === "completed") {
+    if (currentId === activityId) {
+      return { action: "redirect", path: routes.childHome };
+    }
+    return { action: "start" };
+  }
+  if (currentId === activityId) {
+    if (status === "away") {
+      return { action: "redirect", path: routes.childAway(activityId) };
+    }
+    if (status === "ready_to_reflect") {
+      return { action: "redirect", path: routes.childReflect(activityId) };
+    }
+    return { action: "start" };
+  }
+  const path = resumePath(currentId, status);
+  return path ? { action: "redirect", path } : { action: "start" };
+}
+
+/** Away URL must match a legal away (or recover). */
+export function visitAwayIntent(
+  activityId: string,
+  currentId: string | null,
+  status: MissionLifecycle | null,
+): VisitMissionIntent {
+  if (currentId && currentId !== activityId) {
+    const path = resumePath(currentId, status);
+    return path ? { action: "redirect", path } : { action: "start" };
+  }
+  if (status === "ready_to_reflect") {
+    return { action: "redirect", path: routes.childReflect(activityId) };
+  }
+  if (status === "completed") {
+    return { action: "redirect", path: routes.childHome };
+  }
+  return { action: "start" };
+}
+
+/** Reflect URL must match a legal reflection (or recover). */
+export function visitReflectIntent(
+  activityId: string,
+  currentId: string | null,
+  status: MissionLifecycle | null,
+): VisitMissionIntent {
+  if (currentId && currentId !== activityId) {
+    const path = resumePath(currentId, status);
+    return path ? { action: "redirect", path } : { action: "start" };
+  }
+  if (status === "away") {
+    return { action: "redirect", path: routes.childAway(activityId) };
+  }
+  if (status === "digital_demo" || status === "not_started") {
+    return { action: "redirect", path: routes.childMission(activityId) };
+  }
+  if (status === "completed") {
+    return { action: "redirect", path: routes.childHome };
+  }
+  return { action: "start" };
+}
+
 export function fromLegacyStatus(value: string | null | undefined): MissionLifecycle {
   if (value === "demo" || value === "digital_demo") return "digital_demo";
   if (value === "away") return "away";

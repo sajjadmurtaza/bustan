@@ -1,6 +1,7 @@
 "use client";
 
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
+import { useSafeReducedMotion } from "@/shared/lib/use-safe-reduced-motion";
 import type { HintLevel } from "@/domains/child-play/play-machine";
 import { motion as motionTokens } from "@/shared/design/tokens";
 
@@ -11,7 +12,7 @@ export function VisualHint({
   level: HintLevel;
   children: React.ReactNode;
 }) {
-  const reduce = useReducedMotion();
+  const reduce = useSafeReducedMotion();
   const nudge = !reduce && level >= 1;
 
   return (

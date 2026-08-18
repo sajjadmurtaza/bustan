@@ -12,7 +12,7 @@ export function LanguageSwitcher({ className = "" }: { className?: string }) {
   const router = useRouter();
 
   return (
-    <div className={`relative inline-flex min-w-[10.5rem] ${className}`}>
+    <div className={`relative inline-flex w-full min-w-0 max-w-full md:w-auto ${className}`}>
       <select
         aria-label={t("language")}
         value={locale}
@@ -22,7 +22,7 @@ export function LanguageSwitcher({ className = "" }: { className?: string }) {
           settingsService.update({ preferredLocale: next });
           router.replace(pathname, { locale: next });
         }}
-        className="h-11 w-auto min-w-[10.5rem] cursor-pointer appearance-none rounded-full border border-navy/10 bg-white pe-10 ps-4 text-sm font-semibold leading-none text-navy"
+        className="h-11 w-full min-w-0 cursor-pointer appearance-none rounded-full border border-navy/10 bg-white pe-10 ps-4 text-base font-semibold leading-none text-navy md:w-auto md:min-w-[10.5rem] md:text-sm"
       >
         {SUPPORTED_LOCALES.map((code) => (
           <option key={code} value={code} lang={code}>

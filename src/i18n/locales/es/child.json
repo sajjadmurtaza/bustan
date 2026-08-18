@@ -40,13 +40,15 @@
     "helpSeed": "Ayuda a la semilla.",
     "tryForReal": "¡Ahora TÚ!",
     "betterWithParent": "Mejor con un padre cerca.",
-    "startReal": "¡Ahora TÚ!"
+    "startReal": "¡Ahora TÚ!",
+    "nextRealWorld": "Siguiente: actividad real"
   },
   "demo": {
     "predict": "¿Qué necesita?",
     "predictVoice": "¿Qué necesita esta semillita?",
-    "yesWater": "¡Sí! ¡Agua!",
-    "yesSoil": "¡Sí! ¡Tierra!",
+    "yesWater": "¡Agua puesta!",
+    "yesSoil": "¡Tierra puesta!",
+    "yesBean": "¡Frijol puesto!",
     "yesSun": "¡Sí! ¡Sol!",
     "hearAgain": "Escuchar otra vez",
     "bean": "Pon la semilla en la maceta.",
@@ -61,6 +63,14 @@
     "addSoil": "Añadir la tierra",
     "addWater": "Añadir el agua",
     "bringSun": "Traer el sol",
+    "tapTheSoil": "Toca la tierra",
+    "tapTheBean": "Toca el frijol",
+    "tapTheWater": "Toca el agua",
+    "putInThePot": "Ponlo en la maceta",
+    "notYetSoil": "Todavía no. Toca la tierra.",
+    "notYetBean": "Todavía no. Toca el frijol.",
+    "notYetWater": "Todavía no. Toca el agua.",
+    "putNearLight": "Ponlo cerca de la luz!",
     "iHaveAnIdea": "¡Vamos!",
     "stronger": "¿Cuál es más fuerte?",
     "addPiece": "Añade una pieza",
@@ -93,7 +103,8 @@
     "fluffyCloud": "Nube esponjosa",
     "longCloud": "Nube larga",
     "tinyCloud": "Nube chica",
-    "cardBack": "Carta"
+    "cardBack": "Carta",
+    "tryThePot": "Prueba la maceta."
   },
   "play": {
     "prompt": "De mayor a menor",

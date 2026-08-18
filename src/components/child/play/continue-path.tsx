@@ -1,40 +1,39 @@
 "use client";
 
-import { motion, useReducedMotion } from "framer-motion";
 import { useTranslations } from "next-intl";
+import { Character } from "@/components/characters/character";
+import { SpeechBubble } from "@/components/child/speech-bubble";
+import { VoiceInstruction } from "@/components/child/play/voice-instruction";
 import {
   ChildActionStack,
   ChildPrimaryAction,
 } from "@/components/child/play/child-primary-action";
+import type { CharacterId } from "@/lib/types";
 
 export function ContinuePath({
   label,
+  message,
+  character = "noor",
   onClick,
 }: {
   label?: string;
+  message?: string;
+  character?: CharacterId;
   onClick: () => void;
 }) {
   const t = useTranslations("child.play");
-  const reduce = useReducedMotion();
+  const characters = useTranslations("common.characters");
+  const line = message ?? t("youDidIt");
+
   return (
-    <ChildActionStack>
-      <motion.svg
-        viewBox="0 0 220 90"
-        className="mx-auto h-20 w-full max-w-xs"
-        animate={reduce ? undefined : { x: [0, 6, 0] }}
-        transition={{ type: "tween", duration: 1.4, repeat: 2 }}
-        aria-hidden
-      >
-        <path
-          d="M16 70 C60 70 70 28 120 28 C160 28 170 70 204 70"
-          fill="none"
-          stroke="#c9844a"
-          strokeWidth="14"
-          strokeLinecap="round"
-        />
-        <rect x="188" y="18" width="22" height="52" rx="6" fill="#e07a3d" />
-        <circle cx="204" cy="44" r="4" fill="#f4c95d" />
-      </motion.svg>
+    <ChildActionStack pin>
+      <div className="flex w-full items-end justify-center gap-3">
+        <Character id={character} state="celebrate" size={104} showName={false} />
+        <SpeechBubble speaker={characters(`${character}.name`)}>
+          {line}
+        </SpeechBubble>
+      </div>
+      <VoiceInstruction text={line} />
       <ChildPrimaryAction tone="clay" onClick={onClick}>
         {label ?? t("comeAlong")}
       </ChildPrimaryAction>

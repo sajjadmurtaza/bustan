@@ -40,13 +40,15 @@
     "helpSeed": "種を助けてあげよう。",
     "tryForReal": "こんどはきみ！",
     "betterWithParent": "おとながそばにいると安心。",
-    "startReal": "こんどはきみ！"
+    "startReal": "こんどはきみ！",
+    "nextRealWorld": "つぎ：ほんものの活動"
   },
   "demo": {
     "predict": "なにがいる？",
     "predictVoice": "この小さな種に、なにがいるかな？",
-    "yesWater": "そうそう！水！",
-    "yesSoil": "そうそう！土！",
+    "yesWater": "みずがはいった！",
+    "yesSoil": "つちがはいった！",
+    "yesBean": "まめがはいった！",
     "yesSun": "そうそう！太陽！",
     "hearAgain": "もういちど聞く",
     "bean": "たねを鉢にいれよう。",
@@ -61,6 +63,14 @@
     "addSoil": "土を入れる",
     "addWater": "水を入れる",
     "bringSun": "太陽を連れてくる",
+    "tapTheSoil": "つちをタップ",
+    "tapTheBean": "豆をタップ",
+    "tapTheWater": "みずをタップ",
+    "putInThePot": "鉢にいれよう",
+    "notYetSoil": "まだだめ。つちをタップ。",
+    "notYetBean": "まだだめ。豆をタップ。",
+    "notYetWater": "まだだめ。みずをタップ。",
+    "putNearLight": "あかるいところへ！",
     "iHaveAnIdea": "いくよ！",
     "stronger": "どっちがつよい？",
     "addPiece": "パーツを足す",
@@ -93,7 +103,8 @@
     "fluffyCloud": "ふわふわぐも",
     "longCloud": "ながいくも",
     "tinyCloud": "ちいさいくも",
-    "cardBack": "カード"
+    "cardBack": "カード",
+    "tryThePot": "つぼに入れて。"
   },
   "play": {
     "prompt": "大きいものから小さいものへ",

@@ -1,6 +1,7 @@
 "use client";
 
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
+import { useSafeReducedMotion } from "@/shared/lib/use-safe-reduced-motion";
 import { useTranslations } from "next-intl";
 import type { CharacterId, CharacterState } from "@/lib/types";
 
@@ -90,7 +91,7 @@ export function Character({
   showName?: boolean;
   motion?: "still" | "ambient" | "attention";
 }) {
-  const reduce = useReducedMotion();
+  const reduce = useSafeReducedMotion();
   const t = useTranslations("common.characters");
   const palette = PALETTES[id];
   const shift = STATE_SHIFT[state];

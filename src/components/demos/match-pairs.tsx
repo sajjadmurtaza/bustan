@@ -86,20 +86,8 @@ export function MatchPairsPlay({
     }
   }
 
-  if (celebrating) {
-    return (
-      <MissionCelebration
-        message={celebration("youFoundAMatch")}
-        category="think"
-        activityId="think-memory-tray"
-        achievement="match-pairs"
-        onDone={onDone}
-      />
-    );
-  }
-
   return (
-    <div className="relative overflow-hidden rounded-[2rem] bg-[#d8efe0] p-4">
+    <div className="relative touch-pan-y overflow-visible rounded-[2rem] bg-[#d8efe0] p-4">
       <VoiceInstruction text={prompt} />
       <div className="flex items-center gap-3">
         <Character
@@ -136,6 +124,15 @@ export function MatchPairsPlay({
           <SuccessBurst active={burst} achievement="match" type="petals" />
         </div>
       </div>
+      {celebrating && (
+        <MissionCelebration
+          message={celebration("youFoundAMatch")}
+          category="think"
+          activityId="think-memory-tray"
+          achievement="match-pairs"
+          onDone={onDone}
+        />
+      )}
     </div>
   );
 }

@@ -31,7 +31,7 @@ export function DevQaPanel() {
   }
 
   return (
-    <div className="fixed bottom-3 right-3 z-[80] max-w-[min(100vw-1.5rem,20rem)] text-left">
+    <div className="fixed bottom-24 right-3 z-[80] max-w-[min(100vw-1.5rem,20rem)] text-left md:bottom-3">
       <button
         type="button"
         className="min-h-11 rounded-full bg-navy px-4 text-sm font-semibold text-cream shadow"

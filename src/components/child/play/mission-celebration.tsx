@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useRef } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { Character } from "@/components/characters/character";
 import { Celebration } from "@/components/child/celebration/celebration";
@@ -26,20 +26,29 @@ export function MissionCelebration({
   const reduce = useSafeReducedMotion();
   const { speak } = useNarration();
   const done = useRef(false);
+  const onDoneRef = useRef(onDone);
+  const [dismissed, setDismissed] = useState(false);
   const runId = useId();
   const burstKey = `${activityId ?? "play"}:${achievement}:${runId}`;
+
+  useEffect(() => {
+    onDoneRef.current = onDone;
+  }, [onDone]);
 
   useEffect(() => {
     const id = window.setTimeout(
       () => {
         if (done.current) return;
         done.current = true;
-        onDone();
+        onDoneRef.current();
+        setDismissed(true);
       },
       reduce ? 80 : 1600,
     );
     return () => window.clearTimeout(id);
-  }, [onDone, reduce]);
+  }, [reduce]);
+
+  if (dismissed) return null;
 
   return (
     <div
@@ -72,11 +81,13 @@ export function MissionCelebration({
             </motion.div>
           )}
         </div>
-        <div className="relative mt-1 flex items-center justify-center gap-3 pointer-events-auto">
+        <div className="pointer-events-none relative mt-1 flex items-center justify-center gap-3">
           <p className="font-[family-name:var(--font-display)] text-3xl font-extrabold leading-none text-navy">
             {message}
           </p>
-          <SpeakerButton onPress={() => speak(message, { replay: true })} />
+          <span className="pointer-events-auto">
+            <SpeakerButton onPress={() => speak(message, { replay: true })} />
+          </span>
         </div>
       </motion.div>
     </div>

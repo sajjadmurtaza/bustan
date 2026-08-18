@@ -40,13 +40,15 @@
     "helpSeed": "بیج کی مدد کرو۔",
     "tryForReal": "اب تم کرو!",
     "betterWithParent": "والدین قریب ہوں تو اچھا.",
-    "startReal": "اب تم کرو!"
+    "startReal": "اب تم کرو!",
+    "nextRealWorld": "اگلا: حقیقی کام"
   },
   "demo": {
     "predict": "اسے کیا چاہیے؟",
     "predictVoice": "اس چھوٹے بیج کو کیا چاہیے؟",
-    "yesWater": "ہاں! پانی!",
-    "yesSoil": "ہاں! مٹی!",
+    "yesWater": "پانی پڑ گیا!",
+    "yesSoil": "مٹی پڑ گئی!",
+    "yesBean": "پھلی پڑ گئی!",
     "yesSun": "ہاں! سورج!",
     "hearAgain": "دوبارہ سنو",
     "bean": "بیج برتن میں رکھو.",
@@ -61,6 +63,14 @@
     "addSoil": "مٹی ڈالو",
     "addWater": "پانی ڈالو",
     "bringSun": "سورج لاؤ",
+    "tapTheSoil": "مٹی دباؤ",
+    "tapTheBean": "پھلی دباؤ",
+    "tapTheWater": "پانی دباؤ",
+    "putInThePot": "اسے گملے میں رکھو",
+    "notYetSoil": "ابھی نہیں۔ مٹی دباؤ۔",
+    "notYetBean": "ابھی نہیں۔ پھلی دباؤ۔",
+    "notYetWater": "ابھی نہیں۔ پانی دباؤ۔",
+    "putNearLight": "اسے روشنی کے پاس رکھو!",
     "iHaveAnIdea": "چلو!",
     "stronger": "کون سا مضبوط ہے؟",
     "addPiece": "ایک ٹکڑا رکھو",
@@ -93,7 +103,8 @@
     "fluffyCloud": "نرم بادل",
     "longCloud": "لمبا بادل",
     "tinyCloud": "چھوٹا بادل",
-    "cardBack": "کارڈ"
+    "cardBack": "کارڈ",
+    "tryThePot": "گملے میں رکھو۔"
   },
   "play": {
     "prompt": "بڑے سے چھوٹے کی طرف",

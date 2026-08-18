@@ -3,6 +3,39 @@ import { hashSecret } from "../../src/lib/ids";
 import { L, localePath } from "./helpers/i18n";
 import { seedFamily } from "./helpers/seed";
 
+async function playBeanDemo(
+  page: import("@playwright/test").Page,
+  options: { wrongWaterFirst?: boolean } = {},
+) {
+  await expect(page.getByTestId("play-prompt")).toHaveText(/tap the soil/i);
+  await expect(page.getByText(/drop it here/i)).toHaveCount(0);
+  await expect(page.getByText(/^tap!$/i)).toHaveCount(0);
+  if (options.wrongWaterFirst) {
+    await page.getByRole("button", { name: /add the water/i }).click();
+    await expect(page.getByTestId("play-prompt")).toHaveText(/not yet\. tap the soil/i);
+    await expect(
+      page.getByRole("button", { name: /add the water/i }),
+    ).not.toHaveAttribute("aria-grabbed", "true");
+    await expect(page.getByTestId("play-prompt")).toHaveText(/tap the soil/i);
+  }
+  await page.getByRole("button", { name: /add the soil/i }).click();
+  await expect(page.getByTestId("play-prompt")).toHaveText(/put it in the pot/i);
+  await expect(page.getByTestId("play-progress")).toHaveText("1 / 3");
+  await page.getByRole("button", { name: /put it in the pot/i }).click();
+  await expect(page.getByTestId("play-prompt")).toHaveText(/soil is in/i);
+  await expect(page.getByTestId("play-progress")).toHaveText("2 / 3");
+  await expect(page.getByTestId("play-prompt")).toHaveText(/tap the bean/i);
+  await page.getByRole("button", { name: /add the bean/i }).click();
+  await page.getByRole("button", { name: /put it in the pot/i }).click();
+  await expect(page.getByTestId("play-prompt")).toHaveText(/bean is in/i);
+  await expect(page.getByTestId("play-progress")).toHaveText("3 / 3");
+  await expect(page.getByTestId("play-prompt")).toHaveText(/tap the water/i);
+  await page.getByRole("button", { name: /add the water/i }).click();
+  await page.getByRole("button", { name: /put it in the pot/i }).click();
+  await expect(page.getByTestId("play-prompt")).toHaveText(/water is in/i);
+  await expect(page.getByText(/5 \/ 4|4 \/ 3/)).toHaveCount(0);
+}
+
 test("plant demo can be completed by tapping tools into the pot", async ({ page }) => {
   await seedFamily(page, {
     mission: {
@@ -12,15 +45,65 @@ test("plant demo can be completed by tapping tools into the pot", async ({ page 
     },
   });
   await page.goto(L("/child/mission/nature-grow-bean"));
-  await expect(page.getByRole("button", { name: /add the bean/i })).toBeVisible();
-  await page.getByRole("button", { name: /add the bean/i }).click();
-  await page.getByRole("button", { name: /drop it here/i }).click();
-  await page.getByRole("button", { name: /add the soil/i }).click();
-  await page.getByRole("button", { name: /drop it here/i }).click();
-  await page.getByRole("button", { name: /add the water/i }).click();
-  await page.getByRole("button", { name: /drop it here/i }).click();
-  await page.getByRole("button", { name: /bring the sun/i }).click();
-  await page.getByRole("button", { name: /drop it here/i }).click();
+  await playBeanDemo(page, { wrongWaterFirst: true });
+  await expect(page.getByRole("button", { name: /now you try/i })).toBeVisible();
+});
+
+const CHILD_CTA_VIEWPORTS = [
+  { width: 390, height: 844 },
+  { width: 768, height: 1024 },
+  { width: 862, height: 877 },
+] as const;
+
+test("YES stays visible above the map", async ({ page }) => {
+  await seedFamily(page, {
+    welcomed: false,
+    children: [
+      { id: "child_1", nickname: "Lina", age: 6, interests: ["nature", "think"] },
+    ],
+  });
+  for (const viewport of CHILD_CTA_VIEWPORTS) {
+    await page.setViewportSize(viewport);
+    await page.goto(L("/child"));
+    const yes = page.getByRole("button", { name: /^yes!$/i });
+    await expect(yes).toBeVisible();
+    const box = await yes.boundingBox();
+    expect(box).toBeTruthy();
+    expect(box!.y + box!.height).toBeLessThan(viewport.height);
+  }
+});
+
+test("Look! It grew stays visible under the drawing pad", async ({ page }) => {
+  await seedFamily(page, {
+    mission: {
+      childId: "child_1",
+      activityId: "nature-grow-bean",
+      status: "ready_to_reflect",
+    },
+  });
+  for (const viewport of CHILD_CTA_VIEWPORTS) {
+    await page.setViewportSize(viewport);
+    await page.goto(L("/child/mission/nature-grow-bean/reflect"));
+    const grew = page.getByRole("button", { name: /look! it grew/i });
+    await expect(grew).toBeVisible();
+    const box = await grew.boundingBox();
+    expect(box).toBeTruthy();
+    expect(box!.y + box!.height).toBeLessThan(viewport.height);
+  }
+});
+
+test("muted reduced-motion bean flow still has one next action", async ({ page }) => {
+  await seedFamily(page, {
+    reducedMotion: true,
+    sound: false,
+    mission: {
+      childId: "child_1",
+      activityId: "nature-grow-bean",
+      status: "digital_demo",
+    },
+  });
+  await page.goto(L("/child/mission/nature-grow-bean"));
+  await playBeanDemo(page, { wrongWaterFirst: true });
   await expect(page.getByRole("button", { name: /now you try/i })).toBeVisible();
 });
 
@@ -36,8 +119,9 @@ test("urdu plant demo uses boxed translated tools", async ({ page }) => {
   await expect(page.getByText(/add the bean|grow a bean|what does it need/i)).toHaveCount(
     0,
   );
-  await expect(page.getByRole("button", { name: "پھلی ڈالو" })).toBeVisible();
-  await expect(page.getByRole("button", { name: "یہاں رکھو!" }).first()).toBeVisible();
+  await expect(page.getByRole("button", { name: "مٹی ڈالو" })).toBeVisible();
+  await expect(page.getByText("مٹی دباؤ")).toBeVisible();
+  await expect(page.getByText("یہاں رکھو!")).toHaveCount(0);
 });
 
 test("size order demo snaps objects into visual slots", async ({ page }) => {
@@ -56,7 +140,6 @@ test("size order demo snaps objects into visual slots", async ({ page }) => {
   await page.getByRole("button", { name: /middle place/i }).click();
   await page.getByRole("button", { name: /little sprout/i }).click();
   await page.getByRole("button", { name: /smallest place/i }).click();
-  await expect(page.getByText(/you did it/i)).toBeVisible();
   await expect(page.getByRole("button", { name: /now you try/i })).toBeVisible({
     timeout: 4000,
   });
@@ -174,15 +257,8 @@ test("bean golden path reaches the world with a lasting plant", async ({ page })
     },
   });
   await page.goto(L("/child/mission/nature-grow-bean"));
-  await page.getByRole("button", { name: /add the bean/i }).click();
-  await page.getByRole("button", { name: /drop it here/i }).click();
-  await page.getByRole("button", { name: /add the soil/i }).click();
-  await page.getByRole("button", { name: /drop it here/i }).click();
-  await page.getByRole("button", { name: /add the water/i }).click();
-  await page.getByRole("button", { name: /drop it here/i }).click();
-  await page.getByRole("button", { name: /bring the sun/i }).click();
-  await page.getByRole("button", { name: /drop it here/i }).click();
-  await expect(page.getByText(/you did it/i)).toBeVisible();
+  await playBeanDemo(page);
+  await expect(page.getByText(/look! it grew/i)).toBeVisible();
   const startReal = page.getByRole("button", { name: /now you try/i });
   await expect(startReal).toBeVisible({ timeout: 4000 });
   await startReal.click();
@@ -250,7 +326,6 @@ test("arabic size-order golden path stays fully Arabic", async ({ page }) => {
   await page.getByRole("button", { name: "مكان الأوسط" }).click();
   await page.getByRole("button", { name: "النبتة الصغيرة" }).click();
   await page.getByRole("button", { name: "مكان الأصغر" }).click();
-  await expect(page.getByText("نجحت!")).toBeVisible();
   await expect(page.getByRole("button", { name: "الآن جرّب أنت!" })).toBeVisible({
     timeout: 4000,
   });
@@ -318,7 +393,6 @@ test("match pairs flips pictures not words", async ({ page }) => {
     .getByRole("button", { name: /^card$/i })
     .first()
     .click();
-  await expect(page.getByText(/you found them/i)).toBeVisible();
   await expect(page.getByRole("button", { name: /now you try/i })).toBeVisible({
     timeout: 4000,
   });
@@ -341,6 +415,10 @@ test("stretch path walks pictured steps", async ({ page }) => {
   await page.getByRole("button", { name: /balance/i }).click();
   await page.getByRole("button", { name: /rest/i }).click();
   await expect(page.getByText(/you made it/i)).toBeVisible();
+  const continueReal = page.getByRole("button", { name: /now you try/i });
+  await expect(continueReal).toBeVisible({ timeout: 4000 });
+  await expect(page.getByText(/you made it/i)).toHaveCount(0);
+  await expect(page.getByTestId("mission-celebration")).toHaveCount(0);
 });
 
 test("cloud watch is one observation then the real-world CTA", async ({ page }) => {
@@ -360,6 +438,85 @@ test("cloud watch is one observation then the real-world CTA", async ({ page }) 
   await expect(page.getByRole("button", { name: /let'?s go/i })).toHaveCount(0);
 });
 
+test("YES starts the mission on the first tap", async ({ page }) => {
+  await seedFamily(page, {
+    welcomed: true,
+    children: [{ id: "child_1", nickname: "Lina", age: 6, interests: ["nature"] }],
+  });
+  await page.goto(L("/child"));
+  const yes = page.getByRole("button", { name: /^yes!$/i });
+  await expect(yes).toBeVisible();
+  await yes.click();
+  await expect(page).toHaveURL(/\/child\/mission\//);
+  await expect(page.getByRole("button", { name: /keep going/i })).toHaveCount(0);
+  await expect(page.getByRole("link", { name: /keep going/i })).toHaveCount(0);
+});
+
+test("double tap on Now YOU try does not skip Away instructions", async ({ page }) => {
+  await seedFamily(page, {
+    mission: {
+      childId: "child_1",
+      activityId: "think-footstep-measure",
+      status: "digital_demo",
+    },
+  });
+  await page.goto(L("/child/mission/think-footstep-measure"));
+  await page.getByRole("button", { name: /what do you notice/i }).click();
+  const startReal = page.getByRole("button", { name: /now you try/i });
+  await expect(startReal).toBeVisible();
+  const box = await startReal.boundingBox();
+  expect(box).toBeTruthy();
+  await startReal.click();
+  await page.mouse.click(box!.x + box!.width / 2, box!.y + box!.height / 2);
+  await expect(page).toHaveURL(/\/away/);
+  await expect(page.getByRole("heading", { name: /now you try/i })).toBeVisible();
+  await expect(page.getByRole("button", { name: /go do it/i })).toBeVisible();
+});
+
+test("I'm Back and See the world work on the first tap", async ({ page }) => {
+  await seedFamily(page, {
+    mission: {
+      childId: "child_1",
+      activityId: "think-footstep-measure",
+      status: "away",
+    },
+  });
+  await page.goto(L("/child/mission/think-footstep-measure/away"));
+  await page.getByRole("button", { name: /go do it/i }).click();
+  await page.getByRole("button", { name: /i.?m back/i }).click({ timeout: 8000 });
+  await expect(page).toHaveURL(/\/reflect/);
+  await page.getByRole("button", { name: /loved it/i }).click();
+  await page.getByRole("button", { name: /look! it grew/i }).click();
+  await page.getByRole("button", { name: /see the world/i }).click();
+  await expect(page).toHaveURL(/\/en\/child$/);
+});
+
+test("Jump & Crawl restores the current step after leave and reload", async ({
+  page,
+}) => {
+  await seedFamily(page, {
+    mission: {
+      childId: "child_1",
+      activityId: "move-obstacle",
+      status: "digital_demo",
+    },
+  });
+  await page.goto(L("/child/mission/move-obstacle"));
+  await page.getByRole("button", { name: /stand tall/i }).click();
+  await page.getByRole("button", { name: /reach up/i }).click();
+  await expect(page.getByTestId("play-prompt")).toHaveText(/tap this:\s*step/i);
+  await page.getByRole("link", { name: /home/i }).click();
+  await page.getByRole("button", { name: /^go home$/i }).click();
+  await expect(page).toHaveURL(/\/en\/child$/);
+  await page.getByRole("link", { name: /keep going/i }).click();
+  await expect(page).toHaveURL(/\/child\/mission\/move-obstacle/);
+  await expect(page.getByTestId("play-prompt")).toHaveText(/tap this:\s*step/i);
+  await expect(page.getByText(/next:\s*balance/i)).toBeVisible();
+  await page.reload();
+  await expect(page.getByTestId("play-prompt")).toHaveText(/tap this:\s*step/i);
+  await expect(page.getByText(/next:\s*balance/i)).toBeVisible();
+});
+
 test("resume returns to the away screen after reload", async ({ page }) => {
   await seedFamily(page, {
     mission: {
@@ -369,6 +526,6 @@ test("resume returns to the away screen after reload", async ({ page }) => {
     },
   });
   await page.goto(L("/child"));
-  await page.getByRole("link", { name: /^yes!$/i }).click();
+  await page.getByRole("link", { name: /keep going|^yes!$/i }).click();
   await expect(page).toHaveURL(/\/away/);
 });

@@ -3,6 +3,7 @@ import {
   PARENT_NAV,
   PARENT_NAV_IDS,
   parentMoreNav,
+  parentMoreSectionActive,
   parentNavActive,
   parentPrimaryNav,
 } from "./navigation";
@@ -26,5 +27,12 @@ describe("parent navigation", () => {
     ).toBe(true);
     expect(parentNavActive("/parents/home", "/parents/activities")).toBe(false);
     expect(parentNavActive("/parents/settings", "/parents/settings")).toBe(true);
+  });
+
+  it("treats Settings and Help as the More section", () => {
+    expect(parentMoreSectionActive("/parents/settings")).toBe(true);
+    expect(parentMoreSectionActive("/parents/help")).toBe(true);
+    expect(parentMoreSectionActive("/parents/home")).toBe(false);
+    expect(parentMoreSectionActive("/parents/now")).toBe(false);
   });
 });

@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { useParams } from "next/navigation";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { Character } from "@/components/characters/character";
 import { DrawingCanvas } from "@/components/child/drawing-canvas";
@@ -13,6 +13,12 @@ import {
 import { GrowthReveal } from "@/components/child/play/growth-reveal";
 import { ReflectionChoice } from "@/components/child/play/reflection-choice";
 import { SpeechBubble } from "@/components/child/speech-bubble";
+import { missionService } from "@/domains/mission/mission-service";
+import {
+  fromLegacyStatus,
+  visitReflectIntent,
+} from "@/domains/missions/model/mission-machine";
+import { traceMissionTransition } from "@/domains/missions/model/mission-trace";
 import { reflectionService } from "@/domains/reflection/reflection-service";
 import { MissingEntity } from "@/components/recovery/missing-entity";
 import { useRouter } from "@/i18n/navigation";
@@ -36,6 +42,25 @@ export default function ReflectPage() {
     completionId: string;
     drawingUrl?: string;
   } | null>(null);
+  const childId = child?.id;
+  const activityId = activity?.id;
+
+  useEffect(() => {
+    if (!childId || !activityId || reveal) return;
+    const current = missionService.get(childId);
+    const from = fromLegacyStatus(current.missionStatus);
+    const intent = visitReflectIntent(activityId, current.lastActiveMissionId, from);
+    if (intent.action === "redirect") {
+      traceMissionTransition({
+        mission: activityId,
+        from,
+        event: "recover",
+        to: from,
+        route: intent.path,
+      });
+      router.replace(intent.path);
+    }
+  }, [activityId, childId, reveal, router]);
 
   if (!child || !activity) {
     return (
@@ -64,6 +89,13 @@ export default function ReflectPage() {
       notes: "",
     });
     refresh();
+    traceMissionTransition({
+      mission: currentActivity.id,
+      from: "ready_to_reflect",
+      event: "complete",
+      to: "completed",
+      route: `/child/mission/${currentActivity.id}/reflect`,
+    });
     setReveal({ completionId: completion.id, drawingUrl: drawingDataUrl });
   }
 
@@ -104,7 +136,7 @@ export default function ReflectPage() {
       <div className="mt-2">
         <DrawingCanvas canvasRef={canvasRef} />
       </div>
-      <ChildActionStack>
+      <ChildActionStack pin>
         <ChildPrimaryAction onClick={save} disabled={saving}>
           {saving ? t("growing") : t("grow")}
         </ChildPrimaryAction>

@@ -40,13 +40,15 @@
     "helpSeed": "Bantu bijinya.",
     "tryForReal": "Sekarang KAMU!",
     "betterWithParent": "Lebih baik orang tua dekat.",
-    "startReal": "Sekarang KAMU!"
+    "startReal": "Sekarang KAMU!",
+    "nextRealWorld": "Berikutnya: kegiatan nyata"
   },
   "demo": {
     "predict": "Butuh apa?",
     "predictVoice": "Biji kecil ini butuh apa?",
-    "yesWater": "Ya! Air!",
-    "yesSoil": "Ya! Tanah!",
+    "yesWater": "Air sudah masuk!",
+    "yesSoil": "Tanah sudah masuk!",
+    "yesBean": "Kacang sudah masuk!",
     "yesSun": "Ya! Matahari!",
     "hearAgain": "Dengar lagi",
     "bean": "Masukkan biji ke pot.",
@@ -61,6 +63,14 @@
     "addSoil": "Tambahkan tanah",
     "addWater": "Tambahkan air",
     "bringSun": "Bawa matahari",
+    "tapTheSoil": "Ketuk tanah",
+    "tapTheBean": "Ketuk kacang",
+    "tapTheWater": "Ketuk air",
+    "putInThePot": "Masukkan ke pot",
+    "notYetSoil": "Belum. Ketuk tanah.",
+    "notYetBean": "Belum. Ketuk kacang.",
+    "notYetWater": "Belum. Ketuk air.",
+    "putNearLight": "Letakkan dekat cahaya!",
     "iHaveAnIdea": "Ayo!",
     "stronger": "Mana yang lebih kuat?",
     "addPiece": "Tambah potongan",
@@ -93,7 +103,8 @@
     "fluffyCloud": "Awan empuk",
     "longCloud": "Awan panjang",
     "tinyCloud": "Awan kecil",
-    "cardBack": "Kartu"
+    "cardBack": "Kartu",
+    "tryThePot": "Coba potnya."
   },
   "play": {
     "prompt": "Dari besar ke kecil",

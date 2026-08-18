@@ -13,6 +13,7 @@
   --move: #59c7f2;
   --create: #a98bef;
   --deen: #f58bb5;
+  --whole-child: #0b1220;
   --child-title: 2rem;
   --child-question: 1.5rem;
   --child-button: 1.25rem;
@@ -33,6 +34,7 @@
   --color-move: var(--move);
   --color-create: var(--create);
   --color-deen: var(--deen);
+  --color-whole-child: var(--whole-child);
   --font-sans: var(--font-body);
   --font-display: var(--font-display);
 }
@@ -76,6 +78,15 @@ body {
   color: var(--navy);
 }
 
+/* Let a finger starting on a question, button, or card still scroll the page.
+   Drag pieces keep Tailwind `touch-none`. */
+@media (pointer: coarse) {
+  button:not([class*="touch-none"]),
+  a {
+    touch-action: manipulation;
+  }
+}
+
 button:not([class*="flex-col"]),
 a[class*="min-h-"]:not([class*="flex-col"]),
 a[class*="h-11"]:not([class*="flex-col"]),
@@ -109,11 +120,46 @@ a[class*="h-14"]:not([class*="flex-col"]) {
 
 .text-large {
   font-size: 1.125rem;
+  --child-title: 2.5rem;
+  --child-question: 1.85rem;
+  --child-button: 1.45rem;
+  --child-speech: 1.45rem;
+  --child-min: 1.25rem;
+}
+
+.text-large .explorer-little {
+  --child-title: 3.1rem;
+  --child-question: 2.25rem;
+  --child-button: 1.85rem;
+  --child-speech: 1.7rem;
+  --child-min: 1.4rem;
+}
+
+.text-large .explorer-growing {
+  --child-title: 2.6rem;
+  --child-question: 2rem;
+  --child-button: 1.55rem;
+  --child-speech: 1.55rem;
+  --child-min: 1.25rem;
 }
 
 .arabic {
   direction: rtl;
   font-family: "Noto Naskh Arabic", "Scheherazade New", serif;
+}
+
+@keyframes child-cta-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+}
+
+.child-cta-pulse {
+  animation: child-cta-pulse 0.8s ease-out 1;
 }
 
 @media (prefers-reduced-motion: reduce) {

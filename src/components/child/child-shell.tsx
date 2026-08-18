@@ -6,6 +6,7 @@ import { useApp } from "@/components/app-provider";
 import { ChildChromeProvider, useChildChrome } from "@/components/child/child-chrome";
 import { ParentGateModal } from "@/components/parent-gate-modal";
 import { missionService } from "@/domains/mission/mission-service";
+import { useAmbientWorld } from "@/components/child/play/use-ambient-world";
 import { useExplorerProfile } from "@/i18n/use-explorer-profile";
 import { Link, usePathname, useRouter } from "@/i18n/navigation";
 
@@ -30,6 +31,7 @@ function ChildChromeFrame({ children }: { children: ReactNode }) {
   const router = useRouter();
   const path = usePathname();
   const { unlockParent, lockParent, child } = useApp();
+  useAmbientWorld();
   const profile = useExplorerProfile();
   const voice = useChildChrome();
   const [gate, setGate] = useState(false);

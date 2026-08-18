@@ -14,6 +14,7 @@ import {
 } from "@/domains/insights/insights";
 import { useFormatRecommend } from "@/i18n/format-recommend";
 import { Link, useRouter } from "@/i18n/navigation";
+import { CategoryScene, ListMark } from "@/components/parent/list-picture";
 import { useLocalizedActivities } from "@/i18n/use-localized-activities";
 import { systemClock } from "@/shared/lib/clock";
 
@@ -81,12 +82,17 @@ export default function ParentHomePage() {
       {rec && (
         <section className="mt-8 grid gap-6 lg:grid-cols-[1.2fr_0.8fr]">
           <div className="rounded-[2rem] bg-[#fffaf0] p-6">
-            <p className="text-sm font-semibold uppercase tracking-wide text-emerald">
-              {t("why")}
-            </p>
-            <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-extrabold">
-              {rec.activity.title}
-            </h2>
+            <div className="flex items-start gap-3">
+              <CategoryScene id={rec.activity.categoryId} />
+              <div className="min-w-0">
+                <p className="text-sm font-semibold uppercase tracking-wide text-emerald">
+                  {t("why")}
+                </p>
+                <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-extrabold">
+                  {rec.activity.title}
+                </h2>
+              </div>
+            </div>
             <p className="mt-2 text-navy/70">{rec.activity.description}</p>
             <p className="mt-3 text-sm font-semibold text-emerald">
               {involvement(rec.activity.involvement)} ·{" "}
@@ -95,7 +101,10 @@ export default function ParentHomePage() {
             </p>
             <ul className="mt-4 space-y-2 text-navy/80">
               {rec.reasonItems.map((item) => (
-                <li key={item.id}>· {format.reasonText(item)}</li>
+                <li key={item.id} className="flex items-start gap-2">
+                  <ListMark kind={item.id} className="mt-0.5 h-8 w-8" />
+                  <span className="min-w-0">{format.reasonText(item)}</span>
+                </li>
               ))}
             </ul>
             <p className="mt-4 text-sm text-navy/60">

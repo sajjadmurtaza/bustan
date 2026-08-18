@@ -40,13 +40,15 @@
     "helpSeed": "Aide la graine.",
     "tryForReal": "À toi maintenant !",
     "betterWithParent": "Mieux avec un parent près.",
-    "startReal": "À toi maintenant !"
+    "startReal": "À toi maintenant !",
+    "nextRealWorld": "Ensuite : activité réelle"
   },
   "demo": {
     "predict": "De quoi a-t-elle besoin ?",
     "predictVoice": "De quoi cette petite graine a-t-elle besoin ?",
-    "yesWater": "Oui ! De l’eau !",
-    "yesSoil": "Oui ! De la terre !",
+    "yesWater": "L’eau est dedans !",
+    "yesSoil": "La terre est dedans !",
+    "yesBean": "Le haricot est dedans !",
     "yesSun": "Oui ! Du soleil !",
     "hearAgain": "Écouter encore",
     "bean": "Mets la graine dans le pot.",
@@ -61,6 +63,14 @@
     "addSoil": "Ajouter la terre",
     "addWater": "Ajouter l'eau",
     "bringSun": "Apporter le soleil",
+    "tapTheSoil": "Touche la terre",
+    "tapTheBean": "Touche le haricot",
+    "tapTheWater": "Touche l'eau",
+    "putInThePot": "Mets-le dans le pot",
+    "notYetSoil": "Pas encore. Touche la terre.",
+    "notYetBean": "Pas encore. Touche le haricot.",
+    "notYetWater": "Pas encore. Touche l'eau.",
+    "putNearLight": "Mets-le près de la lumière !",
     "iHaveAnIdea": "C’est parti !",
     "stronger": "Lequel est plus fort ?",
     "addPiece": "Ajoute une pièce",
@@ -93,7 +103,8 @@
     "fluffyCloud": "Nuage doux",
     "longCloud": "Nuage long",
     "tinyCloud": "Petit nuage",
-    "cardBack": "Carte"
+    "cardBack": "Carte",
+    "tryThePot": "Essaie le pot."
   },
   "play": {
     "prompt": "Du plus grand au plus petit",

@@ -2,6 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { HelpAccordion } from "@/components/parent/help-accordion";
+import { ListMark } from "@/components/parent/list-picture";
 import {
   HELP_CATEGORY_IDS,
   featuredHelpTopics,
@@ -36,7 +37,8 @@ export default function ParentHelpPage() {
             id={category === "privacy" ? "privacy" : category}
             className="mt-8"
           >
-            <h2 className="font-[family-name:var(--font-display)] text-xl font-extrabold">
+            <h2 className="flex items-center gap-3 font-[family-name:var(--font-display)] text-xl font-extrabold">
+              <ListMark kind={category} />
               {t(`categories.${category}`)}
             </h2>
             <div className="mt-3">

@@ -37,20 +37,8 @@ export function ObserveCloudsPlay({ onDone }: { onDone: () => void }) {
     window.setTimeout(() => setCelebrating(true), reduce ? 80 : 700);
   }
 
-  if (celebrating) {
-    return (
-      <MissionCelebration
-        message={t("nowLookOutside")}
-        category="nature"
-        activityId="nature-cloud-watch"
-        achievement="observe-clouds"
-        onDone={onDone}
-      />
-    );
-  }
-
   return (
-    <div className="relative overflow-hidden rounded-[2rem] bg-[#9fd4f0] p-4">
+    <div className="relative touch-pan-y overflow-visible rounded-[2rem] bg-[#9fd4f0] p-4">
       <CloudSky found={found} />
       <div className="relative z-10">
         <VoiceInstruction text={prompt} />
@@ -81,6 +69,15 @@ export function ObserveCloudsPlay({ onDone }: { onDone: () => void }) {
           <SuccessBurst active={Boolean(found)} achievement="cloud" type="sparkles" />
         </div>
       </div>
+      {celebrating && (
+        <MissionCelebration
+          message={t("nowLookOutside")}
+          category="nature"
+          activityId="nature-cloud-watch"
+          achievement="observe-clouds"
+          onDone={onDone}
+        />
+      )}
     </div>
   );
 }

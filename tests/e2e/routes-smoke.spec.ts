@@ -40,6 +40,30 @@ test("public routes load without page errors", async ({ page }) => {
   expect(errors).toEqual([]);
 });
 
+test("parent filters fit a phone and stay usable", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await seedFamily(page);
+  await page.goto(L("/parents/now"));
+  await expect(page.getByRole("radio", { name: "15 min" })).toBeVisible();
+  await page.getByRole("radio", { name: "30 min" }).click();
+  await expect(page.getByRole("radio", { name: "30 min" })).toBeChecked();
+  expect(await noHorizontalOverflow(page)).toBe(true);
+
+  await page.goto(L("/parents/activities"));
+  await page.getByRole("radio", { name: "Think" }).click();
+  await expect(page.getByRole("radio", { name: "Think" })).toBeChecked();
+  await expect(page.getByLabel(/search activities/i)).toBeVisible();
+  expect(await noHorizontalOverflow(page)).toBe(true);
+
+  await page.setViewportSize({ width: 320, height: 568 });
+  await page.goto(L("/parents/now"));
+  expect(await noHorizontalOverflow(page)).toBe(true);
+  await page.goto(L("/parents/activities"));
+  expect(await noHorizontalOverflow(page)).toBe(true);
+  await page.goto(L("/parents/settings"));
+  expect(await noHorizontalOverflow(page)).toBe(true);
+});
+
 test("now page stays up for a 3-year-old", async ({ page }) => {
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
@@ -99,6 +123,32 @@ test("parent chrome stays the same on every parent page", async ({ page }) => {
     }
     await expect(page.getByRole("link", { name: /start lina's bustan/i })).toBeVisible();
   }
+});
+
+test("mobile More is the only selected tab while open", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await seedFamily(page);
+  await page.goto(L("/parents/home"));
+  const nav = page.getByRole("navigation", { name: "Parent menu" });
+  await expect(nav.getByRole("link", { name: "Home" })).toHaveAttribute(
+    "aria-current",
+    "page",
+  );
+  await nav.getByRole("button", { name: "More" }).click();
+  await expect(nav.getByRole("link", { name: "Home" })).not.toHaveAttribute(
+    "aria-current",
+    "page",
+  );
+  await expect(nav.getByRole("button", { name: "More" })).toHaveAttribute(
+    "aria-expanded",
+    "true",
+  );
+  await nav.getByRole("link", { name: "Settings" }).click();
+  await expect(page).toHaveURL(/\/parents\/settings/);
+  await expect(nav.getByRole("button", { name: "More" })).toHaveAttribute(
+    "aria-current",
+    "page",
+  );
 });
 
 test("child chrome keeps Home and Parents on a mission", async ({ page }) => {

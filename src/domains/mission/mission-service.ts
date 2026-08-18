@@ -35,6 +35,7 @@ export const missionService = {
       lastActiveMissionId: activityId,
       missionStatus: "digital_demo",
       missionStartedAt: systemClock.now().toISOString(),
+      demoReady: false,
     };
     progressRepository.save({
       ...progress,
@@ -58,6 +59,7 @@ export const missionService = {
       lastActiveMissionId: activityId ?? current.lastActiveMissionId,
       missionStatus: next,
       missionStartedAt: current.missionStartedAt ?? systemClock.now().toISOString(),
+      demoReady: current.demoReady,
     };
     progressRepository.save({
       ...progress,
@@ -93,6 +95,17 @@ export const missionService = {
     const from = fromLegacyStatus(missionService.get(childId).missionStatus);
     if (from === "away") missionService.apply(childId, "return");
     return missionService.apply(childId, "complete");
+  },
+  markDemoReady(childId: string): ActiveMission {
+    const progress = progressRepository.get();
+    const current = progress.missions[childId] ?? emptyMission();
+    if (current.demoReady || current.missionStatus !== "digital_demo") return current;
+    const mission: ActiveMission = { ...current, demoReady: true };
+    progressRepository.save({
+      ...progress,
+      missions: { ...progress.missions, [childId]: mission },
+    });
+    return mission;
   },
   resumePath(childId: string): string | null {
     const mission = missionService.get(childId);

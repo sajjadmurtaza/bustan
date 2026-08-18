@@ -40,13 +40,15 @@
     "helpSeed": "ساعد البذرة.",
     "tryForReal": "الآن جرّب أنت!",
     "betterWithParent": "أجمل مع أحد الأهل.",
-    "startReal": "الآن جرّب أنت!"
+    "startReal": "الآن جرّب أنت!",
+    "nextRealWorld": "التالي: نشاط في الواقع"
   },
   "demo": {
     "predict": "ماذا تحتاج؟",
     "predictVoice": "ماذا تحتاج هذه البذرة الصغيرة؟",
-    "yesWater": "نعم! ماء!",
-    "yesSoil": "نعم! تراب!",
+    "yesWater": "الماء في الوعاء!",
+    "yesSoil": "التراب في الوعاء!",
+    "yesBean": "الفاصوليا في الوعاء!",
     "yesSun": "نعم! شمس!",
     "hearAgain": "اسمع مرة أخرى",
     "bean": "ضع البذرة في الوعاء.",
@@ -61,6 +63,14 @@
     "addSoil": "أضف التراب",
     "addWater": "أضف الماء",
     "bringSun": "أحضر الشمس",
+    "tapTheSoil": "اضغط التراب",
+    "tapTheBean": "اضغط الفاصوليا",
+    "tapTheWater": "اضغط الماء",
+    "putInThePot": "ضعه في الوعاء",
+    "notYetSoil": "ليس بعد. اضغط التراب.",
+    "notYetBean": "ليس بعد. اضغط الفاصوليا.",
+    "notYetWater": "ليس بعد. اضغط الماء.",
+    "putNearLight": "ضعه قرب الضوء!",
     "iHaveAnIdea": "هيا!",
     "stronger": "أيها أقوى؟",
     "addPiece": "أضف قطعة",
@@ -93,7 +103,8 @@
     "fluffyCloud": "غيمة ناعمة",
     "longCloud": "غيمة طويلة",
     "tinyCloud": "غيمة صغيرة",
-    "cardBack": "بطاقة"
+    "cardBack": "بطاقة",
+    "tryThePot": "جربي الوعاء."
   },
   "play": {
     "prompt": "من الأكبر إلى الأصغر",

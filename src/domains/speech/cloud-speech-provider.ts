@@ -28,7 +28,8 @@ export function createCloudSpeechProvider(): SpeechProvider {
       current?.pause();
       current = null;
     },
-    async isAvailable(_locale: SupportedLocale) {
+    async isAvailable(locale: SupportedLocale) {
+      void locale;
       if (typeof window === "undefined") return false;
       return Boolean(window.localStorage.getItem("bustan.cloudVoice"));
     },

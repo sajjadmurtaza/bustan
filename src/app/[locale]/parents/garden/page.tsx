@@ -2,6 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { useApp } from "@/components/app-provider";
+import { CategoryScene } from "@/components/parent/list-picture";
 import { LivingWorld } from "@/components/world/living-world";
 import { activityService } from "@/domains/activities/activity-service";
 import {
@@ -36,10 +37,20 @@ export default function ParentGardenPage() {
       </div>
       <div className="mt-6 grid gap-3 sm:grid-cols-2">
         {CATEGORY_IDS.map((id) => (
-          <div key={id} className="rounded-3xl bg-white p-4">
-            <p className="font-bold">{categories(`${id}.label`)}</p>
-            <p>{t(`stage.${gardenStageFromCount(counts[id] ?? 0)}`)}</p>
-            <p className="text-sm text-navy/60">{categories(`${id}.growth`)}</p>
+          <div
+            key={id}
+            className="flex items-start gap-3 rounded-[1.6rem] bg-white p-4 shadow-[0_10px_24px_rgba(27,43,75,0.06)]"
+          >
+            <CategoryScene id={id} />
+            <div className="min-w-0">
+              <p className="font-[family-name:var(--font-display)] text-xl font-extrabold">
+                {categories(`${id}.label`)}
+              </p>
+              <p className="mt-1 text-emerald">
+                {t(`stage.${gardenStageFromCount(counts[id] ?? 0)}`)}
+              </p>
+              <p className="mt-1 text-sm text-navy/60">{categories(`${id}.growth`)}</p>
+            </div>
           </div>
         ))}
       </div>

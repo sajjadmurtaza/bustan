@@ -13,11 +13,17 @@ import {
 import { MaterialIcon } from "@/components/child/icons/material-icon";
 import { SpeechBubble } from "@/components/child/speech-bubble";
 import { missionService } from "@/domains/mission/mission-service";
+import {
+  fromLegacyStatus,
+  visitAwayIntent,
+} from "@/domains/missions/model/mission-machine";
+import { traceMissionTransition } from "@/domains/missions/model/mission-trace";
 import { MissingEntity } from "@/components/recovery/missing-entity";
 import { useRouter } from "@/i18n/navigation";
 import { useLocalizedActivity } from "@/i18n/use-localized-activities";
 import { useExplorerProfile } from "@/i18n/use-explorer-profile";
 import { CATEGORY_META } from "@/lib/types";
+import { markChildTransition } from "@/components/child/play/child-nav-guard";
 
 export default function AwayPage() {
   const params = useParams<{ id: string }>();
@@ -25,7 +31,7 @@ export default function AwayPage() {
   const characters = useTranslations("common.characters");
   const errors = useTranslations("common.errors");
   const router = useRouter();
-  const { child, refresh } = useApp();
+  const { child } = useApp();
   const activity = useLocalizedActivity(params.id);
   const profile = useExplorerProfile();
   const childId = child?.id;
@@ -33,12 +39,35 @@ export default function AwayPage() {
   const [started, setStarted] = useState(false);
   const [showReturn, setShowReturn] = useState(false);
   const returnTimer = useRef<number | null>(null);
+  const returningRef = useRef(false);
 
   useEffect(() => {
     if (!childId || !activityId) return;
-    missionService.beginRealWorld(childId, activityId);
-    refresh();
-  }, [childId, activityId, refresh]);
+    const current = missionService.get(childId);
+    const from = fromLegacyStatus(current.missionStatus);
+    const intent = visitAwayIntent(activityId, current.lastActiveMissionId, from);
+    if (intent.action === "redirect") {
+      traceMissionTransition({
+        mission: activityId,
+        from,
+        event: "recover",
+        to: from,
+        route: intent.path,
+      });
+      router.replace(intent.path);
+      return;
+    }
+    if (from === "digital_demo" || from === "not_started") {
+      missionService.beginRealWorld(childId, activityId);
+      traceMissionTransition({
+        mission: activityId,
+        from,
+        event: "start_real_world",
+        to: "away",
+        route: `/child/mission/${activityId}/away`,
+      });
+    }
+  }, [childId, activityId, router]);
 
   useEffect(() => {
     return () => {
@@ -68,10 +97,20 @@ export default function AwayPage() {
   const steps = currentActivity.instructions.slice(0, 3);
 
   function goReflect() {
+    if (returningRef.current) return;
+    returningRef.current = true;
     if (child) {
+      const from = fromLegacyStatus(missionService.get(child.id).missionStatus);
       missionService.returnFromAway(child.id);
-      refresh();
+      traceMissionTransition({
+        mission: currentActivity.id,
+        from,
+        event: "return",
+        to: "ready_to_reflect",
+        route: `/child/mission/${currentActivity.id}/reflect`,
+      });
     }
+    markChildTransition();
     router.push(`/child/mission/${currentActivity.id}/reflect`);
   }
 
@@ -116,7 +155,7 @@ export default function AwayPage() {
             </ol>
           </div>
           <ChildActionStack>
-            <ChildPrimaryAction tone="clay" onClick={beginAway}>
+            <ChildPrimaryAction tone="clay" arrivalGuard onClick={beginAway}>
               {currentActivity.id === "nature-grow-bean" ? t("goGrowBean") : t("goDoIt")}
             </ChildPrimaryAction>
           </ChildActionStack>
@@ -139,7 +178,7 @@ export default function AwayPage() {
           {showReturn && (
             <div className="mx-auto mt-16 max-w-xs">
               <Character id="misk" size={72} motion="still" />
-              <ChildPrimaryAction tone="cream" size="secondary" onClick={goReflect}>
+              <ChildPrimaryAction tone="clay" arrivalGuard={false} onClick={goReflect}>
                 {t("imBack")}
               </ChildPrimaryAction>
             </div>

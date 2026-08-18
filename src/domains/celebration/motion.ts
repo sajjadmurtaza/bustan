@@ -1,8 +1,10 @@
+import { prefersReducedMotion } from "@/shared/lib/reduced-motion";
+
 export function celebrationReduceMotion(
   osPrefers: boolean,
   parentSetting: boolean,
 ): boolean {
-  return osPrefers || parentSetting;
+  return prefersReducedMotion(osPrefers, parentSetting);
 }
 
 export function celebrationAudio(soundEnabled: boolean, voiceEnabled: boolean) {

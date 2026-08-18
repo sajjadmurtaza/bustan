@@ -2,7 +2,7 @@
 
 import { useEffect, useReducer, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import { useReducedMotion } from "framer-motion";
+import { useSafeReducedMotion } from "@/shared/lib/use-safe-reduced-motion";
 import { CharacterReaction } from "@/components/child/play/character-reaction";
 import { DraggableObject } from "@/components/child/play/draggable-object";
 import { MagneticDropZone } from "@/components/child/play/magnetic-drop-zone";
@@ -44,7 +44,7 @@ type Drag = {
 export function SortSizesPlay({ onDone }: { onDone: () => void }) {
   const t = useTranslations("child.play");
   const celebration = useTranslations("child.celebration");
-  const reduce = useReducedMotion();
+  const reduce = useSafeReducedMotion();
   const profile = useExplorerProfile();
   const playSound = usePlaySound();
   const { speak } = useNarration();
@@ -253,7 +253,7 @@ export function SortSizesPlay({ onDone }: { onDone: () => void }) {
     : t("findBiggest");
 
   return (
-    <div className="relative touch-none overflow-visible rounded-[2rem] bg-white p-4 sm:p-6">
+    <div className="relative touch-pan-y overflow-visible rounded-[2rem] bg-white p-4 sm:p-6">
       {play.phase !== "celebrating" && (
         <>
           <VoiceInstruction text={prompt} />

@@ -79,7 +79,13 @@ function pick(
     (activity) => activity.durationMinutes <= child.typicalMinutes + 10,
   );
   const finalPool = preferred.length > 0 ? preferred : varied.length > 0 ? varied : pool;
-  const chosen = finalPool[0];
+  const doneIds = new Set(
+    completions
+      .filter((c) => c.childId === child.id && c.outcome === "completed")
+      .map((c) => c.activityId),
+  );
+  const unseen = finalPool.filter((activity) => !doneIds.has(activity.id));
+  const chosen = (unseen.length > 0 ? unseen : finalPool)[0];
   if (!chosen) {
     throw new NoSafeActivityError();
   }
@@ -257,6 +263,24 @@ export function recommendNow(
     if (isNoSafeActivity(error)) return null;
     throw error;
   }
+}
+
+export const FIRST_DAY_ACTIVITY_ID = "nature-grow-bean";
+
+/** First YES is the bean until that mission is saved. After that, never the bean. */
+export function firstDayMission(
+  catalog: Activity[],
+  completions: Completion[],
+  childId: string,
+): Activity | undefined {
+  const done = completions.some(
+    (item) =>
+      item.childId === childId &&
+      item.activityId === FIRST_DAY_ACTIVITY_ID &&
+      item.outcome === "completed",
+  );
+  if (done) return undefined;
+  return catalog.find((activity) => activity.id === FIRST_DAY_ACTIVITY_ID);
 }
 
 export function recommendBored(

@@ -47,7 +47,7 @@ test("switching children keeps completions separate", async ({ page }) => {
   await page.goto(L("/child/garden"));
   await expect(page.getByText(/look! it grew/i).first()).toBeVisible();
   await page.goto(L("/parents/home"));
-  await page.getByLabel("Active child").selectOption({ label: "Yusuf" });
+  await page.getByLabel("Active child").selectOption({ label: "Yusuf · Age 7" });
   await page.goto(L("/child/garden"));
   await expect(page.getByText(/nothing grew yet/i).first()).toBeVisible();
 });

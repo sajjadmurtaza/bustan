@@ -139,6 +139,8 @@ export type ActiveMission = {
   lastActiveMissionId: string | null;
   missionStatus: MissionStatus | null;
   missionStartedAt: string | null;
+  /** Picture play finished; do not restart it on resume. */
+  demoReady?: boolean;
 };
 
 export type ProgressState = {

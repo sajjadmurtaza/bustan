@@ -40,13 +40,15 @@
     "helpSeed": "Tohuma yardım et.",
     "tryForReal": "Şimdi SEN!",
     "betterWithParent": "Yanında bir ebeveyn iyi olur.",
-    "startReal": "Şimdi SEN!"
+    "startReal": "Şimdi SEN!",
+    "nextRealWorld": "Sırada: gerçek etkinlik"
   },
   "demo": {
     "predict": "Neye ihtiyacı var?",
     "predictVoice": "Bu küçük tohumun neye ihtiyacı var?",
-    "yesWater": "Evet! Su!",
-    "yesSoil": "Evet! Toprak!",
+    "yesWater": "Su içinde!",
+    "yesSoil": "Toprak içinde!",
+    "yesBean": "Fasulye içinde!",
     "yesSun": "Evet! Güneş!",
     "hearAgain": "Bir daha dinle",
     "bean": "Tohumu saksıya koy.",
@@ -61,6 +63,14 @@
     "addSoil": "Toprağı ekle",
     "addWater": "Suyu ekle",
     "bringSun": "Güneşi getir",
+    "tapTheSoil": "Toprağa dokun",
+    "tapTheBean": "Fasulyeye dokun",
+    "tapTheWater": "Suya dokun",
+    "putInThePot": "Saksıya koy",
+    "notYetSoil": "Henüz değil. Toprağa dokun.",
+    "notYetBean": "Henüz değil. Fasulyeye dokun.",
+    "notYetWater": "Henüz değil. Suya dokun.",
+    "putNearLight": "Işığın yanına koy!",
     "iHaveAnIdea": "Hadi!",
     "stronger": "Hangisi daha güçlü?",
     "addPiece": "Parça ekle",
@@ -93,7 +103,8 @@
     "fluffyCloud": "Tüylü bulut",
     "longCloud": "Uzun bulut",
     "tinyCloud": "Küçük bulut",
-    "cardBack": "Kart"
+    "cardBack": "Kart",
+    "tryThePot": "Saksıyı dene."
   },
   "play": {
     "prompt": "Büyükten küçüğe",

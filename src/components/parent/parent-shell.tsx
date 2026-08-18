@@ -5,11 +5,13 @@ import { useState, type ReactNode } from "react";
 import { useApp } from "@/components/app-provider";
 import { ParentGateModal } from "@/components/parent-gate-modal";
 import { LanguageSwitcher } from "@/components/parent/language-switcher";
+import { ListMark, type ListMarkKind } from "@/components/parent/list-picture";
 import { SiteFooter } from "@/components/parent/site-footer";
 import { familyService } from "@/domains/family/family-service";
 import {
   PARENT_NAV,
   parentMoreNav,
+  parentMoreSectionActive,
   parentNavActive,
   parentPrimaryNav,
 } from "@/domains/parent/navigation";
@@ -21,6 +23,7 @@ export function ParentShell({ children }: { children: ReactNode }) {
   const router = useRouter();
   const { ready, parentUnlocked, unlockParent, child, children: kids, refresh } = useApp();
   const [moreOpen, setMoreOpen] = useState(false);
+  const moreActive = moreOpen || parentMoreSectionActive(path);
   const locked = ready && !parentUnlocked;
   const startLabel = child
     ? t("startChildNamed", { name: child.nickname })
@@ -29,7 +32,7 @@ export function ParentShell({ children }: { children: ReactNode }) {
   return (
     <div className="min-h-screen bg-[#f4efe2] pb-24 pt-[env(safe-area-inset-top)] lg:pb-[env(safe-area-inset-bottom)]">
       <header className="border-b border-[#e2d4b5] bg-[#fffaf0]/90 backdrop-blur">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
+        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3 md:flex-row md:flex-wrap md:items-center md:justify-between">
           <Link
             href="/parents/home"
             className="font-[family-name:var(--font-display)] text-xl font-extrabold text-emerald"
@@ -49,20 +52,20 @@ export function ParentShell({ children }: { children: ReactNode }) {
               />
             ))}
           </nav>
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="flex w-full min-w-0 flex-col gap-2 md:w-auto md:flex-row md:items-center">
             {kids.length > 0 ? (
-              <label className="flex items-center gap-2 rounded-full bg-white px-3 py-1.5 text-sm">
-                <span className="font-semibold text-navy/70">
+              <label className="flex w-full min-w-0 items-center gap-2 rounded-2xl bg-white px-3 py-2 text-sm md:w-auto md:rounded-full md:py-1.5">
+                <span className="shrink-0 font-semibold text-navy/70">
                   {t("activeChildLabel")}
                 </span>
                 <select
-                  aria-label={t("switchChild")}
+                  aria-label={t("activeChildLabel")}
                   value={child?.id ?? ""}
                   onChange={(event) => {
                     familyService.setActive(event.target.value);
                     refresh();
                   }}
-                  className="max-w-36 bg-transparent font-extrabold text-navy"
+                  className="min-w-0 flex-1 bg-transparent text-base font-extrabold text-navy md:max-w-36 md:text-sm"
                 >
                   {kids.map((item) => (
                     <option key={item.id} value={item.id}>
@@ -75,7 +78,7 @@ export function ParentShell({ children }: { children: ReactNode }) {
             ) : null}
             <Link
               href="/child"
-              className="inline-flex min-h-11 items-center justify-center rounded-full bg-emerald px-4 text-sm font-extrabold leading-none text-white shadow-sm"
+              className="inline-flex min-h-11 w-full items-center justify-center rounded-full bg-emerald px-4 text-center text-sm font-extrabold leading-none text-white shadow-sm md:w-auto"
             >
               {startLabel}
             </Link>
@@ -89,26 +92,33 @@ export function ParentShell({ children }: { children: ReactNode }) {
         aria-label={t("menu")}
       >
         <div className="grid grid-cols-5 gap-1 px-2 py-2">
-          {parentPrimaryNav().map((item) => (
-            <Link
-              key={item.id}
-              href={item.href}
-              aria-current={parentNavActive(path, item.href) ? "page" : undefined}
-              className={`flex min-h-12 flex-col items-center justify-center rounded-2xl text-[0.7rem] font-extrabold ${
-                parentNavActive(path, item.href)
-                  ? "bg-navy text-cream underline decoration-2 underline-offset-4"
-                  : "text-navy"
-              }`}
-            >
-              {t(item.id)}
-            </Link>
-          ))}
+          {parentPrimaryNav().map((item) => {
+            const active = !moreActive && parentNavActive(path, item.href);
+            return (
+              <Link
+                key={item.id}
+                href={item.href}
+                aria-current={active ? "page" : undefined}
+                onClick={() => setMoreOpen(false)}
+                className={`flex min-h-12 flex-col items-center justify-center rounded-2xl text-[0.7rem] font-extrabold ${
+                  active
+                    ? "bg-navy text-cream underline decoration-2 underline-offset-4"
+                    : "text-navy"
+                }`}
+              >
+                {t(item.id)}
+              </Link>
+            );
+          })}
           <button
             type="button"
             className={`flex min-h-12 flex-col items-center justify-center rounded-2xl text-[0.7rem] font-extrabold ${
-              moreOpen ? "bg-navy text-cream" : "text-navy"
+              moreActive
+                ? "bg-navy text-cream underline decoration-2 underline-offset-4"
+                : "text-navy"
             }`}
             aria-expanded={moreOpen}
+            aria-current={moreActive && !moreOpen ? "page" : undefined}
             onClick={() => setMoreOpen((open) => !open)}
           >
             {t("more")}
@@ -116,16 +126,23 @@ export function ParentShell({ children }: { children: ReactNode }) {
         </div>
         {moreOpen ? (
           <div className="space-y-2 border-t border-[#e2d4b5] px-4 py-3">
-            {parentMoreNav().map((item) => (
-              <Link
-                key={item.id}
-                href={item.href}
-                className="block rounded-xl bg-white px-3 py-2 font-extrabold"
-                onClick={() => setMoreOpen(false)}
-              >
-                {t(item.id)}
-              </Link>
-            ))}
+            {parentMoreNav().map((item) => {
+              const active = parentNavActive(path, item.href);
+              return (
+                <Link
+                  key={item.id}
+                  href={item.href}
+                  aria-current={active ? "page" : undefined}
+                  className={`flex items-center gap-3 rounded-xl px-3 py-2 font-extrabold ${
+                    active ? "bg-navy text-cream" : "bg-white text-navy"
+                  }`}
+                  onClick={() => setMoreOpen(false)}
+                >
+                  <ListMark kind={item.id as ListMarkKind} />
+                  {t(item.id)}
+                </Link>
+              );
+            })}
             <p className="text-xs font-semibold uppercase tracking-wide text-navy/50">
               {t("familyMenu")}
             </p>

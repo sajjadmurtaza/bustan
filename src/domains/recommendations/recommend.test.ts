@@ -1,5 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { recommend, recommendBored, recommendForPlace, recommendNow } from "./recommend";
+import {
+  firstDayMission,
+  recommend,
+  recommendBored,
+  recommendForPlace,
+  recommendNow,
+} from "./recommend";
 import { ACTIVITIES } from "@/domains/activities/seed";
 import { visibleIslamicConnection } from "@/domains/activities/activity-service";
 import { NoSafeActivityError } from "@/shared/errors/domain-error";
@@ -187,6 +193,39 @@ describe("recommend", () => {
     );
     expect(["outdoor", "either"]).toContain(outdoor.activity.location);
     expect(["indoor", "either"]).toContain(indoor.activity.location);
+  });
+
+  it("uses the bean as the first-day mission until it is saved", () => {
+    expect(firstDayMission(ACTIVITIES, [], "child_1")?.id).toBe("nature-grow-bean");
+    expect(
+      firstDayMission(
+        ACTIVITIES,
+        [
+          createCompletion({
+            childId: "child_1",
+            activityId: "nature-grow-bean",
+          }),
+        ],
+        "child_1",
+      ),
+    ).toBeUndefined();
+  });
+
+  it("does not offer a just-finished activity when another safe one exists", () => {
+    const result = recommend(baseChild, ACTIVITIES, [
+      createCompletion({
+        childId: "child_1",
+        activityId: "nature-grow-bean",
+        completedAt: "2026-08-17T10:00:00.000Z",
+      }),
+      createCompletion({
+        childId: "child_1",
+        activityId: "think-count-spoons",
+        completedAt: "2026-08-18T10:00:00.000Z",
+      }),
+    ]);
+    expect(result.activity.id).not.toBe("think-count-spoons");
+    expect(result.activity.id).not.toBe("nature-grow-bean");
   });
 
   it("does not recommend the same activity as a fallback when a safe alternative exists", () => {

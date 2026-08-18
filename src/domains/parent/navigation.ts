@@ -45,3 +45,7 @@ export function parentPrimaryNav(): ParentNavItem[] {
 export function parentMoreNav(): ParentNavItem[] {
   return PARENT_NAV.filter((item) => !item.mobilePrimary);
 }
+
+export function parentMoreSectionActive(path: string): boolean {
+  return parentMoreNav().some((item) => parentNavActive(path, item.href));
+}

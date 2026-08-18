@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { Character } from "@/components/characters/character";
@@ -15,9 +15,17 @@ import { useNarration } from "@/i18n/use-narration";
 import { useExplorerProfile } from "@/i18n/use-explorer-profile";
 import { useSafeReducedMotion } from "@/shared/lib/use-safe-reduced-motion";
 import type { CharacterState } from "@/lib/types";
+import { useApp } from "@/components/app-provider";
+import {
+  STRETCH_STEPS,
+  type StretchStep,
+} from "@/domains/child-play/stretch-path-progress-types";
+import {
+  loadStretchProgress,
+  saveStretchProgress,
+} from "@/domains/child-play/stretch-path-progress";
 
-export const STRETCH_STEPS = ["stand", "reach", "step", "balance", "rest"] as const;
-type StretchStep = (typeof STRETCH_STEPS)[number];
+export { STRETCH_STEPS };
 
 const VOICE: Record<StretchStep, "standTall" | "reachUp" | "step" | "balance" | "rest"> =
   {
@@ -43,15 +51,36 @@ export function StretchPathPlay({ onDone }: { onDone: () => void }) {
   const profile = useExplorerProfile();
   const play = usePlaySound();
   const { speak } = useNarration();
-  const [index, setIndex] = useState(0);
+  const { child } = useApp();
+  const saved = child ? loadStretchProgress(child.id) : null;
+  const restoredComplete = useRef(saved?.complete === true);
+  const [index, setIndex] = useState(() => {
+    if (!saved) return 0;
+    return saved.complete ? STRETCH_STEPS.length : saved.currentStep;
+  });
   const [burst, setBurst] = useState(false);
   const [celebrating, setCelebrating] = useState(false);
+  const [finished, setFinished] = useState(() => saved?.complete === true);
   const current = STRETCH_STEPS[index];
   const upcoming = STRETCH_STEPS[index + 1];
-  const prompt = current ? t(VOICE[current]) : t("youMadeIt");
   const spoken = current ? `${playCopy("tapThis")} ${t(VOICE[current])}` : t("youMadeIt");
-  const idle = useIdleHint(Boolean(current) && !celebrating, profile.idle);
+  const idle = useIdleHint(Boolean(current) && !celebrating && !finished, profile.idle);
   const hintLevel = idle.level > 0 ? idle.level : 1;
+  const quiet = celebrating || finished;
+
+  useEffect(() => {
+    if (restoredComplete.current) onDone();
+  }, [onDone]);
+
+  useEffect(() => {
+    if (!child) return;
+    const complete = finished || index >= STRETCH_STEPS.length;
+    saveStretchProgress(child.id, {
+      demoType: "stretch-path",
+      currentStep: complete ? STRETCH_STEPS.length : index,
+      complete,
+    });
+  }, [child, finished, index]);
 
   useEffect(() => {
     if (!current) return;
@@ -70,27 +99,16 @@ export function StretchPathPlay({ onDone }: { onDone: () => void }) {
     window.setTimeout(() => setBurst(false), reduce ? 80 : 500);
     if (index + 1 >= STRETCH_STEPS.length) {
       speak(t("youMadeIt"));
+      setIndex(STRETCH_STEPS.length);
       setCelebrating(true);
       return;
     }
     setIndex(index + 1);
   }
 
-  if (celebrating) {
-    return (
-      <MissionCelebration
-        message={t("youMadeIt")}
-        category="move"
-        activityId="move-obstacle-path"
-        achievement="stretch-path"
-        onDone={onDone}
-      />
-    );
-  }
-
   return (
-    <div className="relative overflow-hidden rounded-[2rem] bg-white p-4 shadow-[0_16px_40px_rgba(27,43,75,0.1)]">
-      <VoiceInstruction text={spoken} />
+    <div className="relative touch-pan-y overflow-visible rounded-[2rem] bg-white p-4 shadow-[0_16px_40px_rgba(27,43,75,0.1)]">
+      {!quiet && <VoiceInstruction text={spoken} />}
       <div className="flex items-center gap-3">
         <Character
           id="zayd"
@@ -98,18 +116,20 @@ export function StretchPathPlay({ onDone }: { onDone: () => void }) {
           size={96}
           showName={false}
         />
-        {hintLevel >= 2 && (
+        {!quiet && hintLevel >= 2 && (
           <Character id="misk" size={56} motion="attention" showName={false} />
         )}
-        <PlayCoach
-          prompt={spoken}
-          nextLabel={
-            upcoming ? playCopy("nextIs", { step: t(VOICE[upcoming]) }) : undefined
-          }
-          step={index + 1}
-          total={STRETCH_STEPS.length}
-        />
-        <SpeakerButton onPress={() => speak(spoken, { replay: true })} />
+        {!quiet && (
+          <PlayCoach
+            prompt={spoken}
+            nextLabel={
+              upcoming ? playCopy("nextIs", { step: t(VOICE[upcoming]) }) : undefined
+            }
+            step={index + 1}
+            total={STRETCH_STEPS.length}
+          />
+        )}
+        {!quiet && <SpeakerButton onPress={() => speak(spoken, { replay: true })} />}
       </div>
 
       <div className="relative mx-auto mt-6 max-w-sm">
@@ -181,6 +201,18 @@ export function StretchPathPlay({ onDone }: { onDone: () => void }) {
           );
         })}
       </div>
+      {celebrating && !finished && (
+        <MissionCelebration
+          message={t("youMadeIt")}
+          category="move"
+          activityId="move-obstacle-path"
+          achievement="stretch-path"
+          onDone={() => {
+            setFinished(true);
+            onDone();
+          }}
+        />
+      )}
     </div>
   );
 }

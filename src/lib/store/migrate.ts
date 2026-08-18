@@ -134,6 +134,7 @@ function migrateMissions(raw: unknown): Record<string, ActiveMission> {
         : null,
       missionStartedAt:
         typeof item.missionStartedAt === "string" ? item.missionStartedAt : null,
+      demoReady: item.demoReady === true,
     };
   }
   return next;

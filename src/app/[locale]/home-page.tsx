@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { useApp } from "@/components/app-provider";
 import { HowStepArt, type HowStep } from "@/components/marketing/how-step-art";
 import { HelpAccordion } from "@/components/parent/help-accordion";
+import { CategoryScene, ListMark } from "@/components/parent/list-picture";
 import { SiteFooter } from "@/components/parent/site-footer";
 import { featuredHelpTopics } from "@/domains/help/topics";
 import { LivingWorld } from "@/components/world/living-world";
@@ -44,7 +45,7 @@ export function HomePage() {
     interactive: true,
     memory,
     childId: child?.id,
-    dayKey: systemClock.now().toISOString().slice(0, 10),
+    dayKey: ready ? systemClock.now().toISOString().slice(0, 10) : "2026-08-18",
     gardenLevel: child ? Math.max(gardenSum, 1) : 2,
   };
 
@@ -136,13 +137,21 @@ export function HomePage() {
         </h2>
         <div className="mt-6 grid gap-4 md:grid-cols-3">
           {samples.map((activity) => (
-            <article key={activity.id} className="rounded-3xl bg-white p-5 shadow">
-              <p className="text-sm text-emerald">
-                {categories(`${activity.categoryId}.label`)}
-              </p>
-              <h3 className="mt-2 font-[family-name:var(--font-display)] text-xl font-bold">
-                {activity.title}
-              </h3>
+            <article
+              key={activity.id}
+              className="flex flex-col rounded-[1.6rem] bg-white p-4 shadow"
+            >
+              <div className="flex items-start gap-3">
+                <CategoryScene id={activity.categoryId} />
+                <div className="min-w-0">
+                  <p className="text-sm font-semibold text-emerald">
+                    {categories(`${activity.categoryId}.label`)}
+                  </p>
+                  <h3 className="mt-1 font-[family-name:var(--font-display)] text-xl font-bold">
+                    {activity.title}
+                  </h3>
+                </div>
+              </div>
               <p className="mt-2 text-navy/70">{activity.description}</p>
             </article>
           ))}
@@ -159,18 +168,24 @@ export function HomePage() {
         ) : null}
       </section>
 
-      <section className="bg-navy py-16 text-cream">
+      <section className="bg-whole-child py-16 text-cream">
         <div className="mx-auto max-w-6xl px-4">
           <h2 className="font-[family-name:var(--font-display)] text-3xl font-extrabold">
             {t("wholeChild")}
           </h2>
           <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {CATEGORY_IDS.map((id) => (
-              <div key={id} className="rounded-3xl bg-white/10 p-5">
-                <h3 className="font-[family-name:var(--font-display)] text-xl font-bold">
-                  {categories(`${id}.label`)}
-                </h3>
-                <p className="mt-2 text-cream/80">{categories(`${id}.place`)}</p>
+              <div
+                key={id}
+                className="flex items-start gap-3 rounded-[1.6rem] bg-white/10 p-4"
+              >
+                <CategoryScene id={id} />
+                <div className="min-w-0">
+                  <h3 className="font-[family-name:var(--font-display)] text-xl font-bold">
+                    {categories(`${id}.label`)}
+                  </h3>
+                  <p className="mt-1 text-cream/80">{categories(`${id}.place`)}</p>
+                </div>
               </div>
             ))}
           </div>
@@ -185,9 +200,10 @@ export function HomePage() {
           {TRUST_KEYS.map((key) => (
             <li
               key={key}
-              className="rounded-[1.4rem] bg-white px-4 py-5 text-center font-semibold shadow-sm"
+              className="flex items-center gap-3 rounded-[1.6rem] bg-cream p-4 shadow-[0_10px_24px_rgba(27,43,75,0.06)]"
             >
-              {t(`trust.${key}`)}
+              <ListMark kind={key} className="h-10 w-10" />
+              <p className="min-w-0 font-extrabold">{t(`trust.${key}`)}</p>
             </li>
           ))}
         </ul>

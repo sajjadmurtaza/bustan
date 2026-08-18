@@ -40,13 +40,15 @@
     "helpSeed": "বীজকে সাহায্য করো।",
     "tryForReal": "এবার তুমি!",
     "betterWithParent": "বাবা-মা কাছে থাকলে ভালো.",
-    "startReal": "এবার তুমি!"
+    "startReal": "এবার তুমি!",
+    "nextRealWorld": "পরের: আসল কাজ"
   },
   "demo": {
     "predict": "এর কী দরকার?",
     "predictVoice": "এই ছোট্ট বীজের কী দরকার?",
-    "yesWater": "হ্যাঁ! পানি!",
-    "yesSoil": "হ্যাঁ! মাটি!",
+    "yesWater": "পানি পড়েছে!",
+    "yesSoil": "মাটি পড়েছে!",
+    "yesBean": "শিম পড়েছে!",
     "yesSun": "হ্যাঁ! সূর্য!",
     "hearAgain": "আবার শোনো",
     "bean": "বীজ টবে রাখো.",
@@ -61,6 +63,14 @@
     "addSoil": "মাটি যোগ করো",
     "addWater": "পানি যোগ করো",
     "bringSun": "সূর্য এনে দাও",
+    "tapTheSoil": "মাটি চাপো",
+    "tapTheBean": "শিম চাপো",
+    "tapTheWater": "পানি চাপো",
+    "putInThePot": "এটা টবে রাখো",
+    "notYetSoil": "এখনো না। মাটি চাপো।",
+    "notYetBean": "এখনো না। শিম চাপো।",
+    "notYetWater": "এখনো না। পানি চাপো।",
+    "putNearLight": "আলোর কাছে রাখো!",
     "iHaveAnIdea": "চলো!",
     "stronger": "কোনটা শক্ত?",
     "addPiece": "এক টুকরো দাও",
@@ -93,7 +103,8 @@
     "fluffyCloud": "নরম মেঘ",
     "longCloud": "লম্বা মেঘ",
     "tinyCloud": "ছোট মেঘ",
-    "cardBack": "কার্ড"
+    "cardBack": "কার্ড",
+    "tryThePot": "টবে রাখো।"
   },
   "play": {
     "prompt": "বড় থেকে ছোট",

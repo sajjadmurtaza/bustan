@@ -104,6 +104,14 @@ export async function seedFamily(page: Page, options: SeedOptions = {}) {
     ([key, value]) => {
       // Seed once per tab so later UI writes survive reload.
       if (window.sessionStorage.getItem("bustan-e2e-seeded") === "1") return;
+      for (const stored of Object.keys(window.localStorage)) {
+        if (
+          stored.startsWith("bustan.plant-bean.") ||
+          stored.startsWith("bustan.demo.")
+        ) {
+          window.localStorage.removeItem(stored);
+        }
+      }
       window.localStorage.setItem(key, value);
       window.sessionStorage.setItem("bustan-e2e-seeded", "1");
     },

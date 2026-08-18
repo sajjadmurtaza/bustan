@@ -35,7 +35,7 @@ export function MissionInvite({
         <Character id={character} state="encourage" size={104} showName={false} />
       </div>
       <div className="mt-2">
-        <ChildPrimaryAction href={href} onClick={onClick} pulseOnce>
+        <ChildPrimaryAction href={href} onClick={onClick} pulseOnce arrivalGuard={false}>
           {actionLabel}
         </ChildPrimaryAction>
       </div>

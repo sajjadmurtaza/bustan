@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { useChildChrome } from "@/components/child/child-chrome";
 import { useNarration } from "@/i18n/use-narration";
 
@@ -9,13 +9,15 @@ export function VoiceInstruction({ text }: { text: string }) {
   const { speak, enabled } = useNarration();
   const chrome = useChildChrome();
   const setLine = chrome?.setLine;
+  const lastSpoken = useRef("");
 
   useEffect(() => {
     setLine?.(text);
   }, [text, setLine]);
 
   useEffect(() => {
-    if (!enabled || !text) return;
+    if (!enabled || !text || text === lastSpoken.current) return;
+    lastSpoken.current = text;
     speak(text);
   }, [text, enabled, speak]);
 

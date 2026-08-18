@@ -17,7 +17,7 @@ export function CurrentTarget({
 }) {
   return (
     <div className={`relative ${active ? "z-10" : "opacity-40 grayscale-[0.25]"}`}>
-      {active ? (
+      {active && tapLabel ? (
         <span className="absolute -top-3 start-1/2 z-20 -translate-x-1/2 rounded-full bg-[#ffd84d] px-3 py-1 text-[length:var(--child-min)] font-extrabold text-navy shadow">
           {tapLabel}
         </span>
@@ -49,16 +49,20 @@ export function PlayCoach({
   total?: number;
 }) {
   return (
-    <div className="min-w-0">
+    <div className="min-w-0 touch-pan-y">
       <p
         dir="auto"
         className="max-w-xs text-[length:var(--child-question)] font-extrabold leading-none text-navy"
         aria-live="polite"
+        data-testid="play-prompt"
       >
         {prompt}
       </p>
       {step && total ? (
-        <p className="mt-2 text-[length:var(--child-min)] font-extrabold text-navy/55">
+        <p
+          className="mt-2 text-[length:var(--child-min)] font-extrabold text-navy/55"
+          data-testid="play-progress"
+        >
           {step} / {total}
         </p>
       ) : null}

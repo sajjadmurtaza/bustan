@@ -34,6 +34,12 @@ declare global {
   }
 }
 
+export function previewPlaySound() {
+  const ctx = context();
+  if (ctx?.state === "suspended") void ctx.resume();
+  tone(540, 0.16, 0.06);
+}
+
 export function usePlaySound() {
   const { settings } = useApp();
   const enabled = settings.accessibility.sound;

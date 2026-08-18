@@ -6,6 +6,11 @@ import {
   applyMissionCommand,
   nextMissionState,
   resumePath,
+  visitAwayIntent,
+  visitMissionIntent,
+  visitReflectIntent,
+  type MissionCommand,
+  type MissionLifecycle,
 } from "./mission-machine";
 
 describe("mission state machine", () => {
@@ -34,6 +39,55 @@ describe("mission state machine", () => {
     );
   });
 
+  it("does not replay a finished mission or steal an in-progress one", () => {
+    expect(visitMissionIntent("think-count-spoons", "think-count-spoons", "completed")).toEqual({
+      action: "redirect",
+      path: "/child",
+    });
+    expect(
+      visitMissionIntent("think-count-spoons", "move-obstacle", "digital_demo"),
+    ).toEqual({
+      action: "redirect",
+      path: "/child/mission/move-obstacle",
+    });
+    expect(visitMissionIntent("move-obstacle", "move-obstacle", "digital_demo")).toEqual({
+      action: "start",
+    });
+    expect(visitMissionIntent("move-obstacle", "think-count-spoons", "completed")).toEqual({
+      action: "start",
+    });
+    expect(visitMissionIntent("move-obstacle", "move-obstacle", "away")).toEqual({
+      action: "redirect",
+      path: "/child/mission/move-obstacle/away",
+    });
+    expect(visitMissionIntent("move-obstacle", "move-obstacle", "ready_to_reflect")).toEqual({
+      action: "redirect",
+      path: "/child/mission/move-obstacle/reflect",
+    });
+  });
+
+  it("recovers away and reflect URLs to the legal phase", () => {
+    expect(visitAwayIntent("nature-grow-bean", "nature-grow-bean", "ready_to_reflect")).toEqual(
+      {
+        action: "redirect",
+        path: "/child/mission/nature-grow-bean/reflect",
+      },
+    );
+    expect(visitAwayIntent("nature-grow-bean", "nature-grow-bean", "away")).toEqual({
+      action: "start",
+    });
+    expect(visitReflectIntent("nature-grow-bean", "nature-grow-bean", "away")).toEqual({
+      action: "redirect",
+      path: "/child/mission/nature-grow-bean/away",
+    });
+    expect(visitReflectIntent("nature-grow-bean", "nature-grow-bean", "digital_demo")).toEqual(
+      {
+        action: "redirect",
+        path: "/child/mission/nature-grow-bean",
+      },
+    );
+  });
+
   it("maps resume routes from lifecycle status", () => {
     expect(resumePath("nature-grow-bean", "digital_demo")).toBe(
       "/child/mission/nature-grow-bean",
@@ -53,6 +107,21 @@ describe("mission state machine", () => {
     expect(fromLegacyStatus("reflect")).toBe("ready_to_reflect");
     expect(fromLegacyStatus("complete")).toBe("completed");
     expect(fromLegacyStatus(null)).toBe("not_started");
+  });
+
+  it("advances exactly one phase per semantic event", () => {
+    const path: Array<[MissionCommand, MissionLifecycle]> = [
+      ["start_demo", "digital_demo"],
+      ["start_real_world", "away"],
+      ["return", "ready_to_reflect"],
+      ["complete", "completed"],
+    ];
+    let status: MissionLifecycle = "not_started";
+    for (const [event, expected] of path) {
+      status = applyMissionCommand(status, event);
+      expect(status).toBe(expected);
+      expect(applyMissionCommand(status, event)).toBe(expected);
+    }
   });
 
   it("applies child events without exploding on repeats", () => {

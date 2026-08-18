@@ -5,6 +5,8 @@ import { useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { LanguageSwitcher } from "@/components/parent/language-switcher";
 import { Link } from "@/i18n/navigation";
+import { useAmbientWorld } from "@/components/child/play/use-ambient-world";
+import { previewPlaySound } from "@/components/child/play/use-play-sound";
 import { useNarration } from "@/i18n/use-narration";
 import { authService } from "@/domains/auth/auth-service";
 import { settingsService } from "@/domains/settings/settings-service";
@@ -17,6 +19,7 @@ export default function SettingsPage() {
   const [pin, setPin] = useState("");
   const a11y = settings.accessibility;
   const { speak } = useNarration();
+  useAmbientWorld();
 
   function setFlag(
     key: "reducedMotion" | "sound" | "voice" | "ambientSound" | "highContrast",
@@ -24,6 +27,8 @@ export default function SettingsPage() {
   ) {
     settingsService.updateAccessibility({ [key]: value });
     refresh();
+    if (key === "sound" && value) previewPlaySound();
+    if (key === "voice" && value) speak(t("sampleLine"), { replay: true });
   }
 
   return (
@@ -68,12 +73,12 @@ export default function SettingsPage() {
             onChange={(value) => setFlag("ambientSound", value)}
           />
         </div>
-        <div className="mt-4 flex flex-wrap items-center gap-3">
-          <label className="text-sm font-semibold">
+        <div className="mt-4 flex min-w-0 flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+          <label className="block min-w-0 text-sm font-semibold sm:flex sm:items-center">
             {t("speechRate")}
             <select
-              className="ms-2 min-h-11 rounded-full bg-[#fff9ed] px-3"
-                value={settings.speechRate ?? "normal"}
+              className="mt-1 min-h-11 w-full min-w-0 rounded-full bg-[#fff9ed] px-3 text-base sm:ms-2 sm:mt-0 sm:w-auto sm:text-sm"
+              value={settings.speechRate ?? "normal"}
               onChange={(event) => {
                 settingsService.update({
                   speechRate: event.target.value === "slower" ? "slower" : "normal",
@@ -87,7 +92,7 @@ export default function SettingsPage() {
           </label>
           <button
             type="button"
-            className="inline-flex min-h-11 items-center justify-center rounded-full bg-emerald px-4 text-sm font-extrabold text-white"
+            className="inline-flex min-h-11 w-full items-center justify-center rounded-full bg-emerald px-4 text-sm font-extrabold text-white sm:w-auto"
             onClick={() => speak(t("sampleLine"), { replay: true })}
           >
             {t("hearSample")}
@@ -232,19 +237,23 @@ function SwitchRow({
       </button>
       <button
         type="button"
-        className="min-w-0 flex-1 text-start"
+        className="flex min-w-0 flex-1 flex-col items-start justify-start gap-1.5 text-start"
         onClick={() => onChange(!checked)}
       >
-        <span className="block font-semibold">{label}</span>
-        {help ? <span className="mt-1 block text-sm text-navy/60">{help}</span> : null}
-        {learnMoreHref ? (
-          <Link
-            href={learnMoreHref}
-            className="mt-1 inline-block text-sm font-extrabold text-emerald"
-            onClick={(event) => event.stopPropagation()}
-          >
-            ?
-          </Link>
+        <span className="flex items-center gap-2 font-semibold leading-snug">
+          {label}
+          {learnMoreHref ? (
+            <Link
+              href={learnMoreHref}
+              className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-emerald text-sm font-extrabold text-white"
+              onClick={(event) => event.stopPropagation()}
+            >
+              ?
+            </Link>
+          ) : null}
+        </span>
+        {help ? (
+          <span className="text-sm leading-relaxed text-navy/60">{help}</span>
         ) : null}
       </button>
     </div>

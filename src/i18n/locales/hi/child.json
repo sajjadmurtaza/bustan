@@ -40,13 +40,15 @@
     "helpSeed": "बीज की मदद करो।",
     "tryForReal": "अब तुम करो!",
     "betterWithParent": "पास में माँ-पापा बेहतर.",
-    "startReal": "अब तुम करो!"
+    "startReal": "अब तुम करो!",
+    "nextRealWorld": "अगला: असली काम"
   },
   "demo": {
     "predict": "इसको क्या चाहिए?",
     "predictVoice": "इस छोटे बीज को क्या चाहिए?",
-    "yesWater": "हाँ! पानी!",
-    "yesSoil": "हाँ! मिट्टी!",
+    "yesWater": "पानी पड़ गया!",
+    "yesSoil": "मिट्टी पड़ गई!",
+    "yesBean": "सेम पड़ गई!",
     "yesSun": "हाँ! सूरज!",
     "hearAgain": "फिर से सुनो",
     "bean": "बीज गमले में रखो.",
@@ -61,6 +63,14 @@
     "addSoil": "मिट्टी डालो",
     "addWater": "पानी डालो",
     "bringSun": "सूरज लाओ",
+    "tapTheSoil": "मिट्टी दबाओ",
+    "tapTheBean": "सेम दबाओ",
+    "tapTheWater": "पानी दबाओ",
+    "putInThePot": "इसे गमले में रखो",
+    "notYetSoil": "अभी नहीं। मिट्टी दबाओ।",
+    "notYetBean": "अभी नहीं। सेम दबाओ।",
+    "notYetWater": "अभी नहीं। पानी दबाओ।",
+    "putNearLight": "इसे रोशनी के पास रखो!",
     "iHaveAnIdea": "चलो!",
     "stronger": "कौन मजबूत है?",
     "addPiece": "एक टुकड़ा जोड़ो",
@@ -93,7 +103,8 @@
     "fluffyCloud": "फूला बादल",
     "longCloud": "लंबा बादल",
     "tinyCloud": "छोटा बादल",
-    "cardBack": "पत्ते"
+    "cardBack": "पत्ते",
+    "tryThePot": "गमले में रखो।"
   },
   "play": {
     "prompt": "बड़े से छोटे तक",
