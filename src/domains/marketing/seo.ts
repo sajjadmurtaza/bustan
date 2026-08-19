@@ -67,6 +67,9 @@ export const OG_LOCALE: Record<SupportedLocale, string> = {
   tr: "tr_TR",
   es: "es_ES",
   id: "id_ID",
+  ko: "ko_KR",
+  zh: "zh_CN",
+  ru: "ru_RU",
 };
 
 export function siteUrl(): string {

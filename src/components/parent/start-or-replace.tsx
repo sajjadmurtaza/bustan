@@ -7,17 +7,20 @@ import { missionService } from "@/domains/mission/mission-service";
 import { useLocalizedActivity } from "@/i18n/use-localized-activities";
 import { useRouter } from "@/i18n/navigation";
 import type { Activity } from "@/lib/types";
+import { ParentButton } from "@/components/parent/parent-button";
 
 export function StartOrReplace({
   childId,
   next,
   label,
   onStarted,
+  className,
 }: {
   childId: string;
   next: Activity;
   label: string;
   onStarted?: () => void;
+  className?: string;
 }) {
   const t = useTranslations("parent.mission");
   const router = useRouter();
@@ -42,35 +45,31 @@ export function StartOrReplace({
           {t("switchWarn", { current: current.title, next: next.title })}
         </p>
         <div className="flex flex-wrap gap-3">
-          <button
-            type="button"
-            className="min-h-12 rounded-full bg-emerald px-5 py-2 font-bold text-white"
+          <ParentButton
             onClick={() => {
               setConfirm(false);
               go(current.id);
             }}
           >
             {t("switchKeep", { current: current.title })}
-          </button>
-          <button
-            type="button"
-            className="min-h-12 rounded-full bg-white px-5 py-2 font-semibold"
+          </ParentButton>
+          <ParentButton
+            variant="secondary"
             onClick={() => {
               missionService.start(childId, next.id, { replace: true });
               go(next.id);
             }}
           >
             {t("switchStart")}
-          </button>
+          </ParentButton>
         </div>
       </div>
     );
   }
 
   return (
-    <button
-      type="button"
-      className="mt-6 inline-flex min-h-12 items-center justify-center rounded-full bg-emerald px-6 py-2 font-bold text-white"
+    <ParentButton
+      className={className ?? "mt-6"}
       onClick={() => {
         if (open && !same) {
           setConfirm(true);
@@ -81,6 +80,6 @@ export function StartOrReplace({
       }}
     >
       {open && !same ? t("chooseElse") : label}
-    </button>
+    </ParentButton>
   );
 }

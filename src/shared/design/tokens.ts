@@ -30,6 +30,20 @@ export const radius = {
   speech: "1.6rem",
 } as const;
 
+export const parentAction = {
+  primary:
+    "inline-flex min-h-12 items-center justify-center rounded-full bg-emerald px-5 py-2 font-bold text-white",
+  navy: "inline-flex min-h-12 items-center justify-center rounded-full bg-navy px-5 font-bold text-cream",
+  secondary:
+    "inline-flex min-h-12 items-center justify-center rounded-full bg-white px-5 py-2 font-semibold",
+  quiet: "min-h-12 text-navy/70",
+} as const;
+
+export const measure = {
+  parentPage: "mx-auto max-w-5xl px-4",
+  childStack: "mx-auto w-full max-w-md",
+} as const;
+
 /** One box for parent tabs, public catalog, and celebration messages. */
 export const surface = {
   card: "min-w-0 rounded-[1.6rem] bg-white p-5 shadow-[0_10px_24px_rgba(27,43,75,0.06)]",

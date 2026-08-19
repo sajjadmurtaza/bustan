@@ -74,7 +74,7 @@ export default function PlacePage() {
       {featured && (
         <button
           type="button"
-          className="mt-6 flex min-h-24 w-full items-center gap-4 rounded-[2rem] bg-[#f4c95d] px-5 py-4 text-left shadow-lg"
+          className="mt-6 flex min-h-24 w-full items-center gap-4 rounded-[2rem] bg-[#f4c95d] px-5 py-4 text-start shadow-lg"
           onClick={() => start(featured.id)}
         >
           <CategoryIcon id={category} size={64} />
@@ -86,7 +86,7 @@ export default function PlacePage() {
       {extra && (
         <button
           type="button"
-          className="mt-4 min-h-14 w-full rounded-[1.6rem] bg-[#fffaf0] px-4 text-left font-extrabold"
+          className="mt-4 min-h-14 w-full rounded-[1.6rem] bg-[#fffaf0] px-4 text-start font-extrabold"
           onClick={() => start(extra.id)}
         >
           {placeCopy("another")}

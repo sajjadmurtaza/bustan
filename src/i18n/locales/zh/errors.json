@@ -1,0 +1,8 @@
+{
+  "pinDigits": "PIN必须是4位数字。",
+  "activityNotFound": "没有找到活动 {id}。",
+  "invalidTransition": "无法把任务从 {from} 转到 {to}。",
+  "unapprovedIslamic": "孩子模式只能显示已审核的伊斯兰内容。",
+  "noSafeActivity": "没有符合这个孩子年龄和安全设置的安全活动。",
+  "useApp": "useApp 必须在 AppProvider 内使用"
+}

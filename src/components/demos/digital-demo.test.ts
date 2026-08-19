@@ -14,4 +14,13 @@ describe("mission demo mapping", () => {
     expect(stackBuildMode(car?.id)).toBe("car");
     expect(stackBuildMode(bridge?.id)).toBe("bridge");
   });
+
+  it("maps life-skill missions onto the choice picture play", () => {
+    const spill = ACTIVITIES.find((item) => item.id === "deen-clean-space");
+    const road = ACTIVITIES.find((item) => item.id === "move-family-walk");
+    const noor = ACTIVITIES.find((item) => item.id === "create-tiny-book");
+    expect(spill?.digitalDemo.kind).toBe("life-choice");
+    expect(road?.digitalDemo.kind).toBe("life-choice");
+    expect(noor?.digitalDemo.kind).toBe("life-choice");
+  });
 });

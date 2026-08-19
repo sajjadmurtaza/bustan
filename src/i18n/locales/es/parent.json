@@ -47,7 +47,7 @@
   "home": {
     "eyebrow": "Compañero familiar",
     "week": "La semana de {name}",
-    "calm": "Una imagen serena del hacer real. Sin notas, sin ranking.",
+    "calm": "Dónde estáis ahora. Luego el día de la familia.",
     "giveUs": "Dadnos algo que hacer",
     "loadingFamily": "Cargando su compañero familiar…",
     "why": "Por qué esta actividad",
@@ -354,5 +354,57 @@
       "reflect": "Terminen la reflexión corta y vean el jardín."
     },
     "none": "No hay ninguna aventura abierta ahora."
+  },
+  "day": {
+    "today": "Hoy",
+    "now": "Ahora",
+    "sometime": "Algún día",
+    "idea": "Idea de Bustan",
+    "start": "Empezar aventura",
+    "add": "Añadir un momento familiar",
+    "addTitle": "¿Qué está pasando?",
+    "addTime": "Hacia",
+    "addKind": "Tipo",
+    "save": "Añadir a hoy",
+    "noGuilt": "Contexto del día familiar. Ignora cualquier idea. Nada llega tarde.",
+    "kinds": {
+      "event": "Evento familiar",
+      "responsibility": "En casa"
+    },
+    "items": {
+      "school": "Colegio",
+      "homework": "Deberes",
+      "swimming": "Natación",
+      "dinner": "Cena",
+      "bedtime": "Hora de dormir",
+      "home": "Casa"
+    },
+    "why": {
+      "swimming": "Se acerca la natación. Buen momento para preparar.",
+      "dinner": "Se acerca la cena. Buen momento para ayudar."
+    },
+    "sometimeItems": {
+      "grandma": "Hacer una tarjeta para la abuela",
+      "seeds": "Plantar las semillas",
+      "tidy": "Ordenar el estante de juguetes"
+    },
+    "inProgress": "Aventura en curso",
+    "moment": "Momento Bustan",
+    "possible": "Posible momento Bustan",
+    "useIdea": "Usar idea",
+    "addSomething": "Añadir algo",
+    "cancel": "Cancelar",
+    "prevDay": "Día anterior",
+    "nextDay": "Día siguiente",
+    "moments": {
+      "swimming": {
+        "title": "Prepararse para nadar",
+        "child": "¿Qué vas a necesitar?"
+      },
+      "dinner": {
+        "title": "Ayudar a poner la mesa",
+        "child": "¿Puedes ayudar?"
+      }
+    }
   }
 }

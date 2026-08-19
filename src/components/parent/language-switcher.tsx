@@ -2,7 +2,11 @@
 
 import { useLocale, useTranslations } from "next-intl";
 import { settingsService } from "@/domains/settings/settings-service";
-import { LOCALE_CONFIG, SUPPORTED_LOCALES, type SupportedLocale } from "@/i18n/config";
+import {
+  LANGUAGE_MENU_LOCALES,
+  LOCALE_CONFIG,
+  type SupportedLocale,
+} from "@/i18n/config";
 import { usePathname, useRouter } from "@/i18n/navigation";
 
 export function LanguageSwitcher({ className = "" }: { className?: string }) {
@@ -26,7 +30,7 @@ export function LanguageSwitcher({ className = "" }: { className?: string }) {
         }}
         className="h-11 w-full min-w-0 cursor-pointer appearance-none rounded-full border border-navy/10 bg-white pe-10 ps-4 text-base font-semibold leading-none text-navy md:w-auto md:min-w-[10.5rem] md:text-sm"
       >
-        {SUPPORTED_LOCALES.map((code) => (
+        {LANGUAGE_MENU_LOCALES.map((code) => (
           <option key={code} value={code} lang={code}>
             {LOCALE_CONFIG[code].nativeName}
           </option>

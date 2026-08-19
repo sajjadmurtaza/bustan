@@ -19,7 +19,16 @@
     "explore": "Entdecken",
     "myGarden": "Mein Garten",
     "keepGrowing": "Weiter wachsen!",
-    "keepGoing": "Weiter geht's!"
+    "keepGoing": "Weiter geht's!",
+    "later": "Später",
+    "laterItems": {
+      "school": "Schule",
+      "homework": "Hausaufgaben",
+      "swimming": "Schwimmen",
+      "dinner": "Abendessen",
+      "bedtime": "Schlafenszeit",
+      "home": "Zuhause"
+    }
   },
   "world": {
     "tapPlace": "Geh hinein",
@@ -266,5 +275,63 @@
     "pathNow": "Jetzt",
     "pathDone": "Fertig",
     "pathNext": "Als Nächstes"
+  },
+  "lifePlay": {
+    "haveAnotherLook": "Schau noch einmal.",
+    "getGrownUp": "Hol einen Erwachsenen.",
+    "youFoundIt": "Du hast es gefunden!",
+    "nowThis": "Jetzt {item}!",
+    "nowCheck": "Jetzt wirklich prüfen!",
+    "prompts": {
+      "spillHelp": "Ups! Was könnte helfen?",
+      "tableNeed": "Was braucht der Tisch?",
+      "leaveFirst": "Was machen wir zuerst?",
+      "lookClosely": "Hmm… schau genau hin.",
+      "whatMightHelp": "Was könnte helfen?",
+      "howFeel": "Wie fühlt sie sich wohl?",
+      "whatCouldWeDo": "Was könnten wir tun?",
+      "snackNeed": "Was nehmen wir als Snack?",
+      "roadFirst": "Eine Straße. Was zuerst?",
+      "sportsNeed": "Später Fußball. Was brauchen wir?",
+      "moneyBoth": "Können wir Buch UND Snack kaufen?",
+      "addressAsk": "Ein Spiel fragt nach eurem Haus. Was tun?",
+      "noorCheck": "Noor sagt, Pinguine leben in der Wüste. Immer recht?"
+    },
+    "options": {
+      "towel": "Handtuch",
+      "teddy": "Teddybär",
+      "crayon": "Stift",
+      "plate": "Teller",
+      "cup": "Becher",
+      "napkin": "Serviette",
+      "hammer": "Hammerzeug",
+      "shoes": "Schuhe",
+      "bag": "Tasche",
+      "door": "Gehen",
+      "plant": "Pflanze",
+      "water": "Wasser",
+      "sad": "Traurig",
+      "okay": "Neutral",
+      "glad": "Froh",
+      "share": "Teilen",
+      "take": "Mehr nehmen",
+      "wait": "Warten",
+      "look": "Zuerst schauen",
+      "run": "Rüberlaufen",
+      "phone": "Handy",
+      "ball": "Ballspiel",
+      "sportsShoes": "Schuhe",
+      "bottle": "Wasser",
+      "sofa": "Couch",
+      "both": "Buch und Snack",
+      "toyAndBook": "Spielzeug und Buch",
+      "grownUp": "Erwachsenen sagen",
+      "typeStreet": "Straße tippen",
+      "video": "Video machen",
+      "check": "Prüfen wir",
+      "believe": "Immer recht",
+      "ignore": "Nicht denken",
+      "apple": "Apfel"
+    }
   }
 }

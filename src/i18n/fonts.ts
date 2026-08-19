@@ -4,6 +4,8 @@ import {
   Noto_Sans_Bengali,
   Noto_Sans_Devanagari,
   Noto_Sans_JP,
+  Noto_Sans_KR,
+  Noto_Sans_SC,
   Nunito,
   Source_Sans_3,
 } from "next/font/google";
@@ -11,13 +13,13 @@ import type { SupportedLocale } from "./config";
 
 export const displayFont = Nunito({
   variable: "--font-display",
-  subsets: ["latin", "latin-ext"],
+  subsets: ["latin", "latin-ext", "cyrillic"],
   weight: ["600", "700", "800"],
 });
 
 export const bodyFont = Source_Sans_3({
   variable: "--font-body",
-  subsets: ["latin", "latin-ext"],
+  subsets: ["latin", "latin-ext", "cyrillic"],
   weight: ["400", "600", "700"],
 });
 
@@ -51,6 +53,18 @@ const bengaliFont = Noto_Sans_Bengali({
   weight: ["400", "600", "700"],
 });
 
+const koreanFont = Noto_Sans_KR({
+  variable: "--font-script",
+  subsets: ["latin"],
+  weight: ["400", "600", "700"],
+});
+
+const chineseFont = Noto_Sans_SC({
+  variable: "--font-script",
+  subsets: ["latin"],
+  weight: ["400", "600", "700"],
+});
+
 export function scriptFont(locale: SupportedLocale) {
   switch (locale) {
     case "ar":
@@ -63,6 +77,10 @@ export function scriptFont(locale: SupportedLocale) {
       return hindiFont;
     case "bn":
       return bengaliFont;
+    case "ko":
+      return koreanFont;
+    case "zh":
+      return chineseFont;
     default:
       return null;
   }

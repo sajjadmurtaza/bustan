@@ -8,7 +8,7 @@ import { DevTools } from "@/components/dev/dev-tools";
 import { buildMetadata } from "@/domains/marketing/seo-metadata";
 import { bodyFont, displayFont, scriptFont } from "@/i18n/fonts";
 import { LocaleSync } from "@/i18n/locale-sync";
-import { localeDirection } from "@/i18n/config";
+import { htmlLang, localeDirection, parseLocale } from "@/i18n/config";
 import { routing } from "@/i18n/routing";
 import "../globals.css";
 
@@ -44,10 +44,11 @@ export default async function LocaleLayout({
   const messages = await getMessages();
   const script = scriptFont(locale);
   const dir = localeDirection(locale);
+  const lang = htmlLang(parseLocale(locale));
 
   return (
     <html
-      lang={locale}
+      lang={lang}
       dir={dir}
       className={`${displayFont.variable} ${bodyFont.variable} ${script?.variable ?? ""} h-full antialiased`}
     >

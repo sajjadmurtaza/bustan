@@ -132,5 +132,6 @@
     "missingReflect": "Cette réflexion ne peut s'ouvrir sans un enfant et une vraie mission.",
     "backToWorld": "Retour au monde",
     "tryAgain": "Réessayer"
-  }
+  },
+  "breadcrumb": "Fil d'Ariane"
 }

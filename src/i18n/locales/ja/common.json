@@ -132,5 +132,6 @@
     "missingReflect": "子どもと本物のミッションがないと、ふりかえりは開けません。",
     "backToWorld": "世界にもどる",
     "tryAgain": "もう一度試す"
-  }
+  },
+  "breadcrumb": "パンくず"
 }

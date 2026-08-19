@@ -19,7 +19,16 @@
     "explore": "ঘোরা",
     "myGarden": "আমার বাগান",
     "keepGrowing": "আরও বাড়াও!",
-    "keepGoing": "চালিয়ে যাও!"
+    "keepGoing": "চালিয়ে যাও!",
+    "later": "পরে",
+    "laterItems": {
+      "school": "স্কুল",
+      "homework": "বাড়ির কাজ",
+      "swimming": "সাঁতার",
+      "dinner": "খাবার",
+      "bedtime": "ঘুম",
+      "home": "বাড়ি"
+    }
   },
   "world": {
     "tapPlace": "ঢুকো",
@@ -266,5 +275,63 @@
     "pathNow": "এখন",
     "pathDone": "হয়েছে",
     "pathNext": "পরে"
+  },
+  "lifePlay": {
+    "haveAnotherLook": "আবার দেখো.",
+    "getGrownUp": "একজন বড়কে ডাকো.",
+    "youFoundIt": "পেয়েছ!",
+    "nowThis": "এবার {item}!",
+    "nowCheck": "এবার সত্যিই দেখো!",
+    "prompts": {
+      "spillHelp": "উফ! কী সাহায্য করবে?",
+      "tableNeed": "টেবিলের কী দরকার?",
+      "leaveFirst": "আগে কী করব?",
+      "lookClosely": "হুম… ভালো করে দেখো.",
+      "whatMightHelp": "কী সাহায্য করতে পারে?",
+      "howFeel": "তার কেমন লাগছে বলে মনে হয়?",
+      "whatCouldWeDo": "আমরা কী করতে পারি?",
+      "snackNeed": "নাশতার জন্য কী নেব?",
+      "roadFirst": "সামনে রাস্তা. আগে কী?",
+      "sportsNeed": "পরে ফুটবল. কী লাগবে?",
+      "moneyBoth": "বই আর নাশতা দুটোই কি কিনতে পারব?",
+      "addressAsk": "একটা খেলা বাড়ির ঠিকানা চায়. কী করবে?",
+      "noorCheck": "নূর বলল পেঙ্গুইন মরুভূমিতে থাকে. সে কি সবসময় ঠিক?"
+    },
+    "options": {
+      "towel": "তোয়ালে",
+      "teddy": "টেডি",
+      "crayon": "রঙিন পেনসিল",
+      "plate": "থালা",
+      "cup": "কাপ",
+      "napkin": "রুমাল",
+      "hammer": "হাতুড়ি",
+      "shoes": "জুতো",
+      "bag": "ব্যাগ",
+      "door": "বাইরে যাই",
+      "plant": "গাছ",
+      "water": "জল",
+      "sad": "দুঃখী",
+      "okay": "সাধারণ",
+      "glad": "খুশি",
+      "share": "ভাগ করা",
+      "take": "আর নেওয়া",
+      "wait": "অপেক্ষা",
+      "look": "আগে দেখো",
+      "run": "দৌড়ানো",
+      "phone": "ফোন",
+      "ball": "বল",
+      "sportsShoes": "জুতো",
+      "bottle": "জল",
+      "sofa": "সোফা",
+      "both": "বই ও নাশতা",
+      "toyAndBook": "খেলনা ও বই",
+      "grownUp": "বড়কে বলো",
+      "typeStreet": "রাস্তা লেখো",
+      "video": "ভিডিও করো",
+      "check": "দেখি",
+      "believe": "সবসময় ঠিক",
+      "ignore": "ভাবব না",
+      "apple": "আপেল"
+    }
   }
 }

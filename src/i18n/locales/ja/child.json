@@ -19,7 +19,16 @@
     "explore": "たんけん",
     "myGarden": "わたしのにわ",
     "keepGrowing": "そだちつづけて！",
-    "keepGoing": "つづけよう！"
+    "keepGoing": "つづけよう！",
+    "later": "あとで",
+    "laterItems": {
+      "school": "がっこう",
+      "homework": "しゅくだい",
+      "swimming": "すいえい",
+      "dinner": "ごはん",
+      "bedtime": "ねるじかん",
+      "home": "おうち"
+    }
   },
   "world": {
     "tapPlace": "はいる",
@@ -266,5 +275,63 @@
     "pathNow": "いま",
     "pathDone": "できた",
     "pathNext": "つぎ"
+  },
+  "lifePlay": {
+    "haveAnotherLook": "もういちど見てね.",
+    "getGrownUp": "おとなをよんでね.",
+    "youFoundIt": "みつけた!",
+    "nowThis": "つぎは{item}!",
+    "nowCheck": "こんどはほんもので!",
+    "prompts": {
+      "spillHelp": "あっ! なにがてつだいになる?",
+      "tableNeed": "テーブルにいるものは?",
+      "leaveFirst": "さいしょになにをする?",
+      "lookClosely": "うーん…よく見て.",
+      "whatMightHelp": "なにがやくにたつ?",
+      "howFeel": "かのじょうはどんなきもち?",
+      "whatCouldWeDo": "なにができる?",
+      "snackNeed": "おやつになにをもっていく?",
+      "roadFirst": "みちがまえ. さいしょは?",
+      "sportsNeed": "あとでサッカー. なにがいる?",
+      "moneyBoth": "ほん と おやつ、りょうほうかえる?",
+      "addressAsk": "ゲームがうちのじゅうしょをきいてくる. どうする?",
+      "noorCheck": "ヌールはペンギンがさばくにすむといった. いつもただしい?"
+    },
+    "options": {
+      "towel": "タオル",
+      "teddy": "ぬいぐるみ",
+      "crayon": "クレヨン",
+      "plate": "さら",
+      "cup": "コップ",
+      "napkin": "ナプキン",
+      "hammer": "かなづち",
+      "shoes": "くつ",
+      "bag": "かばん",
+      "door": "でかける",
+      "plant": "しょくぶつ",
+      "water": "みず",
+      "sad": "かなしい",
+      "okay": "ふつう",
+      "glad": "うれしい",
+      "share": "わけあう",
+      "take": "もっととる",
+      "wait": "まつ",
+      "look": "まずみる",
+      "run": "はしってわたる",
+      "phone": "けいたい",
+      "ball": "ボール",
+      "sportsShoes": "くつ",
+      "bottle": "みず",
+      "sofa": "ソファ",
+      "both": "ほんとおやつ",
+      "toyAndBook": "おもちゃとほん",
+      "grownUp": "おとなにいう",
+      "typeStreet": "みちをうつ",
+      "video": "どうがをとる",
+      "check": "たしかめよう",
+      "believe": "いつもただしい",
+      "ignore": "かんがえない",
+      "apple": "りんご"
+    }
   }
 }

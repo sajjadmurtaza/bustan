@@ -1,0 +1,137 @@
+{
+  "brand": "Bustan",
+  "home": "홈",
+  "breadcrumb": "현재 위치",
+  "parents": "보호자",
+  "loading": "불러오는 중…",
+  "tryAgain": "다시 시도",
+  "continue": "계속",
+  "back": "뒤로",
+  "language": "언어",
+  "minutes": "{count, plural, other {#분}}",
+  "minutesShort": "{count}분",
+  "minutesPlus": "60분 이상",
+  "categories": {
+    "think": {
+      "label": "생각하고 풀기",
+      "short": "생각",
+      "verb": "생각",
+      "place": "생각 나무집",
+      "growth": "나무집이 더 튼튼해져요."
+    },
+    "build": {
+      "label": "만들고 조립하기",
+      "short": "만들기",
+      "verb": "만들기",
+      "place": "발명 공방",
+      "growth": "공방에 새 도구가 생겨요."
+    },
+    "nature": {
+      "label": "피조물 탐험",
+      "short": "키우기",
+      "verb": "키우기",
+      "place": "창조의 정원",
+      "growth": "새와 식물이 정원을 찾아와요."
+    },
+    "move": {
+      "label": "움직이며 자라기",
+      "short": "움직이기",
+      "verb": "움직이기",
+      "place": "모험 놀이터",
+      "growth": "오솔길과 강이 더 풍성해져요."
+    },
+    "create": {
+      "label": "그리고 상상하기",
+      "short": "그리기",
+      "verb": "그리기",
+      "place": "상상 작업실",
+      "growth": "작업실이 색으로 가득해져요."
+    },
+    "deen": {
+      "label": "Deen과 성품",
+      "short": "돕기",
+      "verb": "돕기",
+      "place": "Deen 정원",
+      "growth": "등이 고요한 정원을 밝혀요."
+    }
+  },
+  "characters": {
+    "noor": {
+      "name": "Noor",
+      "role": "탐험가이자 생각 안내자"
+    },
+    "samir": {
+      "name": "Samir",
+      "role": "만들고 고치는 친구"
+    },
+    "lina": {
+      "name": "Lina",
+      "role": "자연 탐험가"
+    },
+    "hana": {
+      "name": "Hana",
+      "role": "그림과 이야기 친구"
+    },
+    "zayd": {
+      "name": "Zayd",
+      "role": "몸을 움직이는 친구"
+    },
+    "amina": {
+      "name": "Amina",
+      "role": "성품을 함께하는 친구"
+    },
+    "misk": {
+      "name": "Misk",
+      "role": "작은 새 친구"
+    }
+  },
+  "involvement": {
+    "child-try": "아이 혼자 해볼 수 있어요",
+    "better-together": "함께하면 더 좋아요",
+    "supervision": "보호자 곁에서",
+    "family": "가족 미션"
+  },
+  "location": {
+    "indoor": "실내",
+    "outdoor": "바깥",
+    "either": "실내나 바깥",
+    "mostlyIndoor": "거의 실내",
+    "mostlyOutdoor": "거의 바깥"
+  },
+  "world": {
+    "river": "강물 잔물결",
+    "rock": "고요한 돌",
+    "leaf": "나뭇잎 하나",
+    "cloud": "지나가는 구름",
+    "treehouse": "생각 나무집",
+    "deenLanterns": "Deen 정원의 등",
+    "workshop": "발명 공방",
+    "creationGarden": "창조의 정원",
+    "creationGardenGrew": "창조의 정원, 콩이 자라고 있어요",
+    "studio": "상상 작업실",
+    "playground": "모험 놀이터",
+    "framedDrawing": "작업실에 걸린 너의 그림",
+    "goIn": "들어가기",
+    "greeting": "Assalamu alaikum, {name}",
+    "flower": "꽃",
+    "bird": "새",
+    "miskHop": "Misk가 다른 가지로 폴짝"
+  },
+  "errors": {
+    "genericTitle": "문제가 생겼어요",
+    "genericBody": "다시 시도하거나 홈으로 돌아갈 수 있어요.",
+    "notFoundTitle": "Misk가 길을 잘못 들었어요!",
+    "notFoundBody": "홈으로 돌아가자.",
+    "childTrailTitle": "다시 해보자.",
+    "childTrailBody": "홈으로 갈 수 있어.",
+    "returnHome": "홈으로 돌아가기",
+    "goHome": "홈으로",
+    "tryAgain": "다시 시도",
+    "missingChild": "이 미션을 시작하려면 먼저 활동 중인 아이가 필요해요.",
+    "missingMission": "그 미션은 정원에 없어요.",
+    "missingAdventure": "그 모험은 정원에 없어요.",
+    "missingPlace": "그 장소는 이 정원의 일부가 아니에요.",
+    "missingReflect": "아이와 실제 미션이 있어야 돌아보기를 열 수 있어요.",
+    "backToWorld": "세상으로 돌아가기"
+  }
+}

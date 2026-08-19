@@ -6,7 +6,7 @@ A local-first companion for Muslim families. Children ages 3–8 spend a few min
 
 Use Bustan when you want a short on-screen warm-up that sends a child into a real activity — not another thing to watch.
 
-Screenshots below are from English at `http://localhost:3000` (marketing/parent at desktop width, Child Mode at phone width). Recapture with `npx tsx scripts/capture-readme-screens.ts` while `npm run dev` is running. The stills live in `docs/readme/` for GitHub only — `.vercelignore` keeps that folder out of the Vercel upload. They are not in `public/`, so the live site never serves them.
+Screenshots below are from `http://localhost:3000` (marketing/parent at desktop width, Child Mode at phone width). English is the walkthrough language. Korean, Mandarin, Russian, Spanish, and Arabic stills are in [Locales](#locales). Recapture with `npx tsx scripts/capture-readme-screens.ts` while `npm run dev` is running. The stills live in `docs/readme/` for GitHub only — `.vercelignore` keeps that folder out of the Vercel upload. They are not in `public/`, so the live site never serves them.
 
 ## How a day works
 
@@ -25,23 +25,24 @@ flowchart LR
   G --> W
 ```
 
-| When                                 | What you see                            | What to do                                                                |
-| ------------------------------------ | --------------------------------------- | ------------------------------------------------------------------------- |
-| First visit to the child world       | “Hi {name}!” and **Grow a bean!**       | Tap **YES!**                                                              |
-| Coming back mid-mission              | **Keep Going!**                         | Tap **Keep Going!** — it resumes the step they left                       |
-| New offer after the bean is saved    | “Want to try this?” and a mission title | Tap **YES!**                                                              |
-| During picture play                  | A picture, a short line, a speaker      | Touch what you see. Tap the speaker to hear it again                      |
-| Play just finished                   | A short cheer, then **Now YOU try!**    | Tap **Now YOU try!**                                                      |
-| Ready to leave the screen            | 3 materials and 3 steps                 | Tap **Go do it!** (bean: **Go grow your bean!**)                          |
-| Doing the real thing                 | A quiet waiting screen                  | Put the device down and do it                                             |
-| After a short wait                   | **I'm Back!**                           | Tap when you return                                                       |
-| After “I'm Back!”                    | **How was it?** plus **Draw it!**       | Pick a face, draw, tap **I'm done!**                                      |
-| After “I'm done!”                    | **Look! It grew!**                      | Tap **See your garden**                                                   |
-| Left mid-drawing                     | Resume card                             | **Keep Going!** opens the same drawing screen                             |
-| Want another place (ages 6–8)        | **Explore**                             | Tap a place on the map, then a mission                                    |
-| Child is restless (ages 6–8)         | **I'm Bored!**                          | Noor asks **What do you want?** — tap Build, Move, Help, Make, or Outside |
-| See the garden                       | **My Garden**                           | Tap it anytime from the child world                                       |
-| Parent needs settings or the library | **Parents** in the child header         | Enter the 4-digit PIN, or answer the math question if no PIN              |
+| When                                 | What you see                            | What to do                                                                                                  |
+| ------------------------------------ | --------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| First visit to the child world       | “Hi {name}!” and **Grow a bean!**       | Tap **YES!**                                                                                                |
+| Coming back mid-mission              | **Keep Going!**                         | Tap **Keep Going!** — it resumes the step they left                                                         |
+| New offer after the bean is saved    | “Want to try this?” and a mission title | Tap **YES!**                                                                                                |
+| During picture play                  | A picture, a short line, a speaker      | Touch what you see. Tap the speaker to hear it again                                                        |
+| Play just finished                   | A short cheer, then **Now YOU try!**    | Tap **Now YOU try!**                                                                                        |
+| Ready to leave the screen            | 3 materials and 3 steps                 | Tap **Go do it!** (bean: **Go grow your bean!**)                                                            |
+| Doing the real thing                 | A quiet waiting screen                  | Put the device down and do it                                                                               |
+| After a short wait                   | **I'm Back!**                           | Tap when you return                                                                                         |
+| During a mission                     | Four beads on a track (no numbers)      | Ages 6–8 see **Picture / For real / Come back / Garden**. Ages 3–5 see icons; the current bead says **Now** |
+| After “I'm Back!”                    | **How was it?** plus **Draw it!**       | Pick a face, draw, tap **I'm done!**                                                                        |
+| After “I'm done!”                    | Garden with **Look! It grew!**          | Tap **See your garden** (Back does not reopen the drawing)                                                  |
+| Left mid-drawing                     | Resume card                             | **Keep Going!** opens the same drawing screen                                                               |
+| Want another place (ages 6–8)        | **Explore**                             | Tap a place on the map, then a mission                                                                      |
+| Child is restless (ages 6–8)         | **I'm Bored!**                          | Noor asks **What do you want?** — tap Build, Move, Help, Make, or Outside                                   |
+| See the garden                       | **My Garden**                           | Tap it anytime from the child world                                                                         |
+| Parent needs settings or the library | **Parents** in the child header         | Enter the 4-digit PIN, or answer the math question if no PIN                                                |
 
 The house icon returns to the child world. On an open mission it asks **Go Home?** first.
 
@@ -123,11 +124,9 @@ These are indexable. They describe missions; they do not open Child Mode.
 
 ![Ramadan activities](docs/readme/11-ramadan-activities.jpg)
 
-Opening `/` with an Arabic browser language, or `/ar`, is RTL:
+Opening `/` with an Arabic browser language, or `/ar`, is RTL. The same homepage also exists in Korean, Mandarin, Russian, and Spanish — see [Locales](#locales).
 
 ![Arabic homepage](docs/readme/12-home-arabic-rtl.jpg)
-
-Supported locales: English, Arabic, Urdu, Japanese, German, French, Hindi, Bengali, Turkish, Spanish, Indonesian. Change language later in Parent Settings.
 
 ### 6. Create a child profile
 
@@ -137,21 +136,32 @@ After signup with no child, you reach onboarding. Required: nickname, age 3–8,
 
 ### 7. Parent home
 
-`/en/parents/home` — **{name}'s week**. No scores or ranking. A recommended mission, why it was picked, materials/safety, and **Start {name}'s adventure**. Header **Start {name}'s Bustan** also opens Child Mode.
+`/en/parents/home` is the family day, not a task list. Order on the page:
 
-Nav: **Home**, **Right now**, **Library**, **Garden**, **Settings**, **Help**. Switch the active child from the name menu. **Add another child** / **Browse the library** sit below.
+1. Child name (▾ switcher when there is more than one child) and the date
+2. A five-day strip. The selected day is navy. Today is green when it is in the row but not selected. If you page far enough that today leaves the row, **Today** jumps back
+3. An open adventure, if there is one (what the child sees, and whether they are on the picture / away / ready to finish)
+4. **Today** — a vertical rail of family events with a **Now** marker
+5. The next upcoming event can show a **Bustan moment** and **Use idea**. If an adventure is already open, that button reads **Choose something else** and asks before switching. Later events stay a possible moment with no button. Ignore any idea; nothing is late
+6. **Add something** to drop in a family moment (title + around what time)
+
+**Right now** (nav) is still “find one unscheduled idea.” **Library** is browse. Header **Start {name}'s Bustan** opens Child Mode.
+
+Nav: **Home**, **Right now**, **Library**, **Garden**, **Settings**, **Help**.
 
 ![Parent home](docs/readme/14-parent-home.jpg)
 
+The same family day in Korean is under [Locales](#locales).
+
 ### 8. Right now
 
-`/en/parents/now` — one safe suggestion for this moment (age, safety, time, place).
+`/en/parents/now` — heading **Give us something to do**. One safe suggestion for this moment (age, safety, time, place). Dual titles: parent name plus _On your child's screen: “…”_.
 
 ![Right now](docs/readme/15-parent-right-now.jpg)
 
 ### 9. Library
 
-`/en/parents/activities` — all 36 missions. Open one for materials, steps, safety, and Islamic notes (child-facing copy only when `contentReviewStatus === "approved"`).
+`/en/parents/activities` — heading **Browse activities**. All 36 missions. Open one for materials, steps, safety, and Islamic notes (child-facing copy only when `contentReviewStatus === "approved"`).
 
 ![Library](docs/readme/16-parent-library.jpg)
 
@@ -165,7 +175,7 @@ Nav: **Home**, **Right now**, **Library**, **Garden**, **Settings**, **Help**. S
 
 ### 11. Settings
 
-`/en/parents/settings` — family language, PIN, reduce motion, contrast, text size, voice, tap sounds, world sounds, mute all, speech rate, screen-time reminder.
+`/en/parents/settings` — family language (all 14 locales), PIN, reduce motion, contrast, text size, voice, tap sounds, world sounds, mute all, speech rate, screen-time reminder.
 
 Spoken prompts follow this language. Play still works if speech is off.
 
@@ -189,13 +199,13 @@ That first **YES!** stays the bean until that mission is saved. Then it is never
 
 ### 14. Little Explorer (ages 3–5)
 
-Larger type and targets. One next mission. No Explore / I'm Bored!.
+Larger type and targets. One next mission. No Explore / I'm Bored!. Under the header, at most one upcoming family event and its time — not a timeline. Same strip on missions (not on the quiet away screen).
 
 ![Little Explorer](docs/readme/22-child-little-explorer.jpg)
 
 ### 15. Growing Explorer (ages 6–8)
 
-“Want to try this?” plus **YES!**, then **Explore**, **My Garden**, and **I'm Bored!**. The map strip under the card is another way into a place.
+“Want to try this?” plus **YES!**, then **Explore**, **My Garden**, and **I'm Bored!**. Under the header: the child’s name and a short **Later** list with times (for example `4:30 PM 🏊 Swimming`). Same on missions, Explore, and the garden — not on the quiet away screen. Context only — no checkbox, no due time, no second start. The map strip under the card is another way into a place.
 
 ![Growing Explorer](docs/readme/23-child-growing-explorer.jpg)
 
@@ -227,6 +237,10 @@ A place (example: Think) asks one short question and offers one big mission, som
 
 `/en/child/mission/nature-grow-bean`
 
+The four-bead path sits under the header on every mission screen (not on the quiet away wait). Ages 6–8 see the words; the current bead says **Now**:
+
+![Mission path](docs/readme/42-mission-path.jpg)
+
 1. Hear **Tap the soil.**
 2. Tap the soil, then the pot.
 3. Tap the bean, then the pot.
@@ -242,14 +256,15 @@ When the pot is planted, a short cheer, then **Now YOU try!**.
 
 Other picture plays use the same grammar:
 
-| Mission         | Child title                | What they do on screen                    |
-| --------------- | -------------------------- | ----------------------------------------- |
-| Grow a Bean     | **Grow a bean!**           | Soil, bean, water into the pot            |
-| Spoon Hunt      | **Let's Find the Spoons!** | Biggest to smallest spoons                |
-| Find the shadow | **Find the shadow!**       | A colored picture and its dark silhouette |
-| Build a Bridge  | **Build a bridge!**        | Left book, right book, plank, then test   |
+| Mission             | Child title                | What they do on screen                            |
+| ------------------- | -------------------------- | ------------------------------------------------- |
+| Grow a Bean         | **Grow a bean!**           | Soil, bean, water into the pot                    |
+| Spoon Hunt          | **Let's Find the Spoons!** | Biggest to smallest spoons                        |
+| Find the shadow     | **Find the shadow!**       | A colored picture and its dark silhouette         |
+| Build a Bridge      | **Build a bridge!**        | Left book, right book, plank, then test           |
+| Organize One Drawer | **Tidy one drawer!**       | Life-choice sequence: Shoes, then Bag, then Leave |
 
-Also in the catalog: matching pairs, stretches, noticing, cloud-watch. Same loop after play.
+Also in the catalog: matching pairs, stretches, noticing, cloud-watch, and **life-choice** pictures (what first, what do we need). Same loop after play.
 
 ![Find the shadow](docs/readme/35-play-find-the-shadow.jpg)
 
@@ -257,7 +272,11 @@ Also in the catalog: matching pairs, stretches, noticing, cloud-watch. Same loop
 
 ![Build a bridge](docs/readme/37-play-build-a-bridge.jpg)
 
+![What first?](docs/readme/43-play-life-choice.jpg)
+
 Cards in Find the shadow start face-down. Tap one, then its matching shadow.
+
+**What first?** (example: Organize One Drawer) is a sequence. The first line is **What should we do first?** Tap **Shoes**, then **Now tap the Bag!**, then **Now tap the Leave!**. Finished beads turn green and stay off. Wrong order gets “Have another look.” The four-bead path sits above this play (ages 6–8 see the words).
 
 ### 20. Leave the screen
 
@@ -275,7 +294,7 @@ After a short wait (longer for ages 3–5), **I'm Back!** appears.
 
 ### 21. Reflect
 
-**How was it?** — Loved it / Good / Tricky. **Draw it for the garden!** Optional parent notes stay on the parent side. Save with **I'm done!**.
+**How was it?** — Loved it / Good / Tricky. **Draw it for the garden!** Optional parent notes stay on the parent side. Save with **I'm done!**. The path marks **Come back** as Now (icons + **Now** for ages 3–5).
 
 ![Reflect](docs/readme/33-reflect-faces-draw.jpg)
 
@@ -307,7 +326,40 @@ If Grow a bean is already open, visiting `/child/mission/think-shadow-shapes` re
 
 ## Locales
 
-Routes are locale-prefixed (`localePrefix: "always"`). English is the default when the browser language is not one of the eleven above. Arabic and Urdu are RTL. Rules: [docs/localization.md](docs/localization.md).
+Routes are always locale-prefixed (`/en`, `/ko`, `/zh`, …). English is the default when the browser language is not in this table. Change language in the header switcher or Parent Settings. Child progress does not reset.
+
+| Code | Language         | Native           | Direction | Open                        |
+| ---- | ---------------- | ---------------- | --------- | --------------------------- |
+| `en` | English          | English          | LTR       | `/en`                       |
+| `ar` | Arabic           | العربية          | RTL       | `/ar`                       |
+| `bn` | Bengali          | বাংলা            | LTR       | `/bn`                       |
+| `fr` | French           | Français         | LTR       | `/fr`                       |
+| `de` | German           | Deutsch          | LTR       | `/de`                       |
+| `hi` | Hindi            | हिन्दी           | LTR       | `/hi`                       |
+| `id` | Indonesian       | Bahasa Indonesia | LTR       | `/id`                       |
+| `ja` | Japanese         | 日本語           | LTR       | `/ja`                       |
+| `ko` | Korean           | 한국어           | LTR       | `/ko`                       |
+| `zh` | Mandarin Chinese | 中文             | LTR       | `/zh` (`html lang=zh-Hans`) |
+| `ru` | Russian          | Русский          | LTR       | `/ru`                       |
+| `es` | Spanish          | Español          | LTR       | `/es`                       |
+| `tr` | Turkish          | Türkçe           | LTR       | `/tr`                       |
+| `ur` | Urdu             | اردو             | RTL       | `/ur`                       |
+
+![Korean homepage](docs/readme/44-home-korean.jpg)
+
+![Mandarin homepage](docs/readme/45-home-mandarin.jpg)
+
+![Russian homepage](docs/readme/46-home-russian.jpg)
+
+![Spanish homepage](docs/readme/47-home-spanish.jpg)
+
+Parent Home (family day rail + open adventure) and Settings in Korean:
+
+![Parent home in Korean](docs/readme/48-parent-home-korean.jpg)
+
+![Settings in Korean](docs/readme/49-parent-settings-korean.jpg)
+
+Rules: [docs/localization.md](docs/localization.md). Search metadata, hreflang, and sitemap cover every locale: [docs/seo.md](docs/seo.md).
 
 ## Search (SEO)
 
@@ -345,7 +397,7 @@ UI (src/app/[locale])
  ↓
 Screens / play components
  ↓
-Domain (mission, garden, recommend, child-play)
+Domain (mission, garden, recommend, family-day, child-play)
  ↓
 Repositories
  ↓

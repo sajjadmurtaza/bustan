@@ -1,6 +1,7 @@
 {
   "brand": "Bustan",
   "home": "Home",
+  "breadcrumb": "Breadcrumb",
   "parents": "Parents",
   "loading": "Loading…",
   "tryAgain": "Try again",

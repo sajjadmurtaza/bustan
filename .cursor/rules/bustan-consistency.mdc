@@ -1,0 +1,17 @@
+---
+description: Bustan shared components, tokens, and no page-unique UI
+alwaysApply: true
+---
+
+# Consistency
+
+Compose existing shells and primitives. Do not invent a second card, button, header, empty state, or mission status UI on a new page.
+
+- Child CTAs: `ChildPrimaryAction` only. One primary action per child screen.
+- Parent CTAs: `ParentButton` variants (`primary` | `navy` | `secondary` | `quiet`). Do not add another Button file.
+- Dual titles: `ChildSees`. Open mission: `ActiveMissionPanel`.
+- Parent/child/public shells already exist — do not add a fourth.
+- Mission state: `missionService` + `parentOrientation`. No second state machine.
+- Picture Play: add data + a `digitalDemo.kind`. New kinds go in `DigitalDemoPlay` as reusable play, not a page.
+- Tokens live in `src/shared/design/tokens.ts`. No new styling system.
+- No big-bang rewrite. Prefer extract-and-reuse of a pattern that already works.

@@ -1,13 +1,12 @@
 # Bustan — Local MVP Design
 
 **Date:** 2026-08-18  
-**Status:** Frozen for implementation planning  
-**Location:** `/Users/sajjad/work/others/bustan`  
+**Status:** Current local MVP (parent home is a family day, not a week scorecard)  
 **Working name:** Bustan (Arabic for garden)
 
 ## 1. Purpose
 
-Bustan is an interactive web platform for Muslim families. Children ages 5–8 (MVP) spend 2–5 minutes in a living illustrated world, receive a real-world mission, leave the screen, then optionally return to reflect. The garden grows slowly from completed missions. The product must never optimize for time-on-site.
+Bustan is an interactive web platform for Muslim families. Children ages 3–8 spend a few minutes in a living illustrated world, receive a real-world mission, leave the screen, then optionally return to reflect. The garden grows slowly from completed missions. The product must never optimize for time-on-site.
 
 Philosophy: **See → Think → Do → Explore → Reflect → Grow**
 
@@ -24,12 +23,12 @@ Success means the child starts a meaningful activity in three taps, the parent u
 5. Six activity categories as tap-able places
 6. 36 seeded high-quality activities (6 per category)
 7. Parent activity filters
-8. Today's Mission recommendation with “why this mission?”
+8. Right Now: one unscheduled suggestion. Home timeline may offer a Bustan moment on an upcoming family event
 9. Activity / mission detail with short digital demo
 10. Start Real-World Mission + away screen
 11. Mission-specific reflection / completion
 12. Deterministic My Garden progress
-13. Parent dashboard (balanced week, no ranking)
+13. Parent home: active mission, family-day timeline, Now marker (context, not a planner)
 14. Parent activity feedback
 15. Islamic source fields with `contentReviewStatus`
 16. Responsive mobile / tablet / desktop
@@ -141,7 +140,8 @@ The gate is a domain function: `parentGate.challenge()` / `parentGate.verify(inp
 | `/` | Marketing homepage |
 | `/parents` | Local signup / login |
 | `/onboarding` | 60-second child setup |
-| `/parents/home` | This week, recommendations, why-this-mission, start child’s adventure |
+| `/parents/home` | Child switcher, date strip, open adventure, family-day rail, optional Bustan moment |
+| `/parents/now` | One unscheduled idea for this moment |
 | `/parents/activities` | Filters + library |
 | `/parents/activities/[id]` | Full card, safety, sources |
 | `/parents/garden` | Parent view of active child’s garden |
@@ -151,7 +151,7 @@ The gate is a domain function: `parentGate.challenge()` / `parentGate.verify(inp
 
 | Route | Purpose |
 |---|---|
-| `/child` | Smart home: Today’s Adventure, Explore, My Growing World, Resume if needed |
+| `/child` | One invitation (YES! / Keep Going!). Ages 3–5: at most one later event + time. Ages 6–8: Later list with times; Explore / I'm Bored! |
 | `/child/world` | Illustrated map |
 | `/child/place/[category]` | Place + character + 1–3 missions |
 | `/child/mission/[id]` | Digital demo (status `demo`) |
@@ -343,7 +343,7 @@ Fallback order when the filtered set is empty:
 
 Always prefer a category the child has not done recently. Do not only recommend favorites.
 
-Parent Mode shows a one-sentence **why this mission?** built from the actual reasons, e.g. “Recommended because Lina likes building, this fits your 20-minute setting, and she has not done a Build & Make activity recently.”
+**Right Now** can show why this idea fits the moment. Parent Home does not stack a second recommendation on top of the day rail. A timeline card may offer **Use idea** on the next upcoming event only.
 
 ## 12. Reflection and parent feedback
 

@@ -1,0 +1,188 @@
+{
+  "updated": "Güncellendi {date}",
+  "about": {
+    "h1": "Bustan, çocukların ekranı bırakıp gerçek bir etkinliğe geçmesine yardım eder",
+    "lead": "Bustan, Müslüman aileler için önce bu cihazda duran bir bahçedir. Çocuk kısa, resimli bir alıştırma görür, sonra aynı fikri evdeki gerçek nesnelerle yapar. Bahçe biten görevlerle büyür. Reklam, seri puan veya herkese açık çocuk profili yoktur.",
+    "whoHeading": "Kimin için",
+    "who": "Yaklaşık 3–8 yaşındaki çocukların, bir çizgi film daha yerine daha sakin bir seçenek isteyen ebeveynleri içindir. Okulun, cami dersinin veya aile öğretisinin yerini tutmaz.",
+    "privacyHeading": "Çocuk gizliliği",
+    "privacy": "Ebeveyn alanı bu cihazda yaşar. İlerleme tarayıcıda saklanır, bir Bustan sunucusunda değil. Çocuk modu dizine eklenmek veya herkese açık bir profil gibi paylaşılmak için değildir.",
+    "islamHeading": "İslami notlar",
+    "islam": "Bazı etkinliklerde kısa, gözden geçirilmiş bir İslami not ve varsa kaynaklı bir çeviri vardır. Bustan AI ile hüküm üretmez. Taslak dini metin uygulamadaki inceleme yolunu izler. Bir satır hâlâ taslaksa, onaylı kutsal metin olarak gösterilmez.",
+    "safetyHeading": "Güvenlik",
+    "safety": "Her etkinlikte güvenlik düzeyi, gözetim ve malzeme uyarıları vardır. Odayı, araçları ve çocuğun enerjisini yine bir yetişkin değerlendirir.",
+    "correctionHeading": "Düzeltmeler",
+    "correction": "Bir güvenlik notu veya kaynaklı satır yanlışsa üründe düzeltin ve herkese açık sayfayı ebeveyn özeti sayın; fetva veya tıbbi kılavuz değil."
+  },
+  "ramadan": {
+    "h1": "Çocuklarla Ramadan, daha fazla ekran olmadan",
+    "lead": "Ramadan evi zaten değiştirir. Bustan ikinci bir eğlence akışı eklemez. Yemekler, dinlenme ve zaten tuttuğunuz namaz vakitleri arasında bitirebileceğiniz kısa görevler sunar.",
+    "notRulingHeading": "Hüküm kılavuzu değil",
+    "notFiqh": "Bu oruç yaşı, namaz veya tıbbi tavsiye kılavuzu değildir. Bu soruları güvendiğiniz kişilere sorun.",
+    "eveningHeading": "İşlevli bir akşam",
+    "evenings": "İşlevli bir akşam bir iyilik, bir yardım işi veya beş dakika gökyüzüdür. Sonra cihaz durur.",
+    "missionsLink": "Gerçekten yapabileceğiniz Ramadan aile görevleri"
+  },
+  "ramadanActivities": {
+    "h1": "Gerçekten yapabileceğiniz Ramadan aile görevleri",
+    "lead": "Bunlar mevcut Bustan etkinlikleridir, yeni bir mevsim mini oyunu değil. Odadaki enerjiye uyduğunda kullanın."
+  },
+  "catalog": {
+    "h1": "Çocuklar için gerçek dünya etkinlikleri",
+    "lead": "Bu herkese açık sayfalar birkaç Bustan görevini eksiksiz anlatır: kimler için, ne gerekir, nasıl güvende kalınır. Ebeveyn okumasıdır, çocuk modu değil.",
+    "age3to5": "Yaş 3–5",
+    "age6to8": "Yaş 6–8"
+  },
+  "category": {
+    "parentAdvice": "Ebeveyn önerisi",
+    "groupActivities": "Bu gruptaki etkinlikler",
+    "agesRange": "Yaş {min}–{max}",
+    "think": {
+      "h1": "Düşünme etkinlikleri",
+      "lead": "Büyüklük karşılaştırmak, eşleştirmek ve gölge fark etmek, çocuğun mutfağa ve bahçeye götürebileceği düşünme becerileridir.",
+      "advice": "«Hangisi daha büyük?» diye bir kez sorun, sonra bekleyin. Bunu bilgi yarışmasına çevirmeyin."
+    },
+    "build": {
+      "h1": "Yapım etkinlikleri",
+      "lead": "Karton köprüler ve basit denemeler, markalı parça kiti olmadan çocuğa neden ve sonucu gösterir.",
+      "advice": "İlk denemenin başarısız olmasına izin verin. Yeniden kurmadan önce neyi değiştireceklerini sorun."
+    },
+    "grow": {
+      "h1": "Büyütmek ve doğa",
+      "lead": "Bardakta bir fasulye veya gerçek bulutlara bir bakış, hafta içi için yeterince doğadır. Doğa rezervine ihtiyacınız yok.",
+      "advice": "Bardağı çocuğun göreceği yere koyun. Dışarıda güvenli bir oturma yeri gerekir."
+    },
+    "create": {
+      "h1": "Yapmak ve çizmek",
+      "lead": "Şükür resmi veya minik bir kitap, sonu olan bir yapım zamanıdır. Sonsuz bir el işi akışı değildir.",
+      "advice": "Sayfa dolunca durun. Buzdolabına bir şey asın, yirmi değil."
+    },
+    "move": {
+      "h1": "Evde hareket",
+      "lead": "Zıpla, sürün, kısa bir yol yürü. Resimler sırayı gösterir; zemin görevdir.",
+      "advice": "Camı ve keskin köşeleri kaldırın. Bir yol yeter. Mobilyadan atlama yok."
+    },
+    "character": {
+      "h1": "Karakter ve yardım",
+      "lead": "Nezaket ve masa yardımı aile işidir. Bustan yalnızca kısa bir prova ve gerçek eylemi yapma hatırlatması sunar.",
+      "advice": "Eylemi adlandırın. Puanları atlayın. İslami notları, incelenmiş etkinlikte göründükleri gibi bırakın, ek vaaz gibi değil."
+    }
+  },
+  "age": {
+    "howToChoose": "Nasıl seçilir",
+    "age-3-5": {
+      "h1": "3–5 yaş etkinlikleri",
+      "lead": "Küçük kaşifler büyük resim, bir fiil ve bardağa veya lambaya uzanabilen bir yetişkin ister. Oturumlar kısa kalır.",
+      "advice": "Dağılırlarsa mevcut adımı bitirip durun. Yarın başka bir denemedir."
+    },
+    "age-6-8": {
+      "h1": "6–8 yaş etkinlikleri",
+      "lead": "Büyüyen kaşifler ölçebilir, daha kalın bir kat yapıştırabilir veya masayı daha az üzerlerinde durularak kurmaya yardım edebilir; güvenlik kuralları durur.",
+      "advice": "Bir sonraki daha zor malzemeyi yalnızca bir başarıdan sonra verin. Ekran bölümünü kısa tutun."
+    }
+  },
+  "guides": {
+    "activitiesHeading": "Bu rehberdeki etkinlikler",
+    "screen-free-muslim-kids": {
+      "h1": "Müslüman çocuklar için ekransız etkinlikler",
+      "s1h": "Burada «ekransız» ne demek",
+      "s1p": "Bustan birkaç dakikalık resim kullanır ki küçük çocuk sonraki fiili bilsin: toprağa dokun, en büyüğü bul, tahta tut. Ürün bir video kütüphanesi değildir. Amaç çocuğun ayağa kalkıp işi yapmasıdır.",
+      "s2h": "Bir değiştokuşla başlayın",
+      "s2p": "Bir çizgi film dilimi seçin. Yerine bir görev önerin. Fasulye yetiştir, bulut izleme veya masayı kur ilk hafta için yeter. Aynı öğleden sonraya beş yeni alışkanlık yığmayın.",
+      "s3h": "İçeride ve dışarıda",
+      "s3p": "İçerideki görevler bardak, karton veya yemek masasını kullanır. Dışarıdakiler güvenli bir gökyüzü parçası veya kısa yürüyüş ister. Hava sertse içerideki listeyi seçin. Asıl olan gerçek malzemedir, kusursuz bir doğa gezisi değil.",
+      "s4h": "Yapılmaması gerekenler",
+      "s4p": "Telefonu saklayıp sıkıntının erdem olmasını ummayın. İlk denemede yakında oturun. Güvenlik notlarını koruyun. Çocuk yorulursa durun. Kısa bitmiş bir görev, uzun bir kavgadan iyidir."
+    },
+    "islamic-character-for-kids": {
+      "h1": "İslami karakter, çocuğun yapabileceği bir şey olarak",
+      "s1h": "Sloganlardan önce eylemler",
+      "s1p": "Nezaket kavanozu ve masayı kur, karakteri görünür bir eylem sayar: kavanozda bir not, örtüde bir kaşık. Bustan akhlaq için puan vermez. Aile eylemi sıradan sözlerle adlandırır.",
+      "s2h": "Kaynaklar mütevazı kalır",
+      "s2p": "Bir etkinlik Qur'an satırı gösterdiğinde kaynaklıdır ve katalogda onaylı işaretlidir. Bu site SEO için ekstra ayet veya hadis uydurmaz. Fıkıh sorularına yanıt vermez.",
+      "s3h": "Ders olmadan sabr ve şükür",
+      "s3p": "Bir fasulyenin filizlenmesini beklemek sabrın somut resmi. Yemekten sonra teşekkür etmek, elinde tabakla şükürdür. O anları kullanın. Çocuk bitmişse uzun konuşmayı atlayın."
+    },
+    "replacing-cartoons-with-real-play": {
+      "h1": "Bir çizgi filmi bir gerçek oyunla değiştirin",
+      "s1h": "Değiştokuş bilerek küçüktür",
+      "s1p": "Ebeveynler sık sık yepyeni bir yaşam tarzı arar. Bustan yalnızca bir takas ister: bir bölümün süresi, cihazdan uzak dakikalar dahil bir görevin süresi olur.",
+      "s2h": "İşleyen üç takas",
+      "s2p": "Yarın bakılacak canlı bir şey istiyorsanız fasulye yetiştirin. Dışarıda güvenle oturabiliyorsanız bulut izleyin. Akşam yemeği zaten oluyorsa masayı kurun. Her biri gerçek bir Bustan etkinliğidir, sıradan bir listenin dolgusu değil.",
+      "s3h": "Çocuk «bir tane daha» dediğinde",
+      "s3p": "Uzaklaşma ekranı ürünün dürüst anıdır: gidin ve yapın. Telefona sonra ihtiyaç varsa bu ebeveyn seçimidir. Bitirmenin «ödülü» olarak başka bir video açmayın, kaçınabiliyorsanız."
+    }
+  },
+  "activity": {
+    "ages": "Yaş",
+    "time": "Süre",
+    "minutes": "{count, plural, one {# dakika} other {# dakika}}",
+    "place": "Yer",
+    "adultNearby": "Yakında yetişkin",
+    "whyEnjoy": "Çocuklar neden sever",
+    "skills": "Beceriler",
+    "whatYouNeed": "Neye ihtiyacınız var",
+    "nothingSpecial": "Özel bir şey yok",
+    "simpleSteps": "Basit adımlar",
+    "parentInvolvement": "Ebeveyn katılımı",
+    "safety": "Güvenlik",
+    "realWorldLearning": "Gerçek dünyada öğrenme",
+    "islamicNote": "İslami karakter notu",
+    "related": "İlgili",
+    "supervision": {
+      "none": "Genelde yok",
+      "nearby": "Yakında kalın",
+      "hands-on": "Bir yetişkin yardım eder"
+    }
+  },
+  "related": {
+    "moreNature": "Daha fazla doğa ve büyütme etkinliği",
+    "moreScreenFree": "Müslüman çocuklar için ekransız etkinlikler",
+    "moreLittle": "3–5 yaş etkinlikleri",
+    "moreGrowing": "6–8 yaş etkinlikleri",
+    "tryInBustan": "Bunu Bustan’da dene",
+    "startFamily": "Ailenizi bu cihazda başlatın"
+  },
+  "featured": {
+    "grow-a-bean": {
+      "why": "Bir bardak, bir fasulye ve bir pencere kenarı beklemeyi çocuğun görebileceği bir şeye çevirir. Ekrandaki kısa alıştırma yalnızca toprak, tohum ve suyu adlandırır ki asıl saksı asıl olsun.",
+      "parentNote": "İlk suyu dökerken yardım edin, sonra çocuğun bardağı her gün kontrol etmesine izin verin. El işi kuru fasulyeler yenmez.",
+      "realWorld": "Çocuk bir seferde bir dikkatli fiil çalışır, sonra ekranı bırakıp canlı bir tohumla ilgilenir. Bustan’ın ekrandan gerçek dünyaya döngüsü budur."
+    },
+    "build-a-bridge": {
+      "why": "Bant ve karton, çocuğun sınayabileceği bir sorun yapar. Açıklık sarkarsa daha kalın kat veya daha kısa boşlukla yeniden denerler.",
+      "parentNote": "Makas ve sıcak tutkalı uzak tutun. İki kutu ve bir karton şerit verin, kendiniz düzeltmeden önce «onu ne güçlendirir?» diye sorun.",
+      "realWorld": "Kitap ve tahta dijital oyunu yalnızca desteğin resmidir. Görev, odadaki küçük bir oyuncağı tutan köprüdür."
+    },
+    "find-the-biggest": {
+      "why": "Büyüklük karşılaştırmak, çocukların masada, bahçede veya bloklarla kullanabileceği bir düşünme becerisidir. Resimler büyük ve az sözlü kalır.",
+      "parentNote": "Ekrandan sonra mutfak veya avluda yürüyüp daha büyük, orta ve en küçük bir şey bulun. Kararı çocuğa bırakın, sonra birlikte bakın.",
+      "realWorld": "Üç gerçek nesneyi sıralamak görevdir. Uygulama puan tutmaz."
+    },
+    "cloud-watch": {
+      "why": "Birlikte yukarı bakmak hiçbir şey tutmaz ve dikkat ister, daha fazla video değil. Bir kabarık bulut yeter.",
+      "parentNote": "Çocuğun yola veya havuza adım atmayacağı yerde oturun. Dışarıda beş sakin dakika, hava hakkında uzun bir dersten iyidir.",
+      "realWorld": "Ekrandaki bulut ipucudur. Görev gerçek bir gökyüzünü fark etmek ve ikinizin gördüğünü söylemektir."
+    },
+    "kindness-jar": {
+      "why": "Aile gerçek bir eylem için not veya boncuk atınca nezaket görünür olur; seri sayacı için değil.",
+      "parentNote": "Kavanozu herkesin uzanacağı yerde tutun. Eylemi sıradan sözlerle adlandırın. Ödül tablosuna çevirmeyin.",
+      "realWorld": "Çocuk ekranı bırakıp bir nazik şey yapar, sonra aile işaretler. Bu etkinliğin İslami metni uygulamada incelenmiştir; bu sayfa hüküm eklemez."
+    },
+    "prepare-the-table": {
+      "why": "Bir öğüne yardım etmek pratik sorumluluktur. Çocuk gösteri olmadan peçete taşıyabilir veya kaşık koyabilir.",
+      "parentNote": "Boyuna ve gücüne uyan bir iş verin. Sıcak kaplar ve bıçaklar yetişkinde kalsın.",
+      "realWorld": "Görev gerçek bir öğün için gerçek bir masadır. Bustan yemek saatindeki aile öğretisinin yerini tutmaz."
+    },
+    "jump-and-crawl": {
+      "why": "Kısa bir hareket yolu mobilya minderlerini kullanır, oyun alanı uygulaması değil. Çocuk resimli adımları tekrarlar, sonra yerde yapar.",
+      "parentNote": "Sert kenarları kaldırın. Kanepeden karoya atlama yok. Yakında bir yetişkin yeter.",
+      "realWorld": "Esneme yolu resimleri provadır. Görev, gerçek bir bedeni güvenli bir yoldan geçirmektir."
+    },
+    "shadow-shapes": {
+      "why": "Işık ve gölge gündelik bilimdir. Bir lamba ve bir kaşık, gece ve gündüz hakkında bir çizgi film daha öğretmekten fazlasını öğretir.",
+      "parentNote": "Lambayı bir yetişkin sağlam masaya koyar. Çocuğun sıcak ampulü hareket ettirmesine asla izin vermeyin. Nesneyi tahmin edin, sonra değişin.",
+      "realWorld": "Ekranda resim eşleştirmek yalnızca alıştırmadır. Görev duvardaki gerçek gölgedir."
+    }
+  }
+}

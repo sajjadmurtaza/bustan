@@ -3,6 +3,7 @@ import { ACTIVITIES } from "@/domains/activities/seed";
 import { DEFAULT_LOCALE, SUPPORTED_LOCALES } from "@/i18n/config";
 import { FAQS } from "./seo-copy";
 import {
+  OG_LOCALE,
   PUBLIC_RESTS,
   absoluteUrl,
   alternateUrls,
@@ -90,6 +91,14 @@ describe("hreflang and schema", () => {
     expect(alts.find((item) => item.locale === "en")?.href).toBe(
       `${siteUrl()}/en/parents`,
     );
+    expect(alts.map((item) => item.locale)).toEqual(
+      expect.arrayContaining(["ko", "zh", "ru", "es"]),
+    );
+    expect(Object.keys(OG_LOCALE).sort()).toEqual([...SUPPORTED_LOCALES].sort());
+    expect(seoFor("/ko").title).toMatch(/실제/);
+    expect(seoFor("/zh").title).toMatch(/真实/);
+    expect(seoFor("/ru").title).toMatch(/настоящ/i);
+    expect(seoFor("/es").title).toMatch(/Misiones|niños/i);
   });
 
   it("adds FAQ schema only on home", () => {

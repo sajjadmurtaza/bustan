@@ -1,0 +1,407 @@
+{
+  "auth": {
+    "title": "보호자용",
+    "localOnly": "이 로컬 데모는 가족 데이터를 이 기기에만 저장해요.",
+    "createAccount": "계정 만들기",
+    "logIn": "로그인",
+    "email": "Email",
+    "password": "비밀번호",
+    "passwordHint": "비밀번호 (6자 이상)",
+    "working": "처리 중…",
+    "exists": "이 기기에는 이미 보호자 계정이 있어요.",
+    "mismatch": "Email 또는 비밀번호가 맞지 않아요.",
+    "invalid": "올바른 Email과 6자 이상의 비밀번호를 써 주세요.",
+    "notFound": "이 기기에 보호자 계정이 없어요."
+  },
+  "onboarding": {
+    "title": "아이 프로필 만들기",
+    "subtitle": "좋은 미션을 고르는 데 필요한 것만 받아요.",
+    "nickname": "별명",
+    "age": "나이 (3–8)",
+    "interests": "관심사",
+    "typicalTime": "보통 시간",
+    "place": "장소",
+    "adultJoin": "어른이 손으로 하는 활동에 함께할 수 있어요",
+    "hijab": "아바타가 히잡을 써요",
+    "pin": "보호자 PIN (선택, 숫자 4자리)",
+    "createWorld": "모험 세상 만들기"
+  },
+  "nav": {
+    "home": "홈",
+    "now": "지금",
+    "library": "활동 모음",
+    "garden": "정원",
+    "settings": "설정",
+    "activeChild": "활동 중인 아이: {name}",
+    "activeChildLabel": "활동 중인 아이",
+    "familyMenu": "가족",
+    "help": "도움말",
+    "more": "더보기",
+    "menu": "보호자 메뉴",
+    "startChild": "아이 모드 시작",
+    "startChildNamed": "{name}의 Bustan 시작",
+    "backToChild": "아이 모드로 돌아가기",
+    "childAge": " · {age}세",
+    "switchChild": "아이 바꾸기"
+  },
+  "home": {
+    "eyebrow": "가족 동반자",
+    "week": "{name}의 한 주",
+    "calm": "지금 있는 곳. 그리고 오늘의 가족 하루.",
+    "giveUs": "할 거리를 주세요",
+    "loadingFamily": "가족 동반자를 불러오는 중…",
+    "why": "이 활동을 고른 이유",
+    "tryFirst": "{name}이(가) 먼저 해보게 하세요. 돕기 전에 어떻게 생각하는지 물어보세요.",
+    "materialsSafety": "준비물과 안전",
+    "startAdventure": "{name}의 모험 시작",
+    "growthMap": "성장 지도",
+    "notAGrade": "알아보기용이에요. 점수가 아니에요.",
+    "mapEmpty": "실제 생활에서 미션을 마치면 지도가 채워져요.",
+    "emerging": "떠오르는 관심",
+    "addChild": "아이 한 명 더 추가",
+    "browse": "활동 모음 둘러보기",
+    "adventure": "{name}의 모험",
+    "childSees": "아이가 보는 화면",
+    "rightNowLabel": "지금",
+    "nextLabel": "다음",
+    "statePicture": "그림을 보고 있어요.",
+    "stateAway": "화면을 떠나 진짜로 하고 있어요.",
+    "stateBack": "실제 활동에서 돌아왔어요.",
+    "nextPicture": "아이 모드를 열어 이어서 하게 하세요.",
+    "nextAway": "끝나면 Bustan으로 돌아와서 다녀왔어요!를 누르세요.",
+    "nextBack": "어땠는지 얼굴을 고른 뒤 정원을 볼 수 있어요.",
+    "keepGoing": "이 모험 이어가기"
+  },
+  "day": {
+    "today": "오늘",
+    "now": "지금",
+    "sometime": "언젠가",
+    "idea": "Bustan 아이디어",
+    "start": "모험 시작",
+    "inProgress": "모험이 진행 중",
+    "moment": "Bustan 순간",
+    "possible": "가능한 Bustan 순간",
+    "useIdea": "아이디어 쓰기",
+    "add": "가족 순간 더하기",
+    "addSomething": "무언가 더하기",
+    "addTitle": "무슨 일이야?",
+    "addTime": "즈음",
+    "addKind": "종류",
+    "save": "오늘에 더하기",
+    "cancel": "취소",
+    "prevDay": "이전 날",
+    "nextDay": "다음 날",
+    "noGuilt": "가족 하루의 맥락이에요. 아이디어는 지나쳐도 돼요. 늦은 것은 없어요.",
+    "kinds": {
+      "event": "가족 행사",
+      "responsibility": "집 안 일"
+    },
+    "items": {
+      "school": "학교",
+      "home": "집",
+      "homework": "숙제",
+      "swimming": "수영",
+      "dinner": "저녁",
+      "bedtime": "잠자리"
+    },
+    "why": {
+      "swimming": "수영이 다가와요. 챙기기 좋은 순간이에요.",
+      "dinner": "저녁이 다가와요. 돕기 좋은 순간이에요."
+    },
+    "moments": {
+      "swimming": {
+        "title": "수영 준비하기",
+        "child": "무엇이 필요할까?"
+      },
+      "dinner": {
+        "title": "상 차리기 돕기",
+        "child": "도와줄 수 있어?"
+      }
+    },
+    "sometimeItems": {
+      "grandma": "할머니께 카드 만들기",
+      "seeds": "씨앗 심기",
+      "tidy": "장난감 선반 정리"
+    }
+  },
+  "mission": {
+    "childSees": "아이 화면에 보이는 것",
+    "next": "다음",
+    "resume": "모험 이어가기",
+    "chooseElse": "다른 것 고르기",
+    "alreadyOpen": "{name}에게 이미 진행 중인 모험이 있어요.",
+    "none": "지금은 열린 모험이 없어요.",
+    "switchAsk": "새 모험을 시작할까요?",
+    "switchWarn": "{current}을(를) 닫고 {next}을(를) 시작해요.",
+    "switchKeep": "{current} 유지",
+    "switchStart": "새 모험 시작",
+    "state": {
+      "onPicture": "그림 활동 중",
+      "away": "진짜로 하는 중",
+      "reflect": "마무리할 준비"
+    },
+    "detail": {
+      "onPicture": "{name}은(는) 아직 짧은 화면 준비를 하고 있어요.",
+      "away": "{name}은(는) 화면을 떠나 활동을 해보고 있을 거예요.",
+      "reflect": "{name}이(가) 돌아와서 얼굴이나 그림을 고를 수 있어요."
+    },
+    "nextAction": {
+      "onPicture": "그림 활동을 마치게 두세요.",
+      "away": "돌아오면 다녀왔어요!를 누르세요.",
+      "reflect": "짧은 돌아보기를 마치고 정원이 바뀌는 것을 보세요."
+    }
+  },
+  "now": {
+    "title": "할 거리를 주세요",
+    "subtitle": "이 순간에 맞는 아이디어 하나. 목록이 아니에요.",
+    "happening": "무슨 일이야?",
+    "moment": {
+      "any": "특별한 일 없음",
+      "help": "집을 돕는 중",
+      "ready": "준비하는 중",
+      "outside": "바깥으로 나가는 중"
+    },
+    "time": "시간",
+    "where": "어디서",
+    "energy": "기운",
+    "parent": "보호자",
+    "materials": "준비물",
+    "calm": "차분",
+    "active": "활발",
+    "together": "함께",
+    "independent": "스스로",
+    "none": "없음",
+    "household": "기본 집 안 물건",
+    "rightNow": "지금 바로",
+    "start": "이 미션 시작"
+  },
+  "library": {
+    "title": "활동 둘러보기",
+    "search": "활동 검색",
+    "searchPlaceholder": "기술이나 제목 검색",
+    "category": "분류",
+    "place": "장소",
+    "allCategories": "모든 분류",
+    "allPlaces": "아무 장소",
+    "emptyTitle": "그 조건에 맞는 것이 없어요",
+    "emptyBody": "다른 장소를 고르거나, 검색을 지우거나, 모든 분류를 둘러보세요.",
+    "showAll": "모든 활동 보기",
+    "empty": "그 조건에 맞는 활동이 없어요."
+  },
+  "activity": {
+    "materials": "준비물",
+    "safety": "안전",
+    "steps": "순서",
+    "parentSupport": "보호자 도움",
+    "sources": "출처",
+    "startChild": "아이 모드에서 시작",
+    "draftHidden": "이 이슬람 안내는 승인되기 전까지 아이에게 보이지 않아요."
+  },
+  "garden": {
+    "title": "{name}의 정원",
+    "subtitle": "작은 걸음이 아름다운 것으로 자라요. 빠진 날에도 처음부터 돌아가지 않아요.",
+    "level": "단계 {level}",
+    "loading": "정원을 불러오는 중…",
+    "stage": {
+      "not_explored": "아직 탐험하지 않음",
+      "just_beginning": "이제 시작",
+      "growing": "자라는 중",
+      "practicing": "연습 중",
+      "confident": "자신 있음"
+    }
+  },
+  "settings": {
+    "title": "설정",
+    "subtitle": "언어, 소리, 조용한 PIN. 그게 다예요.",
+    "soundTitle": "소리",
+    "lookTitle": "모습",
+    "safetyTitle": "PIN과 알림",
+    "language": "가족 언어",
+    "languageHelp": "화면 전체가 바뀌어요. 아이 진행은 그대로예요.",
+    "reducedMotion": "움직임 줄이기",
+    "sound": "효과음",
+    "voice": "말로 하는 안내",
+    "voiceHelp": "가족 언어를 써요. 말을 끄거나 목소리가 없어도 미션은 진행돼요.",
+    "ambientSound": "부드러운 세상 소리",
+    "muteAll": "아이 소리 모두 끄기",
+    "unmuteAll": "아이 소리 다시 켜기",
+    "highContrast": "대비 높이기",
+    "largerText": "아이 글자 크게",
+    "screenTime": "부드러운 화면 시간 알림 (분, 선택)",
+    "pin": "숫자 4자리 PIN 설정 또는 바꾸기",
+    "savePin": "PIN 저장",
+    "logout": "이 기기 세션에서 나가기",
+    "childAudio": "아이 소리",
+    "hearSample": "예시 목소리 듣기",
+    "sampleLine": "시작하자!",
+    "speechRate": "목소리 속도",
+    "rateNormal": "보통",
+    "rateSlower": "더 느리게",
+    "soundHelp": "누르기와 성공을 위한 작은 소리예요.",
+    "ambientHelp": "새, 물, 고요한 환경 소리예요.",
+    "muteHelp": "아이 소리를 모두 꺼요."
+  },
+  "marketing": {
+    "forParents": "보호자용",
+    "childMode": "{name}의 모험 시작",
+    "eyebrow": "자라는 아이를 위한 살아있는 정원",
+    "headline": "호기심을 키워요. 실력을 키워요. Deen과 함께 자라요.",
+    "lead": "무슬림 아이들이 생각하고, 만들고, 탐험하고, 움직이고, 생활 기술을 익히고, 아름다운 성품을 키우도록 돕는 짧은 실제 미션이에요.",
+    "start": "오늘의 모험 시작",
+    "lessWatching": "가만히 보기보다, 진짜로 하기.",
+    "lessWatchingBody": "아이들은 끝없는 영상이 아니라 움직임, 대화, 만들기, 탐험, 돕기, 창작으로 배워요.",
+    "oneAdventure": "매일 작은 모험 하나",
+    "wholeChild": "아이 전체를 키워요",
+    "rooted": "이슬람 성품에 뿌리내려요",
+    "rootedBody": "감사, 인내, 친절, 책임, 청결, 정직, 배우기를 사랑하는 마음이 평범한 하루에 스며들어요. 겉치장으로 붙이지 않아요.",
+    "realLife": "실제 삶을 위해 만들었어요",
+    "realLifeBody": "화면은 약 5분, 그다음 실제 활동, 그다음 선택하는 돌아보기. 이 사이트는 아이를 세상으로 돌려보내요.",
+    "gardenGrows": "아이 정원이 함께 자라요",
+    "gardenGrowsBody": "작은 걸음이 아름다운 것으로 자라요. 빠진 날에도 진행이 처음부터 돌아가지 않아요.",
+    "startFamily": "가족 시작하기",
+    "parentSpace": "보호자 공간",
+    "howTitle": "Bustan이 움직이는 방법",
+    "howLead": "화면에서 5분. 그다음 실제 세상. 그다음 정원이 기억해요.",
+    "how": {
+      "see": "보기",
+      "try": "해보기",
+      "outside": "밖으로",
+      "back": "돌아오기",
+      "grow": "Bustan이 자라는 모습"
+    },
+    "howBody": {
+      "see": "친구가 짧은 그림 놀이를 보여 줘요. 긴 영상은 없어요.",
+      "try": "아이가 누르거나, 끌어다 놓거나, 동작을 따라 해요. 다음 한 걸음이 분명해요.",
+      "outside": "화면을 떠나 진짜 미션을 해요. 심기, 뛰기, 만들기, 돕기.",
+      "back": "돌아오면 어땠는지 말할 수 있어요. 선택은 자유, 강요는 없어요.",
+      "grow": "식물, 그림, 다리가 Bustan에 남아요. 빠진 날에도 처음부터 돌아가지 않아요."
+    },
+    "exampleTitle": "실제 활동",
+    "exampleJourney": "{title}: 짧은 그림 놀이, 집에서 진짜로 하기, 그리고 정원이 기억해요.",
+    "trustTitle": "가족을 위해 만들었어요",
+    "trust": {
+      "noAds": "광고 없음",
+      "noProfiles": "공개 프로필 없음",
+      "noStreaks": "연속 기록 압박 없음",
+      "parent": "보호자가 조절",
+      "realWorld": "실제 세상이 먼저"
+    }
+  },
+  "recommend": {
+    "likesCategory": "{name}은(는) {category}을(를) 좋아해요",
+    "fitsMinutes": "지금 {minutes}분 설정에 맞아요",
+    "fitsMoment": "{moment}에 맞아요",
+    "variety": "{name}은(는) 최근에 {category} 활동을 하지 않았어요",
+    "safeAge": "{age}세에 안전하게 맞아요",
+    "fallback": "{name}의 나이에 맞고 다음 걸음으로 안전해서 추천해요.",
+    "because": "추천 이유: {reasons}."
+  },
+  "insights": {
+    "frequentCategory": "{name}은(는) {category} 미션을 자주 고르어요.",
+    "frequentDrawings": "그림 돌아보기가 자주 나타나요.",
+    "moreIndependent": "{name}은(는) 조금 더 스스로 하는 미션을 할 준비가 되었을 수 있어요.",
+    "nature": "자연을 {count, plural, other {#번}} 탐험했어요.",
+    "build": "무언가를 {count, plural, other {#번}} 만들었어요.",
+    "move": "움직임 미션을 {count, plural, other {#개}} 마쳤어요.",
+    "deen": "가족을 돕거나 성품을 {count, plural, other {#번}} 연습했어요.",
+    "create": "무언가를 {count, plural, other {#번}} 만들었어요.",
+    "think": "풀거나 알아챈 일이 {count, plural, other {#번}} 있어요.",
+    "patience": "어려운 활동에서 참는 마음을 연습했어요.",
+    "opening": "이번 주는 아직 열리는 중이에요. 작은 미션 하나로 충분해요.",
+    "tryNext": "다음 주에는 {category} 미션을 하나 해볼 수 있어요."
+  },
+  "growth": {
+    "thinking": "생각하기",
+    "communication": "소통",
+    "practical": "생활 기술",
+    "creativity": "창의",
+    "curiosity": "호기심",
+    "physical": "신체 발달",
+    "character": "성품",
+    "social": "사회 기술",
+    "responsibility": "책임",
+    "deen": "Deen",
+    "quran": "Qur'an 연결",
+    "independence": "스스로"
+  },
+  "footer": {
+    "help": "도움말",
+    "helpAndQuestions": "도움말과 자주 묻는 질문",
+    "questions": "자주 묻는 질문",
+    "privacy": "개인정보",
+    "about": "소개"
+  },
+  "help": {
+    "title": "도움말과 자주 묻는 질문",
+    "lead": "보호자를 위한 짧은 답이에요. 아이는 홈, 다시 듣기, 보호자를 보고 이 페이지는 보지 않아요.",
+    "commonTitle": "자주 묻는 질문",
+    "categories": {
+      "getting-started": "시작하기",
+      "child-mode": "아이 모드",
+      "real-world": "실제 활동",
+      "parent-mode": "보호자 모드",
+      "garden": "정원과 진행",
+      "language": "언어",
+      "voice": "목소리와 소리",
+      "accessibility": "접근성",
+      "pin": "PIN과 보호자 잠금",
+      "islamic": "이슬람 내용",
+      "privacy": "개인정보",
+      "troubleshooting": "문제 해결"
+    },
+    "topics": {
+      "how-works": {
+        "q": "Bustan은 어떻게 움직이나요?",
+        "a": "짧은 디지털 놀이가 실제 미션을 시작해요. 아이는 화면을 떠났다가, 자라남을 축하하러 돌아올 수 있어요."
+      },
+      "why-leave": {
+        "q": "왜 Bustan은 아이를 화면에서 떠나게 하나요?",
+        "a": "Bustan은 짧은 디지털 활동으로 실제 미션을 시작해요. 화면을 떠나는 것은 방해가 아니라 제품의 일부예요."
+      },
+      "garden-grow": {
+        "q": "정원은 어떻게 자라나요?",
+        "a": "마친 실제 활동이 아이 Bustan에 보이는 기억으로 남아요. 콩이 식물이 되고, 그림이 나타나고, 다리가 남고, 꽃이 자라요."
+      },
+      "how-voice": {
+        "q": "목소리는 어떻게 되나요?",
+        "a": "아이 언어는 선택한 언어를 따라요. 안내는 다시 들을 수 있어요. 안내를 끌 수도 있어요. 아이는 소리 없이도 Bustan을 쓸 수 있어요."
+      },
+      "change-language": {
+        "q": "언어는 어떻게 바꾸나요?",
+        "a": "설정에서 가족 언어를 고르세요. 아이 모드는 기기 위치가 아니라 그 언어를 따라요."
+      },
+      "enter-parent": {
+        "q": "보호자 모드로 어떻게 들어가나요?",
+        "a": "아이 모드에서 보호자를 누른 뒤, PIN을 입력하거나 짧은 확인을 풀세요."
+      },
+      "start-child": {
+        "q": "아이 모드로 어떻게 돌아가나요?",
+        "a": "모든 보호자 페이지에서 [아이]의 Bustan 시작을 쓰세요. 브라우저 뒤로 가기는 필요 없어요."
+      },
+      "pin-lock": {
+        "q": "보호자 PIN은 무엇을 하나요?",
+        "a": "아이가 언어, 목소리, 가족 설정을 바꾸지 못하도록 보호자 모드를 문 뒤에 둬요."
+      },
+      "spoken-prompts": {
+        "q": "말로 하는 안내는 무엇인가요?",
+        "a": "Bustan이 짧은 안내를 읽어 줘요. 다시 듣기를 누르면 다시 들을 수 있어요. 말을 꺼도 미션은 진행돼요."
+      },
+      "mute-audio": {
+        "q": "아이 소리를 모두 어떻게 끄나요?",
+        "a": "설정에 모두 끄기가 있어요. 안내, 터치 소리, 세상 소리를 함께 꺼요."
+      },
+      "islamic-content": {
+        "q": "이슬람 내용은 어떻게 되나요?",
+        "a": "활동에 검토된 출처가 있을 수 있어요. 일반 목소리는 Qur'an을 낭송하지 않아요. 낭송이 있다면 허가받은 음원만 써요."
+      },
+      "privacy": {
+        "q": "가족 데이터는 어디에 있나요?",
+        "a": "이 데모는 가족 데이터를 이 기기에 둬요. 비공개 메모를 클라우드 음성 도구에 입력하지 마세요."
+      },
+      "stuck": {
+        "q": "화면이 멈춘 것 같아요. 무엇을 해볼까요?",
+        "a": "아이 모드에서 홈으로 가세요. 미션은 남아 있어요. 보호자 모드에서도 같은 메뉴를 쓰세요. 필요하면 도움말을 다시 여세요."
+      }
+    }
+  }
+}

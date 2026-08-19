@@ -14,6 +14,9 @@ export const VOICE_CANDIDATES: Record<SupportedLocale, readonly string[]> = {
   tr: ["tr-TR", "tr"],
   es: ["es-ES", "es-MX", "es"],
   id: ["id-ID", "id"],
+  ko: ["ko-KR", "ko"],
+  zh: ["zh-CN", "zh-Hans", "zh"],
+  ru: ["ru-RU", "ru"],
 };
 
 export type VoiceLike = {

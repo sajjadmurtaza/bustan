@@ -153,7 +153,7 @@ export default function AwayPage() {
                 </div>
               ))}
             </div>
-            <ol className="mt-5 space-y-3 text-left">
+            <ol className="mt-5 space-y-3 text-start">
               {steps.map((step, index) => (
                 <li key={step} className="flex items-start gap-3 text-lg font-semibold">
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#f4c95d]">

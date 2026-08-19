@@ -98,6 +98,19 @@ async function main() {
   }) as LocalStore;
 
   const growing = QA_PROFILES.C;
+  const parentHome: LocalStore = {
+    ...QA_PROFILES.H,
+    progress: {
+      ...QA_PROFILES.H.progress,
+      missions: {
+        child_qa_8: {
+          lastActiveMissionId: "think-count-spoons",
+          missionStatus: "away",
+          missionStartedAt: "2026-08-19T10:00:00.000Z",
+        },
+      },
+    },
+  };
   const little = QA_PROFILES.B;
   const beanDemo = QA_PROFILES.E;
   const beanAway = QA_PROFILES.F;
@@ -117,9 +130,13 @@ async function main() {
   await visit(null, DESKTOP, "/en/ramadan", "10-ramadan");
   await visit(null, DESKTOP, "/en/ramadan/activities", "11-ramadan-activities");
   await visit(null, DESKTOP, "/ar", "12-home-arabic-rtl");
+  await visit(null, DESKTOP, "/ko", "44-home-korean");
+  await visit(null, DESKTOP, "/zh", "45-home-mandarin");
+  await visit(null, DESKTOP, "/ru", "46-home-russian");
+  await visit(null, DESKTOP, "/es", "47-home-spanish");
 
   await visit(onboarding, DESKTOP, "/en/onboarding", "13-onboarding-child");
-  await visit(growing, DESKTOP, "/en/parents/home", "14-parent-home");
+  await visit(parentHome, DESKTOP, "/en/parents/home", "14-parent-home");
   await visit(growing, DESKTOP, "/en/parents/now", "15-parent-right-now");
   await visit(growing, DESKTOP, "/en/parents/activities", "16-parent-library");
   await visit(
@@ -130,6 +147,8 @@ async function main() {
   );
   await visit(growing, DESKTOP, "/en/parents/garden", "18-parent-garden");
   await visit(growing, DESKTOP, "/en/parents/settings", "19-parent-settings");
+  await visit(parentHome, DESKTOP, "/ko/parents/home", "48-parent-home-korean");
+  await visit(growing, DESKTOP, "/ko/parents/settings", "49-parent-settings-korean");
   await visit(growing, DESKTOP, "/en/parents/help", "20-parent-help");
 
   await visit(firstVisit, PHONE, "/en/child", "21-child-first-yes", undefined, false);
@@ -329,6 +348,49 @@ async function main() {
     },
     false,
   );
+
+  const drawerPlay = familyStore({
+    children: [{ id: "child_1", nickname: "Yusuf", age: 8, interests: ["build"] }],
+    mission: {
+      childId: "child_1",
+      activityId: "build-organize-drawer",
+      status: "digital_demo",
+    },
+  }) as LocalStore;
+
+  {
+    const context = await browser.newContext({
+      viewport: PHONE,
+      deviceScaleFactor: 1,
+      reducedMotion: "reduce",
+    });
+    await context.addInitScript(
+      ({ key, json }) => {
+        window.localStorage.setItem(key, json);
+      },
+      { key: KEY, json: JSON.stringify(quiet(drawerPlay)) },
+    );
+    const page = await context.newPage();
+    await page.goto(`${BASE}/en/child/mission/build-organize-drawer`, {
+      waitUntil: "networkidle",
+    });
+    await page.getByRole("button", { name: /shoes/i }).waitFor({ timeout: 8000 });
+    await hideChrome(page);
+    await page.waitForTimeout(400);
+    await page.screenshot({
+      path: join(OUT, "42-mission-path.jpg"),
+      type: "jpeg",
+      quality: 72,
+      clip: { x: 0, y: 0, width: PHONE.width, height: 240 },
+      animations: "disabled",
+    });
+    console.log("wrote", "42-mission-path");
+
+    await page.getByRole("button", { name: /shoes/i }).click();
+    await page.getByText(/now tap the bag/i).waitFor({ timeout: 5000 });
+    await shot(page, "43-play-life-choice", false);
+    await context.close();
+  }
 
   await browser.close();
 }

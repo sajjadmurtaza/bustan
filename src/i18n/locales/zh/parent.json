@@ -1,0 +1,407 @@
+{
+  "auth": {
+    "title": "给家长",
+    "localOnly": "这个本地演示只把家庭数据保存在这台设备上。",
+    "createAccount": "创建账户",
+    "logIn": "登录",
+    "email": "Email",
+    "password": "密码",
+    "passwordHint": "密码（至少6个字符）",
+    "working": "处理中…",
+    "exists": "这台设备上已有家长账户。",
+    "mismatch": "Email或密码不匹配。",
+    "invalid": "请使用有效的Email，密码至少6个字符。",
+    "notFound": "这台设备上没有找到家长账户。"
+  },
+  "onboarding": {
+    "title": "创建孩子档案",
+    "subtitle": "只需我们选择合适任务所需的信息。",
+    "nickname": "昵称",
+    "age": "年龄（3–8）",
+    "interests": "兴趣",
+    "typicalTime": "通常时长",
+    "place": "地点",
+    "adultJoin": "大人可以一起做动手活动",
+    "hijab": "头像戴头巾",
+    "pin": "家长 PIN（可选，4位数字）",
+    "createWorld": "创建冒险世界"
+  },
+  "nav": {
+    "home": "首页",
+    "now": "现在",
+    "library": "活动库",
+    "garden": "花园",
+    "settings": "设置",
+    "activeChild": "当前孩子：{name}",
+    "activeChildLabel": "当前孩子",
+    "familyMenu": "家庭",
+    "help": "帮助",
+    "more": "更多",
+    "menu": "家长菜单",
+    "startChild": "进入孩子模式",
+    "startChildNamed": "开始{name}的 Bustan",
+    "backToChild": "回到孩子模式",
+    "childAge": " · {age} 岁",
+    "switchChild": "切换孩子"
+  },
+  "home": {
+    "eyebrow": "家庭伙伴",
+    "week": "{name}的这一周",
+    "calm": "先看此刻。然后是今天的家庭日。",
+    "giveUs": "给我们找点事做",
+    "loadingFamily": "正在加载家庭伙伴…",
+    "why": "为什么选这个活动",
+    "tryFirst": "先让{name}试一试。帮忙前先问问他们怎么想。",
+    "materialsSafety": "材料和安全",
+    "startAdventure": "开始{name}的冒险",
+    "growthMap": "成长地图",
+    "notAGrade": "只是了解，不是评分。",
+    "mapEmpty": "完成真实任务后，地图会慢慢填满。",
+    "emerging": "正在出现的兴趣",
+    "addChild": "再添加一个孩子",
+    "browse": "浏览活动库",
+    "adventure": "{name}的冒险",
+    "childSees": "孩子看到",
+    "rightNowLabel": "现在",
+    "nextLabel": "下一步",
+    "statePicture": "正在看图画。",
+    "stateAway": "正在离开屏幕，真的去做。",
+    "stateBack": "从真实活动回来了。",
+    "nextPicture": "打开孩子模式，让他们继续。",
+    "nextAway": "做完后回到 Bustan，点「我回来了！」",
+    "nextBack": "他们可以点感觉如何，然后看花园。",
+    "keepGoing": "继续这次冒险"
+  },
+  "day": {
+    "today": "今天",
+    "now": "现在",
+    "sometime": "改天",
+    "idea": "Bustan点子",
+    "start": "开始冒险",
+    "inProgress": "冒险进行中",
+    "moment": "Bustan时刻",
+    "possible": "可能的 Bustan时刻",
+    "useIdea": "用这个点子",
+    "add": "添加家庭时刻",
+    "addSomething": "加一件事",
+    "addTitle": "此刻在做什么？",
+    "addTime": "大约",
+    "addKind": "类型",
+    "save": "加到今天",
+    "cancel": "取消",
+    "prevDay": "前一天",
+    "nextDay": "后一天",
+    "noGuilt": "这是家庭日的背景。点子可以忽略。没有迟到。",
+    "kinds": {
+      "event": "家庭安排",
+      "responsibility": "家里的事"
+    },
+    "items": {
+      "school": "学校",
+      "home": "家里",
+      "homework": "作业",
+      "swimming": "游泳",
+      "dinner": "晚饭",
+      "bedtime": "睡觉"
+    },
+    "why": {
+      "swimming": "快要游泳了。这是收拾的好时机。",
+      "dinner": "快要吃饭了。这是帮忙的好时机。"
+    },
+    "moments": {
+      "swimming": {
+        "title": "准备去游泳",
+        "child": "你需要带什么？"
+      },
+      "dinner": {
+        "title": "帮忙摆桌子",
+        "child": "你能帮忙吗？"
+      }
+    },
+    "sometimeItems": {
+      "grandma": "给奶奶做一张卡片",
+      "seeds": "把种子种下去",
+      "tidy": "整理玩具架"
+    }
+  },
+  "mission": {
+    "childSees": "孩子屏幕上",
+    "next": "下一步",
+    "resume": "继续冒险",
+    "chooseElse": "选别的",
+    "alreadyOpen": "{name}已经有一个进行中的冒险。",
+    "none": "现在没有打开的冒险。",
+    "switchAsk": "开始新的冒险？",
+    "switchWarn": "这会关闭{current}，开始{next}。",
+    "switchKeep": "留下{current}",
+    "switchStart": "开始新冒险",
+    "state": {
+      "onPicture": "在图画里",
+      "away": "正在真的去做",
+      "reflect": "可以收尾了"
+    },
+    "detail": {
+      "onPicture": "{name}还在做短短的屏幕热身。",
+      "away": "{name}应该离开屏幕，正在尝试活动。",
+      "reflect": "{name}回来了，可以选表情或画一张画。"
+    },
+    "nextAction": {
+      "onPicture": "让他们先做完图画活动。",
+      "away": "他们回来后，点「我回来了！」",
+      "reflect": "做完短短的回顾，看看花园的变化。"
+    }
+  },
+  "now": {
+    "title": "给我们找点事做",
+    "subtitle": "一个适合此刻的点子。不是清单。",
+    "happening": "此刻在做什么？",
+    "moment": {
+      "any": "没什么特别的",
+      "help": "在家帮忙",
+      "ready": "正在准备",
+      "outside": "要出门"
+    },
+    "time": "时间",
+    "where": "地点",
+    "energy": "精力",
+    "parent": "家长",
+    "materials": "材料",
+    "calm": "安静",
+    "active": "活泼",
+    "together": "一起",
+    "independent": "独立",
+    "none": "没有",
+    "household": "家里常用物品",
+    "rightNow": "现在",
+    "start": "开始这个任务"
+  },
+  "library": {
+    "title": "浏览活动",
+    "search": "搜索活动",
+    "searchPlaceholder": "搜索技能或标题",
+    "category": "类别",
+    "place": "地点",
+    "allCategories": "全部类别",
+    "allPlaces": "任何地点",
+    "emptyTitle": "没有符合这些筛选的结果",
+    "emptyBody": "换个地点、清空搜索，或浏览所有类别。",
+    "showAll": "显示全部活动",
+    "empty": "没有符合这些筛选的活动。"
+  },
+  "activity": {
+    "materials": "材料",
+    "safety": "安全",
+    "steps": "步骤",
+    "parentSupport": "家长支持",
+    "sources": "来源",
+    "startChild": "在孩子模式开始",
+    "draftHidden": "这条伊斯兰说明在通过审核前不会显示给孩子。"
+  },
+  "garden": {
+    "title": "{name}的花园",
+    "subtitle": "小小一步会开成美丽的样子。错过的日子也不会清零。",
+    "level": "等级 {level}",
+    "loading": "正在加载花园…",
+    "stage": {
+      "not_explored": "还没探索",
+      "just_beginning": "刚刚开始",
+      "growing": "正在成长",
+      "practicing": "正在练习",
+      "confident": "已经有信心"
+    }
+  },
+  "settings": {
+    "title": "设置",
+    "subtitle": "语言、声音，还有安静的 PIN。就这些。",
+    "soundTitle": "声音",
+    "lookTitle": "外观",
+    "safetyTitle": "PIN和提醒",
+    "language": "家庭语言",
+    "languageHelp": "这会改整个界面。孩子的进度不变。",
+    "reducedMotion": "减少动画",
+    "sound": "音效",
+    "voice": "语音提示",
+    "voiceHelp": "使用家庭语言。即使语音关闭或缺少声音，任务仍可进行。",
+    "ambientSound": "轻柔的世界声音",
+    "muteAll": "关闭全部孩子音频",
+    "unmuteAll": "重新打开孩子音频",
+    "highContrast": "更高对比度",
+    "largerText": "更大的孩子文字",
+    "screenTime": "轻柔的屏幕时间提醒（分钟，可选）",
+    "pin": "设置或更换4位 PIN",
+    "savePin": "保存 PIN",
+    "logout": "退出这台设备的登录",
+    "childAudio": "孩子音频",
+    "hearSample": "听一段示例声音",
+    "sampleLine": "我们开始吧！",
+    "speechRate": "语音速度",
+    "rateNormal": "正常",
+    "rateSlower": "慢一些",
+    "soundHelp": "点击和成功时的小声音。",
+    "ambientHelp": "鸟叫、流水和安静的环境声。",
+    "muteHelp": "关闭全部孩子音频。"
+  },
+  "marketing": {
+    "forParents": "给家长",
+    "childMode": "开始{name}的冒险",
+    "eyebrow": "一座陪伴孩子成长的活花园",
+    "headline": "越来越好奇，越来越能干，与 Deen 一起成长。",
+    "lead": "短短的真实任务，帮助穆斯林孩子思考、创造、探索、活动、学习实用技能，并培养美好品格。",
+    "start": "开始今天的冒险",
+    "lessWatching": "少一点被动观看。多一点真正去做。",
+    "lessWatchingBody": "孩子通过活动、交谈、搭建、探索、帮忙和创造来学习，而不是没完没了看视频。",
+    "oneAdventure": "每天一个小小冒险",
+    "wholeChild": "培养完整的孩子",
+    "rooted": "扎根于伊斯兰品格",
+    "rootedBody": "感恩、耐心、善良、责任、清洁、诚实和热爱学习，织进平常的日子，而不是贴上去的装饰。",
+    "realLife": "为真实生活而做",
+    "realLifeBody": "大约5分钟在线上，然后做一个真实活动，再可选地回顾一下。网站的目的是把孩子送回世界。",
+    "gardenGrows": "孩子的花园和他们一起长大",
+    "gardenGrowsBody": "小小一步会开成美丽的样子。错过的日子也不会清零进度。",
+    "startFamily": "开始你们的家庭",
+    "parentSpace": "家长空间",
+    "howTitle": "Bustan怎么用",
+    "howLead": "屏幕上五分钟。然后是真实世界。然后花园会记住。",
+    "how": {
+      "see": "看一看",
+      "try": "试一试",
+      "outside": "到外面去",
+      "back": "回来",
+      "grow": "看 Bustan长大"
+    },
+    "howBody": {
+      "see": "角色展示一个短短的图画游戏。没有长视频。",
+      "try": "孩子点击、拖动，或学一个动作。下一步很清楚。",
+      "outside": "他们离开屏幕，去做真实任务：种植、跳跃、搭建或帮忙。",
+      "back": "回来后，他们可以说说感觉如何。可选，从不施压。",
+      "grow": "一株植物、一幅画或一座桥会留在他们的 Bustan。错过的日子也不会清零。"
+    },
+    "exampleTitle": "一个真实活动",
+    "exampleJourney": "{title}：短短的图画游戏，然后在家做真的，然后花园会记住。",
+    "trustTitle": "为家庭而做",
+    "trust": {
+      "noAds": "没有广告",
+      "noProfiles": "没有公开主页",
+      "noStreaks": "没有连续打卡压力",
+      "parent": "家长掌控",
+      "realWorld": "真实世界优先"
+    }
+  },
+  "recommend": {
+    "likesCategory": "{name}喜欢{category}",
+    "fitsMinutes": "这适合你设定的 {minutes} 分钟",
+    "fitsMoment": "这适合{moment}",
+    "variety": "{name}最近还没做过{category}活动",
+    "safeAge": "这对 {age} 岁很合适",
+    "fallback": "推荐给{name}，因为适合这个年龄，也是稳妥的下一步。",
+    "because": "推荐理由：{reasons}。"
+  },
+  "insights": {
+    "frequentCategory": "{name}经常选择{category}任务。",
+    "frequentDrawings": "画画回顾经常出现。",
+    "moreIndependent": "{name}也许可以试试更独立一点的任务。",
+    "nature": "在自然中探索了 {count, plural, other {# 次}}。",
+    "build": "搭建了东西 {count, plural, other {# 次}}。",
+    "move": "完成了 {count, plural, other {# 个活动任务}}。",
+    "deen": "帮了家人或练习品格 {count, plural, other {# 次}}。",
+    "create": "创造了东西 {count, plural, other {# 次}}。",
+    "think": "解决或发现了东西 {count, plural, other {# 次}}。",
+    "patience": "在有挑战的活动里练习了耐心。",
+    "opening": "这一周还在开始。一个小小任务就够了。",
+    "tryNext": "下周，可以试试一个{category}任务。"
+  },
+  "growth": {
+    "thinking": "思考",
+    "communication": "交流",
+    "practical": "实用技能",
+    "creativity": "创造力",
+    "curiosity": "好奇心",
+    "physical": "身体发展",
+    "character": "品格",
+    "social": "社交能力",
+    "responsibility": "责任",
+    "deen": "Deen",
+    "quran": "Qur'an联结",
+    "independence": "独立"
+  },
+  "footer": {
+    "help": "帮助",
+    "helpAndQuestions": "帮助与常见问题",
+    "questions": "常见问题",
+    "privacy": "隐私",
+    "about": "关于"
+  },
+  "help": {
+    "title": "帮助与常见问题",
+    "lead": "给家长的简短回答。孩子看到的是首页、再听一遍和家长，不是这一页。",
+    "commonTitle": "常见问题",
+    "categories": {
+      "getting-started": "开始使用",
+      "child-mode": "孩子模式",
+      "real-world": "真实世界活动",
+      "parent-mode": "家长模式",
+      "garden": "花园与进度",
+      "language": "语言",
+      "voice": "语音与声音",
+      "accessibility": "无障碍",
+      "pin": "PIN与家长锁",
+      "islamic": "伊斯兰内容",
+      "privacy": "隐私",
+      "troubleshooting": "遇到问题"
+    },
+    "topics": {
+      "how-works": {
+        "q": "Bustan怎么用？",
+        "a": "一段短短的数字游戏开启真实任务。孩子离开屏幕，之后可以回来庆祝成长。"
+      },
+      "why-leave": {
+        "q": "为什么 Bustan要让孩子离开屏幕？",
+        "a": "Bustan用短短的数字活动开启真实任务。离开屏幕是产品的一部分，不是打断。"
+      },
+      "garden-grow": {
+        "q": "花园怎么长大？",
+        "a": "完成的真实活动会在孩子的 Bustan留下看得见的记忆：豆子变成植物，画出现了，桥留下来，花也开了。"
+      },
+      "how-voice": {
+        "q": "语音怎么工作？",
+        "a": "孩子的语言来自你的选择。旁白可以重听。你可以关掉旁白。没有声音也能使用 Bustan。"
+      },
+      "change-language": {
+        "q": "怎么更换语言？",
+        "a": "打开设置，选择家庭语言。孩子模式跟随这个语言，不跟随设备所在地。"
+      },
+      "enter-parent": {
+        "q": "怎么进入家长模式？",
+        "a": "在孩子模式点家长，然后输入 PIN 或完成短短的确认。"
+      },
+      "start-child": {
+        "q": "怎么回到孩子模式？",
+        "a": "在每个家长页面使用「开始[孩子]的 Bustan」。不需要用浏览器的返回按钮。"
+      },
+      "pin-lock": {
+        "q": "家长 PIN有什么用？",
+        "a": "它把家长模式关在门外，这样孩子不能改语言、语音或家庭设置。"
+      },
+      "spoken-prompts": {
+        "q": "什么是语音提示？",
+        "a": "Bustan会大声读出短短的说明。点再听一遍即可重听。即使语音关闭，任务仍可进行。"
+      },
+      "mute-audio": {
+        "q": "怎么关闭全部孩子音频？",
+        "a": "设置里有全部关闭。它会一起关掉旁白、点击声和世界声音。"
+      },
+      "islamic-content": {
+        "q": "伊斯兰内容怎么工作？",
+        "a": "活动可能包含已审核的来源。普通语音从不诵读 Qur'an。若有诵读，只使用已授权的音频。"
+      },
+      "privacy": {
+        "q": "我们的家庭数据在哪里？",
+        "a": "这个演示把家庭数据保存在这台设备上。不要把私密备注输入云端语音工具。"
+      },
+      "stuck": {
+        "q": "屏幕好像卡住了。该试试什么？",
+        "a": "从孩子模式回首页。任务还在。在家长模式用同一个菜单。需要的话再打开帮助。"
+      }
+    }
+  }
+}

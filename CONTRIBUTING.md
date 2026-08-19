@@ -21,6 +21,10 @@ Use a short branch name: `feat/garden-levels`, `fix/mission-resume`.
 - Child Mode must stay touch-friendly and reduced-motion safe.
 - Do not invent Qur’an or hadith text.
 - Do not add streaks, loot, or child rankings.
+- User-facing copy (including `aria-label`) goes in locale files. Run `npm run validate:i18n`.
+- Compose `ChildPrimaryAction`, `ParentButton`, existing shells, and `missionService`. Do not invent a second mission card, CTA, or state machine.
+- Picture Play: new data + an existing `digitalDemo.kind`. New kinds are reusable plays, not new pages.
+- Dates and times: `formatDayTime` or `toLocaleDateString(locale)`. Never hand-built `"3:48 pm"`.
 
 ## Pull request checklist
 

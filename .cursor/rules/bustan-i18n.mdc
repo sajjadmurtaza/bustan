@@ -1,0 +1,16 @@
+---
+description: Bustan localization, RTL, and locale-aware time
+alwaysApply: true
+---
+
+# Localization
+
+No user-facing string in TS/TSX, including `aria-label`, alt, errors, and empty states.
+
+- Keys in every locale file. `npm run validate:i18n` must stay green.
+- Interpolate (`{name}`). Do not concatenate translated fragments.
+- Plurals via next-intl, not `count === 1`.
+- Dates/times via `formatDayTime(minute, locale)` or `toLocaleDateString(locale)`. Never `"3:48 pm"` by hand.
+- Logical CSS (`start`/`end`/`ms`/`me`). Flip only directional icons.
+- Child UI must not silently show English inside another locale.
+- New mission: catalog + `child.json` / `activities.json` keys in every locale. Do not hard-code titles in pages.

@@ -47,7 +47,7 @@
   "home": {
     "eyebrow": "Family companion",
     "week": "{name}'s week",
-    "calm": "Where you are now. Then, if needed, one suggestion.",
+    "calm": "Where you are now. Then today's family day.",
     "giveUs": "Give us something to do",
     "loadingFamily": "Loading your family companion…",
     "why": "Why this activity",
@@ -71,6 +71,58 @@
     "nextAway": "When they're finished, return to Bustan and tap I'm Back!",
     "nextBack": "They can tap how it felt, then see the garden.",
     "keepGoing": "Continue this adventure"
+  },
+  "day": {
+    "today": "Today",
+    "now": "Now",
+    "sometime": "Sometime",
+    "idea": "Bustan idea",
+    "start": "Start adventure",
+    "inProgress": "Adventure in progress",
+    "moment": "Bustan moment",
+    "possible": "Possible Bustan moment",
+    "useIdea": "Use idea",
+    "add": "Add a family moment",
+    "addSomething": "Add something",
+    "addTitle": "What's happening?",
+    "addTime": "Around",
+    "addKind": "Kind",
+    "save": "Add to today",
+    "cancel": "Cancel",
+    "prevDay": "Previous day",
+    "nextDay": "Next day",
+    "noGuilt": "Context for the family day. Ignore any idea. Nothing is late.",
+    "kinds": {
+      "event": "Family event",
+      "responsibility": "Around the house"
+    },
+    "items": {
+      "school": "School",
+      "home": "Home",
+      "homework": "Homework",
+      "swimming": "Swimming",
+      "dinner": "Dinner",
+      "bedtime": "Bedtime"
+    },
+    "why": {
+      "swimming": "Swimming is coming up. A good moment to pack.",
+      "dinner": "Dinner is coming. A good moment to help."
+    },
+    "moments": {
+      "swimming": {
+        "title": "Prepare for swimming",
+        "child": "What will you need?"
+      },
+      "dinner": {
+        "title": "Help set the table",
+        "child": "Can you help?"
+      }
+    },
+    "sometimeItems": {
+      "grandma": "Make Grandma a card",
+      "seeds": "Plant the seeds",
+      "tidy": "Tidy the toy shelf"
+    }
   },
   "mission": {
     "childSees": "On your child's screen",

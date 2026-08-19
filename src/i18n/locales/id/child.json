@@ -19,7 +19,16 @@
     "explore": "Jelajah",
     "myGarden": "Kebunku",
     "keepGrowing": "Terus tumbuh!",
-    "keepGoing": "Lanjut!"
+    "keepGoing": "Lanjut!",
+    "later": "Nanti",
+    "laterItems": {
+      "school": "Sekolah",
+      "homework": "Pekerjaan rumah",
+      "swimming": "Renang",
+      "dinner": "Makan malam",
+      "bedtime": "Tidur",
+      "home": "Rumah"
+    }
   },
   "world": {
     "tapPlace": "Masuk",
@@ -266,5 +275,63 @@
     "pathNow": "Sekarang",
     "pathDone": "Selesai",
     "pathNext": "Berikut"
+  },
+  "lifePlay": {
+    "haveAnotherLook": "Lihat lagi.",
+    "getGrownUp": "Panggil orang dewasa.",
+    "youFoundIt": "Kamu menemukannya!",
+    "nowThis": "Sekarang {item}!",
+    "nowCheck": "Sekarang cek yang sungguhan!",
+    "prompts": {
+      "spillHelp": "Ups! Apa yang bisa membantu?",
+      "tableNeed": "Meja butuh apa?",
+      "leaveFirst": "Apa yang kita lakukan dulu?",
+      "lookClosely": "Hmm… lihat baik-baik.",
+      "whatMightHelp": "Apa yang mungkin membantu?",
+      "howFeel": "Menurutmu dia merasa bagaimana?",
+      "whatCouldWeDo": "Apa yang bisa kita lakukan?",
+      "snackNeed": "Apa yang kita bawa untuk camilan?",
+      "roadFirst": "Ada jalan. Apa dulu?",
+      "sportsNeed": "Nanti sepak bola. Apa yang kita butuhkan?",
+      "moneyBoth": "Bisakah kita beli buku DAN camilan?",
+      "addressAsk": "Sebuah game minta alamat rumah. Apa yang harus dilakukan?",
+      "noorCheck": "Noor bilang pinguin tinggal di gurun. Selalu benar?"
+    },
+    "options": {
+      "towel": "Handuk",
+      "teddy": "Boneka beruang",
+      "crayon": "Krayon",
+      "plate": "Piring",
+      "cup": "Gelas",
+      "napkin": "Tisu makan",
+      "hammer": "Palu",
+      "shoes": "Sepatu",
+      "bag": "Tas",
+      "door": "Pergi",
+      "plant": "Tanaman",
+      "water": "Air",
+      "sad": "Sedih",
+      "okay": "Biasa",
+      "glad": "Senang",
+      "share": "Berbagi",
+      "take": "Ambil lagi",
+      "wait": "Menunggu",
+      "look": "Lihat dulu",
+      "run": "Lari menyeberang",
+      "phone": "Ponsel",
+      "ball": "Bola",
+      "sportsShoes": "Sepatu",
+      "bottle": "Air",
+      "sofa": "Kursi panjang",
+      "both": "Buku dan camilan",
+      "toyAndBook": "Mainan dan buku",
+      "grownUp": "Beri tahu orang dewasa",
+      "typeStreet": "Ketik jalan",
+      "video": "Buat video",
+      "check": "Ayo cek",
+      "believe": "Selalu benar",
+      "ignore": "Jangan pikir",
+      "apple": "Apel"
+    }
   }
 }

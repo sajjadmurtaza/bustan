@@ -8,17 +8,20 @@ Bustan is localized from the first screen. Language is presentation: mission sta
 | ---- | ----------------- | ---------------- | --------- |
 | `en` | English (default) | English          | LTR       |
 | `ar` | Arabic            | العربية          | RTL       |
-| `ur` | Urdu              | اردو             | RTL       |
-| `ja` | Japanese          | 日本語           | LTR       |
-| `de` | German            | Deutsch          | LTR       |
-| `fr` | French            | Français         | LTR       |
-| `hi` | Hindi             | हिन्दी           | LTR       |
 | `bn` | Bengali           | বাংলা            | LTR       |
-| `tr` | Turkish           | Türkçe           | LTR       |
-| `es` | Spanish           | Español          | LTR       |
+| `fr` | French            | Français         | LTR       |
+| `de` | German            | Deutsch          | LTR       |
+| `hi` | Hindi             | हिन्दी           | LTR       |
 | `id` | Indonesian        | Bahasa Indonesia | LTR       |
+| `ja` | Japanese          | 日本語           | LTR       |
+| `ko` | Korean            | 한국어           | LTR       |
+| `zh` | Mandarin Chinese  | 中文             | LTR       |
+| `ru` | Russian           | Русский          | LTR       |
+| `es` | Spanish           | Español          | LTR       |
+| `tr` | Turkish           | Türkçe           | LTR       |
+| `ur` | Urdu              | اردو             | RTL       |
 
-Single source of truth: `src/i18n/config.ts`.
+Single source of truth: `src/i18n/config.ts`. The language dropdown uses `LANGUAGE_MENU_LOCALES` (English first, then A–Z by English name).
 
 ## Stack
 
@@ -48,7 +51,7 @@ UI never hardcodes user-facing copy. Activity IDs stay English (`nature-grow-bea
 
 ## RTL
 
-`html[dir=rtl]` is set for `ar` and `ur`. Layout uses logical CSS (`ps`/`pe`/`ms`/`me`). The illustrated world is not mirrored. Directional icons should flip; play/check marks should not.
+`html[dir=rtl]` is set for `ar` and `ur`. Mandarin pages use `lang="zh-Hans"` on `/zh`. Layout uses logical CSS (`ps`/`pe`/`ms`/`me`). The illustrated world is not mirrored. Directional icons should flip; play/check marks should not.
 
 ## Islamic content
 

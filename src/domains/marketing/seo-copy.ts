@@ -15,6 +15,9 @@ export const FAQ_HEADING: Record<SupportedLocale, string> = {
   tr: "Sık sorulanlar",
   es: "Preguntas frecuentes",
   id: "Pertanyaan umum",
+  ko: "자주 묻는 질문",
+  zh: "常见问题",
+  ru: "Частые вопросы",
 };
 
 export const HOME_COPY: Record<SupportedLocale, SeoCopy> = {
@@ -72,6 +75,21 @@ export const HOME_COPY: Record<SupportedLocale, SeoCopy> = {
     title: "Bustan | Misi nyata untuk anak Muslim",
     description:
       "Taman hidup untuk keluarga Muslim. Permainan bergambar singkat, lalu kegiatan nyata di rumah. Tanpa iklan, streak, atau profil publik. Data tetap di perangkat ini.",
+  },
+  ko: {
+    title: "Bustan | 무슬림 아이를 위한 실제 활동",
+    description:
+      "무슬림 가정을 위한 살아 있는 정원. 짧은 그림 놀이 다음, 집에서 진짜 활동. 광고·연속 기록·공개 프로필 없음. 데이터는 이 기기에 남습니다.",
+  },
+  zh: {
+    title: "Bustan：给穆斯林孩子的真实世界活动",
+    description:
+      "穆斯林家庭的一座活花园。先做短图画游戏，再到家里做真事。无广告、无连续打卡、无公开主页。数据留在这台设备上。",
+  },
+  ru: {
+    title: "Bustan: настоящие занятия для мусульманских детей",
+    description:
+      "Живой сад для мусульманских семей. Короткая картинка, затем настоящее дело дома. Без рекламы, серий и открытых профилей. Данные остаются на этом устройстве.",
   },
 };
 
@@ -131,6 +149,21 @@ export const PARENTS_COPY: Record<SupportedLocale, SeoCopy> = {
     description:
       "Buat ruang orang tua lokal di perangkat ini. Pilih misi, atur PIN yang tenang, dan jaga permainan anak tetap di luar internet publik.",
   },
+  ko: {
+    title: "보호자 | Bustan 가족 동반자",
+    description:
+      "이 기기에 로컬 보호자 공간을 만드세요. 미션을 고르고, 조용한 PIN을 두고, 아이 놀이를 공개 인터넷에서 지키세요.",
+  },
+  zh: {
+    title: "给家长 | Bustan 家庭伙伴",
+    description:
+      "在这台设备上建立本地家长空间。选择任务、设置安静的 PIN，让孩子的玩耍远离公开互联网。",
+  },
+  ru: {
+    title: "Для родителей | Семейный спутник Bustan",
+    description:
+      "Создайте локальное родительское пространство на этом устройстве. Выберите миссии, поставьте тихий PIN и держите игру ребёнка вне общего интернета.",
+  },
 };
 
 export const LIBRARY_COPY: Record<SupportedLocale, SeoCopy> = {
@@ -189,6 +222,21 @@ export const LIBRARY_COPY: Record<SupportedLocale, SeoCopy> = {
     description:
       "Misi dalam dan luar ruangan untuk usia 3–8: berpikir, membangun, alam, bergerak, berkarya, dan akhlak. Catatan keselamatan ada di setiap kegiatan.",
   },
+  ko: {
+    title: "활동 도서관 | Bustan 실제 미션",
+    description:
+      "3–8세 실내·야외 미션: 생각, 만들기, 자연, 몸, 창작, 성품. 안전 안내는 모든 활동에 함께합니다.",
+  },
+  zh: {
+    title: "活动库 | Bustan 真实任务",
+    description:
+      "浏览 3–8 岁的室内外任务：思考、搭建、自然、运动、创作与品格。每项活动都带安全说明。",
+  },
+  ru: {
+    title: "Библиотека занятий | Миссии Bustan",
+    description:
+      "Домашние и уличные миссии для 3–8 лет: думать, строить, природа, движение, творчество и характер. Заметки по безопасности при каждом занятии.",
+  },
 };
 
 export const NOT_FOUND_COPY: Record<SupportedLocale, SeoCopy> = {
@@ -238,6 +286,18 @@ export const NOT_FOUND_COPY: Record<SupportedLocale, SeoCopy> = {
     title: "Halaman tidak ditemukan | Bustan",
     description: "Alamat ini tidak ada. Kembali ke beranda atau perpustakaan kegiatan.",
   },
+  ko: {
+    title: "페이지를 찾을 수 없음 | Bustan",
+    description: "이 주소는 없습니다. 홈이나 활동 도서관으로 가세요.",
+  },
+  zh: {
+    title: "找不到页面 | Bustan",
+    description: "这个地址不存在。回到首页或打开活动库。",
+  },
+  ru: {
+    title: "Страница не найдена | Bustan",
+    description: "Этого адреса нет. Вернитесь домой или в библиотеку занятий.",
+  },
 };
 
 export const FAQS: Record<SupportedLocale, SeoFaq[]> = {
@@ -252,7 +312,7 @@ export const FAQS: Record<SupportedLocale, SeoFaq[]> = {
     },
     {
       q: "Which languages are available?",
-      a: "English, Arabic, Urdu, Japanese, German, French, Hindi, Bengali, Turkish, Spanish, and Indonesian. The language is part of the URL, such as /en or /ar.",
+      a: "English, Arabic, Urdu, Japanese, German, French, Hindi, Bengali, Turkish, Spanish, Indonesian, Korean, Mandarin Chinese, and Russian. The language is part of the URL, such as /en or /ko.",
     },
     {
       q: "Does Bustan keep children on the screen?",
@@ -274,7 +334,7 @@ export const FAQS: Record<SupportedLocale, SeoFaq[]> = {
     },
     {
       q: "ما اللغات المتوفرة؟",
-      a: "الإنجليزية والعربية والأردية واليابانية والألمانية والفرنسية والهندية والبنغالية والتركية والإسبانية والإندونيسية. اللغة جزء من الرابط مثل /en أو /ar.",
+      a: "الإنجليزية والعربية والأردية واليابانية والألمانية والفرنسية والهندية والبنغالية والتركية والإسبانية والإندونيسية والكورية والصينية المندرينية والروسية. اللغة جزء من الرابط مثل /en أو /ko.",
     },
     {
       q: "هل يُبقي بستان الأطفال على الشاشة؟",
@@ -296,7 +356,7 @@ export const FAQS: Record<SupportedLocale, SeoFaq[]> = {
     },
     {
       q: "کون سی زبانیں ہیں؟",
-      a: "انگریزی، عربی، اردو، جاپانی، جرمن، فرانسیسی، ہندی، بنگالی، ترکی، ہسپانوی، انڈونیشیائی۔ زبان URL میں ہے جیسے /en یا /ar۔",
+      a: "انگریزی، عربی، اردو، جاپانی، جرمن، فرانسیسی، ہندی، بنگالی، ترکی، ہسپانوی، انڈونیشیائی، کوریائی، مینڈارن چینی، روسی۔ زبان URL میں ہے جیسے /en یا /ko۔",
     },
     {
       q: "کیا بستان بچوں کو اسکرین پر رکھتا ہے؟",
@@ -318,7 +378,7 @@ export const FAQS: Record<SupportedLocale, SeoFaq[]> = {
     },
     {
       q: "どの言語が使えますか？",
-      a: "英語、アラビア語、ウルドゥー語、日本語、ドイツ語、フランス語、ヒンディー語、ベンガル語、トルコ語、スペイン語、インドネシア語です。言語は /en や /ar のようにURLの一部です。",
+      a: "英語、アラビア語、ウルドゥー語、日本語、ドイツ語、フランス語、ヒンディー語、ベンガル語、トルコ語、スペイン語、インドネシア語、韓国語、中国語（普通話）、ロシア語です。言語は /en や /ko のようにURLの一部です。",
     },
     {
       q: "子どもを画面に留めますか？",
@@ -340,7 +400,7 @@ export const FAQS: Record<SupportedLocale, SeoFaq[]> = {
     },
     {
       q: "Welche Sprachen gibt es?",
-      a: "Englisch, Arabisch, Urdu, Japanisch, Deutsch, Französisch, Hindi, Bengalisch, Türkisch, Spanisch und Indonesisch. Die Sprache steht in der URL, etwa /en oder /de.",
+      a: "Englisch, Arabisch, Urdu, Japanisch, Deutsch, Französisch, Hindi, Bengalisch, Türkisch, Spanisch, Indonesisch, Koreanisch, Hochchinesisch und Russisch. Die Sprache steht in der URL, etwa /en oder /ko.",
     },
     {
       q: "Hält Bustan Kinder am Bildschirm?",
@@ -362,7 +422,7 @@ export const FAQS: Record<SupportedLocale, SeoFaq[]> = {
     },
     {
       q: "Quelles langues sont disponibles ?",
-      a: "Anglais, arabe, ourdou, japonais, allemand, français, hindi, bengali, turc, espagnol et indonésien. La langue fait partie de l’URL, comme /en ou /fr.",
+      a: "Anglais, arabe, ourdou, japonais, allemand, français, hindi, bengali, turc, espagnol, indonésien, coréen, chinois mandarin et russe. La langue fait partie de l’URL, comme /en ou /ko.",
     },
     {
       q: "Bustan garde-t-il les enfants devant l’écran ?",
@@ -384,7 +444,7 @@ export const FAQS: Record<SupportedLocale, SeoFaq[]> = {
     },
     {
       q: "कौन सी भाषाएँ हैं?",
-      a: "अंग्रेज़ी, अरबी, उर्दू, जापानी, जर्मन, फ़्रेंच, हिन्दी, बांग्ला, तुर्की, स्पेनिश और इंडोनेशियाई। भाषा URL में है, जैसे /en या /hi।",
+      a: "अंग्रेज़ी, अरबी, उर्दू, जापानी, जर्मन, फ़्रेंच, हिन्दी, बांग्ला, तुर्की, स्पेनिश, इंडोनेशियाई, कोरियाई, मंदारिन चीनी और रूसी। भाषा URL में है, जैसे /en या /ko।",
     },
     {
       q: "क्या बुस्तान बच्चों को स्क्रीन पर रखता है?",
@@ -406,7 +466,7 @@ export const FAQS: Record<SupportedLocale, SeoFaq[]> = {
     },
     {
       q: "কোন ভাষা আছে?",
-      a: "ইংরেজি, আরবি, উর্দু, জাপানি, জার্মান, ফরাসি, হিন্দি, বাংলা, তুর্কি, স্প্যানিশ ও ইন্দোনেশীয়। ভাষা URL-এ থাকে, যেমন /en বা /bn।",
+      a: "ইংরেজি, আরবি, উর্দু, জাপানি, জার্মান, ফরাসি, হিন্দি, বাংলা, তুর্কি, স্প্যানিশ, ইন্দোনেশীয়, কোরীয়, ম্যান্ডারিন চীনা ও রুশ। ভাষা URL-এ থাকে, যেমন /en বা /ko।",
     },
     {
       q: "বুস্তান কি শিশুকে পর্দায় রাখে?",
@@ -428,7 +488,7 @@ export const FAQS: Record<SupportedLocale, SeoFaq[]> = {
     },
     {
       q: "Hangi diller var?",
-      a: "İngilizce, Arapça, Urduca, Japonca, Almanca, Fransızca, Hintçe, Bengalce, Türkçe, İspanyolca ve Endonezce. Dil URL’nin parçasıdır, örneğin /en veya /tr.",
+      a: "İngilizce, Arapça, Urduca, Japonca, Almanca, Fransızca, Hintçe, Bengalce, Türkçe, İspanyolca, Endonezce, Korece, Mandarin Çincesi ve Rusça. Dil URL’nin parçasıdır, örneğin /en veya /ko.",
     },
     {
       q: "Bustan çocukları ekranda tutar mı?",
@@ -450,7 +510,7 @@ export const FAQS: Record<SupportedLocale, SeoFaq[]> = {
     },
     {
       q: "¿Qué idiomas hay?",
-      a: "Inglés, árabe, urdu, japonés, alemán, francés, hindi, bengalí, turco, español e indonesio. El idioma forma parte de la URL, como /en o /es.",
+      a: "Inglés, árabe, urdu, japonés, alemán, francés, hindi, bengalí, turco, español, indonesio, coreano, chino mandarín y ruso. El idioma forma parte de la URL, como /en o /ko.",
     },
     {
       q: "¿Bustan retiene a los niños en la pantalla?",
@@ -472,7 +532,7 @@ export const FAQS: Record<SupportedLocale, SeoFaq[]> = {
     },
     {
       q: "Bahasa apa saja yang tersedia?",
-      a: "Inggris, Arab, Urdu, Jepang, Jerman, Prancis, Hindi, Bengali, Turki, Spanyol, dan Indonesia. Bahasa ada di URL, misalnya /en atau /id.",
+      a: "Inggris, Arab, Urdu, Jepang, Jerman, Prancis, Hindi, Bengali, Turki, Spanyol, Indonesia, Korea, Mandarin, dan Rusia. Bahasa ada di URL, misalnya /en atau /ko.",
     },
     {
       q: "Apakah Bustan menahan anak di layar?",
@@ -481,6 +541,72 @@ export const FAQS: Record<SupportedLocale, SeoFaq[]> = {
     {
       q: "Ada skor atau peringkat?",
       a: "Tidak. Hari yang terlewat tidak mereset taman. Orang tua melihat gambar tenang dari perbuatan nyata, bukan nilai.",
+    },
+  ],
+  ko: [
+    {
+      q: "Bustan이 무엇인가요?",
+      a: "Bustan은 무슬림 가정을 위한 이 기기 위의 정원입니다. 아이는 짧은 그림 놀이를 본 뒤, 진짜 활동을 위해 화면을 떠납니다. 정원은 끝낸 미션으로 자랍니다. 광고, 연속 기록, 공개 프로필이 없습니다.",
+    },
+    {
+      q: "온라인 계정이 필요한가요?",
+      a: "아니요. 보호자 공간은 이 기기에만 있습니다. 진행은 브라우저에 저장되며 Bustan 서버에는 없습니다.",
+    },
+    {
+      q: "어떤 언어가 있나요?",
+      a: "영어, 아랍어, 우르두어, 일본어, 독일어, 프랑스어, 힌디어, 벵골어, 터키어, 스페인어, 인도네시아어, 한국어, 중국어(보통화), 러시아어. 언어는 URL의 일부입니다. 예: /en 또는 /ko.",
+    },
+    {
+      q: "아이가 화면에 머물게 하나요?",
+      a: "아니요. 몇 분 뒤 아이를 세상으로 돌려보내는 제품입니다. 자리 비움 화면이 진짜 일을 요청합니다.",
+    },
+    {
+      q: "점수나 순위가 있나요?",
+      a: "없습니다. 빠진 날이 정원을 지우지 않습니다. 보호자는 성적이 아니라 실제 일의 고요한 그림을 봅니다.",
+    },
+  ],
+  zh: [
+    {
+      q: "Bustan 是什么？",
+      a: "Bustan 是穆斯林家庭留在这台设备上的花园。孩子先看一小段图画游戏，再离开屏幕去做真事。花园随完成的任务生长。没有广告、连续打卡或公开主页。",
+    },
+    {
+      q: "需要网上账号吗？",
+      a: "不需要。家长空间只在这台设备上。进度存在浏览器里，不在 Bustan 服务器上。",
+    },
+    {
+      q: "有哪些语言？",
+      a: "英语、阿拉伯语、乌尔都语、日语、德语、法语、印地语、孟加拉语、土耳其语、西班牙语、印尼语、韩语、普通话和俄语。语言在网址里，例如 /en 或 /zh。",
+    },
+    {
+      q: "Bustan 会把孩子留在屏幕前吗？",
+      a: "不会。几分钟后孩子应回到真实世界。离开屏幕会请他们去做真事。",
+    },
+    {
+      q: "有分数或排名吗？",
+      a: "没有。错过的日子不会清空花园。家长看到的是真实做事的平静画面，不是成绩。",
+    },
+  ],
+  ru: [
+    {
+      q: "Что такое Bustan?",
+      a: "Bustan — локальный сад для мусульманских семей. Ребёнок видит короткую картинку, затем уходит с экрана к настоящему делу. Сад растёт от выполненных миссий. Без рекламы, серий и открытых профилей.",
+    },
+    {
+      q: "Нужен ли аккаунт в интернете?",
+      a: "Нет. Родительское пространство живёт только на этом устройстве. Прогресс хранится в браузере, не на сервере Bustan.",
+    },
+    {
+      q: "Какие языки доступны?",
+      a: "Английский, арабский, урду, японский, немецкий, французский, хинди, бенгальский, турецкий, испанский, индонезийский, корейский, китайский путунхуа и русский. Язык — часть адреса, например /en или /ru.",
+    },
+    {
+      q: "Держит ли Bustan детей у экрана?",
+      a: "Нет. Через несколько минут ребёнок должен вернуться в мир. Экран ухода просит настоящее дело.",
+    },
+    {
+      q: "Есть ли оценки или рейтинг?",
+      a: "Нет. Пропущенные дни не обнуляют сад. Родители видят спокойную картину настоящего дела, не оценки.",
     },
   ],
 };

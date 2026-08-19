@@ -19,7 +19,16 @@
     "explore": "گھومو",
     "myGarden": "میرا باغ",
     "keepGrowing": "اگتے رہو!",
-    "keepGoing": "جاری رکھو!"
+    "keepGoing": "جاری رکھو!",
+    "later": "بعد میں",
+    "laterItems": {
+      "school": "سکول",
+      "homework": "ہوم ورک",
+      "swimming": "تیراکی",
+      "dinner": "کھانا",
+      "bedtime": "سونا",
+      "home": "گھر"
+    }
   },
   "world": {
     "tapPlace": "اندر جاؤ",
@@ -266,5 +275,63 @@
     "pathNow": "اب",
     "pathDone": "ہو گیا",
     "pathNext": "اگلا"
+  },
+  "lifePlay": {
+    "haveAnotherLook": "دوبارہ دیکھو.",
+    "getGrownUp": "کسی بڑے کو بلاؤ.",
+    "youFoundIt": "مل گیا!",
+    "nowThis": "اب {item}!",
+    "nowCheck": "اب حقیقت میں چیک کرو!",
+    "prompts": {
+      "spillHelp": "اوہ! کیا مدد کرے گا؟",
+      "tableNeed": "میز کو کیا چاہیے؟",
+      "leaveFirst": "پہلے کیا کریں؟",
+      "lookClosely": "ہمم… غور سے دیکھو.",
+      "whatMightHelp": "کیا مدد کر سکتا ہے؟",
+      "howFeel": "اس کا دل کیسا ہوگا؟",
+      "whatCouldWeDo": "ہم کیا کر سکتے ہیں؟",
+      "snackNeed": "ناشتے کے لیے کیا لیں؟",
+      "roadFirst": "آگے سڑک ہے. پہلے کیا؟",
+      "sportsNeed": "بعد میں فٹ بال. کیا چاہیے؟",
+      "moneyBoth": "کیا کتاب اور ناشتہ دونوں خرید سکتے ہیں؟",
+      "addressAsk": "ایک کھیل گھر کا پتہ پوچھتا ہے. کیا کرو گے؟",
+      "noorCheck": "نور نے کہا پینگوئن صحرا میں رہتے ہیں. کیا وہ ہمیشہ درست ہے؟"
+    },
+    "options": {
+      "towel": "تولیہ",
+      "teddy": "ٹیڈی",
+      "crayon": "رنگین پنسل",
+      "plate": "پلیٹ",
+      "cup": "کپ",
+      "napkin": "رومال",
+      "hammer": "ہتھوڑا",
+      "shoes": "جوتے",
+      "bag": "بیگ",
+      "door": "باہر جائیں",
+      "plant": "پودا",
+      "water": "پانی",
+      "sad": "اداس",
+      "okay": "عام",
+      "glad": "خوش",
+      "share": "بانٹنا",
+      "take": "اور لینا",
+      "wait": "انتظار",
+      "look": "پہلے دیکھو",
+      "run": "دوڑنا",
+      "phone": "فون",
+      "ball": "گیند",
+      "sportsShoes": "جوتے",
+      "bottle": "پانی",
+      "sofa": "صوفہ",
+      "both": "کتاب اور ناشتہ",
+      "toyAndBook": "کھلونا اور کتاب",
+      "grownUp": "بڑے کو بتاؤ",
+      "typeStreet": "سڑک لکھو",
+      "video": "ویڈیو بناؤ",
+      "check": "چیک کریں",
+      "believe": "ہمیشہ درست",
+      "ignore": "سوچنا نہیں",
+      "apple": "سیب"
+    }
   }
 }

@@ -1,0 +1,137 @@
+{
+  "brand": "Bustan",
+  "home": "首页",
+  "breadcrumb": "导航路径",
+  "parents": "家长",
+  "loading": "加载中…",
+  "tryAgain": "再试一次",
+  "continue": "继续",
+  "back": "返回",
+  "language": "语言",
+  "minutes": "{count, plural, other {# 分钟}}",
+  "minutesShort": "{count} 分钟",
+  "minutesPlus": "60 分钟以上",
+  "categories": {
+    "think": {
+      "label": "思考与解题",
+      "short": "思考",
+      "verb": "思考",
+      "place": "思考树屋",
+      "growth": "树屋变得更结实了。"
+    },
+    "build": {
+      "label": "动手制作",
+      "short": "制作",
+      "verb": "制作",
+      "place": "发明工坊",
+      "growth": "工坊里出现了新工具。"
+    },
+    "nature": {
+      "label": "探索造物",
+      "short": "成长",
+      "verb": "成长",
+      "place": "造物花园",
+      "growth": "鸟儿和植物来到花园。"
+    },
+    "move": {
+      "label": "活动与成长",
+      "short": "活动",
+      "verb": "活动",
+      "place": "冒险游乐场",
+      "growth": "小路和河流更丰富了。"
+    },
+    "create": {
+      "label": "创造与想象",
+      "short": "画画",
+      "verb": "画画",
+      "place": "想象工作室",
+      "growth": "工作室充满了色彩。"
+    },
+    "deen": {
+      "label": "Deen与品格",
+      "short": "帮助",
+      "verb": "帮助",
+      "place": "Deen花园",
+      "growth": "灯笼点亮了安静的花园。"
+    }
+  },
+  "characters": {
+    "noor": {
+      "name": "Noor",
+      "role": "探险家和思考向导"
+    },
+    "samir": {
+      "name": "Samir",
+      "role": "搭建和修理能手"
+    },
+    "lina": {
+      "name": "Lina",
+      "role": "自然探险家"
+    },
+    "hana": {
+      "name": "Hana",
+      "role": "画家和讲故事的人"
+    },
+    "zayd": {
+      "name": "Zayd",
+      "role": "爱运动的朋友"
+    },
+    "amina": {
+      "name": "Amina",
+      "role": "品格伙伴"
+    },
+    "misk": {
+      "name": "Misk",
+      "role": "小鸟朋友"
+    }
+  },
+  "involvement": {
+    "child-try": "孩子可以试试",
+    "better-together": "一起更好",
+    "supervision": "需要家长照看",
+    "family": "全家任务"
+  },
+  "location": {
+    "indoor": "室内",
+    "outdoor": "室外",
+    "either": "室内或室外",
+    "mostlyIndoor": "主要在室内",
+    "mostlyOutdoor": "主要在室外"
+  },
+  "world": {
+    "river": "河水涟漪",
+    "rock": "一块安静的石头",
+    "leaf": "一片叶子",
+    "cloud": "一朵飘过的云",
+    "treehouse": "思考树屋",
+    "deenLanterns": "Deen花园的灯笼",
+    "workshop": "发明工坊",
+    "creationGarden": "造物花园",
+    "creationGardenGrew": "造物花园，你的豆子正在长大",
+    "studio": "想象工作室",
+    "playground": "冒险游乐场",
+    "framedDrawing": "你的画，挂在工作室里",
+    "goIn": "进去",
+    "greeting": "Assalamu alaikum, {name}",
+    "flower": "一朵花",
+    "bird": "一只鸟",
+    "miskHop": "Misk跳到了新树枝上"
+  },
+  "errors": {
+    "genericTitle": "出了点问题",
+    "genericBody": "可以再试一次，或者回家。",
+    "notFoundTitle": "Misk飞错方向了！",
+    "notFoundBody": "我们回家吧。",
+    "childTrailTitle": "我们再试一次。",
+    "childTrailBody": "可以回家。",
+    "returnHome": "回到首页",
+    "goHome": "回家",
+    "tryAgain": "再试一次",
+    "missingChild": "开始这个任务前，需要先有一个孩子。",
+    "missingMission": "花园里没有这个任务。",
+    "missingAdventure": "花园里没有这个冒险。",
+    "missingPlace": "这个地方不属于这座花园。",
+    "missingReflect": "没有孩子和真实任务，就打不开回顾。",
+    "backToWorld": "回到世界"
+  }
+}

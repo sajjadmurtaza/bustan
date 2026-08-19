@@ -1,0 +1,8 @@
+{
+  "pinDigits": "PIN은 숫자 4자리여야 해요.",
+  "activityNotFound": "활동 {id}을(를) 찾지 못했어요.",
+  "invalidTransition": "미션을 {from}에서 {to}(으)로 옮길 수 없어요.",
+  "unapprovedIslamic": "아이 모드에는 승인된 이슬람 내용만 보여줄 수 있어요.",
+  "noSafeActivity": "이 아이의 나이와 안전 설정에 맞는 안전한 활동이 없어요.",
+  "useApp": "useApp은 AppProvider 안에서 써야 해요"
+}

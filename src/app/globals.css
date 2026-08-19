@@ -49,12 +49,16 @@ html[lang="ar"],
 html[lang="ur"],
 html[lang="ja"],
 html[lang="hi"],
-html[lang="bn"] {
+html[lang="bn"],
+html[lang="ko"],
+html[lang="zh-Hans"] {
   --font-sans: var(--font-script), var(--font-body);
   --font-display: var(--font-script), var(--font-display);
 }
 
-html[lang="ja"] {
+html[lang="ja"],
+html[lang="ko"],
+html[lang="zh-Hans"] {
   letter-spacing: 0;
   line-break: strict;
 }

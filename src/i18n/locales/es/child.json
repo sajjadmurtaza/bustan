@@ -19,7 +19,16 @@
     "explore": "Explorar",
     "myGarden": "Mi jardín",
     "keepGrowing": "¡Sigue creciendo!",
-    "keepGoing": "¡Sigue!"
+    "keepGoing": "¡Sigue!",
+    "later": "Luego",
+    "laterItems": {
+      "school": "Colegio",
+      "homework": "Deberes",
+      "swimming": "Natación",
+      "dinner": "Cena",
+      "bedtime": "Dormir",
+      "home": "Casa"
+    }
   },
   "world": {
     "tapPlace": "Entra",
@@ -266,5 +275,63 @@
     "pathNow": "Ahora",
     "pathDone": "Hecho",
     "pathNext": "Siguiente"
+  },
+  "lifePlay": {
+    "haveAnotherLook": "Mira otra vez.",
+    "getGrownUp": "Llama a un adulto.",
+    "youFoundIt": "¡Lo encontraste!",
+    "nowThis": "¡Ahora {item}!",
+    "nowCheck": "¡Ahora compruébalo de verdad!",
+    "prompts": {
+      "spillHelp": "¡Uy! ¿Qué puede ayudar?",
+      "tableNeed": "¿Qué necesita la mesa?",
+      "leaveFirst": "¿Qué hacemos primero?",
+      "lookClosely": "Hmm… mira bien.",
+      "whatMightHelp": "¿Qué podría ayudar?",
+      "howFeel": "¿Cómo crees que se siente?",
+      "whatCouldWeDo": "¿Qué podríamos hacer?",
+      "snackNeed": "¿Qué llevamos de merienda?",
+      "roadFirst": "Hay una calle. ¿Qué primero?",
+      "sportsNeed": "Luego fútbol. ¿Qué necesitamos?",
+      "moneyBoth": "¿Podemos comprar el libro Y la merienda?",
+      "addressAsk": "Un juego pide tu casa. ¿Qué haces?",
+      "noorCheck": "Noor dijo que los pingüinos viven en el desierto. ¿Siempre acierta?"
+    },
+    "options": {
+      "towel": "Toalla",
+      "teddy": "Osito",
+      "crayon": "Lápiz",
+      "plate": "Plato",
+      "cup": "Vaso",
+      "napkin": "Servilleta",
+      "hammer": "Martillo",
+      "shoes": "Zapatos",
+      "bag": "Bolsa",
+      "door": "Salir",
+      "plant": "Planta",
+      "water": "Agua",
+      "sad": "Triste",
+      "okay": "Normal",
+      "glad": "Contenta",
+      "share": "Compartir",
+      "take": "Tomar más",
+      "wait": "Esperar",
+      "look": "Mirar primero",
+      "run": "Correr",
+      "phone": "Móvil",
+      "ball": "Balón",
+      "sportsShoes": "Zapatos",
+      "bottle": "Agua",
+      "sofa": "Sofá",
+      "both": "Libro y merienda",
+      "toyAndBook": "Juguete y libro",
+      "grownUp": "Decir a un adulto",
+      "typeStreet": "Escribir la calle",
+      "video": "Hacer un vídeo",
+      "check": "Comprobemos",
+      "believe": "Siempre acierta",
+      "ignore": "No pensar",
+      "apple": "Manzana"
+    }
   }
 }

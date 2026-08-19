@@ -14,6 +14,9 @@ const LOCALES: SupportedLocale[] = [
   "tr",
   "es",
   "id",
+  "ko",
+  "zh",
+  "ru",
 ];
 
 function all(rows: Record<SupportedLocale, SeoCopy>): Record<SupportedLocale, SeoCopy> {
@@ -81,6 +84,21 @@ export const ABOUT_COPY = all({
     description:
       "Latihan bergambar singkat, lalu kegiatan nyata di rumah. Tanpa iklan, tanpa profil anak publik, tanpa video tanpa akhir.",
   },
+  ko: {
+    title: "Bustan 소개 | 화면에서 실제 놀이로",
+    description:
+      "짧은 그림 연습 다음, 집에서 진짜 활동. 광고 없음, 아이 공개 프로필 없음, 끝없는 영상 없음.",
+  },
+  zh: {
+    title: "关于 Bustan | 从屏幕到真实玩耍",
+    description:
+      "先做一小段图画练习，再到家里做同样的事。无广告、无儿童公开主页、无没完没了的视频。",
+  },
+  ru: {
+    title: "О Bustan | От экрана к настоящей игре",
+    description:
+      "Короткая картинка, затем то же дело дома. Без рекламы, без открытых детских профилей и бесконечного видео.",
+  },
 });
 
 export const CATALOG_COPY = all({
@@ -138,6 +156,20 @@ export const CATALOG_COPY = all({
     description:
       "Misi singkat dalam dan luar ruangan untuk usia 3–8. Setiap halaman punya keselamatan dan catatan orang tua.",
   },
+  ko: {
+    title: "아이들을 위한 실제 활동 | Bustan",
+    description:
+      "3–8세를 위한 짧은 실내·야외 미션. 각 페이지에 안전과 보호자 안내가 있습니다.",
+  },
+  zh: {
+    title: "给孩子的真实活动 | Bustan",
+    description: "3–8 岁的室内外短任务。每页都有安全和家长说明。",
+  },
+  ru: {
+    title: "Настоящие занятия для детей | Bustan",
+    description:
+      "Короткие домашние и уличные миссии для 3–8 лет. На каждой странице безопасность и заметки для родителей.",
+  },
 });
 
 const CATEGORY_EN: Record<PublicCategorySlug, SeoCopy> = {
@@ -194,6 +226,9 @@ export const CATEGORY_COPY: Record<
       tr: CATEGORY_EN[slug],
       es: CATEGORY_EN[slug],
       id: CATEGORY_EN[slug],
+      ko: CATEGORY_EN[slug],
+      zh: CATEGORY_EN[slug],
+      ru: CATEGORY_EN[slug],
     }),
   ]),
 ) as Record<PublicCategorySlug, Record<SupportedLocale, SeoCopy>>;
@@ -229,6 +264,89 @@ CATEGORY_COPY.character.ar = {
 CATEGORY_COPY.create.ar = {
   title: "أنشطة الرسم والصنع للأطفال | بستان",
   description: "رسوم شكر وكتب صغيرة وصنع من بقايا. وقت صنع قصير لا جدول محتوى.",
+};
+CATEGORY_COPY.think.ko = {
+  title: "아이들을 위한 생각 활동 | Bustan",
+  description:
+    "비교하고, 살피고, 나누는 짧은 생각 미션. 화면은 연습일 뿐, 진짜는 방에서 합니다.",
+};
+CATEGORY_COPY.build.ko = {
+  title: "아이들을 위한 만들기 활동 | Bustan",
+  description: "골판지, 테이프, 간단한 시험. 아이가 구조를 시도한 뒤 손으로 고칩니다.",
+};
+CATEGORY_COPY.grow.ko = {
+  title: "자연과 키우기 활동 | Bustan",
+  description:
+    "콩, 구름, 잎, 바깥에서 살피기. 살아 있는 것을 돌보거나 진짜 하늘을 봅니다.",
+};
+CATEGORY_COPY.create.ko = {
+  title: "그리고 만들기 활동 | Bustan",
+  description:
+    "감사 그림, 작은 책, 조각으로 만들기. 짧은 만드는 시간이지 콘텐츠 피드가 아닙니다.",
+};
+CATEGORY_COPY.move.ko = {
+  title: "아이들을 위한 몸 활동 | Bustan",
+  description: "집에서 안전한 길로 뛰고, 기고, 걷고, 뻗기. 그림 먼저, 그다음 바닥.",
+};
+CATEGORY_COPY.character.ko = {
+  title: "친절과 성품 활동 | Bustan",
+  description:
+    "친절, 식사 돕기, 감사를 실제 행동으로. 점수 없음. 이슬람 안내는 검토되고 검소합니다.",
+};
+CATEGORY_COPY.think.zh = {
+  title: "给孩子的思考活动 | Bustan",
+  description: "比较、注意、分类的短思考任务。屏幕只是排练，房间才是功课。",
+};
+CATEGORY_COPY.build.zh = {
+  title: "给孩子的搭建活动 | Bustan",
+  description: "纸箱、胶带和简单测试。孩子先试结构，再用手修好。",
+};
+CATEGORY_COPY.grow.zh = {
+  title: "自然与种植活动 | Bustan",
+  description: "豆子、云、叶子，以及户外观察。照料活物，或看看真正的天空。",
+};
+CATEGORY_COPY.create.zh = {
+  title: "绘画与制作活动 | Bustan",
+  description: "感恩画、小书、边角料制作。这是一段短的动手时间，不是内容流。",
+};
+CATEGORY_COPY.move.zh = {
+  title: "给孩子的运动活动 | Bustan",
+  description: "在家里安全的路上跳、爬、走、伸展。先看图，再到地板上。",
+};
+CATEGORY_COPY.character.zh = {
+  title: "品格与善意活动 | Bustan",
+  description:
+    "把善意、帮忙吃饭、感恩做成真实行动。没有分数。伊斯兰说明经过审阅、保持克制。",
+};
+CATEGORY_COPY.think.ru = {
+  title: "Занятия на мышление | Bustan",
+  description:
+    "Сравнивать, замечать, сортировать в коротких миссиях. Экран только репетирует; работает комната.",
+};
+CATEGORY_COPY.build.ru = {
+  title: "Занятия на строительство | Bustan",
+  description:
+    "Картон, скотч и простые проверки. Ребёнок пробует конструкцию, потом чинит руками.",
+};
+CATEGORY_COPY.grow.ru = {
+  title: "Природа и рост | Bustan",
+  description:
+    "Фасоль, облака, листья и наблюдение снаружи. Ухаживать за живым или смотреть в небо.",
+};
+CATEGORY_COPY.create.ru = {
+  title: "Рисование и мастерить | Bustan",
+  description:
+    "Рисунки благодарности, крошечные книги, поделки из обрезков. Короткое время делать, не лента контента.",
+};
+CATEGORY_COPY.move.ru = {
+  title: "Движение для детей | Bustan",
+  description:
+    "Прыгать, ползать, ходить и тянуться по безопасному пути дома. Сначала картинки, потом пол.",
+};
+CATEGORY_COPY.character.ru = {
+  title: "Характер и доброта | Bustan",
+  description:
+    "Доброта, помощь за столом и благодарность как настоящие поступки. Без очков. Исламские заметки скромные и проверенные.",
 };
 
 export const AGE_COPY = {
@@ -287,6 +405,20 @@ export const AGE_COPY = {
       description:
         "Langkah lebih pendek, gambar besar, orang dewasa di dekatnya. Misi yang bisa diselesaikan anak kecil.",
     },
+    ko: {
+      title: "3–5세 활동 | Bustan",
+      description:
+        "더 짧은 단계, 큰 그림, 가까이 있는 어른. 어린 아이가 오래 앉지 않고 끝낼 수 있는 미션.",
+    },
+    zh: {
+      title: "3–5 岁活动 | Bustan",
+      description: "步骤更短、图画更大、大人就在旁边。选小孩坐不久也能完成的任务。",
+    },
+    ru: {
+      title: "Занятия для 3–5 лет | Bustan",
+      description:
+        "Короче шаги, крупнее картинки, взрослый рядом. Миссии, которые маленький ребёнок может закончить.",
+    },
   }),
   "age-6-8": all({
     en: {
@@ -341,6 +473,20 @@ export const AGE_COPY = {
       title: "Kegiatan usia 6–8 | Bustan",
       description:
         "Sedikit lebih mandiri: mengukur, membangun, membantu di rumah. Tetap singkat, lalu lepas dari layar.",
+    },
+    ko: {
+      title: "6–8세 활동 | Bustan",
+      description:
+        "조금 더 스스로: 재고, 만들고, 집에서 돕기. 여전히 짧고, 몇 분이면 화면을 떠납니다.",
+    },
+    zh: {
+      title: "6–8 岁活动 | Bustan",
+      description: "多一点自己来：量一量、搭一搭、在家帮忙。仍然很短，几分钟后离开屏幕。",
+    },
+    ru: {
+      title: "Занятия для 6–8 лет | Bustan",
+      description:
+        "Чуть больше самостоятельности: мерить, строить, помогать дома. Всё ещё коротко, потом без экрана.",
     },
   }),
 } as const;
@@ -398,6 +544,20 @@ export const GUIDE_COPY = {
       description:
         "Ganti waktu kartun dengan satu kegiatan nyata yang singkat. Lebih sedikit layar pasif.",
     },
+    ko: {
+      title: "무슬림 아이를 위한 스크린 프리 활동 | Bustan",
+      description:
+        "만화 한 편 대신 짧은 실제 활동 하나. 수동적인 화면 시간을 줄이고 싶은 가정을 위해.",
+    },
+    zh: {
+      title: "穆斯林孩子的少屏幕活动 | Bustan",
+      description: "用一件短的真实事，换掉一段动画片。给想减少被动看屏的家庭。",
+    },
+    ru: {
+      title: "Занятия без экрана для мусульманских детей | Bustan",
+      description:
+        "Замените мультфильм одной короткой настоящей деятельностью. Меньше пассивного экрана.",
+    },
   }),
   "islamic-character-for-kids": all({
     en: {
@@ -451,6 +611,21 @@ export const GUIDE_COPY = {
       title: "Kegiatan akhlak Islam untuk anak | Bustan",
       description:
         "Kebaikan, syukur, dan membantu di rumah sebagai perbuatan nyata. Sumber sederhana dan ditinjau. Tanpa fatwa AI.",
+    },
+    ko: {
+      title: "아이들을 위한 이슬람 성품 활동 | Bustan",
+      description:
+        "친절, 감사, 집안 돕기를 실제 행동으로. 출처는 검소하고 검토됩니다. AI 판결 없음.",
+    },
+    zh: {
+      title: "给孩子的伊斯兰品格活动 | Bustan",
+      description:
+        "把善意、感恩和帮忙当成真的事来做。出处克制并经过审阅。没有人工智能教法裁定。",
+    },
+    ru: {
+      title: "Исламский характер для детей | Bustan",
+      description:
+        "Доброта, благодарность и помощь дома как настоящие поступки. Источники скромные и проверенные. Без фетв от ИИ.",
     },
   }),
   "replacing-cartoons-with-real-play": all({
@@ -509,6 +684,21 @@ export const GUIDE_COPY = {
       description:
         "Tukar yang tenang: satu episode jadi satu misi. Tanam kacang, lihat awan, atau tata meja. Lalu layar tetap mati.",
     },
+    ko: {
+      title: "만화 대신 진짜 놀이 | Bustan",
+      description:
+        "차분한 바꾸기: 한 편이 한 미션. 콩을 심거나, 구름을 보거나, 상을 차리세요. 그다음 화면은 꺼 둡니다.",
+    },
+    zh: {
+      title: "用真实玩耍代替动画片 | Bustan",
+      description:
+        "安静地换一次：一集变成一项任务。种豆子、看云，或摆桌子。然后屏幕保持关闭。",
+    },
+    ru: {
+      title: "Заменить мультфильм настоящей игрой | Bustan",
+      description:
+        "Спокойная замена: одна серия становится одной миссией. Фасоль, облака или накрыть стол. Потом экран выключен.",
+    },
   }),
 } as const;
 
@@ -566,6 +756,20 @@ export const RAMADAN_COPY = all({
     description:
       "Misi keluarga singkat: kebaikan, meja bersama, lebih sedikit layar. Bukan panduan hukum.",
   },
+  ko: {
+    title: "아이들을 위한 라마단 활동 | Bustan",
+    description:
+      "라마단의 짧은 가족 미션: 친절, 함께하는 식탁, 더 적은 빈 화면. 교법 안내서가 아닙니다.",
+  },
+  zh: {
+    title: "给孩子的斋月活动 | Bustan",
+    description: "斋月的短家庭任务：善意、共用餐桌、少一点空转屏幕。不是教法指南。",
+  },
+  ru: {
+    title: "Рамадан для детей | Bustan",
+    description:
+      "Короткие семейные миссии: доброта, общий стол, меньше праздного экрана. Это не правовой справочник.",
+  },
 });
 
 export const RAMADAN_ACTIVITIES_COPY = all({
@@ -618,6 +822,20 @@ export const RAMADAN_ACTIVITIES_COPY = all({
     title: "Misi keluarga Ramadan | Bustan",
     description:
       "Kegiatan Bustan untuk malam Ramadan: toples kebaikan, meja, kacang, langit.",
+  },
+  ko: {
+    title: "라마단 가족 미션 | Bustan",
+    description:
+      "라마단 저녁에 맞는 Bustan 활동: 친절 병, 상 차리기, 콩 기르기, 하늘 보기.",
+  },
+  zh: {
+    title: "斋月家庭任务 | Bustan",
+    description: "适合斋月晚上的 Bustan 活动：善意罐、摆桌子、种豆子、看天空。",
+  },
+  ru: {
+    title: "Семейные миссии Рамадана | Bustan",
+    description:
+      "Конкретные занятия Bustan на вечер Рамадана: банка доброты, стол, фасоль, небо.",
   },
 });
 
@@ -701,6 +919,27 @@ export const PUBLIC_NAV: Record<
     ramadan: "Ramadan",
     about: "Tentang",
     parents: "Orang tua",
+  },
+  ko: {
+    activities: "활동",
+    guides: "안내",
+    ramadan: "라마단",
+    about: "소개",
+    parents: "보호자",
+  },
+  zh: {
+    activities: "活动",
+    guides: "指南",
+    ramadan: "斋月",
+    about: "关于",
+    parents: "给家长",
+  },
+  ru: {
+    activities: "Занятия",
+    guides: "Гайды",
+    ramadan: "Рамадан",
+    about: "О нас",
+    parents: "Родителям",
   },
 };
 

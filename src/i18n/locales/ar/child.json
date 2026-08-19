@@ -19,7 +19,16 @@
     "explore": "استكشف",
     "myGarden": "حديقتي",
     "keepGrowing": "أكمل النمو!",
-    "keepGoing": "كمّل!"
+    "keepGoing": "كمّل!",
+    "later": "لاحقاً",
+    "laterItems": {
+      "school": "المدرسة",
+      "homework": "الواجبات",
+      "swimming": "السباحة",
+      "dinner": "العشاء",
+      "bedtime": "النوم",
+      "home": "البيت"
+    }
   },
   "world": {
     "tapPlace": "ادخل",
@@ -266,5 +275,63 @@
     "pathNow": "الآن",
     "pathDone": "تم",
     "pathNext": "بعدين"
+  },
+  "lifePlay": {
+    "haveAnotherLook": "انظر مرة أخرى.",
+    "getGrownUp": "نادِ شخصاً كبيراً.",
+    "youFoundIt": "وجدتها!",
+    "nowThis": "الآن {item}!",
+    "nowCheck": "الآن جرّب في الحقيقة!",
+    "prompts": {
+      "spillHelp": "أوه! ما الذي يساعد؟",
+      "tableNeed": "ماذا تحتاج المائدة؟",
+      "leaveFirst": "ماذا نفعل أولاً؟",
+      "lookClosely": "همم… انظر جيداً.",
+      "whatMightHelp": "ما الذي قد يساعد؟",
+      "howFeel": "كيف تشعر برأيك؟",
+      "whatCouldWeDo": "ماذا يمكننا أن نفعل؟",
+      "snackNeed": "ماذا نأخذ لوجبة خفيفة؟",
+      "roadFirst": "هناك طريق. ماذا أولاً؟",
+      "sportsNeed": "كرة القدم لاحقاً. ماذا نحتاج؟",
+      "moneyBoth": "هل نستطيع شراء الكتاب والوجبة؟",
+      "addressAsk": "لعبة تسأل عن بيتكم. ماذا تفعل؟",
+      "noorCheck": "نور قالت إن البطاريق تعيش في الصحراء. هل هي دائماً على حق؟"
+    },
+    "options": {
+      "towel": "منشفة",
+      "teddy": "دبدوب",
+      "crayon": "قلم تلوين",
+      "plate": "طبق",
+      "cup": "كوب",
+      "napkin": "منديل",
+      "hammer": "مطرقة",
+      "shoes": "حذاء",
+      "bag": "حقيبة",
+      "door": "نخرج",
+      "plant": "نبتة",
+      "water": "ماء",
+      "sad": "حزينة",
+      "okay": "عادية",
+      "glad": "فرحة",
+      "share": "نشارك",
+      "take": "نأخذ أكثر",
+      "wait": "ننتظر",
+      "look": "ننظر أولاً",
+      "run": "نركض",
+      "phone": "هاتف",
+      "ball": "كرة",
+      "sportsShoes": "حذاء",
+      "bottle": "ماء",
+      "sofa": "أريكة",
+      "both": "كتاب ووجبة",
+      "toyAndBook": "لعبة وكتاب",
+      "grownUp": "أخبر كبيراً",
+      "typeStreet": "اكتب الشارع",
+      "video": "اصنع فيديو",
+      "check": "لنتأكد",
+      "believe": "دائماً صح",
+      "ignore": "لا نفكر",
+      "apple": "تفاحة"
+    }
   }
 }

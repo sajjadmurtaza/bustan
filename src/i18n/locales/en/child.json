@@ -19,7 +19,16 @@
       "changed": "Look! It grew!",
       "challenge": "Want to try this?"
     },
-    "keepGoing": "Keep Going!"
+    "keepGoing": "Keep Going!",
+    "later": "Later",
+    "laterItems": {
+      "school": "School",
+      "home": "Home",
+      "homework": "Homework",
+      "swimming": "Swimming",
+      "dinner": "Dinner",
+      "bedtime": "Bedtime"
+    }
   },
   "world": {
     "tapPlace": "Go in",
@@ -122,6 +131,64 @@
     "rightWheel": "Right wheel",
     "testCar": "Roll it",
     "carRolled": "It rolls!"
+  },
+  "lifePlay": {
+    "haveAnotherLook": "Have another look.",
+    "getGrownUp": "Get your grown-up.",
+    "youFoundIt": "You found it!",
+    "nowThis": "Now tap the {item}!",
+    "nowCheck": "Now check for real!",
+    "prompts": {
+      "spillHelp": "Oops! What could help?",
+      "tableNeed": "What does the table need?",
+      "leaveFirst": "What should we do first?",
+      "lookClosely": "Hmm… look closely.",
+      "whatMightHelp": "What might help?",
+      "howFeel": "How do you think she feels?",
+      "whatCouldWeDo": "What could we do?",
+      "snackNeed": "What should we take for a snack?",
+      "roadFirst": "A road is ahead. What first?",
+      "sportsNeed": "Football later. What do you need?",
+      "moneyBoth": "Could you buy the book AND the snack?",
+      "addressAsk": "A game asks for your home. What should you do?",
+      "noorCheck": "Noor said penguins live in the desert. Always right?"
+    },
+    "options": {
+      "towel": "Towel",
+      "teddy": "Teddy",
+      "crayon": "Crayon",
+      "plate": "Plate",
+      "cup": "Cup",
+      "napkin": "Napkin",
+      "hammer": "Hammer",
+      "shoes": "Shoes",
+      "bag": "Bag",
+      "door": "Leave",
+      "plant": "Plant",
+      "water": "Water",
+      "sad": "Sad",
+      "okay": "Okay",
+      "glad": "Glad",
+      "share": "Share",
+      "take": "Take more",
+      "wait": "Wait",
+      "look": "Look first",
+      "run": "Run across",
+      "phone": "Phone",
+      "ball": "Ball",
+      "sportsShoes": "Shoes",
+      "bottle": "Water",
+      "sofa": "Sofa",
+      "both": "Book and snack",
+      "toyAndBook": "Toy and book",
+      "grownUp": "Tell a grown-up",
+      "typeStreet": "Type the street",
+      "video": "Make a video",
+      "check": "Let's check",
+      "believe": "Always right",
+      "ignore": "Don't think",
+      "apple": "Apple"
+    }
   },
   "play": {
     "prompt": "Biggest to smallest",

@@ -19,7 +19,7 @@ import {
 import { ActiveMissionPanel } from "@/components/parent/active-mission-panel";
 import { ChildSees } from "@/components/parent/child-sees";
 import { StartOrReplace } from "@/components/parent/start-or-replace";
-import { surface } from "@/shared/design/tokens";
+import { parentAction, surface } from "@/shared/design/tokens";
 
 export default function SomethingNowPage() {
   const t = useTranslations("parent.now");
@@ -235,7 +235,7 @@ export default function SomethingNowPage() {
             <p className="mt-2 text-navy/75">{library("emptyBody")}</p>
             <Link
               href="/parents/activities"
-              className="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-full bg-emerald px-6 font-bold text-white sm:w-auto"
+              className={`${parentAction.primary} mt-6 w-full sm:w-auto`}
             >
               {library("showAll")}
             </Link>

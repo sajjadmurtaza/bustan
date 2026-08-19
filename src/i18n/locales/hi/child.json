@@ -19,7 +19,16 @@
     "explore": "घूमो",
     "myGarden": "मेरा बगीचा",
     "keepGrowing": "और उगने दो!",
-    "keepGoing": "चलते रहो!"
+    "keepGoing": "चलते रहो!",
+    "later": "बाद में",
+    "laterItems": {
+      "school": "स्कूल",
+      "homework": "गृहकार्य",
+      "swimming": "तैराकी",
+      "dinner": "खाना",
+      "bedtime": "सोना",
+      "home": "घर"
+    }
   },
   "world": {
     "tapPlace": "अंदर जाओ",
@@ -266,5 +275,63 @@
     "pathNow": "अब",
     "pathDone": "हो गया",
     "pathNext": "आगे"
+  },
+  "lifePlay": {
+    "haveAnotherLook": "फिर से देखो.",
+    "getGrownUp": "किसी बड़े को बुलाओ.",
+    "youFoundIt": "मिल गया!",
+    "nowThis": "अब {item}!",
+    "nowCheck": "अब सच में जाँचो!",
+    "prompts": {
+      "spillHelp": "ओह! क्या मदद करेगा?",
+      "tableNeed": "मेज़ को क्या चाहिए?",
+      "leaveFirst": "पहले क्या करें?",
+      "lookClosely": "हम्म… ध्यान से देखो.",
+      "whatMightHelp": "क्या मदद कर सकता है?",
+      "howFeel": "उसका मन कैसा होगा?",
+      "whatCouldWeDo": "हम क्या कर सकते हैं?",
+      "snackNeed": "नाश्ते के लिए क्या लें?",
+      "roadFirst": "आगे सड़क है. पहले क्या?",
+      "sportsNeed": "बाद में फ़ुटबॉल. क्या चाहिए?",
+      "moneyBoth": "क्या किताब और नाश्ता दोनों खरीद सकते हैं?",
+      "addressAsk": "एक खेल घर का पता पूछता है. क्या करोगे?",
+      "noorCheck": "नूर ने कहा पेंगुइन रेगिस्तान में रहते हैं. क्या वह हमेशा सही है?"
+    },
+    "options": {
+      "towel": "तौलिया",
+      "teddy": "टेडी",
+      "crayon": "रंगीन पेंसिल",
+      "plate": "थाली",
+      "cup": "कप",
+      "napkin": "रूमाल",
+      "hammer": "हथौड़ा",
+      "shoes": "जूते",
+      "bag": "बैग",
+      "door": "बाहर जाएँ",
+      "plant": "पौधा",
+      "water": "पानी",
+      "sad": "उदास",
+      "okay": "सामान्य",
+      "glad": "खुश",
+      "share": "बाँटना",
+      "take": "और लेना",
+      "wait": "इंतज़ार",
+      "look": "पहले देखो",
+      "run": "दौड़ना",
+      "phone": "फ़ोन",
+      "ball": "गेंद",
+      "sportsShoes": "जूते",
+      "bottle": "पानी",
+      "sofa": "सोफ़ा",
+      "both": "किताब और नाश्ता",
+      "toyAndBook": "खिलौना और किताब",
+      "grownUp": "बड़े को बताओ",
+      "typeStreet": "सड़क लिखो",
+      "video": "वीडियो बनाओ",
+      "check": "जाँचें",
+      "believe": "हमेशा सही",
+      "ignore": "सोचना नहीं",
+      "apple": "सेब"
+    }
   }
 }

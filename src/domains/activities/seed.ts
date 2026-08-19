@@ -216,7 +216,7 @@ export const ACTIVITIES: Activity[] = [
     thinkAboutIt: ["What comes next?", "Can you make a pattern with three colors?"],
     skills: ["patterns", "logic", "fine motor"],
     reflectionQuestions: ["Which pattern was trickiest?"],
-    digitalDemo: { kind: "sort-sizes", prompt: "Finish the growing pattern." },
+    digitalDemo: { kind: "life-choice", prompt: "Could you buy the book and the snack?" },
     islamicConnection: null,
   }),
   make("think-shadow-shapes", "think", {
@@ -483,7 +483,7 @@ export const ACTIVITIES: Activity[] = [
     thinkAboutIt: ["What made the drawer easier to use?"],
     skills: ["organizing", "independence", "responsibility"],
     reflectionQuestions: ["What will be easier tomorrow?"],
-    digitalDemo: { kind: "sort-sizes", prompt: "Sort the drawer items." },
+    digitalDemo: { kind: "life-choice", prompt: "What should we do before we leave?" },
     islamicConnection: {
       characterTheme: "cleanliness",
       explanation: "A tidy space is part of caring for what we have been given.",
@@ -760,7 +760,7 @@ export const ACTIVITIES: Activity[] = [
     thinkAboutIt: ["Which living thing was smallest?"],
     skills: ["stamina", "observation", "family time"],
     reflectionQuestions: ["What are you thankful you saw?"],
-    digitalDemo: { kind: "stretch-path", prompt: "Walk the path and notice life." },
+    digitalDemo: { kind: "life-choice", prompt: "A road is ahead. What first?" },
     islamicConnection: {
       characterTheme: "gratitude",
       explanation: "Walking together is a chance to notice creation and each other.",
@@ -819,7 +819,7 @@ export const ACTIVITIES: Activity[] = [
     thinkAboutIt: ["What changed when you stepped back?"],
     skills: ["coordination", "counting", "persistence"],
     reflectionQuestions: ["How many went in?"],
-    digitalDemo: { kind: "steps-only", prompt: "Aim, roll, count." },
+    digitalDemo: { kind: "life-choice", prompt: "Football later. What do you need?" },
     islamicConnection: null,
   }),
   make("move-sock-river", "move", {
@@ -903,7 +903,7 @@ export const ACTIVITIES: Activity[] = [
     thinkAboutIt: ["Who is kind in your story?"],
     skills: ["storytelling", "sequence", "art"],
     reflectionQuestions: ["How did your character solve a problem?"],
-    digitalDemo: { kind: "steps-only", prompt: "Make beginning, middle, and end." },
+    digitalDemo: { kind: "life-choice", prompt: "Noor can be wrong. How do we check?" },
     islamicConnection: {
       characterTheme: "kindness",
       explanation: "Stories can practice kindness without preaching.",
@@ -987,7 +987,7 @@ export const ACTIVITIES: Activity[] = [
     thinkAboutIt: ["Who does this machine help, and how?"],
     skills: ["design", "empathy", "imagination"],
     reflectionQuestions: ["Did you help someone with this idea?"],
-    digitalDemo: { kind: "steps-only", prompt: "Invent one helpful part." },
+    digitalDemo: { kind: "life-choice", prompt: "Look closely. What might help?" },
     islamicConnection: {
       characterTheme: "helping",
       explanation: "Using our ideas to help others is a beautiful habit.",
@@ -1018,7 +1018,7 @@ export const ACTIVITIES: Activity[] = [
     thinkAboutIt: ["What details did you notice only after looking longer?"],
     skills: ["observation", "art", "attention"],
     reflectionQuestions: ["What did you discover?"],
-    digitalDemo: { kind: "steps-only", prompt: "Look, choose, sketch." },
+    digitalDemo: { kind: "life-choice", prompt: "A game asks for your home. What should you do?" },
     islamicConnection: {
       characterTheme: "attention",
       explanation: "Slow looking helps us notice what we usually rush past.",
@@ -1080,7 +1080,7 @@ export const ACTIVITIES: Activity[] = [
     thinkAboutIt: ["How does it feel to prepare something for others?"],
     skills: ["responsibility", "counting", "kindness"],
     reflectionQuestions: ["Who did you help?"],
-    digitalDemo: { kind: "sort-sizes", prompt: "Set each place." },
+    digitalDemo: { kind: "life-choice", prompt: "What does the table need?" },
     islamicConnection: {
       characterTheme: "service",
       explanation: "Helping the family eat with care is a practical kindness.",
@@ -1110,7 +1110,7 @@ export const ACTIVITIES: Activity[] = [
     thinkAboutIt: ["Why does a clean space feel calmer?"],
     skills: ["cleanliness", "responsibility", "independence"],
     reflectionQuestions: ["What did you leave better?"],
-    digitalDemo: { kind: "steps-only", prompt: "Tidy one small space." },
+    digitalDemo: { kind: "life-choice", prompt: "You spilled a drink. What could help?" },
     islamicConnection: {
       characterTheme: "cleanliness",
       explanation:
@@ -1147,7 +1147,7 @@ export const ACTIVITIES: Activity[] = [
     thinkAboutIt: ["Who will feel your kindness?"],
     skills: ["kindness", "planning", "empathy"],
     reflectionQuestions: ["Did you help someone?"],
-    digitalDemo: { kind: "steps-only", prompt: "Choose one kind act." },
+    digitalDemo: { kind: "life-choice", prompt: "How do you think she feels?" },
     islamicConnection: {
       characterTheme: "kindness",
       explanation: "Wanting good for others is part of a living faith.",
@@ -1221,7 +1221,7 @@ export const ACTIVITIES: Activity[] = [
     thinkAboutIt: ["How did sharing feel?"],
     skills: ["sadaqah", "generosity", "manners"],
     reflectionQuestions: ["What are you thankful for?"],
-    digitalDemo: { kind: "steps-only", prompt: "Split and share." },
+    digitalDemo: { kind: "life-choice", prompt: "What should we take for a snack?" },
     islamicConnection: {
       characterTheme: "charity",
       explanation: "Sharing food is a simple sadaqah children can practice today.",

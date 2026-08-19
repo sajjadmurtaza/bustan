@@ -138,6 +138,23 @@ test("urdu plant demo uses boxed translated tools", async ({ page }) => {
   await expect(page.getByText("یہاں رکھو!")).toHaveCount(0);
 });
 
+test("drawer sequence says what to tap after shoes", async ({ page }) => {
+  await seedFamily(page, {
+    mission: {
+      childId: "child_1",
+      activityId: "build-organize-drawer",
+      status: "digital_demo",
+    },
+  });
+  await page.goto(L("/child/mission/build-organize-drawer"));
+  await page.getByRole("button", { name: /shoes/i }).click();
+  await expect(page.getByText(/now tap the bag/i)).toBeVisible();
+  await page.getByRole("button", { name: /bag/i }).click();
+  await expect(page.getByText(/now tap the leave/i)).toBeVisible();
+  await page.getByRole("button", { name: /leave/i }).click();
+  await expect(page.getByText(/you found it/i)).toBeVisible();
+});
+
 test("size order demo snaps objects into visual slots", async ({ page }) => {
   await seedFamily(page, {
     mission: {

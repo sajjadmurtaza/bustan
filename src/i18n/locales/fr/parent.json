@@ -47,7 +47,7 @@
   "home": {
     "eyebrow": "Compagnon familial",
     "week": "La semaine de {name}",
-    "calm": "Une image calme du faire réel. Pas de notes, pas de classement.",
+    "calm": "Où vous en êtes. Puis la journée de la famille.",
     "giveUs": "Donnez-nous quelque chose à faire",
     "loadingFamily": "Chargement de votre compagnon familial…",
     "why": "Pourquoi cette activité",
@@ -354,5 +354,57 @@
       "reflect": "Terminez la courte réflexion et voyez le jardin."
     },
     "none": "Aucune aventure n’est ouverte pour le moment."
+  },
+  "day": {
+    "today": "Aujourd'hui",
+    "now": "Maintenant",
+    "sometime": "Un jour",
+    "idea": "Idée Bustan",
+    "start": "Commencer l'aventure",
+    "add": "Ajouter un moment de famille",
+    "addTitle": "Que se passe-t-il ?",
+    "addTime": "Vers",
+    "addKind": "Type",
+    "save": "Ajouter à aujourd'hui",
+    "noGuilt": "Le contexte du jour. Ignorez toute idée. Rien n'est en retard.",
+    "kinds": {
+      "event": "Moment de famille",
+      "responsibility": "À la maison"
+    },
+    "items": {
+      "school": "École",
+      "homework": "Devoirs",
+      "swimming": "Natation",
+      "dinner": "Dîner",
+      "bedtime": "Coucher",
+      "home": "Maison"
+    },
+    "why": {
+      "swimming": "La natation approche. Bon moment pour préparer.",
+      "dinner": "Le dîner approche. Bon moment pour aider."
+    },
+    "sometimeItems": {
+      "grandma": "Faire une carte pour mamie",
+      "seeds": "Planter les graines",
+      "tidy": "Ranger l'étagère de jouets"
+    },
+    "inProgress": "Aventure en cours",
+    "moment": "Moment Bustan",
+    "possible": "Moment Bustan possible",
+    "useIdea": "Utiliser l'idée",
+    "addSomething": "Ajouter quelque chose",
+    "cancel": "Annuler",
+    "prevDay": "Jour précédent",
+    "nextDay": "Jour suivant",
+    "moments": {
+      "swimming": {
+        "title": "Se préparer pour la natation",
+        "child": "De quoi auras-tu besoin ?"
+      },
+      "dinner": {
+        "title": "Aider à mettre la table",
+        "child": "Tu peux aider ?"
+      }
+    }
   }
 }

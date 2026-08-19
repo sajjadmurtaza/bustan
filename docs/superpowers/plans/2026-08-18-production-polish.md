@@ -11,7 +11,7 @@
 ## Global Constraints
 
 - No large redesign. No new features.
-- Preserve Parent Home and Library.
+- Preserve Parent Home (family-day timeline) and Library.
 - Child Home stays one mission + quiet secondary.
 - Ordinary TTS must never recite Qur’an.
 - Do not commit on `main` unless asked.

@@ -44,6 +44,9 @@ export function buildMetadata(
       description: seo.description,
       url,
       locale: OG_LOCALE[seo.lang],
+      alternateLocale: alts
+        .filter((alt) => alt.locale !== seo.lang)
+        .map((alt) => OG_LOCALE[alt.locale]),
       images: [{ url: "/og.svg", width: 1200, height: 630, alt: "Bustan" }],
     },
     twitter: {

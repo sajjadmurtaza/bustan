@@ -1,0 +1,188 @@
+{
+  "updated": "Aktualisiert {date}",
+  "about": {
+    "h1": "Bustan hilft Kindern, den Bildschirm für eine echte Tätigkeit zu verlassen",
+    "lead": "Bustan ist ein lokaler Garten für muslimische Familien. Ein Kind sieht eine kurze, bebilderte Übung und macht dieselbe Idee danach mit echten Dingen zu Hause. Der Garten wächst durch erledigte Missionen. Es gibt keine Werbung, keine Serien und keine öffentlichen Kinderprofile.",
+    "whoHeading": "Für wen es ist",
+    "who": "Für Eltern von Kindern etwa im Alter 3–8, die eine ruhigere Alternative zu noch einem Cartoon wollen. Es ersetzt weder Schule noch Moscheekurs noch das Lernen in der Familie.",
+    "privacyHeading": "Kinderschutz der Daten",
+    "privacy": "Der Elternbereich lebt auf diesem Gerät. Der Fortschritt liegt im Browser, nicht auf einem Bustan-Server. Der Kindermodus ist nicht zum Indexieren oder als öffentliches Profil gedacht.",
+    "islamHeading": "Islamische Hinweise",
+    "islam": "Manche Aktivitäten enthalten einen kurzen, geprüften islamischen Hinweis und, wenn vorhanden, eine belegte Übersetzung. Bustan erzeugt keine Rechtsentscheide mit AI. Religiöse Entwürfe folgen dem Prüfweg in der App. Steht eine Zeile noch als Entwurf, wird sie nicht als genehmigte Schrift gezeigt.",
+    "safetyHeading": "Sicherheit",
+    "safety": "Jede Aktivität trägt Sicherheitsstufe, Aufsicht und Materialwarnungen. Ein Erwachsener beurteilt trotzdem den Raum, die Werkzeuge und die Energie des Kindes.",
+    "correctionHeading": "Korrekturen",
+    "correction": "Ist ein Sicherheitshinweis oder eine belegte Zeile falsch, korrigiert ihr sie im Produkt und behandelt die öffentliche Seite als Elternzusammenfassung, nicht als Fatwa und nicht als medizinischen Rat."
+  },
+  "ramadan": {
+    "h1": "Ramadan mit Kindern, ohne mehr Bildschirm",
+    "lead": "Ramadan verändert das Haus bereits. Bustan legt keinen zweiten Unterhaltungsstrom dazu. Es bietet kurze Missionen, die eine Familie zwischen Mahlzeiten, Ruhe und den Gebetszeiten schafft, die ihr schon haltet.",
+    "notRulingHeading": "Kein Rechtsleitfaden",
+    "notFiqh": "Das ist kein Leitfaden zu Fastenalter, Gebet oder medizinischem Rat. Fragt dafür Menschen, denen ihr vertraut.",
+    "eveningHeading": "Ein nützlicher Abend",
+    "evenings": "Ein nützlicher Abend ist eine freundliche Tat, eine Hilfe oder fünf Minuten Himmel. Dann bleibt das Gerät weg.",
+    "missionsLink": "Ramadan-Familienmissionen, die ihr wirklich tun könnt"
+  },
+  "ramadanActivities": {
+    "h1": "Ramadan-Familienmissionen, die ihr wirklich tun könnt",
+    "lead": "Das sind bestehende Bustan-Aktivitäten, kein neues Saison-Minispiel. Nutzt sie, wenn sie zur Energie im Raum passen."
+  },
+  "catalog": {
+    "h1": "Tätigkeiten aus der echten Welt für Kinder",
+    "lead": "Diese öffentlichen Seiten erklären einige Bustan-Missionen vollständig: für wen sie sind, was ihr braucht und wie ihr sicher bleibt. Das ist Elternlektüre, nicht Kindermodus.",
+    "age3to5": "Alter 3–5",
+    "age6to8": "Alter 6–8"
+  },
+  "category": {
+    "parentAdvice": "Rat für Eltern",
+    "groupActivities": "Aktivitäten in dieser Gruppe",
+    "agesRange": "Alter {min}–{max}",
+    "think": {
+      "h1": "Denkaktivitäten",
+      "lead": "Größe vergleichen, zuordnen und Schatten merken sind Denkfähigkeiten, die ein Kind in die Küche und in den Garten mitnimmt.",
+      "advice": "Fragt einmal „was ist größer?“ und wartet. Macht daraus keine Quizshow."
+    },
+    "build": {
+      "h1": "Bauaktivitäten",
+      "lead": "Pappbrücken und einfache Versuche zeigen einem Kind Ursache und Wirkung, ohne einen Bausatz mit Markenteilen.",
+      "advice": "Lasst den ersten Versuch scheitern. Fragt, was sie ändern würden, bevor ihr neu baut."
+    },
+    "grow": {
+      "h1": "Wachsen und Natur",
+      "lead": "Eine Bohne im Becher oder ein Blick auf echte Wolken reicht an Natur für einen Wochentag. Ihr braucht kein Naturschutzgebiet.",
+      "advice": "Stellt den Becher dorthin, wo das Kind ihn sieht. Draußen braucht ihr einen sicheren Sitzplatz."
+    },
+    "create": {
+      "h1": "Machen und zeichnen",
+      "lead": "Ein dankbares Bild oder ein winziges Buch ist eine Machzeit mit Ende. Es ist kein endloser Bastelfeed.",
+      "advice": "Hört auf, wenn die Seite voll ist. Hängt eines an den Kühlschrank, nicht zwanzig."
+    },
+    "move": {
+      "h1": "Bewegung zu Hause",
+      "lead": "Springen, krabbeln, einen kurzen Weg gehen. Bilder zeigen die Reihenfolge; der Boden ist die Mission.",
+      "advice": "Glas und scharfe Ecken wegräumen. Ein Weg reicht. Kein Springen von Möbeln."
+    },
+    "character": {
+      "h1": "Charakter und Helfen",
+      "lead": "Freundlichkeit und Tischhilfe sind Familienarbeit. Bustan bietet nur eine kurze Probe und die Erinnerung, die echte Tat zu tun.",
+      "advice": "Nennt die Tat. Lasst Punkte weg. Lasst islamische Hinweise so, wie sie in der geprüften Aktivität stehen, nicht als Extra-Predigt."
+    }
+  },
+  "age": {
+    "howToChoose": "So wählt ihr",
+    "age-3-5": {
+      "h1": "Aktivitäten für Alter 3–5",
+      "lead": "Kleine Entdecker brauchen große Bilder, ein Verb und einen Erwachsenen, der an Becher oder Lampe kommt. Die Einheiten bleiben kurz.",
+      "advice": "Wenn sie abschweifen, beendet den aktuellen Schritt und hört auf. Morgen ist ein neuer Versuch."
+    },
+    "age-6-8": {
+      "h1": "Aktivitäten für Alter 6–8",
+      "lead": "Heranwachsende Entdecker können messen, eine dickere Falte kleben oder den Tisch mit weniger Schweben decken helfen – weiter mit Sicherheitsregeln.",
+      "advice": "Bietet das nächste schwerere Material erst nach einem Erfolg. Haltet das Bildschirmkapitel kurz."
+    }
+  },
+  "guides": {
+    "activitiesHeading": "Aktivitäten in diesem Leitfaden",
+    "screen-free-muslim-kids": {
+      "h1": "Bildschirmfreie Aktivitäten für muslimische Kinder",
+      "s1h": "Was „bildschirmfrei“ hier heißt",
+      "s1p": "Bustan nutzt ein paar Minuten Bilder, damit ein kleines Kind das nächste Verb kennt: Erde antippen, das Größte finden, ein Brett halten. Das Produkt ist keine Videothek. Das Ziel ist, dass das Kind aufsteht und die Sache tut.",
+      "s2h": "Beginnt mit einem Tausch",
+      "s2p": "Wählt einen Cartoonblock. Bietet stattdessen eine Mission. Zieh eine Bohne, Wolken gucken oder den Tisch decken reichen für die erste Woche. Stapelt nicht fünf neue Gewohnheiten am selben Nachmittag.",
+      "s3h": "Drinnen und draußen",
+      "s3p": "Drinnen-Missionen nutzen Becher, Pappe oder den Esstisch. Draußen braucht ihr ein sicheres Stück Himmel oder einen kurzen Spaziergang. Bei hartem Wetter wählt die Innenliste. Es geht um echte Materialien, nicht um den perfekten Naturausflug.",
+      "s4h": "Was ihr nicht tun sollt",
+      "s4p": "Versteckt das Telefon nicht und hofft, Langeweile werde Tugend. Sitzt beim ersten Versuch in der Nähe. Behaltet die Sicherheitshinweise. Ist das Kind müde, hört auf. Eine kurze, fertige Mission ist besser als ein langer Streit."
+    },
+    "islamic-character-for-kids": {
+      "h1": "Islamischer Charakter als etwas, das ein Kind tun kann",
+      "s1h": "Taten vor Slogans",
+      "s1p": "Freundlichkeitsglas und den Tisch decken behandeln Charakter als sichtbare Tat: ein Zettel im Glas, ein Löffel auf der Unterlage. Bustan vergibt keine Punkte für akhlaq. Die Familie nennt die Tat in normalen Worten.",
+      "s2h": "Quellen bleiben bescheiden",
+      "s2p": "Zeigt eine Aktivität eine Qur'an-Zeile, ist sie belegt und im Katalog als geprüft markiert. Diese Seite erfindet keine Extraverse oder Hadithe für SEO. Sie beantwortet keine Fiqh-Fragen.",
+      "s3h": "Sabr und Dank ohne Vortrag",
+      "s3p": "Auf eine keimende Bohne zu warten ist ein konkretes Bild von Geduld. Nach dem Essen danke zu sagen ist Dank mit einem Teller in der Hand. Nutzt diese Momente. Lasst eine lange Rede weg, wenn das Kind fertig ist."
+    },
+    "replacing-cartoons-with-real-play": {
+      "h1": "Einen Cartoon durch echtes Spiel ersetzen",
+      "s1h": "Der Tausch ist absichtlich klein",
+      "s1p": "Eltern suchen oft einen ganz neuen Lebensstil. Bustan bittet nur um einen Austausch: die Zeit einer Folge wird die Zeit einer Mission, inklusive der Minuten weg vom Gerät.",
+      "s2h": "Drei Tausche, die funktionieren",
+      "s2p": "Zieh eine Bohne, wenn ihr morgen etwas Lebendiges nachschauen wollt. Wolken gucken, wenn ihr draußen sicher sitzen könnt. Den Tisch decken, wenn das Abendessen schon stattfindet. Jedes ist eine echte Bustan-Aktivität, kein Füllstoff einer beliebigen Liste.",
+      "s3h": "Wenn das Kind „nur noch eine“ will",
+      "s3p": "Der Weggeh-Bildschirm ist der ehrliche Moment des Produkts: geht und tut es. Braucht ihr das Telefon später, ist das eine Elternentscheidung. Öffnet nicht ein weiteres Video „als Belohnung“ fürs Fertigwerden, wenn ihr es vermeiden könnt."
+    }
+  },
+  "activity": {
+    "ages": "Alter",
+    "time": "Zeit",
+    "minutes": "{count, plural, one {# Minute} other {# Minuten}}",
+    "place": "Ort",
+    "adultNearby": "Erwachsener in der Nähe",
+    "whyEnjoy": "Warum Kinder es mögen",
+    "skills": "Fähigkeiten",
+    "whatYouNeed": "Was ihr braucht",
+    "nothingSpecial": "Nichts Besonderes",
+    "simpleSteps": "Einfache Schritte",
+    "parentInvolvement": "Mitwirkung der Eltern",
+    "safety": "Sicherheit",
+    "realWorldLearning": "Lernen in der echten Welt",
+    "islamicNote": "Hinweis zum islamischen Charakter",
+    "related": "Ähnlich",
+    "supervision": {
+      "none": "Meist keine",
+      "nearby": "In der Nähe bleiben",
+      "hands-on": "Ein Erwachsener hilft"
+    }
+  },
+  "related": {
+    "moreNature": "Mehr Natur- und Wachstumsaktivitäten",
+    "moreScreenFree": "Bildschirmfreie Aktivitäten für muslimische Kinder",
+    "moreLittle": "Aktivitäten für Alter 3–5",
+    "moreGrowing": "Aktivitäten für Alter 6–8",
+    "tryInBustan": "In Bustan ausprobieren",
+    "startFamily": "Eure Familie auf diesem Gerät starten"
+  },
+  "featured": {
+    "grow-a-bean": {
+      "why": "Ein Becher, eine Bohne und ein Fensterbrett machen Warten zu etwas, das ein Kind sehen kann. Die kurze Bildschirmübung nennt nur Erde, Samen und Wasser, damit der echte Topf der Punkt ist.",
+      "parentNote": "Helft beim ersten Gießen, dann lasst das Kind den Becher jeden Tag prüfen. Getrocknete Bastelbohnen sind nicht zum Essen.",
+      "realWorld": "Das Kind übt ein sorgfältiges Verb nach dem anderen und verlässt den Bildschirm, um einen lebenden Samen zu pflegen. Das ist Bustans Schleife vom Bildschirm in die echte Welt."
+    },
+    "build-a-bridge": {
+      "why": "Klebeband und Pappe machen ein Problem, das ein Kind testen kann. Hängt die Spannweite durch, versuchen sie es mit einer dickeren Falte oder einer kürzeren Lücke erneut.",
+      "parentNote": "Scheren und Heißkleber fernhalten. Zwei Kartons und einen Pappstreifen anbieten, dann fragen „was würde sie stärker machen?“, bevor ihr selbst festigt.",
+      "realWorld": "Das digitale Bücher-und-Brett-Spiel ist nur ein Bild von Stütze. Die Mission ist eine Brücke, die ein kleines Spielzeug im Zimmer trägt."
+    },
+    "find-the-biggest": {
+      "why": "Größe vergleichen ist eine Denkfähigkeit, die Kinder am Tisch, im Garten oder mit Bausteinen nutzen. Die Bilder bleiben groß und wortarm.",
+      "parentNote": "Geht nach dem Bildschirm durch Küche oder Hof und findet etwas Größeres, Mittleres und Kleinstes. Lasst das Kind entscheiden, dann prüft gemeinsam.",
+      "realWorld": "Drei echte Dinge zu ordnen ist die Mission. Die App führt keine Punkte."
+    },
+    "cloud-watch": {
+      "why": "Gemeinsam hochzuschauen kostet nichts und verlangt Aufmerksamkeit, kein weiteres Video. Eine flauschige Wolke reicht.",
+      "parentNote": "Setzt euch dorthin, wo das Kind nicht auf eine Straße oder ins Becken tritt. Fünf stille Minuten draußen schlagen einen langen Wettervortrag.",
+      "realWorld": "Die Wolke auf dem Bildschirm ist ein Hinweis. Die Mission ist, einen echten Himmel zu merken und zu sagen, was ihr beide seht."
+    },
+    "kindness-jar": {
+      "why": "Freundlichkeit wird sichtbar, wenn eine Familie einen Zettel oder eine Perle für eine echte Tat einwirft, nicht für einen Serienzähler.",
+      "parentNote": "Stellt das Glas dahin, wo alle hinreichen. Nennt die Tat in normalen Worten. Macht daraus keine Belohnungstafel.",
+      "realWorld": "Das Kind verlässt den Bildschirm für eine freundliche Tat, dann markiert die Familie sie. Der islamische Wortlaut dieser Aktivität ist in der App geprüft; diese Seite fügt keine Entscheide hinzu."
+    },
+    "prepare-the-table": {
+      "why": "Bei einer Mahlzeit zu helfen ist praktische Verantwortung. Ein Kind kann Servietten tragen oder Löffel legen, ohne eine Vorführung.",
+      "parentNote": "Gebt eine Aufgabe, die zu Größe und Kraft passt. Heiße Schüsseln und Messer bleiben beim Erwachsenen.",
+      "realWorld": "Die Mission ist ein echter Tisch für eine echte Mahlzeit. Bustan ersetzt das Familienlernen zur Essenszeit nicht."
+    },
+    "jump-and-crawl": {
+      "why": "Ein kurzer Bewegungsweg nutzt Möbelkissen, keine Spielplatz-App. Das Kind wiederholt bebilderte Schritte und macht sie dann auf dem Boden.",
+      "parentNote": "Harte Kanten wegräumen. Nicht vom Sofa auf Fliesen springen. Ein Erwachsener in der Nähe reicht.",
+      "realWorld": "Die Dehnweg-Bilder sind eine Probe. Die Mission ist, einen echten Körper durch einen sicheren Weg zu bewegen."
+    },
+    "shadow-shapes": {
+      "why": "Licht und Schatten sind Alltagswissenschaft. Eine Lampe und ein Löffel lehren mehr als noch ein Cartoon über Nacht und Tag.",
+      "parentNote": "Ein Erwachsener stellt die Lampe auf einen stabilen Tisch. Niemals ein Kind eine heiße Birne bewegen lassen. Das Objekt raten, dann tauschen.",
+      "realWorld": "Bilder auf dem Bildschirm zuzuordnen ist nur Übung. Die Mission ist ein echter Schatten an der Wand."
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "updated": "Mis à jour le {date}",
+  "about": {
+    "h1": "Bustan aide les enfants à quitter l’écran pour une activité réelle",
+    "lead": "Bustan est un jardin d’abord local pour les familles musulmanes. L’enfant voit un court exercice illustré, puis fait la même idée avec de vrais objets à la maison. Le jardin grandit grâce aux missions terminées. Il n’y a ni publicité, ni séries de points, ni profils d’enfants publics.",
+    "whoHeading": "À qui c’est destiné",
+    "who": "C’est pour les parents d’enfants d’environ 3–8 ans qui veulent une alternative plus calme à encore un dessin animé. Cela ne remplace ni l’école, ni un cours à la mosquée, ni l’enseignement familial.",
+    "privacyHeading": "Vie privée de l’enfant",
+    "privacy": "L’espace parent vit sur cet appareil. Les progrès sont stockés dans le navigateur, pas sur un serveur Bustan. Le mode enfant n’est pas destiné à être indexé ni partagé comme un profil public.",
+    "islamHeading": "Notes islamiques",
+    "islam": "Certaines activités comprennent une courte note islamique relue et, le cas échéant, une traduction citée. Bustan ne produit pas de rulings avec l’AI. Les formulations religieuses en brouillon suivent le parcours de relecture dans l’application. Si une ligne est encore un brouillon, elle n’est pas montrée comme Écriture approuvée.",
+    "safetyHeading": "Sécurité",
+    "safety": "Chaque activité porte un niveau de sécurité, une supervision et des avertissements sur le matériel. Un adulte juge encore la pièce, les outils et l’énergie de l’enfant.",
+    "correctionHeading": "Corrections",
+    "correction": "Si une note de sécurité ou une ligne citée est fausse, corrigez-la dans le produit et traitez la page publique comme un résumé pour les parents, pas une fatwa ni un guide médical."
+  },
+  "ramadan": {
+    "h1": "Ramadan avec les enfants, sans plus d’écran",
+    "lead": "Ramadan change déjà la maison. Bustan n’ajoute pas un second flux de divertissement. Il propose de courtes missions qu’une famille peut finir entre les repas, le repos et les horaires de prière que vous tenez déjà.",
+    "notRulingHeading": "Pas un guide de rulings",
+    "notFiqh": "Ce n’est pas un guide sur l’âge du jeûne, la prière ou un conseil médical. Posez ces questions à des personnes en qui vous avez confiance.",
+    "eveningHeading": "Une soirée utile",
+    "evenings": "Une soirée utile, c’est un geste gentil, une tâche d’aide, ou cinq minutes de ciel. Puis l’appareil reste de côté.",
+    "missionsLink": "Des missions familiales de Ramadan que vous pouvez vraiment faire"
+  },
+  "ramadanActivities": {
+    "h1": "Des missions familiales de Ramadan que vous pouvez vraiment faire",
+    "lead": "Ce sont des activités Bustan déjà là, pas un mini-jeu de saison. Utilisez-les quand elles correspondent à l’énergie de la pièce."
+  },
+  "catalog": {
+    "h1": "Des activités du monde réel pour les enfants",
+    "lead": "Ces pages publiques expliquent quelques missions Bustan en entier : pour qui elles sont, ce qu’il vous faut, et comment rester en sécurité. C’est une lecture pour les parents, pas le mode enfant.",
+    "age3to5": "Âges 3–5",
+    "age6to8": "Âges 6–8"
+  },
+  "category": {
+    "parentAdvice": "Conseil aux parents",
+    "groupActivities": "Activités de ce groupe",
+    "agesRange": "Âges {min}–{max}",
+    "think": {
+      "h1": "Activités de pensée",
+      "lead": "Comparer la taille, apparier et remarquer les ombres sont des compétences de pensée qu’un enfant peut emporter dans la cuisine et le jardin.",
+      "advice": "Demandez « lequel est plus grand ? » une fois, puis attendez. N’en faites pas un jeu de quiz."
+    },
+    "build": {
+      "h1": "Activités de construction",
+      "lead": "Des ponts en carton et des essais simples font voir à l’enfant la cause et l’effet, sans kit de pièces de marque.",
+      "advice": "Laissez le premier essai échouer. Demandez ce qu’ils changeraient avant de reconstruire."
+    },
+    "grow": {
+      "h1": "Faire pousser et nature",
+      "lead": "Un haricot dans un gobelet ou un regard vers de vrais nuages suffit de nature pour un jour de semaine. Vous n’avez pas besoin d’une réserve naturelle.",
+      "advice": "Placez le gobelet là où l’enfant le voit. Le temps dehors demande un endroit sûr pour s’asseoir."
+    },
+    "create": {
+      "h1": "Fabriquer et dessiner",
+      "lead": "Un dessin de gratitude ou un tout petit livre est un temps de fabrication avec une fin. Ce n’est pas un flux infini de bricolage.",
+      "advice": "Arrêtez quand la page est pleine. Affichez une chose sur le frigo, pas vingt."
+    },
+    "move": {
+      "h1": "Mouvement à la maison",
+      "lead": "Sauter, ramper, marcher un court chemin. Les images montrent l’ordre ; le sol est la mission.",
+      "advice": "Écartez le verre et les coins tranchants. Un chemin suffit. Pas de sauts depuis les meubles."
+    },
+    "character": {
+      "h1": "Caractère et aide",
+      "lead": "La gentillesse et l’aide à table sont un travail de famille. Bustan n’offre qu’une courte répétition et un rappel de faire le geste réel.",
+      "advice": "Nommez le geste. Laissez les scores. Gardez les notes islamiques telles qu’elles apparaissent dans l’activité relue, pas comme des sermons en plus."
+    }
+  },
+  "age": {
+    "howToChoose": "Comment choisir",
+    "age-3-5": {
+      "h1": "Activités pour les âges 3–5",
+      "lead": "Les petits explorateurs ont besoin de grandes images, d’un verbe, et d’un adulte qui peut atteindre le gobelet ou la lampe. Les séances restent courtes.",
+      "advice": "S’ils s’égarent, terminez l’étape en cours et arrêtez. Demain est un autre essai."
+    },
+    "age-6-8": {
+      "h1": "Activités pour les âges 6–8",
+      "lead": "Les explorateurs qui grandissent peuvent mesurer, coller un pli plus épais, ou aider à mettre la table avec moins de surveillance, toujours avec les règles de sécurité.",
+      "advice": "Proposez le matériau plus difficile seulement après une réussite. Gardez le chapitre écran court."
+    }
+  },
+  "guides": {
+    "activitiesHeading": "Activités de ce guide",
+    "screen-free-muslim-kids": {
+      "h1": "Activités sans écran pour les enfants musulmans",
+      "s1h": "Ce que « sans écran » veut dire ici",
+      "s1p": "Bustan utilise quelques minutes d’images pour qu’un jeune enfant connaisse le verbe suivant : toucher la terre, trouver le plus grand, tenir une planche. Ce n’est pas une vidéothèque. Le but est que l’enfant se lève et fasse la chose.",
+      "s2h": "Commencez par un échange",
+      "s2p": "Choisissez un créneau de dessin animé. Proposez une mission à la place. Faire pousser un haricot, regarder les nuages ou mettre la table suffisent pour une première semaine. N’empilez pas cinq habitudes nouvelles le même après-midi.",
+      "s3h": "Dedans et dehors",
+      "s3p": "Les missions d’intérieur utilisent un gobelet, du carton ou la table du dîner. Celles d’extérieur demandent un coin de ciel sûr ou une courte marche. Si le temps est rude, choisissez la liste d’intérieur. L’essentiel, ce sont de vrais matériaux, pas une sortie nature parfaite.",
+      "s4h": "Ce qu’il ne faut pas faire",
+      "s4p": "Ne cachez pas le téléphone en espérant que l’ennui devienne vertu. Asseyez-vous près pour le premier essai. Gardez les notes de sécurité. Si l’enfant est fatigué, arrêtez. Une mission courte et finie vaut mieux qu’une longue dispute."
+    },
+    "islamic-character-for-kids": {
+      "h1": "Le caractère islamique comme quelque chose qu’un enfant peut faire",
+      "s1h": "Des actes avant les slogans",
+      "s1p": "Le bocal de gentillesse et mettre la table traitent le caractère comme un geste visible : un mot dans un bocal, une cuillère sur un set. Bustan n’attribue pas de points pour l’akhlaq. La famille nomme le geste en mots ordinaires.",
+      "s2h": "Les sources restent modestes",
+      "s2p": "Quand une activité montre une ligne du Qur'an, elle est citée et marquée approuvée dans le catalogue. Ce site n’invente pas de versets ou de hadiths supplémentaires pour le SEO. Il ne répond pas aux questions de fiqh.",
+      "s3h": "Sabr et gratitude sans leçon",
+      "s3p": "Attendre qu’un haricot germe est une image concrète de la patience. Dire merci après un repas, c’est de la gratitude avec une assiette en main. Utilisez ces moments. Laissez un long discours si l’enfant a fini."
+    },
+    "replacing-cartoons-with-real-play": {
+      "h1": "Remplacer un dessin animé par un vrai jeu",
+      "s1h": "L’échange est petit exprès",
+      "s1p": "Les parents cherchent souvent tout un nouveau mode de vie. Bustan ne demande qu’un échange : le temps d’un épisode devient le temps d’une mission, y compris les minutes loin de l’appareil.",
+      "s2h": "Trois échanges qui marchent",
+      "s2p": "Faire pousser un haricot si vous voulez un vivant à vérifier demain. Regarder les nuages si vous pouvez vous asseoir dehors en sécurité. Mettre la table si le dîner a déjà lieu. Chacun est une vraie activité Bustan, pas un remplissage de liste générique.",
+      "s3h": "Quand l’enfant demande « juste encore un »",
+      "s3p": "L’écran de départ est le moment honnête du produit : allez le faire. Si vous avez besoin du téléphone plus tard, c’est un choix de parent. N’ouvrez pas une autre vidéo « en récompense » d’avoir fini, si vous pouvez l’éviter."
+    }
+  },
+  "activity": {
+    "ages": "Âges",
+    "time": "Durée",
+    "minutes": "{count, plural, one {# minute} other {# minutes}}",
+    "place": "Lieu",
+    "adultNearby": "Adulte à proximité",
+    "whyEnjoy": "Pourquoi les enfants aiment",
+    "skills": "Compétences",
+    "whatYouNeed": "Ce qu’il vous faut",
+    "nothingSpecial": "Rien de spécial",
+    "simpleSteps": "Étapes simples",
+    "parentInvolvement": "Implication des parents",
+    "safety": "Sécurité",
+    "realWorldLearning": "Apprendre dans le monde réel",
+    "islamicNote": "Note de caractère islamique",
+    "related": "Liés",
+    "supervision": {
+      "none": "En général aucune",
+      "nearby": "Restez à proximité",
+      "hands-on": "Un adulte aide"
+    }
+  },
+  "related": {
+    "moreNature": "Plus d’activités nature et croissance",
+    "moreScreenFree": "Activités sans écran pour les enfants musulmans",
+    "moreLittle": "Activités pour les âges 3–5",
+    "moreGrowing": "Activités pour les âges 6–8",
+    "tryInBustan": "Essayer dans Bustan",
+    "startFamily": "Commencer votre famille sur cet appareil"
+  },
+  "featured": {
+    "grow-a-bean": {
+      "why": "Un gobelet, un haricot et un rebord de fenêtre transforment l’attente en quelque chose qu’un enfant peut voir. Le court exercice à l’écran ne nomme que terre, graine et eau, pour que le vrai pot soit le but.",
+      "parentNote": "Aidez pour le premier versement d’eau, puis laissez l’enfant vérifier le gobelet chaque jour. Les haricots secs de bricolage ne se mangent pas.",
+      "realWorld": "L’enfant s’exerce à un verbe soigneux à la fois, puis quitte l’écran pour soigner une graine vivante. C’est la boucle Bustan de l’écran vers le monde réel."
+    },
+    "build-a-bridge": {
+      "why": "Le ruban et le carton font un problème qu’un enfant peut tester. Si la travée s’affaisse, ils réessayent avec un pli plus épais ou un écart plus court.",
+      "parentNote": "Écartez ciseaux et colle chaude. Proposez deux boîtes et une bande de carton, puis demandez « qu’est-ce qui le rendrait plus fort ? » avant de le réparer vous-même.",
+      "realWorld": "Le jeu numérique des livres et de la planche n’est qu’une image de soutien. La mission est un pont qui tient un petit jouet dans la pièce."
+    },
+    "find-the-biggest": {
+      "why": "Comparer la taille est une compétence de pensée que les enfants peuvent user à table, au jardin ou avec des cubes. Les images restent grandes et peu verbeuses.",
+      "parentNote": "Après l’écran, parcourez la cuisine ou la cour et trouvez quelque chose de plus grand, du milieu et le plus petit. Laissez l’enfant décider, puis vérifiez ensemble.",
+      "realWorld": "Ordonner trois objets réels est la mission. L’application ne tient pas de score."
+    },
+    "cloud-watch": {
+      "why": "Lever les yeux ensemble ne coûte rien et demande de l’attention, pas plus de vidéo. Un nuage duveteux suffit.",
+      "parentNote": "Asseyez-vous là où l’enfant ne marchera pas dans une route ou une piscine. Cinq minutes calmes dehors valent mieux qu’un long cours sur la météo.",
+      "realWorld": "Le nuage à l’écran est un indice. La mission est de remarquer un vrai ciel et de dire ce que vous voyez tous les deux."
+    },
+    "kindness-jar": {
+      "why": "La gentillesse devient visible quand une famille dépose un mot ou une perle pour un vrai geste, pas pour un compteur de série.",
+      "parentNote": "Gardez le bocal à portée de tous. Nommez le geste en mots ordinaires. N’en faites pas un tableau de récompenses.",
+      "realWorld": "L’enfant quitte l’écran pour un geste gentil, puis la famille le note. Le libellé islamique de cette activité est relu dans l’application ; cette page n’ajoute pas de rulings."
+    },
+    "prepare-the-table": {
+      "why": "Aider pour un repas est une responsabilité concrète. Un enfant peut porter des serviettes ou poser des cuillères sans spectacle.",
+      "parentNote": "Donnez une tâche qui correspond à sa taille et sa force. Les plats chauds et les couteaux restent avec un adulte.",
+      "realWorld": "La mission est une vraie table pour un vrai repas. Bustan ne remplace pas l’enseignement familial à l’heure du repas."
+    },
+    "jump-and-crawl": {
+      "why": "Un court chemin de mouvement utilise des coussins de meubles, pas une appli d’aire de jeux. L’enfant répète les pas illustrés, puis les fait au sol.",
+      "parentNote": "Écartez les bords durs. Pas de saut du canapé sur le carrelage. Un adulte à proximité suffit.",
+      "realWorld": "Les images du parcours d’étirement sont une répétition. La mission est de faire passer un vrai corps dans un chemin sûr."
+    },
+    "shadow-shapes": {
+      "why": "Lumière et ombre sont une science du quotidien. Une lampe et une cuillère enseignent plus qu’un autre dessin animé sur la nuit et le jour.",
+      "parentNote": "Un adulte pose la lampe sur une table stable. Ne laissez jamais un enfant bouger une ampoule chaude. Devinez l’objet, puis échangez.",
+      "realWorld": "Apparier des images à l’écran n’est qu’un entraînement. La mission est une vraie ombre sur le mur."
+    }
+  }
+}

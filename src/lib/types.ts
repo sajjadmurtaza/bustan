@@ -30,7 +30,8 @@ export type DigitalDemoKind =
   | "stack-bridge"
   | "match-pairs"
   | "stretch-path"
-  | "steps-only";
+  | "steps-only"
+  | "life-choice";
 
 export type DigitalDemo = {
   kind: DigitalDemoKind;

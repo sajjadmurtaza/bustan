@@ -10,6 +10,9 @@ export const SUPPORTED_LOCALES = [
   "tr",
   "es",
   "id",
+  "ko",
+  "zh",
+  "ru",
 ] as const;
 
 export type SupportedLocale = (typeof SUPPORTED_LOCALES)[number];
@@ -42,11 +45,32 @@ export const LOCALE_CONFIG: Record<SupportedLocale, LocaleConfig> = {
     nativeName: "Bahasa Indonesia",
     direction: "ltr",
   },
+  ko: { code: "ko", name: "Korean", nativeName: "한국어", direction: "ltr" },
+  zh: {
+    code: "zh",
+    name: "Mandarin Chinese",
+    nativeName: "中文",
+    direction: "ltr",
+  },
+  ru: { code: "ru", name: "Russian", nativeName: "Русский", direction: "ltr" },
 };
+
+/** `html lang` — Mandarin uses Hans so crawlers treat /zh as Simplified. */
+export function htmlLang(locale: SupportedLocale): string {
+  return locale === "zh" ? "zh-Hans" : locale;
+}
 
 export const RTL_LOCALES = SUPPORTED_LOCALES.filter(
   (locale) => LOCALE_CONFIG[locale].direction === "rtl",
 );
+
+/** Language switcher: English first, then A–Z by English name. */
+export const LANGUAGE_MENU_LOCALES: readonly SupportedLocale[] = [
+  DEFAULT_LOCALE,
+  ...SUPPORTED_LOCALES.filter((code) => code !== DEFAULT_LOCALE).sort((a, b) =>
+    LOCALE_CONFIG[a].name.localeCompare(LOCALE_CONFIG[b].name, "en"),
+  ),
+];
 
 export function isSupportedLocale(
   value: string | null | undefined,

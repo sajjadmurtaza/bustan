@@ -1,10 +1,12 @@
 import type { ReactNode } from "react";
+import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { SeoJsonLd } from "@/components/seo/json-ld";
 import { PublicHeader } from "@/components/public/public-header";
 import { SiteFooter } from "@/components/parent/site-footer";
 import { localePath } from "@/domains/marketing/seo";
 import { parseLocale } from "@/i18n/config";
+import { parentAction } from "@/shared/design/tokens";
 
 export function PublicFrame({
   locale,
@@ -34,9 +36,14 @@ export function PublicFrame({
   );
 }
 
-export function PublicCrumbs({ items }: { items: { href: string; label: string }[] }) {
+export async function PublicCrumbs({
+  items,
+}: {
+  items: { href: string; label: string }[];
+}) {
+  const t = await getTranslations("common");
   return (
-    <nav aria-label="Breadcrumb" className="text-sm text-navy/70">
+    <nav aria-label={t("breadcrumb")} className="text-sm text-navy/70">
       <ol className="flex flex-wrap gap-2">
         {items.map((item, index) => (
           <li key={`${item.href}-${index}`} className="flex items-center gap-2">
@@ -58,10 +65,7 @@ export function PublicCrumbs({ items }: { items: { href: string; label: string }
 export function TryCta({ href, label }: { href: string; label: string }) {
   return (
     <p className="mt-8">
-      <Link
-        href={href}
-        className="inline-flex min-h-12 items-center justify-center rounded-full bg-emerald px-6 font-bold text-white"
-      >
+      <Link href={href} className={parentAction.primary}>
         {label}
       </Link>
     </p>

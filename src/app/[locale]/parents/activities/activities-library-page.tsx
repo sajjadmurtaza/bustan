@@ -11,6 +11,7 @@ import { Link } from "@/i18n/navigation";
 import { ChildSees } from "@/components/parent/child-sees";
 import { useLocalizedActivities } from "@/i18n/use-localized-activities";
 import type { CategoryId } from "@/lib/types";
+import { ParentButton } from "@/components/parent/parent-button";
 import { surface } from "@/shared/design/tokens";
 
 export function ActivitiesLibraryPage() {
@@ -102,9 +103,8 @@ export function ActivitiesLibraryPage() {
               {t("emptyTitle")}
             </h2>
             <p className="mt-2 text-navy/70">{t("emptyBody")}</p>
-            <button
-              type="button"
-              className="mt-4 inline-flex min-h-12 w-full items-center justify-center rounded-full bg-emerald px-5 font-bold text-white sm:w-auto"
+            <ParentButton
+              className="mt-4 w-full sm:w-auto"
               onClick={() => {
                 setCategoryId("all");
                 setLocation("all");
@@ -112,7 +112,7 @@ export function ActivitiesLibraryPage() {
               }}
             >
               {t("showAll")}
-            </button>
+            </ParentButton>
           </div>
         )}
         {items.map((activity) => (

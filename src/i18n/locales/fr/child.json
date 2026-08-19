@@ -19,7 +19,16 @@
     "explore": "Explorer",
     "myGarden": "Mon jardin",
     "keepGrowing": "Continue à pousser !",
-    "keepGoing": "On continue !"
+    "keepGoing": "On continue !",
+    "later": "Plus tard",
+    "laterItems": {
+      "school": "École",
+      "homework": "Devoirs",
+      "swimming": "Natation",
+      "dinner": "Dîner",
+      "bedtime": "Coucher",
+      "home": "Maison"
+    }
   },
   "world": {
     "tapPlace": "Entre",
@@ -266,5 +275,63 @@
     "pathNow": "Maintenant",
     "pathDone": "Fait",
     "pathNext": "Ensuite"
+  },
+  "lifePlay": {
+    "haveAnotherLook": "Regarde encore.",
+    "getGrownUp": "Va chercher un adulte.",
+    "youFoundIt": "Tu l'as trouvé !",
+    "nowThis": "Maintenant {item} !",
+    "nowCheck": "Maintenant, vérifie pour de vrai !",
+    "prompts": {
+      "spillHelp": "Oups ! Qu'est-ce qui peut aider ?",
+      "tableNeed": "De quoi a besoin la table ?",
+      "leaveFirst": "Que fait-on d'abord ?",
+      "lookClosely": "Hmm… regarde bien.",
+      "whatMightHelp": "Qu'est-ce qui pourrait aider ?",
+      "howFeel": "Comment se sent-elle, d'après toi ?",
+      "whatCouldWeDo": "Que pourrions-nous faire ?",
+      "snackNeed": "Que prendre pour un goûter ?",
+      "roadFirst": "Il y a une route. Quoi d'abord ?",
+      "sportsNeed": "Football plus tard. De quoi a-t-on besoin ?",
+      "moneyBoth": "Peut-on acheter le livre ET le goûter ?",
+      "addressAsk": "Un jeu demande votre maison. Que faire ?",
+      "noorCheck": "Noor dit que les pingouins vivent dans le désert. Toujours juste ?"
+    },
+    "options": {
+      "towel": "Serviette",
+      "teddy": "Doudou",
+      "crayon": "Feutre",
+      "plate": "Assiette",
+      "cup": "Verre",
+      "napkin": "Serviette de table",
+      "hammer": "Marteau",
+      "shoes": "Chaussures",
+      "bag": "Sac",
+      "door": "Sortir",
+      "plant": "Plante",
+      "water": "Eau",
+      "sad": "Triste",
+      "okay": "Calme",
+      "glad": "Contente",
+      "share": "Partager",
+      "take": "Prendre plus",
+      "wait": "Attendre",
+      "look": "Regarder d'abord",
+      "run": "Traverser vite",
+      "phone": "Téléphone",
+      "ball": "Ballon",
+      "sportsShoes": "Chaussures",
+      "bottle": "Eau",
+      "sofa": "Canapé",
+      "both": "Livre et goûter",
+      "toyAndBook": "Jouet et livre",
+      "grownUp": "Dire à un adulte",
+      "typeStreet": "Écrire la rue",
+      "video": "Faire une vidéo",
+      "check": "Vérifions",
+      "believe": "Toujours juste",
+      "ignore": "Ne pas réfléchir",
+      "apple": "Pomme"
+    }
   }
 }

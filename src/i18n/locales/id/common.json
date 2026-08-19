@@ -132,5 +132,6 @@
     "missingReflect": "Renungan ini tidak bisa dibuka tanpa anak dan misi yang nyata.",
     "backToWorld": "Kembali ke dunia",
     "tryAgain": "Coba lagi"
-  }
+  },
+  "breadcrumb": "Jejak halaman"
 }

@@ -47,7 +47,7 @@
   "home": {
     "eyebrow": "Familienbegleiter",
     "week": "{name}s Woche",
-    "calm": "Ein ruhiges Bild echten Tuns. Keine Punkte, kein Ranking.",
+    "calm": "Wo ihr gerade seid. Dann der Familientag.",
     "giveUs": "Gebt uns etwas zu tun",
     "loadingFamily": "Euer Familienbegleiter wird geladen…",
     "why": "Warum diese Aktivität",
@@ -354,5 +354,57 @@
       "reflect": "Die kurze Rückschau beenden und den Garten sehen."
     },
     "none": "Gerade ist kein Abenteuer offen."
+  },
+  "day": {
+    "today": "Heute",
+    "now": "Jetzt",
+    "sometime": "Irgendwann",
+    "idea": "Bustan-Idee",
+    "start": "Abenteuer starten",
+    "add": "Familienmoment hinzufügen",
+    "addTitle": "Was passiert?",
+    "addTime": "Gegen",
+    "addKind": "Art",
+    "save": "Zu heute hinzufügen",
+    "noGuilt": "Kontext für den Familientag. Jede Idee darf ignoriert werden. Nichts ist zu spät.",
+    "kinds": {
+      "event": "Familienereignis",
+      "responsibility": "Im Haus"
+    },
+    "items": {
+      "school": "Schule",
+      "homework": "Hausaufgaben",
+      "swimming": "Schwimmen",
+      "dinner": "Abendessen",
+      "bedtime": "Schlafenszeit",
+      "home": "Zuhause"
+    },
+    "why": {
+      "swimming": "Schwimmen steht an. Gut zum Packen.",
+      "dinner": "Abendessen steht an. Gut zum Helfen."
+    },
+    "sometimeItems": {
+      "grandma": "Karte für Oma",
+      "seeds": "Samen pflanzen",
+      "tidy": "Spielregal aufräumen"
+    },
+    "inProgress": "Abenteuer läuft",
+    "moment": "Bustan-Moment",
+    "possible": "Möglicher Bustan-Moment",
+    "useIdea": "Idee nutzen",
+    "addSomething": "Etwas hinzufügen",
+    "cancel": "Abbrechen",
+    "prevDay": "Vorheriger Tag",
+    "nextDay": "Nächster Tag",
+    "moments": {
+      "swimming": {
+        "title": "Fürs Schwimmen fertig machen",
+        "child": "Was brauchst du?"
+      },
+      "dinner": {
+        "title": "Den Tisch decken helfen",
+        "child": "Kannst du helfen?"
+      }
+    }
   }
 }

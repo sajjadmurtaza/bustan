@@ -47,7 +47,7 @@
   "home": {
     "eyebrow": "Teman keluarga",
     "week": "Minggu {name}",
-    "calm": "Gambaran tenang dari perbuatan nyata. Tanpa nilai, tanpa peringkat.",
+    "calm": "Di mana kalian sekarang. Lalu hari keluarga.",
     "giveUs": "Berikan kami sesuatu untuk dikerjakan",
     "loadingFamily": "Memuat teman keluarga Anda…",
     "why": "Mengapa kegiatan ini",
@@ -354,5 +354,57 @@
       "reflect": "Selesaikan refleksi singkat dan lihat kebun."
     },
     "none": "Tidak ada petualangan yang sedang terbuka."
+  },
+  "day": {
+    "today": "Hari ini",
+    "now": "Sekarang",
+    "sometime": "Suatu saat",
+    "idea": "Ide Bustan",
+    "start": "Mulai petualangan",
+    "add": "Tambah momen keluarga",
+    "addTitle": "Sedang apa?",
+    "addTime": "Sekitar",
+    "addKind": "Jenis",
+    "save": "Tambah ke hari ini",
+    "noGuilt": "Konteks hari keluarga. Ide boleh diabaikan. Tidak ada yang terlambat.",
+    "kinds": {
+      "event": "Acara keluarga",
+      "responsibility": "Di rumah"
+    },
+    "items": {
+      "school": "Sekolah",
+      "homework": "Pekerjaan rumah",
+      "swimming": "Renang",
+      "dinner": "Makan malam",
+      "bedtime": "Waktu tidur",
+      "home": "Rumah"
+    },
+    "why": {
+      "swimming": "Renang sebentar lagi. Saat yang baik untuk bersiap.",
+      "dinner": "Makan malam sebentar lagi. Saat yang baik untuk membantu."
+    },
+    "sometimeItems": {
+      "grandma": "Kartu untuk nenek",
+      "seeds": "Tanam benih",
+      "tidy": "Rapikan rak mainan"
+    },
+    "inProgress": "Petualangan sedang berlangsung",
+    "moment": "Momen Bustan",
+    "possible": "Momen Bustan yang mungkin",
+    "useIdea": "Pakai ide",
+    "addSomething": "Tambah sesuatu",
+    "cancel": "Batal",
+    "prevDay": "Hari sebelumnya",
+    "nextDay": "Hari berikutnya",
+    "moments": {
+      "swimming": {
+        "title": "Bersiap untuk berenang",
+        "child": "Apa yang kamu butuhkan?"
+      },
+      "dinner": {
+        "title": "Bantu menata meja",
+        "child": "Bisa bantu?"
+      }
+    }
   }
 }

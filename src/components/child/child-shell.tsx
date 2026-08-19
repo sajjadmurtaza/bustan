@@ -12,6 +12,7 @@ import { ChildPrimaryAction } from "@/components/child/play/child-primary-action
 import { MissionLoopPath } from "@/components/child/mission-loop-path";
 import { Link, usePathname, useRouter } from "@/i18n/navigation";
 import { markChildTransition } from "@/components/child/play/child-nav-guard";
+import { LaterContext } from "@/components/child/later-context";
 
 export function ChildLoading({ message }: { message?: string }) {
   const t = useTranslations("child");
@@ -107,6 +108,14 @@ function ChildChromeFrame({ children }: { children: ReactNode }) {
         </button>
       </header>
       <MissionLoopPath />
+      {!onAway && child ? (
+        <div className="flex justify-center px-4">
+          <LaterContext
+            childName={profile.showExplore ? child.nickname : undefined}
+            compact={!profile.showExplore}
+          />
+        </div>
+      ) : null}
       <main className="px-4 pb-12">{children}</main>
       {homeAsk ? (
         <div className="fixed inset-0 z-50 flex items-end justify-center bg-[#1b2b4b]/40 p-4 sm:items-center">

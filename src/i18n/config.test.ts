@@ -1,9 +1,11 @@
 import { describe, expect, it } from "vitest";
 import {
   DEFAULT_LOCALE,
+  LANGUAGE_MENU_LOCALES,
   LOCALE_CONFIG,
   RTL_LOCALES,
   SUPPORTED_LOCALES,
+  htmlLang,
   localeDirection,
   parseLocale,
 } from "./config";
@@ -16,13 +18,43 @@ describe("locale config", () => {
     expect(RTL_LOCALES).toEqual(["ar", "ur"]);
     expect(localeDirection("ar")).toBe("rtl");
     expect(localeDirection("ja")).toBe("ltr");
-    expect(SUPPORTED_LOCALES).toHaveLength(11);
+    expect(SUPPORTED_LOCALES).toHaveLength(14);
     expect(LOCALE_CONFIG.ar.nativeName).toBe("العربية");
+    expect(LOCALE_CONFIG.ko.nativeName).toBe("한국어");
+    expect(LOCALE_CONFIG.zh.nativeName).toBe("中文");
+    expect(LOCALE_CONFIG.ru.nativeName).toBe("Русский");
+    expect(htmlLang("zh")).toBe("zh-Hans");
+    expect(htmlLang("ko")).toBe("ko");
+  });
+
+  it("lists the language menu as English first, then A–Z by English name", () => {
+    expect(LANGUAGE_MENU_LOCALES[0]).toBe("en");
+    expect([...LANGUAGE_MENU_LOCALES]).toEqual([
+      "en",
+      "ar",
+      "bn",
+      "fr",
+      "de",
+      "hi",
+      "id",
+      "ja",
+      "ko",
+      "zh",
+      "ru",
+      "es",
+      "tr",
+      "ur",
+    ]);
+    expect(new Set(LANGUAGE_MENU_LOCALES).size).toBe(SUPPORTED_LOCALES.length);
   });
 
   it("falls back to English for unsupported browser languages", () => {
     expect(parseLocale("pt-BR")).toBe("en");
     expect(parseLocale("ar-SA")).toBe("ar");
+    expect(parseLocale("ko-KR")).toBe("ko");
+    expect(parseLocale("zh-CN")).toBe("zh");
+    expect(parseLocale("zh-Hans")).toBe("zh");
+    expect(parseLocale("ru-RU")).toBe("ru");
     expect(parseLocale(undefined)).toBe("en");
   });
 });

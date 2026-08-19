@@ -72,7 +72,7 @@ src/app/**/page.tsx
 - [x] `/` homepage with static fallback + optional motion
 - [x] `/parents` login/signup
 - [x] `/onboarding`
-- [x] `/parents/home` week balance + why-this-mission
+- [x] `/parents/home` family-day timeline + open adventure
 - [x] `/parents/activities` filters + detail
 - [x] `/parents/garden` `/parents/settings`
 

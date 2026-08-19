@@ -19,7 +19,16 @@
     "explore": "Keşfet",
     "myGarden": "Bahçem",
     "keepGrowing": "Büyümeye devam!",
-    "keepGoing": "Devam!"
+    "keepGoing": "Devam!",
+    "later": "Sonra",
+    "laterItems": {
+      "school": "Okul",
+      "homework": "Ödev",
+      "swimming": "Yüzme",
+      "dinner": "Yemek",
+      "bedtime": "Yatmak",
+      "home": "Ev"
+    }
   },
   "world": {
     "tapPlace": "Gir",
@@ -266,5 +275,63 @@
     "pathNow": "Şimdi",
     "pathDone": "Bitti",
     "pathNext": "Sırada"
+  },
+  "lifePlay": {
+    "haveAnotherLook": "Bir daha bak.",
+    "getGrownUp": "Bir büyüğü çağır.",
+    "youFoundIt": "Buldun!",
+    "nowThis": "Şimdi {item}!",
+    "nowCheck": "Şimdi gerçekten kontrol et!",
+    "prompts": {
+      "spillHelp": "Eyvah! Ne yardımcı olur?",
+      "tableNeed": "Masaya ne gerekir?",
+      "leaveFirst": "Önce ne yapalım?",
+      "lookClosely": "Hmm… dikkatle bak.",
+      "whatMightHelp": "Ne yardımcı olabilir?",
+      "howFeel": "Sence o nasıl hissediyor?",
+      "whatCouldWeDo": "Ne yapabiliriz?",
+      "snackNeed": "Atıştırmalık için ne alalım?",
+      "roadFirst": "Önde bir yol var. Önce ne?",
+      "sportsNeed": "Sonra futbol. Neye ihtiyacımız var?",
+      "moneyBoth": "Kitabı VE atıştırmalığı alabilir miyiz?",
+      "addressAsk": "Bir oyun ev adresini soruyor. Ne yapmalısın?",
+      "noorCheck": "Noor penguenlerin çölde yaşadığını söyledi. Hep haklı mı?"
+    },
+    "options": {
+      "towel": "Havlu",
+      "teddy": "Oyuncak ayı",
+      "crayon": "Boya kalemi",
+      "plate": "Tabak",
+      "cup": "Bardak",
+      "napkin": "Peçete",
+      "hammer": "Çekiç",
+      "shoes": "Ayakkabı",
+      "bag": "Çanta",
+      "door": "Çıkmak",
+      "plant": "Bitki",
+      "water": "Su",
+      "sad": "Üzgün",
+      "okay": "Normal",
+      "glad": "Mutlu",
+      "share": "Paylaşmak",
+      "take": "Daha almak",
+      "wait": "Beklemek",
+      "look": "Önce bak",
+      "run": "Koşarak geç",
+      "phone": "Telefon",
+      "ball": "Top",
+      "sportsShoes": "Ayakkabı",
+      "bottle": "Su",
+      "sofa": "Kanepe",
+      "both": "Kitap ve atıştırmalık",
+      "toyAndBook": "Oyuncak ve kitap",
+      "grownUp": "Büyüğe söyle",
+      "typeStreet": "Sokağı yaz",
+      "video": "Video çek",
+      "check": "Kontrol edelim",
+      "believe": "Hep haklı",
+      "ignore": "Düşünme",
+      "apple": "Elma"
+    }
   }
 }

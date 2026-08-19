@@ -47,7 +47,7 @@
   "home": {
     "eyebrow": "Aile yoldaşı",
     "week": "{name}'in haftası",
-    "calm": "Gerçek hayatta yapmanın sakin bir resmi. Puan yok, sıralama yok.",
+    "calm": "Şu an neredesiniz. Sonra aile günü.",
     "giveUs": "Bize yapılacak bir şey verin",
     "loadingFamily": "Aile yoldaşınız yükleniyor…",
     "why": "Neden bu etkinlik",
@@ -354,5 +354,57 @@
       "reflect": "Kısa yansımayı bitirin ve bahçeyi görün."
     },
     "none": "Şu anda açık bir macera yok."
+  },
+  "day": {
+    "today": "Bugün",
+    "now": "Şimdi",
+    "sometime": "Bir ara",
+    "idea": "Bustan fikri",
+    "start": "Macerayı başlat",
+    "add": "Aile anı ekle",
+    "addTitle": "Ne oluyor?",
+    "addTime": "Civarında",
+    "addKind": "Tür",
+    "save": "Bugüne ekle",
+    "noGuilt": "Aile gününün bağlamı. Her fikri yok sayabilirsiniz. Hiçbir şey geç kalmış değil.",
+    "kinds": {
+      "event": "Aile olayı",
+      "responsibility": "Evde"
+    },
+    "items": {
+      "school": "Okul",
+      "homework": "Ödev",
+      "swimming": "Yüzme",
+      "dinner": "Akşam yemeği",
+      "bedtime": "Yatma vakti",
+      "home": "Ev"
+    },
+    "why": {
+      "swimming": "Yüzme yaklaşıyor. Hazırlanmak için iyi bir an.",
+      "dinner": "Yemek yaklaşıyor. Yardım için iyi bir an."
+    },
+    "sometimeItems": {
+      "grandma": "Büyükanne için kart",
+      "seeds": "Tohum ekmek",
+      "tidy": "Oyuncak rafını toplamak"
+    },
+    "inProgress": "Macera sürüyor",
+    "moment": "Bustan anı",
+    "possible": "Olası Bustan anı",
+    "useIdea": "Fikri kullan",
+    "addSomething": "Bir şey ekle",
+    "cancel": "Vazgeç",
+    "prevDay": "Önceki gün",
+    "nextDay": "Sonraki gün",
+    "moments": {
+      "swimming": {
+        "title": "Yüzmeye hazırlan",
+        "child": "Neye ihtiyacın olacak?"
+      },
+      "dinner": {
+        "title": "Sofra kurmaya yardım et",
+        "child": "Yardım eder misin?"
+      }
+    }
   }
 }
