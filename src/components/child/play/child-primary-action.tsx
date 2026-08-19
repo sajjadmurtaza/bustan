@@ -17,10 +17,12 @@ import { createChildActivationGuard } from "./child-activation";
 import { markChildTransition } from "./child-nav-guard";
 
 const TONES = {
-  emerald: "bg-emerald text-white shadow-lg",
-  sun: "bg-sun text-navy shadow-lg",
-  clay: "bg-coral text-white shadow-lg",
-  cream: "bg-white text-navy/80 shadow-sm",
+  emerald:
+    "bg-emerald text-white shadow-[0_5px_0_#246b3c,0_8px_14px_rgba(27,43,75,0.14)]",
+  sun: "bg-sun text-navy shadow-[0_5px_0_#e6c43a,0_8px_14px_rgba(27,43,75,0.12)]",
+  clay: "bg-coral text-white shadow-[0_5px_0_#d45c52,0_8px_14px_rgba(27,43,75,0.14)]",
+  cream:
+    "bg-white text-navy/80 shadow-[0_4px_0_#e6c43a,0_6px_12px_rgba(27,43,75,0.1)] ring-2 ring-sun",
 } as const;
 
 const SIZES = {
@@ -83,7 +85,7 @@ export function ChildPrimaryAction({
   const acknowledged = pressed || accepted;
   const className = [
     "child-cta inline-flex items-center justify-center rounded-full text-center leading-none text-balance",
-    "transition-transform duration-75 ease-out",
+    "transition-[transform,box-shadow] duration-75 ease-out",
     width === "full" ? "w-full" : "w-auto min-w-[10rem]",
     TONES[tone],
     SIZES[size],
@@ -91,7 +93,7 @@ export function ChildPrimaryAction({
     "disabled:opacity-60",
     accepted ? "cursor-wait opacity-80" : "",
     acknowledged && !reduce
-      ? "scale-[0.97] shadow-[inset_0_3px_8px_rgba(27,43,75,0.18)]"
+      ? "translate-y-[3px] scale-[0.98] shadow-[0_2px_0_rgba(27,43,75,0.22),inset_0_3px_8px_rgba(27,43,75,0.16)]"
       : "",
   ].join(" ");
 

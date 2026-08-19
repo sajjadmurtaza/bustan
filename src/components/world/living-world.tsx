@@ -15,6 +15,7 @@ import {
   type WorldMemory,
 } from "@/domains/garden/world-memory";
 import type { CategoryId, CharacterState } from "@/lib/types";
+import { childSurface } from "@/shared/design/tokens";
 
 type Discovery = "cloud" | "river" | "leaf" | "rock" | "flower" | "bird" | null;
 
@@ -645,12 +646,15 @@ function PlaceMark({
   const active = selected === id;
   return (
     <div className={`flex flex-col items-center ${className}`}>
-      <button type="button" aria-label={pokeLabel} onClick={onPoke} className="w-full">
+      <button
+        type="button"
+        aria-label={pokeLabel}
+        onClick={onPoke}
+        className="w-full transition-transform duration-75 ease-out active:scale-[0.97] motion-reduce:transition-none motion-reduce:active:scale-100"
+      >
         {children}
       </button>
-      <span className="pointer-events-none mt-0.5 whitespace-nowrap rounded-full bg-white/95 px-2 py-0.5 text-center text-xs font-extrabold text-navy shadow-sm">
-        {verb}
-      </span>
+      <span className={`pointer-events-none mt-1 ${childSurface.sticker}`}>{verb}</span>
       {allowTravel && active && (
         <button
           type="button"

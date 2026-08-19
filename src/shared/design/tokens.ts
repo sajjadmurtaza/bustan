@@ -50,6 +50,15 @@ export const surface = {
   warm: "min-w-0 rounded-[1.6rem] bg-[#fffaf0] p-5 shadow-[0_10px_24px_rgba(27,43,75,0.06)]",
 } as const;
 
+/** Child stickers and press — reuse, do not invent a second note card. */
+export const childSurface = {
+  sticker:
+    "whitespace-nowrap rounded-full bg-white px-2.5 py-0.5 text-center text-xs font-extrabold text-navy shadow-[0_3px_0_#e6c43a] ring-2 ring-sun",
+  paper:
+    "relative min-w-0 max-w-md flex-1 touch-pan-y rounded-[1.6rem] rounded-bl-sm bg-[#fffaf0] px-5 py-4 shadow-[0_5px_0_#e6c43a,0_10px_24px_rgba(27,43,75,0.1)] ring-2 ring-sun",
+  chip: "inline-flex min-h-8 items-center rounded-full px-2.5 font-[family-name:var(--font-display)] text-sm font-extrabold tabular-nums text-navy shadow-[0_3px_0_#d4b33a] ring-2 ring-white",
+} as const;
+
 export const childScale = {
   characterGuide: 120,
   characterHint: 88,

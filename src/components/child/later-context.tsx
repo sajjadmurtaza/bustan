@@ -3,7 +3,7 @@
 import { useLocale, useTranslations } from "next-intl";
 import { familyDayService } from "@/domains/family-day/family-day-service";
 import { formatDayTime, laterForChild } from "@/domains/family-day/day-plan";
-import { childColor } from "@/shared/design/tokens";
+import { childColor, childSurface } from "@/shared/design/tokens";
 import { systemClock } from "@/shared/lib/clock";
 
 /** Visual context only. Never a second start button. */
@@ -42,7 +42,7 @@ export function LaterContext({
           return (
             <li key={item.id} className="flex items-center justify-center gap-2">
               <span
-                className="inline-flex min-h-8 items-center rounded-full px-2.5 font-[family-name:var(--font-display)] text-sm font-extrabold tabular-nums text-navy"
+                className={childSurface.chip}
                 style={{ backgroundColor: childColor.think }}
               >
                 {formatDayTime(item.minute, locale)}
