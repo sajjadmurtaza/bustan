@@ -142,18 +142,18 @@ export function Character({
         decorative={decorative}
         onTap={onTap}
         label={label ?? role}
-        className="inline-flex min-h-12 min-w-12 items-center justify-center"
+        className="inline-flex min-h-12 min-w-12 items-end justify-center"
       >
         <motion.svg
           width={size * 0.62}
           height={size * 0.48}
-          viewBox="0 0 92 64"
+          viewBox="0 0 92 54"
           animate={
             reduce || motionKind === "still"
               ? undefined
               : motionKind === "attention"
-                ? { x: [0, 14, 0], y: [0, -10, 0] }
-                : { x: [0, 8, 0], y: [0, -4, 0] }
+                ? { x: [0, 10, 0], y: [0, -2, 0] }
+                : { x: [0, 8, 0], y: [0, -1, 0] }
           }
           transition={{
             type: "tween",
@@ -162,6 +162,7 @@ export function Character({
             ease: "easeInOut",
           }}
         >
+          <ellipse cx="40" cy="51" rx="20" ry="4" fill="#1b2b4b" opacity="0.32" />
           <ellipse cx="40" cy="36" rx="24" ry="15" fill={palette.skin} />
           <path d="M18 34 Q4 18 22 26 Z" fill={palette.hair} />
           <path d="M20 40 Q8 52 26 44 Z" fill={palette.hair} />

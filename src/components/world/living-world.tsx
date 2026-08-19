@@ -31,16 +31,16 @@ const NOOR_SPOT: Record<CategoryId | "home", string> = {
 /** Two rows, three columns — never stack a label on another place. */
 const PLACE_SPOT: Record<CategoryId, { full: string; compact: string }> = {
   think: {
-    full: "absolute left-[4%] top-[5%] z-[1] w-[20%] max-w-36",
-    compact: "absolute left-[3%] top-[1%] z-[1] w-[22%] max-w-28",
+    full: "absolute left-[4%] top-[11%] z-[1] w-[20%] max-w-36",
+    compact: "absolute left-[3%] top-[6%] z-[1] w-[22%] max-w-28",
   },
   deen: {
-    full: "absolute left-[40%] top-[12%] z-[1] w-[18%] max-w-28",
-    compact: "absolute left-[39%] top-[6%] z-[1] w-[20%] max-w-24",
+    full: "absolute left-[40%] top-[18%] z-[1] w-[18%] max-w-28",
+    compact: "absolute left-[39%] top-[12%] z-[1] w-[20%] max-w-24",
   },
   build: {
-    full: "absolute right-[4%] top-[7%] z-[1] w-[20%] max-w-36",
-    compact: "absolute right-[3%] top-[2%] z-[1] w-[22%] max-w-28",
+    full: "absolute right-[4%] top-[13%] z-[1] w-[20%] max-w-36",
+    compact: "absolute right-[3%] top-[8%] z-[1] w-[22%] max-w-28",
   },
   nature: {
     full: "absolute left-[5%] top-[46%] z-[1] w-[22%] max-w-36",
@@ -57,10 +57,10 @@ const PLACE_SPOT: Record<CategoryId, { full: string; compact: string }> = {
 };
 
 const PERCH_CLASS: Record<MiskPerch, string> = {
-  treehouse: "left-[10%] top-[10%]",
-  garden: "left-[18%] bottom-[34%]",
-  workshop: "right-[14%] top-[14%]",
-  sky: "right-[8%] top-[8%]",
+  treehouse: "left-[12%] top-[16%]",
+  garden: "left-[22%] bottom-[10%]",
+  workshop: "right-[14%] top-[18%]",
+  sky: "right-[20%] top-[5%]",
 };
 
 export function LivingWorld({
@@ -521,23 +521,21 @@ export function LivingWorld({
           />
         </svg>
       )}
-      {memory?.birdVisit && (
-        <button
-          type="button"
-          aria-label={t("bird")}
-          className="absolute left-[22%] top-[18%] min-h-12 min-w-12"
-          onClick={() => {
-            setPerch((current) => nextMiskPerch(current));
-            showDiscovery("bird");
-          }}
-        >
-          <svg viewBox="0 0 36 24" className="h-8 w-10">
-            <ellipse cx="16" cy="14" rx="10" ry="6" fill="#f4c95d" />
-            <circle cx="24" cy="10" r="5" fill="#f4c95d" />
-            <path d="M28 10 L34 12 L28 14 Z" fill="#e07a3d" />
-          </svg>
-        </button>
-      )}
+      <button
+        type="button"
+        aria-label={t("bird")}
+        className="absolute left-[36%] top-[8%] z-[5] min-h-12 min-w-12"
+        onClick={() => {
+          setPerch((current) => nextMiskPerch(current));
+          showDiscovery("bird");
+        }}
+      >
+        <svg viewBox="0 0 36 24" className="h-10 w-12">
+          <ellipse cx="16" cy="14" rx="10" ry="6" fill="#f4c95d" />
+          <circle cx="24" cy="10" r="5" fill="#f4c95d" />
+          <path d="M28 10 L34 12 L28 14 Z" fill="#e07a3d" />
+        </svg>
+      </button>
       <div
         className={`absolute transition-all duration-700 ${NOOR_SPOT[selected ?? "home"]}`}
       >
