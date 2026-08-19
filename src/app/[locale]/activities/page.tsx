@@ -3,7 +3,6 @@ import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { CategoryScene } from "@/components/parent/list-picture";
 import { PublicCrumbs, PublicFrame } from "@/components/public/public-frame";
-import { CATALOG_BODY } from "@/domains/marketing/discover-copy";
 import { CATALOG_COPY, PUBLIC_NAV } from "@/domains/marketing/public-copy";
 import {
   FEATURED_PUBLIC_ACTIVITIES,
@@ -31,6 +30,7 @@ export default async function ActivitiesIndexPage({ params }: PageProps) {
   });
   const common = await getTranslations({ locale: lang, namespace: "common" });
   const library = await getTranslations({ locale: lang, namespace: "parent.library" });
+  const pub = await getTranslations({ locale: lang, namespace: "public" });
   const featured = await Promise.all(
     FEATURED_PUBLIC_ACTIVITIES.map((item) => loadPublicActivity(locale, item.slug)),
   );
@@ -43,9 +43,9 @@ export default async function ActivitiesIndexPage({ params }: PageProps) {
         ]}
       />
       <h1 className="mt-6 font-[family-name:var(--font-display)] text-4xl font-extrabold">
-        {CATALOG_BODY.h1}
+        {pub("catalog.h1")}
       </h1>
-      <p className="mt-4 max-w-2xl text-lg text-navy/80">{CATALOG_BODY.lead}</p>
+      <p className="mt-4 max-w-2xl text-lg text-navy/80">{pub("catalog.lead")}</p>
       <ul className="mt-8 grid gap-4 sm:grid-cols-2">
         {featured.map((item) =>
           item ? (
@@ -100,7 +100,7 @@ export default async function ActivitiesIndexPage({ params }: PageProps) {
               className="inline-flex min-h-11 items-center justify-center rounded-full bg-white px-4 text-sm font-extrabold shadow-sm"
               href={`/activities/${slug}`}
             >
-              {slug === "age-3-5" ? "3–5" : "6–8"}
+              {slug === "age-3-5" ? pub("catalog.age3to5") : pub("catalog.age6to8")}
             </Link>
           </li>
         ))}

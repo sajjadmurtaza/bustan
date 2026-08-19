@@ -35,7 +35,13 @@ Child and family state must never be rendered on public pages.
 | Locale URLs                                            | `localePrefix: "always"`, `localeDetection: false` so crawlers are not bounced by `Accept-Language` |
 | 404                                                    | unknown routes use Next `not-found` (HTTP 404)                                                      |
 
-`lastModified` on the sitemap is the editorial date `PUBLIC_CONTENT_DATE`, not “today”.
+`lastModified` on the sitemap is the editorial date `PUBLIC_CONTENT_DATE`, not “today”. Public page “Updated …” lines use `toLocaleDateString` for that date.
+
+Public catalog filters do not use query-string URLs. Category and age landings are dedicated paths (`/activities/think`, `/activities/age-3-5`) with their own metadata. Do not add `?age=` / `?place=` indexable variants.
+
+WebSite JSON-LD uses the **current locale** description. Breadcrumb labels use localized nav copy. `html lang` is `zh-Hans` on `/zh`. Private routes stay `noindex,nofollow` and are listed in `robots.txt`.
+
+Do not generate thin per-age-per-room pages. Do not claim ranking guarantees. SEO copy must match the product: a short screen warm-up, then a real-world activity, then a garden memory.
 
 ## Public activity URLs
 

@@ -1,188 +1,188 @@
 {
-  "updated": "Updated {date}",
+  "updated": "更新于 {date}",
   "about": {
-    "h1": "Bustan helps children leave the screen for a real activity",
-    "lead": "Bustan is a local-first garden for Muslim families. A child sees a short illustrated practice, then does the same idea with real objects at home. The garden grows from completed missions. There are no ads, streaks, or public child profiles.",
-    "whoHeading": "Who it is for",
-    "who": "It is for parents of children about ages 3–8 who want a calmer alternative to another cartoon. It does not replace school, a mosque class, or family teaching.",
-    "privacyHeading": "Child privacy",
-    "privacy": "A parent space lives on this device. Progress is stored in the browser, not on a Bustan server. Child Mode is not meant to be indexed or shared as a public profile.",
-    "islamHeading": "Islamic notes",
-    "islam": "Some activities include a short, reviewed Islamic note and, when present, a cited translation. Bustan does not generate rulings with AI. Draft religious wording follows the in-app review workflow. If a line is still draft, it is not shown as approved scripture.",
-    "safetyHeading": "Safety",
-    "safety": "Every activity carries safety level, supervision, and material warnings. An adult still judges the room, the tools, and the child’s energy.",
-    "correctionHeading": "Corrections",
-    "correction": "If a safety note or a cited line is wrong, correct it in the product and treat the public page as a parent summary, not a fatwa or a medical guide."
+    "h1": "Bustan 帮助孩子离开屏幕，去做一件真实的事",
+    "lead": "Bustan 是给穆斯林家庭的、先存在这台设备上的花园。孩子先看一小段图示练习，再用家里的真东西做同样的事。花园靠完成的任务长大。没有广告、没有连续打卡、也没有孩子的公开资料。",
+    "whoHeading": "给谁用",
+    "who": "给大约 3–8 岁孩子的家长，想要比再一部动画片更安静的选择。它不代替学校、清真寺课程或家里的教导。",
+    "privacyHeading": "孩子的隐私",
+    "privacy": "家长空间在这台设备上。进度存在浏览器里，不在 Bustan 服务器上。孩子模式不是用来被收录或当作公开资料分享的。",
+    "islamHeading": "伊斯兰说明",
+    "islam": "有些活动带有简短、经过审阅的伊斯兰说明，若有则附带出处的译文。Bustan 不用 AI 做裁决。宗教措辞的草稿走应用内审阅流程。若一行仍是草稿，不会当作已核准的经文显示。",
+    "safetyHeading": "安全",
+    "safety": "每项活动都标有安全等级、看护和材料提醒。房间、工具和孩子的精力，仍由大人当场判断。",
+    "correctionHeading": "更正",
+    "correction": "若安全说明或引用的句子有错，请在产品里改正，并把公开页当作家长摘要，而不是法特瓦或医疗指南。"
   },
   "ramadan": {
-    "h1": "Ramadan with children, without more screen",
-    "lead": "Ramadan already changes the house. Bustan does not add a second entertainment feed. It offers short missions a family can finish between meals, rest, and prayer times you already keep.",
-    "notRulingHeading": "Not a ruling guide",
-    "notFiqh": "This is not a guide to fasting ages, prayer, or medical advice. Ask people you trust for those questions.",
-    "eveningHeading": "A useful evening",
-    "evenings": "A useful evening is one kind act, one helping job, or five minutes of sky. Then the device stays down.",
-    "missionsLink": "Ramadan family missions you can actually do"
+    "h1": "和孩子过 Ramadan，不再加一块屏幕",
+    "lead": "Ramadan 已经改变家里的节奏。Bustan 不另加一条娱乐信息流。它提供短任务，家庭可以在用餐、休息和你们本来就守的礼拜时间之间做完。",
+    "notRulingHeading": "不是裁决指南",
+    "notFiqh": "这不是关于封斋年龄、礼拜或医疗建议的指南。那些问题请问你们信任的人。",
+    "eveningHeading": "一个有用的傍晚",
+    "evenings": "有用的傍晚是一件善意、一件帮忙，或五分钟看天空。然后设备就放下。",
+    "missionsLink": "真正做得到的 Ramadan 家庭任务"
   },
   "ramadanActivities": {
-    "h1": "Ramadan family missions you can actually do",
-    "lead": "These are existing Bustan activities, not a new seasonal mini-game. Use them when they fit the energy in the room."
+    "h1": "真正做得到的 Ramadan 家庭任务",
+    "lead": "这些是已有的 Bustan 活动，不是新的季节小游戏。房间里的精力合适时再用。"
   },
   "catalog": {
-    "h1": "Real-world activities for children",
-    "lead": "These public pages explain a handful of Bustan missions in full: who they are for, what you need, and how to stay safe. They are parent reading, not Child Mode.",
-    "age3to5": "Ages 3–5",
-    "age6to8": "Ages 6–8"
+    "h1": "给孩子的真实世界活动",
+    "lead": "这些公开页把若干 Bustan 任务讲完整：给谁、需要什么、如何安全。这是给家长读的，不是孩子模式。",
+    "age3to5": "3–5 岁",
+    "age6to8": "6–8 岁"
   },
   "category": {
-    "parentAdvice": "Parent advice",
-    "groupActivities": "Activities in this group",
-    "agesRange": "Ages {min}–{max}",
+    "parentAdvice": "给家长的建议",
+    "groupActivities": "本组活动",
+    "agesRange": "{min}–{max} 岁",
     "think": {
-      "h1": "Thinking activities",
-      "lead": "Comparing size, matching, and noticing shadows are thinking skills a child can take to the kitchen and the garden.",
-      "advice": "Ask “which is bigger?” once, then wait. Do not turn it into a quiz show."
+      "h1": "思考类活动",
+      "lead": "比较大小、配对、留意影子，是孩子可以带到厨房和园子里的思考能力。",
+      "advice": "问一次「哪个更大？」然后等。不要变成问答比赛。"
     },
     "build": {
-      "h1": "Building activities",
-      "lead": "Cardboard bridges and simple tests let a child see cause and effect without a kit of branded parts.",
-      "advice": "Let the first try fail. Ask what they would change before you rebuild it."
+      "h1": "建造类活动",
+      "lead": "纸板桥和简单试验让孩子看见因果，不必用品牌零件套装。",
+      "advice": "让第一次失败。重建前问他们要改什么。"
     },
     "grow": {
-      "h1": "Growing and nature",
-      "lead": "A bean in a cup or a look at real clouds is enough nature for a weekday. You do not need a nature reserve.",
-      "advice": "Put the cup where the child can see it. Outdoor time needs a safe sitting place."
+      "h1": "种植与自然",
+      "lead": "杯子里一颗豆子，或看一眼真云，就够一个工作日的自然。不需要自然保护区。",
+      "advice": "把杯子放在孩子看得到的地方。户外时间需要一个安全的坐处。"
     },
     "create": {
-      "h1": "Making and drawing",
-      "lead": "A thankful drawing or a tiny book is a making time with an end. It is not an infinite craft feed.",
-      "advice": "Stop when the page is full. Display one thing on the fridge, not twenty."
+      "h1": "制作与绘画",
+      "lead": "一幅感恩画或一本小书，是有结尾的制作时间。不是没完没了的手工信息流。",
+      "advice": "纸满了就停。冰箱上贴一件，不要二十件。"
     },
     "move": {
-      "h1": "Movement at home",
-      "lead": "Jump, crawl, and walk a short path. Pictures show the order; the floor is the mission.",
-      "advice": "Clear glass and sharp corners. One path is enough. No furniture jumping."
+      "h1": "家里的身体活动",
+      "lead": "跳、爬、走一小段路。图画说明顺序；地板才是任务。",
+      "advice": "收起玻璃和尖角。一条路就够。不要从家具上跳。"
     },
     "character": {
-      "h1": "Character and helping",
-      "lead": "Kindness and table help are family work. Bustan only offers a short rehearsal and a reminder to do the real act.",
-      "advice": "Name the act. Skip scores. Keep Islamic notes as they appear in the reviewed activity, not as extra sermons."
+      "h1": "品格与帮忙",
+      "lead": "善意和摆餐具是家里的事。Bustan 只提供短排练，并提醒去做真正的行动。",
+      "advice": "说出那件事。跳过分数。伊斯兰说明保持审阅活动里的样子，不要额外讲道。"
     }
   },
   "age": {
-    "howToChoose": "How to choose",
+    "howToChoose": "怎么选",
     "age-3-5": {
-      "h1": "Activities for ages 3–5",
-      "lead": "Little explorers need large pictures, one verb, and an adult who can reach the cup or the lamp. Sessions stay short.",
-      "advice": "If they wander, finish the current step and stop. Tomorrow is another try."
+      "h1": "3–5 岁活动",
+      "lead": "小探险家需要大图、一个动词，以及够得着杯子或台灯的大人。时间保持短。",
+      "advice": "若他们走开，做完当前一步就停。明天再试。"
     },
     "age-6-8": {
-      "h1": "Activities for ages 6–8",
-      "lead": "Growing explorers can measure, tape a thicker fold, or help set the table with less hovering, still with safety rules.",
-      "advice": "Offer the next harder material only after a success. Keep the screen chapter short."
+      "h1": "6–8 岁活动",
+      "lead": "渐渐长大的探险家可以量、贴更厚的折，或少一点守着帮忙摆餐具，安全规则仍在。",
+      "advice": "只有成功之后，才给下一个更难的材料。屏幕这一章保持短。"
     }
   },
   "guides": {
-    "activitiesHeading": "Activities in this guide",
+    "activitiesHeading": "本指南中的活动",
     "screen-free-muslim-kids": {
-      "h1": "Screen-free activities for Muslim kids",
-      "s1h": "What “screen-free” means here",
-      "s1p": "Bustan uses a few minutes of pictures so a young child knows the next verb: tap soil, find the biggest, hold a plank. The product is not a video library. The aim is that the child stands up and does the thing.",
-      "s2h": "Start with one swap",
-      "s2p": "Pick one cartoon block. Offer one mission instead. Grow a Bean, Cloud Watch, or Prepare the Table are enough for a first week. Do not stack five new habits on the same afternoon.",
-      "s3h": "Indoor and outdoor",
-      "s3p": "Indoor missions use a cup, cardboard, or the dinner table. Outdoor ones ask for a safe patch of sky or a short walk. If the weather is harsh, choose the indoor list. The point is real materials, not a perfect nature trip.",
-      "s4h": "What not to do",
-      "s4p": "Do not hide the phone and hope boredom becomes virtue. Sit nearby for the first try. Keep safety notes. If the child is tired, stop. A short finished mission is better than a long fight."
+      "h1": "给穆斯林孩子的少屏活动",
+      "s1h": "这里的「少屏」是什么意思",
+      "s1p": "Bustan 用几分钟图画，让小孩子知道下一个动词：摸土、找最大的、握住木板。产品不是影片库。目标是孩子站起来去做那件事。",
+      "s2h": "先换一件",
+      "s2p": "选一段动画片时间。改成一个任务。种一颗豆子、看云、摆餐具，够第一周。不要同一下午堆上五个新习惯。",
+      "s3h": "室内与室外",
+      "s3p": "室内任务用杯子、纸板或餐桌。室外要一块安全的天空或一小段走。天气恶劣就选室内清单。重点是真材料，不是完美的自然旅行。",
+      "s4h": "不要做的事",
+      "s4p": "不要藏起手机，指望无聊变成美德。第一次试就坐在旁边。保留安全说明。孩子累了就停。短而做完的任务，好过一场长争执。"
     },
     "islamic-character-for-kids": {
-      "h1": "Islamic character as something a child can do",
-      "s1h": "Acts before slogans",
-      "s1p": "Kindness Jar and Prepare the Table treat character as a visible act: a note in a jar, a spoon on a placemat. Bustan does not award points for akhlaq. The family names the act in ordinary words.",
-      "s2h": "Sources stay modest",
-      "s2p": "When an activity shows a Qur’an line, it is cited and marked approved in the catalog. This site does not invent extra verses or hadith for SEO. It does not answer fiqh questions.",
-      "s3h": "Sabr and gratitude without a lecture",
-      "s3p": "Waiting for a bean to sprout is a concrete picture of patience. Saying thank you after a meal is gratitude with a plate in hand. Use those moments. Skip a long speech if the child is done."
+      "h1": "把伊斯兰品格做成孩子能做的事",
+      "s1h": "行动先于口号",
+      "s1p": "善意罐子和摆餐具把品格当成看得见的行动：罐子里一张纸条，垫上的一把勺。Bustan 不为 akhlaq 给分。家人用平常的话说出那件事。",
+      "s2h": "出处保持克制",
+      "s2p": "活动出现 Qur'an 一句时，会注明出处，并在目录里标为已核准。本站不为 SEO 编造额外经文或圣训。也不回答教法问题。",
+      "s3h": "不讲长课的坚忍与感恩",
+      "s3p": "等豆子发芽，是忍耐的具体画面。饭后说谢谢，是手里拿着盘子的感恩。用那些时刻。孩子已经结束，就省掉长篇讲话。"
     },
     "replacing-cartoons-with-real-play": {
-      "h1": "Replace one cartoon with one real play",
-      "s1h": "The swap is small on purpose",
-      "s1p": "Parents often look for a whole new lifestyle. Bustan only asks for one exchange: the time of one episode becomes the time of one mission, including the minutes away from the device.",
-      "s2h": "Three swaps that work",
-      "s2p": "Grow a Bean if you want a living thing to check tomorrow. Cloud Watch if you can sit outside safely. Prepare the Table if dinner is already happening. Each one is a real Bustan activity, not a generic listicle filler.",
-      "s3h": "When the child asks for “just one more”",
-      "s3p": "The away screen is the product’s honest moment: go do it. If you need the phone later, that is a parent choice. Do not open another video “as a reward” for finishing if you can help it."
+      "h1": "用一场真玩，换掉一部动画片",
+      "s1h": "交换故意很小",
+      "s1p": "家长常想找一整套新生活方式。Bustan 只要一次交换：一集的时间，变成一个任务的时间，包括离开设备的那些分钟。",
+      "s2h": "三个管用的交换",
+      "s2p": "想明天去看一件活物，就种豆子。能安全坐在外面，就看云。晚饭已经在进行，就摆餐具。每一项都是真正的 Bustan 活动，不是通用清单的填充。",
+      "s3h": "当孩子说「再一个就好」",
+      "s3p": "离开屏幕是产品诚实的一刻：去，做。若稍后还需要手机，那是家长的选择。能避免的话，不要把另一段影片当作做完的「奖励」。"
     }
   },
   "activity": {
-    "ages": "Ages",
-    "time": "Time",
-    "minutes": "{count, plural, one {# minute} other {# minutes}}",
-    "place": "Place",
-    "adultNearby": "Adult nearby",
-    "whyEnjoy": "Why children enjoy it",
-    "skills": "Skills",
-    "whatYouNeed": "What you need",
-    "nothingSpecial": "Nothing special",
-    "simpleSteps": "Simple steps",
-    "parentInvolvement": "Parent involvement",
-    "safety": "Safety",
-    "realWorldLearning": "Real-world learning",
-    "islamicNote": "Islamic character note",
-    "related": "Related",
+    "ages": "年龄",
+    "time": "时间",
+    "minutes": "{count, plural, one {# 分钟} other {# 分钟}}",
+    "place": "地点",
+    "adultNearby": "大人在附近",
+    "whyEnjoy": "孩子为什么喜欢",
+    "skills": "能力",
+    "whatYouNeed": "需要什么",
+    "nothingSpecial": "没有特别的东西",
+    "simpleSteps": "简单步骤",
+    "parentInvolvement": "家长参与",
+    "safety": "安全",
+    "realWorldLearning": "真实世界的学习",
+    "islamicNote": "伊斯兰品格说明",
+    "related": "相关",
     "supervision": {
-      "none": "Usually none",
-      "nearby": "Stay nearby",
-      "hands-on": "An adult helps"
+      "none": "通常不需要",
+      "nearby": "待在附近",
+      "hands-on": "大人帮忙"
     }
   },
   "related": {
-    "moreNature": "More nature and growing activities",
-    "moreScreenFree": "Screen-free activities for Muslim kids",
-    "moreLittle": "Activities for ages 3–5",
-    "moreGrowing": "Activities for ages 6–8",
-    "tryInBustan": "Try this in Bustan",
-    "startFamily": "Start your family on this device"
+    "moreNature": "更多自然与种植活动",
+    "moreScreenFree": "给穆斯林孩子的少屏活动",
+    "moreLittle": "3–5 岁活动",
+    "moreGrowing": "6–8 岁活动",
+    "tryInBustan": "在 Bustan 试试",
+    "startFamily": "在这台设备上开始你们的家庭"
   },
   "featured": {
     "grow-a-bean": {
-      "why": "A cup, a bean, and a windowsill turn waiting into something a child can see. The short on-screen practice only names soil, seed, and water so the real pot is the point.",
-      "parentNote": "Help with the first pour of water, then let the child check the cup each day. Dried craft beans are not for eating.",
-      "realWorld": "The child practices one careful verb at a time, then leaves the screen to care for a living seed. That is Bustan’s screen-to-real-world loop."
+      "why": "一只杯子、一颗豆子和窗台，把等待变成孩子看得见的事。屏幕上的短练习只点出土、种子和水，好让真花盆才是重点。",
+      "parentNote": "第一次浇水帮忙，然后让孩子每天查看杯子。手工用的干豆不要吃。",
+      "realWorld": "孩子一次练习一个小心的动词，再离开屏幕去照顾一颗活种子。这就是 Bustan 从屏幕到真实世界的循环。"
     },
     "build-a-bridge": {
-      "why": "Tape and cardboard make a problem a child can test. If the span sags, they try again with a thicker fold or a shorter gap.",
-      "parentNote": "Keep scissors and hot glue away. Offer two boxes and a strip of card, then ask “what would make it stronger?” before fixing it yourself.",
-      "realWorld": "The digital books-and-plank game is only a picture of support. The mission is a bridge that holds a small toy in the room."
+      "why": "胶带和纸板做成孩子能试验的问题。跨度下垂，就用更厚的折或更短的空隙再试。",
+      "parentNote": "剪刀和热胶远离。给两个盒子和一条硬纸，先问「怎样会更结实？」再自己去修。",
+      "realWorld": "书和板的数字游戏只是支撑的图画。任务是房间里能托住小玩具的桥。"
     },
     "find-the-biggest": {
-      "why": "Comparing size is a thinking skill children can use at the table, in the garden, or with blocks. The pictures stay large and word-light.",
-      "parentNote": "After the screen, walk the kitchen or yard and find something bigger, middle, and smallest. Let the child decide, then check together.",
-      "realWorld": "Ordering three real objects is the mission. The app does not keep a score."
+      "why": "比较大小是思考能力，孩子可以在餐桌、园子或积木上用。图画保持大、字很少。",
+      "parentNote": "下了屏幕，走厨房或院子，找更大、中间、最小。让孩子决定，再一起核对。",
+      "realWorld": "把三件真东西排好就是任务。应用不记分。"
     },
     "cloud-watch": {
-      "why": "Looking up together costs nothing and asks for attention, not more video. One fluffy cloud is enough.",
-      "parentNote": "Sit where the child will not step into a road or a pool. Five quiet minutes outdoors beats a long lecture about weather.",
-      "realWorld": "The on-screen cloud is a hint. The mission is to notice a real sky and say what you both see."
+      "why": "一起抬头不花钱，要的是注意，不是更多影片。一朵软云就够。",
+      "parentNote": "坐在孩子不会踏进马路或水池的地方。户外安静五分钟，胜过关于天气的长讲。",
+      "realWorld": "屏幕上的云是提示。任务是留意真正的天空，说出你们俩看见的。"
     },
     "kindness-jar": {
-      "why": "Kindness becomes visible when a family drops a note or a bead for a real act, not a streak counter.",
-      "parentNote": "Keep the jar where everyone can reach it. Name the act in ordinary words. Do not turn it into a prize chart.",
-      "realWorld": "The child leaves the screen to do one kind thing, then the family marks it. Islamic wording on this activity is reviewed in-app; this page does not add rulings."
+      "why": "家里为真正的行动放进纸条或珠子时，善意才看得见，不是为了连续计数。",
+      "parentNote": "罐子放在大家够得着的地方。用平常的话说出那件事。不要变成奖品表。",
+      "realWorld": "孩子离开屏幕做一件善意的事，然后家人做记号。这项活动的伊斯兰措辞已在应用内审阅；本页不加裁决。"
     },
     "prepare-the-table": {
-      "why": "Helping with a meal is practical responsibility. A child can carry napkins or place spoons without a performance.",
-      "parentNote": "Give one job that matches their height and strength. Hot dishes and knives stay with an adult.",
-      "realWorld": "The mission is a real table for a real meal. Bustan does not replace family teaching at food time."
+      "why": "帮忙用餐是实际的责任。孩子可以不表演地拿餐巾或放勺子。",
+      "parentNote": "给一件符合身高和力气的事。热菜和刀留在大人手里。",
+      "realWorld": "任务是一顿真饭的真桌子。Bustan 不代替吃饭时家里的教导。"
     },
     "jump-and-crawl": {
-      "why": "A short movement path uses furniture cushions, not a playground app. The child repeats pictured steps, then does them on the floor.",
-      "parentNote": "Clear hard edges. No jumping from sofas onto tile. One adult nearby is enough.",
-      "realWorld": "The stretch-path pictures are a rehearsal. The mission is moving a real body through a safe path."
+      "why": "一小段活动路径用家具靠垫，不是游乐场应用。孩子重复图画步骤，再在地板上做。",
+      "parentNote": "清开硬边。不要从沙发跳到瓷砖上。附近一位大人就够。",
+      "realWorld": "伸展路径的图画是排练。任务是让真实的身体走过安全路径。"
     },
     "shadow-shapes": {
-      "why": "Light and shadow are everyday science. A lamp and a spoon teach more than another cartoon about night and day.",
-      "parentNote": "An adult places the lamp on a stable table. Never let a child move a hot bulb. Guess the object, then swap.",
-      "realWorld": "Matching pictures on screen is only practice. The mission is a real shadow on the wall."
+      "why": "光和影是日常科学。一盏灯和一把勺，比再一部关于昼夜的动画片教得更多。",
+      "parentNote": "大人把灯放在稳桌上。绝不让孩子去动发烫的灯泡。猜是什么，再交换。",
+      "realWorld": "屏幕上配对图画只是练习。任务是墙上的真影子。"
     }
   }
 }

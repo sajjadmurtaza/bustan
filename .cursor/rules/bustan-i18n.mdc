@@ -7,7 +7,7 @@ alwaysApply: true
 
 No user-facing string in TS/TSX, including `aria-label`, alt, errors, and empty states.
 
-- Keys in every locale file. `npm run validate:i18n` must stay green.
+- Keys in every locale file (`common`, `child`, `parent`, `activities`, `errors`, `public`). `npm run validate:i18n` must stay green. There are 14 locales.
 - Interpolate (`{name}`). Do not concatenate translated fragments.
 - Plurals via next-intl, not `count === 1`.
 - Dates/times via `formatDayTime(minute, locale)` or `toLocaleDateString(locale)`. Never `"3:48 pm"` by hand.

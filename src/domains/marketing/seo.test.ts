@@ -113,6 +113,13 @@ describe("hreflang and schema", () => {
     expect(libraryGraph.some((item) => item["@type"] === "FAQPage")).toBe(false);
   });
 
+  it("uses the locale description on WebSite schema", () => {
+    const graph = jsonLd("/ar")["@graph"] as { "@type": string; description?: string }[];
+    const site = graph.find((item) => item["@type"] === "WebSite");
+    expect(site?.description).toBe(seoFor("/ar").description);
+    expect(site?.description).not.toBe(seoFor("/en").description);
+  });
+
   it("builds breadcrumbs for the library and an activity", () => {
     const crumbs = breadcrumbs("en", "activities/grow-a-bean", "Grow Your First Bean");
     expect(crumbs[0]?.path).toBe("/en");

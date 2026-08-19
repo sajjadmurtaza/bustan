@@ -267,10 +267,7 @@
       "accessibility": "Accesibilidad",
       "pin": "PIN y bloqueo",
       "islamic": "Contenido islámico",
-      "privacy": [
-        "¿Dónde están nuestros datos?",
-        "Esta demo guarda la familia en este aparato. No envíes notas privadas a voces en la nube."
-      ],
+      "privacy": "Privacidad",
       "troubleshooting": "Problemas"
     },
     "topics": {

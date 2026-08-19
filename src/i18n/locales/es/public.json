@@ -1,188 +1,188 @@
 {
-  "updated": "Updated {date}",
+  "updated": "Actualizado {date}",
   "about": {
-    "h1": "Bustan helps children leave the screen for a real activity",
-    "lead": "Bustan is a local-first garden for Muslim families. A child sees a short illustrated practice, then does the same idea with real objects at home. The garden grows from completed missions. There are no ads, streaks, or public child profiles.",
-    "whoHeading": "Who it is for",
-    "who": "It is for parents of children about ages 3–8 who want a calmer alternative to another cartoon. It does not replace school, a mosque class, or family teaching.",
-    "privacyHeading": "Child privacy",
-    "privacy": "A parent space lives on this device. Progress is stored in the browser, not on a Bustan server. Child Mode is not meant to be indexed or shared as a public profile.",
-    "islamHeading": "Islamic notes",
-    "islam": "Some activities include a short, reviewed Islamic note and, when present, a cited translation. Bustan does not generate rulings with AI. Draft religious wording follows the in-app review workflow. If a line is still draft, it is not shown as approved scripture.",
-    "safetyHeading": "Safety",
-    "safety": "Every activity carries safety level, supervision, and material warnings. An adult still judges the room, the tools, and the child’s energy.",
-    "correctionHeading": "Corrections",
-    "correction": "If a safety note or a cited line is wrong, correct it in the product and treat the public page as a parent summary, not a fatwa or a medical guide."
+    "h1": "Bustan ayuda a los niños a dejar la pantalla por una actividad real",
+    "lead": "Bustan es un jardín primero local para familias musulmanas. El niño ve un ejercicio ilustrado breve y luego hace la misma idea con objetos reales en casa. El jardín crece con las misiones terminadas. No hay anuncios, rachas ni perfiles públicos de niños.",
+    "whoHeading": "Para quién es",
+    "who": "Es para padres de niños de unos 3–8 años que quieren una alternativa más calmada a otra caricatura. No sustituye la escuela, una clase de mezquita ni la enseñanza familiar.",
+    "privacyHeading": "Privacidad del niño",
+    "privacy": "El espacio de padres vive en este aparato. El progreso se guarda en el navegador, no en un servidor de Bustan. El modo niño no está pensado para indexarse ni compartirse como perfil público.",
+    "islamHeading": "Notas islámicas",
+    "islam": "Algunas actividades incluyen una nota islámica breve y revisada y, si hay, una traducción citada. Bustan no genera dictámenes con AI. El texto religioso en borrador sigue el flujo de revisión en la app. Si una línea sigue en borrador, no se muestra como escritura aprobada.",
+    "safetyHeading": "Seguridad",
+    "safety": "Cada actividad lleva nivel de seguridad, supervisión y avisos de materiales. Un adulto sigue juzgando la habitación, las herramientas y la energía del niño.",
+    "correctionHeading": "Correcciones",
+    "correction": "Si una nota de seguridad o una línea citada está mal, corríjala en el producto y trate la página pública como un resumen para padres, no una fatua ni una guía médica."
   },
   "ramadan": {
-    "h1": "Ramadan with children, without more screen",
-    "lead": "Ramadan already changes the house. Bustan does not add a second entertainment feed. It offers short missions a family can finish between meals, rest, and prayer times you already keep.",
-    "notRulingHeading": "Not a ruling guide",
-    "notFiqh": "This is not a guide to fasting ages, prayer, or medical advice. Ask people you trust for those questions.",
-    "eveningHeading": "A useful evening",
-    "evenings": "A useful evening is one kind act, one helping job, or five minutes of sky. Then the device stays down.",
-    "missionsLink": "Ramadan family missions you can actually do"
+    "h1": "Ramadan con niños, sin más pantalla",
+    "lead": "Ramadan ya cambia la casa. Bustan no añade un segundo flujo de entretenimiento. Ofrece misiones cortas que una familia puede terminar entre comidas, descanso y los horarios de oración que ya guardan.",
+    "notRulingHeading": "No es una guía de dictámenes",
+    "notFiqh": "Esto no es una guía de edades de ayuno, oración ni consejo médico. Pregunte a personas de confianza esas cuestiones.",
+    "eveningHeading": "Una tarde útil",
+    "evenings": "Una tarde útil es un acto amable, un trabajo de ayuda o cinco minutos de cielo. Luego el aparato se queda abajo.",
+    "missionsLink": "Misiones familiares de Ramadan que de verdad se pueden hacer"
   },
   "ramadanActivities": {
-    "h1": "Ramadan family missions you can actually do",
-    "lead": "These are existing Bustan activities, not a new seasonal mini-game. Use them when they fit the energy in the room."
+    "h1": "Misiones familiares de Ramadan que de verdad se pueden hacer",
+    "lead": "Estas son actividades Bustan ya existentes, no un minijuego de temporada. Úsenlas cuando encajen con la energía de la habitación."
   },
   "catalog": {
-    "h1": "Real-world activities for children",
-    "lead": "These public pages explain a handful of Bustan missions in full: who they are for, what you need, and how to stay safe. They are parent reading, not Child Mode.",
-    "age3to5": "Ages 3–5",
-    "age6to8": "Ages 6–8"
+    "h1": "Actividades del mundo real para niños",
+    "lead": "Estas páginas públicas explican unas cuantas misiones Bustan por completo: para quién son, qué hace falta y cómo mantenerse a salvo. Son lectura de padres, no el modo niño.",
+    "age3to5": "Edades 3–5",
+    "age6to8": "Edades 6–8"
   },
   "category": {
-    "parentAdvice": "Parent advice",
-    "groupActivities": "Activities in this group",
-    "agesRange": "Ages {min}–{max}",
+    "parentAdvice": "Consejo para padres",
+    "groupActivities": "Actividades de este grupo",
+    "agesRange": "Edades {min}–{max}",
     "think": {
-      "h1": "Thinking activities",
-      "lead": "Comparing size, matching, and noticing shadows are thinking skills a child can take to the kitchen and the garden.",
-      "advice": "Ask “which is bigger?” once, then wait. Do not turn it into a quiz show."
+      "h1": "Actividades de pensar",
+      "lead": "Comparar el tamaño, emparejar y notar sombras son habilidades de pensamiento que un niño puede llevar a la cocina y al jardín.",
+      "advice": "Pregunte «¿cuál es más grande?» una vez y espere. No lo convierta en un concurso."
     },
     "build": {
-      "h1": "Building activities",
-      "lead": "Cardboard bridges and simple tests let a child see cause and effect without a kit of branded parts.",
-      "advice": "Let the first try fail. Ask what they would change before you rebuild it."
+      "h1": "Actividades de construir",
+      "lead": "Puentes de cartón y pruebas simples dejan ver causa y efecto sin un kit de piezas de marca.",
+      "advice": "Deje que el primer intento falle. Pregunte qué cambiarían antes de reconstruir."
     },
     "grow": {
-      "h1": "Growing and nature",
-      "lead": "A bean in a cup or a look at real clouds is enough nature for a weekday. You do not need a nature reserve.",
-      "advice": "Put the cup where the child can see it. Outdoor time needs a safe sitting place."
+      "h1": "Crecer y naturaleza",
+      "lead": "Un frijol en un vaso o una mirada a nubes reales basta de naturaleza para un día laboral. No hace falta una reserva natural.",
+      "advice": "Ponga el vaso donde el niño lo vea. El tiempo afuera necesita un sitio seguro para sentarse."
     },
     "create": {
-      "h1": "Making and drawing",
-      "lead": "A thankful drawing or a tiny book is a making time with an end. It is not an infinite craft feed.",
-      "advice": "Stop when the page is full. Display one thing on the fridge, not twenty."
+      "h1": "Hacer y dibujar",
+      "lead": "Un dibujo de gratitud o un librito es un tiempo de hacer con final. No es un flujo infinito de manualidades.",
+      "advice": "Paren cuando la página esté llena. Cuelguen una cosa en la nevera, no veinte."
     },
     "move": {
-      "h1": "Movement at home",
-      "lead": "Jump, crawl, and walk a short path. Pictures show the order; the floor is the mission.",
-      "advice": "Clear glass and sharp corners. One path is enough. No furniture jumping."
+      "h1": "Movimiento en casa",
+      "lead": "Saltar, gatear y caminar un camino corto. Las imágenes muestran el orden; el suelo es la misión.",
+      "advice": "Aparten el vidrio y las esquinas afiladas. Un camino basta. Sin saltar desde los muebles."
     },
     "character": {
-      "h1": "Character and helping",
-      "lead": "Kindness and table help are family work. Bustan only offers a short rehearsal and a reminder to do the real act.",
-      "advice": "Name the act. Skip scores. Keep Islamic notes as they appear in the reviewed activity, not as extra sermons."
+      "h1": "Carácter y ayuda",
+      "lead": "La amabilidad y ayudar en la mesa son trabajo de familia. Bustan solo ofrece un ensayo breve y un recordatorio de hacer el acto real.",
+      "advice": "Nombren el acto. Dejen las puntuaciones. Mantengan las notas islámicas como aparecen en la actividad revisada, no como sermones extra."
     }
   },
   "age": {
-    "howToChoose": "How to choose",
+    "howToChoose": "Cómo elegir",
     "age-3-5": {
-      "h1": "Activities for ages 3–5",
-      "lead": "Little explorers need large pictures, one verb, and an adult who can reach the cup or the lamp. Sessions stay short.",
-      "advice": "If they wander, finish the current step and stop. Tomorrow is another try."
+      "h1": "Actividades para edades 3–5",
+      "lead": "Los exploradores pequeños necesitan imágenes grandes, un verbo y un adulto que alcance el vaso o la lámpara. Las sesiones se quedan cortas.",
+      "advice": "Si se distraen, terminen el paso actual y paren. Mañana es otro intento."
     },
     "age-6-8": {
-      "h1": "Activities for ages 6–8",
-      "lead": "Growing explorers can measure, tape a thicker fold, or help set the table with less hovering, still with safety rules.",
-      "advice": "Offer the next harder material only after a success. Keep the screen chapter short."
+      "h1": "Actividades para edades 6–8",
+      "lead": "Los exploradores que crecen pueden medir, pegar un pliegue más grueso o ayudar a poner la mesa con menos acecho, aún con reglas de seguridad.",
+      "advice": "Ofrezcan el siguiente material más difícil solo después de un acierto. Mantengan corto el capítulo de pantalla."
     }
   },
   "guides": {
-    "activitiesHeading": "Activities in this guide",
+    "activitiesHeading": "Actividades de esta guía",
     "screen-free-muslim-kids": {
-      "h1": "Screen-free activities for Muslim kids",
-      "s1h": "What “screen-free” means here",
-      "s1p": "Bustan uses a few minutes of pictures so a young child knows the next verb: tap soil, find the biggest, hold a plank. The product is not a video library. The aim is that the child stands up and does the thing.",
-      "s2h": "Start with one swap",
-      "s2p": "Pick one cartoon block. Offer one mission instead. Grow a Bean, Cloud Watch, or Prepare the Table are enough for a first week. Do not stack five new habits on the same afternoon.",
-      "s3h": "Indoor and outdoor",
-      "s3p": "Indoor missions use a cup, cardboard, or the dinner table. Outdoor ones ask for a safe patch of sky or a short walk. If the weather is harsh, choose the indoor list. The point is real materials, not a perfect nature trip.",
-      "s4h": "What not to do",
-      "s4p": "Do not hide the phone and hope boredom becomes virtue. Sit nearby for the first try. Keep safety notes. If the child is tired, stop. A short finished mission is better than a long fight."
+      "h1": "Actividades sin pantalla para niños musulmanes",
+      "s1h": "Qué significa «sin pantalla» aquí",
+      "s1p": "Bustan usa unos minutos de imágenes para que un niño pequeño sepa el siguiente verbo: tocar tierra, hallar el más grande, sostener una tabla. El producto no es una videoteca. El fin es que el niño se levante y haga la cosa.",
+      "s2h": "Empiecen con un cambio",
+      "s2p": "Elijan un bloque de caricatura. Ofrezcan una misión en su lugar. Haz crecer un frijol, mirar las nubes o poner la mesa bastan para una primera semana. No apilen cinco hábitos nuevos la misma tarde.",
+      "s3h": "Dentro y fuera",
+      "s3p": "Las misiones de interior usan un vaso, cartón o la mesa de cena. Las de exterior piden un trozo seguro de cielo o un paseo corto. Si el tiempo es duro, elijan la lista de interior. El punto son materiales reales, no un viaje de naturaleza perfecto.",
+      "s4h": "Qué no hacer",
+      "s4p": "No escondan el teléfono y esperen que el aburrimiento se vuelva virtud. Siéntense cerca en el primer intento. Conserven las notas de seguridad. Si el niño está cansado, paren. Una misión corta y terminada es mejor que una pelea larga."
     },
     "islamic-character-for-kids": {
-      "h1": "Islamic character as something a child can do",
-      "s1h": "Acts before slogans",
-      "s1p": "Kindness Jar and Prepare the Table treat character as a visible act: a note in a jar, a spoon on a placemat. Bustan does not award points for akhlaq. The family names the act in ordinary words.",
-      "s2h": "Sources stay modest",
-      "s2p": "When an activity shows a Qur’an line, it is cited and marked approved in the catalog. This site does not invent extra verses or hadith for SEO. It does not answer fiqh questions.",
-      "s3h": "Sabr and gratitude without a lecture",
-      "s3p": "Waiting for a bean to sprout is a concrete picture of patience. Saying thank you after a meal is gratitude with a plate in hand. Use those moments. Skip a long speech if the child is done."
+      "h1": "El carácter islámico como algo que un niño puede hacer",
+      "s1h": "Actos antes que lemas",
+      "s1p": "El tarro de amabilidad y poner la mesa tratan el carácter como un acto visible: una nota en un tarro, una cuchara en el mantel. Bustan no da puntos por akhlaq. La familia nombra el acto con palabras corrientes.",
+      "s2h": "Las fuentes se quedan modestas",
+      "s2p": "Cuando una actividad muestra una línea del Qur'an, está citada y marcada como aprobada en el catálogo. Este sitio no inventa versos extra ni hadices para SEO. No responde preguntas de fiqh.",
+      "s3h": "Sabr y gratitud sin conferencia",
+      "s3p": "Esperar que un frijol brote es una imagen concreta de paciencia. Decir gracias después de una comida es gratitud con un plato en la mano. Usen esos momentos. Dejen un discurso largo si el niño ya terminó."
     },
     "replacing-cartoons-with-real-play": {
-      "h1": "Replace one cartoon with one real play",
-      "s1h": "The swap is small on purpose",
-      "s1p": "Parents often look for a whole new lifestyle. Bustan only asks for one exchange: the time of one episode becomes the time of one mission, including the minutes away from the device.",
-      "s2h": "Three swaps that work",
-      "s2p": "Grow a Bean if you want a living thing to check tomorrow. Cloud Watch if you can sit outside safely. Prepare the Table if dinner is already happening. Each one is a real Bustan activity, not a generic listicle filler.",
-      "s3h": "When the child asks for “just one more”",
-      "s3p": "The away screen is the product’s honest moment: go do it. If you need the phone later, that is a parent choice. Do not open another video “as a reward” for finishing if you can help it."
+      "h1": "Cambiar una caricatura por un juego real",
+      "s1h": "El cambio es pequeño a propósito",
+      "s1p": "Los padres a menudo buscan un estilo de vida entero nuevo. Bustan solo pide un intercambio: el tiempo de un episodio se vuelve el tiempo de una misión, incluidos los minutos lejos del aparato.",
+      "s2h": "Tres cambios que funcionan",
+      "s2p": "Haz crecer un frijol si quieren algo vivo que revisar mañana. Mirar las nubes si pueden sentarse afuera con seguridad. Poner la mesa si la cena ya está ocurriendo. Cada una es una actividad Bustan real, no relleno de una lista genérica.",
+      "s3h": "Cuando el niño pide «solo una más»",
+      "s3p": "La pantalla de alejarse es el momento honesto del producto: vayan y háganlo. Si necesitan el teléfono después, es una elección de padres. No abran otro vídeo «como premio» por terminar si pueden evitarlo."
     }
   },
   "activity": {
-    "ages": "Ages",
-    "time": "Time",
-    "minutes": "{count, plural, one {# minute} other {# minutes}}",
-    "place": "Place",
-    "adultNearby": "Adult nearby",
-    "whyEnjoy": "Why children enjoy it",
-    "skills": "Skills",
-    "whatYouNeed": "What you need",
-    "nothingSpecial": "Nothing special",
-    "simpleSteps": "Simple steps",
-    "parentInvolvement": "Parent involvement",
-    "safety": "Safety",
-    "realWorldLearning": "Real-world learning",
-    "islamicNote": "Islamic character note",
-    "related": "Related",
+    "ages": "Edades",
+    "time": "Tiempo",
+    "minutes": "{count, plural, one {# minuto} other {# minutos}}",
+    "place": "Lugar",
+    "adultNearby": "Adulto cerca",
+    "whyEnjoy": "Por qué lo disfrutan los niños",
+    "skills": "Habilidades",
+    "whatYouNeed": "Qué necesitan",
+    "nothingSpecial": "Nada especial",
+    "simpleSteps": "Pasos simples",
+    "parentInvolvement": "Participación de los padres",
+    "safety": "Seguridad",
+    "realWorldLearning": "Aprendizaje en el mundo real",
+    "islamicNote": "Nota de carácter islámico",
+    "related": "Relacionado",
     "supervision": {
-      "none": "Usually none",
-      "nearby": "Stay nearby",
-      "hands-on": "An adult helps"
+      "none": "Por lo general ninguna",
+      "nearby": "Quédense cerca",
+      "hands-on": "Un adulto ayuda"
     }
   },
   "related": {
-    "moreNature": "More nature and growing activities",
-    "moreScreenFree": "Screen-free activities for Muslim kids",
-    "moreLittle": "Activities for ages 3–5",
-    "moreGrowing": "Activities for ages 6–8",
-    "tryInBustan": "Try this in Bustan",
-    "startFamily": "Start your family on this device"
+    "moreNature": "Más actividades de naturaleza y crecimiento",
+    "moreScreenFree": "Actividades sin pantalla para niños musulmanes",
+    "moreLittle": "Actividades para edades 3–5",
+    "moreGrowing": "Actividades para edades 6–8",
+    "tryInBustan": "Probar esto en Bustan",
+    "startFamily": "Empezar su familia en este aparato"
   },
   "featured": {
     "grow-a-bean": {
-      "why": "A cup, a bean, and a windowsill turn waiting into something a child can see. The short on-screen practice only names soil, seed, and water so the real pot is the point.",
-      "parentNote": "Help with the first pour of water, then let the child check the cup each day. Dried craft beans are not for eating.",
-      "realWorld": "The child practices one careful verb at a time, then leaves the screen to care for a living seed. That is Bustan’s screen-to-real-world loop."
+      "why": "Un vaso, un frijol y un alféizar convierten la espera en algo que un niño puede ver. El ejercicio breve en pantalla solo nombra tierra, semilla y agua para que la maceta real sea el punto.",
+      "parentNote": "Ayuden con el primer vertido de agua y luego dejen que el niño revise el vaso cada día. Los frijoles secos de manualidades no se comen.",
+      "realWorld": "El niño practica un verbo cuidadoso a la vez y deja la pantalla para cuidar una semilla viva. Ese es el bucle de Bustan de la pantalla al mundo real."
     },
     "build-a-bridge": {
-      "why": "Tape and cardboard make a problem a child can test. If the span sags, they try again with a thicker fold or a shorter gap.",
-      "parentNote": "Keep scissors and hot glue away. Offer two boxes and a strip of card, then ask “what would make it stronger?” before fixing it yourself.",
-      "realWorld": "The digital books-and-plank game is only a picture of support. The mission is a bridge that holds a small toy in the room."
+      "why": "Cinta y cartón hacen un problema que un niño puede probar. Si el tramo se hunde, intentan de nuevo con un pliegue más grueso o un hueco más corto.",
+      "parentNote": "Alejen tijeras y pegamento caliente. Ofrezcan dos cajas y una tira de cartón y pregunten «¿qué lo haría más fuerte?» antes de arreglarlo ustedes.",
+      "realWorld": "El juego digital de libros y tablón es solo una imagen de apoyo. La misión es un puente que sostiene un juguete pequeño en la habitación."
     },
     "find-the-biggest": {
-      "why": "Comparing size is a thinking skill children can use at the table, in the garden, or with blocks. The pictures stay large and word-light.",
-      "parentNote": "After the screen, walk the kitchen or yard and find something bigger, middle, and smallest. Let the child decide, then check together.",
-      "realWorld": "Ordering three real objects is the mission. The app does not keep a score."
+      "why": "Comparar el tamaño es una habilidad de pensamiento que los niños pueden usar en la mesa, el jardín o con bloques. Las imágenes se quedan grandes y con pocas palabras.",
+      "parentNote": "Después de la pantalla, recorran la cocina o el patio y hallen algo más grande, del medio y el más pequeño. Dejen decidir al niño y luego revisen juntos.",
+      "realWorld": "Ordenar tres objetos reales es la misión. La app no guarda puntuación."
     },
     "cloud-watch": {
-      "why": "Looking up together costs nothing and asks for attention, not more video. One fluffy cloud is enough.",
-      "parentNote": "Sit where the child will not step into a road or a pool. Five quiet minutes outdoors beats a long lecture about weather.",
-      "realWorld": "The on-screen cloud is a hint. The mission is to notice a real sky and say what you both see."
+      "why": "Mirar hacia arriba juntos no cuesta nada y pide atención, no más vídeo. Una nube esponjosa basta.",
+      "parentNote": "Siéntense donde el niño no pise una calle o una piscina. Cinco minutos quietos afuera vencen una conferencia larga sobre el tiempo.",
+      "realWorld": "La nube en pantalla es una pista. La misión es notar un cielo real y decir lo que ven los dos."
     },
     "kindness-jar": {
-      "why": "Kindness becomes visible when a family drops a note or a bead for a real act, not a streak counter.",
-      "parentNote": "Keep the jar where everyone can reach it. Name the act in ordinary words. Do not turn it into a prize chart.",
-      "realWorld": "The child leaves the screen to do one kind thing, then the family marks it. Islamic wording on this activity is reviewed in-app; this page does not add rulings."
+      "why": "La amabilidad se vuelve visible cuando una familia echa una nota o una cuenta por un acto real, no por un contador de racha.",
+      "parentNote": "Dejen el tarro donde todos alcancen. Nombren el acto con palabras corrientes. No lo conviertan en un cuadro de premios.",
+      "realWorld": "El niño deja la pantalla para hacer una cosa amable y luego la familia la marca. El texto islámico de esta actividad está revisado en la app; esta página no añade dictámenes."
     },
     "prepare-the-table": {
-      "why": "Helping with a meal is practical responsibility. A child can carry napkins or place spoons without a performance.",
-      "parentNote": "Give one job that matches their height and strength. Hot dishes and knives stay with an adult.",
-      "realWorld": "The mission is a real table for a real meal. Bustan does not replace family teaching at food time."
+      "why": "Ayudar con una comida es responsabilidad práctica. Un niño puede llevar servilletas o poner cucharas sin un espectáculo.",
+      "parentNote": "Den un trabajo que coincida con su altura y fuerza. Los platos calientes y los cuchillos se quedan con un adulto.",
+      "realWorld": "La misión es una mesa real para una comida real. Bustan no sustituye la enseñanza familiar a la hora de comer."
     },
     "jump-and-crawl": {
-      "why": "A short movement path uses furniture cushions, not a playground app. The child repeats pictured steps, then does them on the floor.",
-      "parentNote": "Clear hard edges. No jumping from sofas onto tile. One adult nearby is enough.",
-      "realWorld": "The stretch-path pictures are a rehearsal. The mission is moving a real body through a safe path."
+      "why": "Un camino corto de movimiento usa cojines de muebles, no una app de parque. El niño repite pasos ilustrados y luego los hace en el suelo.",
+      "parentNote": "Aparten bordes duros. Sin saltar del sofá al azulejo. Un adulto cerca basta.",
+      "realWorld": "Las imágenes del camino de estirar son un ensayo. La misión es mover un cuerpo real por un camino seguro."
     },
     "shadow-shapes": {
-      "why": "Light and shadow are everyday science. A lamp and a spoon teach more than another cartoon about night and day.",
-      "parentNote": "An adult places the lamp on a stable table. Never let a child move a hot bulb. Guess the object, then swap.",
-      "realWorld": "Matching pictures on screen is only practice. The mission is a real shadow on the wall."
+      "why": "Luz y sombra son ciencia cotidiana. Una lámpara y una cuchara enseñan más que otra caricatura sobre la noche y el día.",
+      "parentNote": "Un adulto coloca la lámpara en una mesa estable. Nunca dejen que un niño mueva un bombillo caliente. Adivinen el objeto y luego cambien.",
+      "realWorld": "Emparejar imágenes en pantalla es solo práctica. La misión es una sombra real en la pared."
     }
   }
 }

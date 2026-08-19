@@ -267,10 +267,7 @@
       "accessibility": "Erişilebilirlik",
       "pin": "PIN ve kilit",
       "islamic": "İslami içerik",
-      "privacy": [
-        "Verilerimiz nerede?",
-        "Bu demo aile verisini bu cihazda tutar. Özel notları bulut sese yazmayın."
-      ],
+      "privacy": "Gizlilik",
       "troubleshooting": "Sorun giderme"
     },
     "topics": {

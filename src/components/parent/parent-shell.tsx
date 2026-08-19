@@ -83,6 +83,7 @@ export function ParentShell({ children }: { children: ReactNode }) {
                 </select>
               </label>
             ) : null}
+            <LanguageSwitcher className="w-full md:w-auto" />
             <Link
               href="/child"
               className="inline-flex min-h-11 w-full items-center justify-center rounded-full bg-emerald px-4 text-center text-sm font-extrabold leading-none text-white shadow-sm md:w-auto"

@@ -267,10 +267,7 @@
       "accessibility": "Barrierefreiheit",
       "pin": "PIN & Elternsperre",
       "islamic": "Islamische Inhalte",
-      "privacy": [
-        "Wo liegen unsere Familiendaten?",
-        "Diese Demo speichert Familiendaten auf diesem Gerät. Gib keine privaten Notizen in Cloud-Stimmen ein."
-      ],
+      "privacy": "Datenschutz",
       "troubleshooting": "Probleme lösen"
     },
     "topics": {

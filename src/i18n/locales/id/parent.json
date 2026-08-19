@@ -267,10 +267,7 @@
       "accessibility": "Aksesibilitas",
       "pin": "PIN dan kunci",
       "islamic": "Konten Islam",
-      "privacy": [
-        "Data keluarga di mana?",
-        "Demo ini menyimpan data di perangkat ini. Jangan kirim catatan pribadi ke suara awan."
-      ],
+      "privacy": "Privasi",
       "troubleshooting": "Kendala"
     },
     "topics": {

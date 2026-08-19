@@ -31,6 +31,24 @@ function keys(value: unknown, prefix = ""): string[] {
   );
 }
 
+function leafKind(value: unknown): "array" | "object" | "string" | "other" {
+  if (Array.isArray(value)) return "array";
+  if (value && typeof value === "object") return "object";
+  if (typeof value === "string") return "string";
+  return "other";
+}
+
+function leafKinds(value: unknown, prefix = ""): Record<string, string> {
+  if (!value || typeof value !== "object" || Array.isArray(value)) {
+    return prefix ? { [prefix]: leafKind(value) } : {};
+  }
+  return Object.fromEntries(
+    Object.entries(value as Record<string, unknown>).flatMap(([key, child]) =>
+      Object.entries(leafKinds(child, prefix ? `${prefix}.${key}` : key)),
+    ),
+  );
+}
+
 function placeholders(value: unknown): string[] {
   if (typeof value === "string") {
     return [...value.matchAll(/\{([a-zA-Z]+)/g)].flatMap((match) =>
@@ -59,6 +77,15 @@ function emptyLeaves(value: unknown, prefix = ""): string[] {
   return [];
 }
 
+const REQUIRED_ACTIVITY_FIELDS = [
+  "title",
+  "childTitle",
+  "description",
+  "instructions",
+  "safety",
+  "parentSupport",
+] as const;
+
 const english = Object.fromEntries(MESSAGE_NAMESPACES.map((ns) => [ns, load("en", ns)]));
 
 for (const locale of SUPPORTED_LOCALES) {
@@ -75,6 +102,19 @@ for (const locale of SUPPORTED_LOCALES) {
     }
     for (const key of found) {
       if (!expected.has(key)) errors.push(`${locale}/${ns}: extra ${key}`);
+    }
+    const expectedKinds = leafKinds(english[ns]);
+    const actualKinds = leafKinds(actual);
+    for (const key of expected) {
+      if (
+        expectedKinds[key] &&
+        actualKinds[key] &&
+        expectedKinds[key] !== actualKinds[key]
+      ) {
+        errors.push(
+          `${locale}/${ns}: ${key} is ${actualKinds[key]}, English is ${expectedKinds[key]}`,
+        );
+      }
     }
     for (const leaf of emptyLeaves(actual, `${locale}/${ns}`)) {
       if (
@@ -94,8 +134,19 @@ for (const locale of SUPPORTED_LOCALES) {
 
   const activities = load(locale, "activities") as Record<string, unknown>;
   for (const activity of ACTIVITIES) {
-    if (!activities[activity.id]) {
+    const overlay = activities[activity.id];
+    if (!overlay || typeof overlay !== "object") {
       errors.push(`${locale}/activities: missing ${activity.id}`);
+      continue;
+    }
+    const row = overlay as Record<string, unknown>;
+    for (const field of REQUIRED_ACTIVITY_FIELDS) {
+      const value = row[field];
+      const emptyList = Array.isArray(value) && value.length === 0;
+      const emptyText = typeof value === "string" && !value.trim();
+      if (value === undefined || emptyList || emptyText) {
+        errors.push(`${locale}/activities/${activity.id}: missing ${field}`);
+      }
     }
   }
 }
@@ -161,6 +212,49 @@ const leftoverEnglish = [
   "Help set the table",
   "Grow Your First Bean",
   "Find the matching pairs.",
+  "Who it is for",
+  "Child privacy",
+  "Islamic notes",
+  "Not a ruling guide",
+  "A useful evening",
+  "Ramadan family missions you can actually do",
+  "Why children enjoy it",
+  "What you need",
+  "Simple steps",
+  "Parent involvement",
+  "Real-world learning",
+  "Islamic character note",
+  "Activities in this guide",
+  "Parent advice",
+  "Activities in this group",
+  "How to choose",
+  "Start your family on this device",
+  "Usually none",
+  "Nothing special",
+  "Screen-free activities for Muslim kids",
+];
+
+const HARDCODED_PUBLIC_HEADINGS = [
+  "Who it is for",
+  "Child privacy",
+  "Why children enjoy it",
+  "What you need",
+  "Simple steps",
+  "Parent involvement",
+  "Real-world learning",
+  "Activities in this guide",
+  "Parent advice",
+  "How to choose",
+  "Updated {",
+];
+
+const PUBLIC_PAGE_FILES = [
+  "src/app/[locale]/about/page.tsx",
+  "src/app/[locale]/ramadan/page.tsx",
+  "src/app/[locale]/ramadan/activities/page.tsx",
+  "src/app/[locale]/guides/[slug]/page.tsx",
+  "src/app/[locale]/activities/page.tsx",
+  "src/app/[locale]/activities/[slug]/page.tsx",
 ];
 
 const leftoverAllow = new Set([
@@ -215,7 +309,8 @@ for (const locale of SUPPORTED_LOCALES) {
   const blob =
     JSON.stringify(load(locale, "child")) +
     JSON.stringify(load(locale, "parent")) +
-    JSON.stringify(load(locale, "activities"));
+    JSON.stringify(load(locale, "activities")) +
+    JSON.stringify(load(locale, "public"));
   for (const phrase of leftoverEnglish) {
     if (blob.includes(phrase)) {
       errors.push(`${locale}: leftover English ${JSON.stringify(phrase)}`);
@@ -238,6 +333,15 @@ for (const locale of SUPPORTED_LOCALES) {
       ) {
         errors.push(`${locale}/${ns}: leftover English copy ${JSON.stringify(value)}`);
       }
+    }
+  }
+}
+
+for (const relative of PUBLIC_PAGE_FILES) {
+  const source = readFileSync(join(root, relative), "utf8");
+  for (const heading of HARDCODED_PUBLIC_HEADINGS) {
+    if (source.includes(`>${heading}<`) || source.includes(`"${heading}"`)) {
+      errors.push(`${relative}: hardcoded ${JSON.stringify(heading)}`);
     }
   }
 }

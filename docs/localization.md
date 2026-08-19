@@ -45,9 +45,12 @@ src/i18n/
     parent.json
     activities.json
     errors.json
+    public.json
 ```
 
-UI never hardcodes user-facing copy. Activity IDs stay English (`nature-grow-bean`) and localized fields overlay the seed.
+UI never hardcodes user-facing copy, including `aria-label` and public headings. Activity IDs stay English (`nature-grow-bean`). Mission fields live in `activities.json` (parent title, child title, materials, steps, safety, Islamic overlay). Public marketing bodies and featured notes live in `public.json`. Dates and times use locale-aware formatters, not hand-built English strings. Plurals use next-intl ICU rules.
+
+There are **14** supported locales, not 11. Arabic and Urdu are RTL.
 
 ## RTL
 
@@ -67,7 +70,7 @@ See [islamic-terminology.md](./localization/islamic-terminology.md).
 npm run validate:i18n
 ```
 
-CI / `npm run verify` fail on missing keys, empty required strings, unknown locales, or activity ID drift.
+CI / `npm run verify` fail on missing keys, empty required strings, unknown locales, activity ID drift, missing required mission fields, leftover English in non-English files, or hardcoded English headings in public pages.
 
 Development: missing keys should be obvious. Production: fall back to English rather than raw key paths.
 

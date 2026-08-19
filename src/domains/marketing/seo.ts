@@ -1,5 +1,6 @@
 import {
   SUPPORTED_LOCALES,
+  htmlLang,
   isSupportedLocale,
   parseLocale,
   type SupportedLocale,
@@ -10,6 +11,7 @@ import {
   CATALOG_COPY,
   CATEGORY_COPY,
   GUIDE_COPY,
+  PUBLIC_NAV,
   RAMADAN_ACTIVITIES_COPY,
   RAMADAN_COPY,
   activityPublicCopy,
@@ -207,7 +209,7 @@ export function breadcrumbs(
   }
   if (rest.startsWith("guides/")) {
     crumbs.push({
-      name: "Guides",
+      name: PUBLIC_NAV[locale].guides,
       path: localePath(locale, "guides/screen-free-muslim-kids"),
     });
     crumbs.push({
@@ -265,7 +267,7 @@ export function jsonLd(
       name: "Bustan",
       url: siteUrl(),
       inLanguage: [...SUPPORTED_LOCALES],
-      description: HOME_COPY.en.description,
+      description: HOME_COPY[seo.lang].description,
       publisher: { "@type": "Organization", name: "Bustan", url: siteUrl() },
     },
     {
@@ -273,7 +275,7 @@ export function jsonLd(
       name: seo.title,
       description: seo.description,
       url,
-      inLanguage: seo.lang,
+      inLanguage: htmlLang(seo.lang),
       isPartOf: { "@type": "WebSite", url: siteUrl() },
     },
     {
@@ -294,7 +296,7 @@ export function jsonLd(
       "@type": "LearningResource",
       name: seo.title,
       description: seo.description,
-      inLanguage: seo.lang,
+      inLanguage: htmlLang(seo.lang),
       url,
       isAccessibleForFree: true,
       educationalLevel: "preschool",

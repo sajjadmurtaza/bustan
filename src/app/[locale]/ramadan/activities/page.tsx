@@ -1,12 +1,10 @@
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { PublicCrumbs, PublicFrame, TryCta } from "@/components/public/public-frame";
-import {
-  RAMADAN_ACTIVITIES_BODY,
-  RELATED_LABELS,
-} from "@/domains/marketing/discover-copy";
 import { PUBLIC_NAV } from "@/domains/marketing/public-copy";
 import { loadPublicActivity } from "@/domains/marketing/load-public-activity";
+import { formatPublicDate } from "@/domains/marketing/public-page";
 import { buildMetadata } from "@/domains/marketing/seo-metadata";
 import { parseLocale } from "@/i18n/config";
 
@@ -27,6 +25,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default async function RamadanActivitiesPage({ params }: PageProps) {
   const { locale } = await params;
   const lang = parseLocale(locale);
+  const t = await getTranslations({ locale: lang, namespace: "public" });
   const items = await Promise.all(
     RAMADAN_SLUGS.map((slug) => loadPublicActivity(locale, slug)),
   );
@@ -36,17 +35,17 @@ export default async function RamadanActivitiesPage({ params }: PageProps) {
         items={[
           { href: "/", label: "Bustan" },
           { href: "/ramadan", label: PUBLIC_NAV[lang].ramadan },
-          { href: "/ramadan/activities", label: RAMADAN_ACTIVITIES_BODY.h1 },
+          { href: "/ramadan/activities", label: t("ramadanActivities.h1") },
         ]}
       />
       <article className="mt-6 max-w-3xl">
         <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold">
-          {RAMADAN_ACTIVITIES_BODY.h1}
+          {t("ramadanActivities.h1")}
         </h1>
         <p className="mt-2 text-sm text-navy/60">
-          Updated {RAMADAN_ACTIVITIES_BODY.published}
+          {t("updated", { date: formatPublicDate(lang) })}
         </p>
-        <p className="mt-5 text-lg text-navy/80">{RAMADAN_ACTIVITIES_BODY.lead}</p>
+        <p className="mt-5 text-lg text-navy/80">{t("ramadanActivities.lead")}</p>
         <ul className="mt-8 space-y-5">
           {items.map((item) =>
             item ? (
@@ -63,12 +62,14 @@ export default async function RamadanActivitiesPage({ params }: PageProps) {
                   </Link>
                 </h2>
                 <p className="mt-2 text-navy/75">{item.activity.description}</p>
-                <p className="mt-2 text-navy/80">{item.featured.parentNote}</p>
+                <p className="mt-2 text-navy/80">
+                  {t(`featured.${item.featured.slug}.parentNote`)}
+                </p>
               </li>
             ) : null,
           )}
         </ul>
-        <TryCta href="/parents" label={RELATED_LABELS.startFamily} />
+        <TryCta href="/parents" label={t("related.startFamily")} />
       </article>
     </PublicFrame>
   );

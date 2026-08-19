@@ -267,10 +267,7 @@
       "accessibility": "Accessibilité",
       "pin": "Code PIN et verrou parent",
       "islamic": "Contenu islamique",
-      "privacy": [
-        "Où sont nos données ?",
-        "Cette démo garde les données sur cet appareil. N'envoyez pas de notes privées vers une voix en ligne."
-      ],
+      "privacy": "Confidentialité",
       "troubleshooting": "Dépannage"
     },
     "topics": {

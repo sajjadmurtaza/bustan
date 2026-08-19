@@ -1,188 +1,188 @@
 {
-  "updated": "Updated {date}",
+  "updated": "Diperbarui {date}",
   "about": {
-    "h1": "Bustan helps children leave the screen for a real activity",
-    "lead": "Bustan is a local-first garden for Muslim families. A child sees a short illustrated practice, then does the same idea with real objects at home. The garden grows from completed missions. There are no ads, streaks, or public child profiles.",
-    "whoHeading": "Who it is for",
-    "who": "It is for parents of children about ages 3–8 who want a calmer alternative to another cartoon. It does not replace school, a mosque class, or family teaching.",
-    "privacyHeading": "Child privacy",
-    "privacy": "A parent space lives on this device. Progress is stored in the browser, not on a Bustan server. Child Mode is not meant to be indexed or shared as a public profile.",
-    "islamHeading": "Islamic notes",
-    "islam": "Some activities include a short, reviewed Islamic note and, when present, a cited translation. Bustan does not generate rulings with AI. Draft religious wording follows the in-app review workflow. If a line is still draft, it is not shown as approved scripture.",
-    "safetyHeading": "Safety",
-    "safety": "Every activity carries safety level, supervision, and material warnings. An adult still judges the room, the tools, and the child’s energy.",
-    "correctionHeading": "Corrections",
-    "correction": "If a safety note or a cited line is wrong, correct it in the product and treat the public page as a parent summary, not a fatwa or a medical guide."
+    "h1": "Bustan membantu anak meninggalkan layar untuk kegiatan nyata",
+    "lead": "Bustan adalah taman yang mengutamakan perangkat ini bagi keluarga Muslim. Anak melihat latihan bergambar singkat, lalu melakukan gagasan yang sama dengan benda nyata di rumah. Taman tumbuh dari misi yang selesai. Tidak ada iklan, rentetan poin, atau profil anak yang publik.",
+    "whoHeading": "Untuk siapa ini",
+    "who": "Untuk orang tua anak berusia sekitar 3–8 tahun yang ingin alternatif lebih tenang daripada kartun lagi. Ini tidak menggantikan sekolah, kelas masjid, atau pengajaran keluarga.",
+    "privacyHeading": "Privasi anak",
+    "privacy": "Ruang orang tua hidup di perangkat ini. Kemajuan disimpan di peramban, bukan di server Bustan. Mode anak tidak dimaksudkan untuk diindeks atau dibagikan sebagai profil publik.",
+    "islamHeading": "Catatan Islam",
+    "islam": "Beberapa kegiatan memuat catatan Islam singkat yang sudah ditinjau dan, jika ada, terjemahan yang dikutip. Bustan tidak membuat fatwa dengan AI. Draf kata keagamaan mengikuti alur tinjauan di aplikasi. Jika sebuah baris masih draf, itu tidak ditampilkan sebagai kitab yang disetujui.",
+    "safetyHeading": "Keamanan",
+    "safety": "Setiap kegiatan membawa tingkat keamanan, pengawasan, dan peringatan bahan. Orang dewasa tetap menilai ruangan, alat, dan tenaga anak.",
+    "correctionHeading": "Koreksi",
+    "correction": "Jika catatan keamanan atau baris yang dikutip salah, perbaiki di produk dan anggap halaman publik sebagai ringkasan orang tua, bukan fatwa atau panduan medis."
   },
   "ramadan": {
-    "h1": "Ramadan with children, without more screen",
-    "lead": "Ramadan already changes the house. Bustan does not add a second entertainment feed. It offers short missions a family can finish between meals, rest, and prayer times you already keep.",
-    "notRulingHeading": "Not a ruling guide",
-    "notFiqh": "This is not a guide to fasting ages, prayer, or medical advice. Ask people you trust for those questions.",
-    "eveningHeading": "A useful evening",
-    "evenings": "A useful evening is one kind act, one helping job, or five minutes of sky. Then the device stays down.",
-    "missionsLink": "Ramadan family missions you can actually do"
+    "h1": "Ramadan bersama anak, tanpa layar tambahan",
+    "lead": "Ramadan sudah mengubah rumah. Bustan tidak menambah aliran hiburan kedua. Ia menawarkan misi singkat yang bisa diselesaikan keluarga di antara makan, istirahat, dan waktu salat yang sudah kalian jaga.",
+    "notRulingHeading": "Bukan panduan hukum",
+    "notFiqh": "Ini bukan panduan usia puasa, salat, atau nasihat medis. Tanyakan hal itu kepada orang yang kalian percaya.",
+    "eveningHeading": "Sore yang berguna",
+    "evenings": "Sore yang berguna adalah satu perbuatan baik, satu pekerjaan membantu, atau lima menit langit. Lalu perangkat tetap di bawah.",
+    "missionsLink": "Misi keluarga Ramadan yang benar-benar bisa dikerjakan"
   },
   "ramadanActivities": {
-    "h1": "Ramadan family missions you can actually do",
-    "lead": "These are existing Bustan activities, not a new seasonal mini-game. Use them when they fit the energy in the room."
+    "h1": "Misi keluarga Ramadan yang benar-benar bisa dikerjakan",
+    "lead": "Ini kegiatan Bustan yang sudah ada, bukan minigame musiman baru. Pakailah ketika sesuai dengan tenaga di ruangan."
   },
   "catalog": {
-    "h1": "Real-world activities for children",
-    "lead": "These public pages explain a handful of Bustan missions in full: who they are for, what you need, and how to stay safe. They are parent reading, not Child Mode.",
-    "age3to5": "Ages 3–5",
-    "age6to8": "Ages 6–8"
+    "h1": "Kegiatan dunia nyata untuk anak",
+    "lead": "Halaman publik ini menjelaskan beberapa misi Bustan secara lengkap: untuk siapa, apa yang dibutuhkan, dan cara tetap aman. Ini bacaan orang tua, bukan mode anak.",
+    "age3to5": "Usia 3–5",
+    "age6to8": "Usia 6–8"
   },
   "category": {
-    "parentAdvice": "Parent advice",
-    "groupActivities": "Activities in this group",
-    "agesRange": "Ages {min}–{max}",
+    "parentAdvice": "Saran orang tua",
+    "groupActivities": "Kegiatan dalam kelompok ini",
+    "agesRange": "Usia {min}–{max}",
     "think": {
-      "h1": "Thinking activities",
-      "lead": "Comparing size, matching, and noticing shadows are thinking skills a child can take to the kitchen and the garden.",
-      "advice": "Ask “which is bigger?” once, then wait. Do not turn it into a quiz show."
+      "h1": "Kegiatan berpikir",
+      "lead": "Membandingkan ukuran, mencocokkan, dan memperhatikan bayangan adalah keterampilan berpikir yang bisa dibawa anak ke dapur dan kebun.",
+      "advice": "Tanyakan «mana yang lebih besar?» sekali, lalu tunggu. Jangan jadikan kuis."
     },
     "build": {
-      "h1": "Building activities",
-      "lead": "Cardboard bridges and simple tests let a child see cause and effect without a kit of branded parts.",
-      "advice": "Let the first try fail. Ask what they would change before you rebuild it."
+      "h1": "Kegiatan membangun",
+      "lead": "Jembatan kardus dan uji sederhana memperlihatkan sebab dan akibat tanpa kit suku cadang bermerek.",
+      "advice": "Biarkan percobaan pertama gagal. Tanyakan apa yang akan mereka ubah sebelum membangun ulang."
     },
     "grow": {
-      "h1": "Growing and nature",
-      "lead": "A bean in a cup or a look at real clouds is enough nature for a weekday. You do not need a nature reserve.",
-      "advice": "Put the cup where the child can see it. Outdoor time needs a safe sitting place."
+      "h1": "Menumbuhkan dan alam",
+      "lead": "Kacang di cangkir atau melihat awan nyata sudah cukup alam untuk hari kerja. Kalian tidak perlu cagar alam.",
+      "advice": "Letakkan cangkir di tempat anak bisa melihatnya. Waktu di luar butuh tempat duduk yang aman."
     },
     "create": {
-      "h1": "Making and drawing",
-      "lead": "A thankful drawing or a tiny book is a making time with an end. It is not an infinite craft feed.",
-      "advice": "Stop when the page is full. Display one thing on the fridge, not twenty."
+      "h1": "Membuat dan menggambar",
+      "lead": "Gambar syukur atau buku kecil adalah waktu membuat yang ada akhirnya. Bukan umpan kerajinan tanpa batas.",
+      "advice": "Berhenti saat halaman penuh. Tempel satu hal di kulkas, bukan dua puluh."
     },
     "move": {
-      "h1": "Movement at home",
-      "lead": "Jump, crawl, and walk a short path. Pictures show the order; the floor is the mission.",
-      "advice": "Clear glass and sharp corners. One path is enough. No furniture jumping."
+      "h1": "Gerakan di rumah",
+      "lead": "Lompat, merangkak, dan berjalan jalur pendek. Gambar menunjukkan urutan; lantai adalah misi.",
+      "advice": "Singkirkan kaca dan sudut tajam. Satu jalur cukup. Jangan lompat dari furnitur."
     },
     "character": {
-      "h1": "Character and helping",
-      "lead": "Kindness and table help are family work. Bustan only offers a short rehearsal and a reminder to do the real act.",
-      "advice": "Name the act. Skip scores. Keep Islamic notes as they appear in the reviewed activity, not as extra sermons."
+      "h1": "Karakter dan membantu",
+      "lead": "Kebaikan dan membantu meja adalah kerja keluarga. Bustan hanya menawarkan latihan singkat dan pengingat untuk melakukan perbuatan nyata.",
+      "advice": "Namai perbuatan itu. Lewati skor. Pertahankan catatan Islam sebagaimana muncul di kegiatan yang ditinjau, bukan sebagai khotbah tambahan."
     }
   },
   "age": {
-    "howToChoose": "How to choose",
+    "howToChoose": "Cara memilih",
     "age-3-5": {
-      "h1": "Activities for ages 3–5",
-      "lead": "Little explorers need large pictures, one verb, and an adult who can reach the cup or the lamp. Sessions stay short.",
-      "advice": "If they wander, finish the current step and stop. Tomorrow is another try."
+      "h1": "Kegiatan usia 3–5",
+      "lead": "Penjelajah kecil butuh gambar besar, satu kata kerja, dan orang dewasa yang bisa meraih cangkir atau lampu. Sesi tetap singkat.",
+      "advice": "Jika mereka mengembara, selesaikan langkah saat ini lalu berhenti. Besok adalah percobaan lain."
     },
     "age-6-8": {
-      "h1": "Activities for ages 6–8",
-      "lead": "Growing explorers can measure, tape a thicker fold, or help set the table with less hovering, still with safety rules.",
-      "advice": "Offer the next harder material only after a success. Keep the screen chapter short."
+      "h1": "Kegiatan usia 6–8",
+      "lead": "Penjelajah yang tumbuh bisa mengukur, merekatkan lipatan lebih tebal, atau membantu menata meja dengan lebih sedikit mengawasi, tetap dengan aturan keamanan.",
+      "advice": "Tawarkan bahan berikutnya yang lebih sulit hanya setelah berhasil. Jaga bab layar tetap singkat."
     }
   },
   "guides": {
-    "activitiesHeading": "Activities in this guide",
+    "activitiesHeading": "Kegiatan dalam panduan ini",
     "screen-free-muslim-kids": {
-      "h1": "Screen-free activities for Muslim kids",
-      "s1h": "What “screen-free” means here",
-      "s1p": "Bustan uses a few minutes of pictures so a young child knows the next verb: tap soil, find the biggest, hold a plank. The product is not a video library. The aim is that the child stands up and does the thing.",
-      "s2h": "Start with one swap",
-      "s2p": "Pick one cartoon block. Offer one mission instead. Grow a Bean, Cloud Watch, or Prepare the Table are enough for a first week. Do not stack five new habits on the same afternoon.",
-      "s3h": "Indoor and outdoor",
-      "s3p": "Indoor missions use a cup, cardboard, or the dinner table. Outdoor ones ask for a safe patch of sky or a short walk. If the weather is harsh, choose the indoor list. The point is real materials, not a perfect nature trip.",
-      "s4h": "What not to do",
-      "s4p": "Do not hide the phone and hope boredom becomes virtue. Sit nearby for the first try. Keep safety notes. If the child is tired, stop. A short finished mission is better than a long fight."
+      "h1": "Kegiatan bebas layar untuk anak Muslim",
+      "s1h": "Arti «bebas layar» di sini",
+      "s1p": "Bustan memakai beberapa menit gambar agar anak kecil tahu kata kerja berikutnya: sentuh tanah, temukan yang terbesar, pegang papan. Produk ini bukan perpustakaan video. Tujuannya anak berdiri dan melakukan hal itu.",
+      "s2h": "Mulai dengan satu tukar",
+      "s2p": "Pilih satu blok kartun. Tawarkan satu misi sebagai gantinya. Tumbuhkan kacang, mengamati awan, atau tata meja cukup untuk minggu pertama. Jangan tumpuk lima kebiasaan baru di sore yang sama.",
+      "s3h": "Dalam dan luar",
+      "s3p": "Misi dalam memakai cangkir, kardus, atau meja makan. Yang luar meminta sepetak langit aman atau jalan singkat. Jika cuaca keras, pilih daftar dalam. Intinya bahan nyata, bukan perjalanan alam yang sempurna.",
+      "s4h": "Yang tidak boleh dilakukan",
+      "s4p": "Jangan sembunyikan telepon dan berharap kebosanan menjadi kebajikan. Duduk dekat untuk percobaan pertama. Jaga catatan keamanan. Jika anak lelah, berhenti. Misi singkat yang selesai lebih baik daripada pertengkaran panjang."
     },
     "islamic-character-for-kids": {
-      "h1": "Islamic character as something a child can do",
-      "s1h": "Acts before slogans",
-      "s1p": "Kindness Jar and Prepare the Table treat character as a visible act: a note in a jar, a spoon on a placemat. Bustan does not award points for akhlaq. The family names the act in ordinary words.",
-      "s2h": "Sources stay modest",
-      "s2p": "When an activity shows a Qur’an line, it is cited and marked approved in the catalog. This site does not invent extra verses or hadith for SEO. It does not answer fiqh questions.",
-      "s3h": "Sabr and gratitude without a lecture",
-      "s3p": "Waiting for a bean to sprout is a concrete picture of patience. Saying thank you after a meal is gratitude with a plate in hand. Use those moments. Skip a long speech if the child is done."
+      "h1": "Karakter Islam sebagai sesuatu yang bisa dikerjakan anak",
+      "s1h": "Perbuatan sebelum slogan",
+      "s1p": "Toples kebaikan dan tata meja memperlakukan karakter sebagai perbuatan yang kelihatan: catatan di toples, sendok di alas. Bustan tidak memberi poin untuk akhlaq. Keluarga menamai perbuatan itu dengan kata biasa.",
+      "s2h": "Sumber tetap sederhana",
+      "s2p": "Ketika kegiatan menampilkan baris Qur'an, itu dikutip dan ditandai disetujui di katalog. Situs ini tidak mengarang ayat atau hadis tambahan untuk SEO. Ia tidak menjawab pertanyaan fikih.",
+      "s3h": "Sabr dan syukur tanpa ceramah",
+      "s3p": "Menunggu kacang berkecambah adalah gambar nyata kesabaran. Mengucapkan terima kasih setelah makan adalah syukur dengan piring di tangan. Gunakan momen itu. Lewati pidato panjang jika anak sudah selesai."
     },
     "replacing-cartoons-with-real-play": {
-      "h1": "Replace one cartoon with one real play",
-      "s1h": "The swap is small on purpose",
-      "s1p": "Parents often look for a whole new lifestyle. Bustan only asks for one exchange: the time of one episode becomes the time of one mission, including the minutes away from the device.",
-      "s2h": "Three swaps that work",
-      "s2p": "Grow a Bean if you want a living thing to check tomorrow. Cloud Watch if you can sit outside safely. Prepare the Table if dinner is already happening. Each one is a real Bustan activity, not a generic listicle filler.",
-      "s3h": "When the child asks for “just one more”",
-      "s3p": "The away screen is the product’s honest moment: go do it. If you need the phone later, that is a parent choice. Do not open another video “as a reward” for finishing if you can help it."
+      "h1": "Ganti satu kartun dengan satu permainan nyata",
+      "s1h": "Tukarnya sengaja kecil",
+      "s1p": "Orang tua sering mencari gaya hidup baru seluruhnya. Bustan hanya meminta satu tukar: waktu satu episode menjadi waktu satu misi, termasuk menit jauh dari perangkat.",
+      "s2h": "Tiga tukar yang berhasil",
+      "s2p": "Tumbuhkan kacang jika ingin sesuatu hidup untuk dicek besok. Mengamati awan jika bisa duduk di luar dengan aman. Tata meja jika makan malam sudah berlangsung. Masing-masing kegiatan Bustan nyata, bukan pengisi daftar generik.",
+      "s3h": "Ketika anak minta «satu lagi saja»",
+      "s3p": "Layar menjauh adalah momen jujur produk: pergilah dan kerjakan. Jika telepon dibutuhkan nanti, itu pilihan orang tua. Jangan buka video lain «sebagai hadiah» karena selesai, jika bisa dihindari."
     }
   },
   "activity": {
-    "ages": "Ages",
-    "time": "Time",
-    "minutes": "{count, plural, one {# minute} other {# minutes}}",
-    "place": "Place",
-    "adultNearby": "Adult nearby",
-    "whyEnjoy": "Why children enjoy it",
-    "skills": "Skills",
-    "whatYouNeed": "What you need",
-    "nothingSpecial": "Nothing special",
-    "simpleSteps": "Simple steps",
-    "parentInvolvement": "Parent involvement",
-    "safety": "Safety",
-    "realWorldLearning": "Real-world learning",
-    "islamicNote": "Islamic character note",
-    "related": "Related",
+    "ages": "Usia",
+    "time": "Waktu",
+    "minutes": "{count, plural, one {# menit} other {# menit}}",
+    "place": "Tempat",
+    "adultNearby": "Dewasa di dekat",
+    "whyEnjoy": "Mengapa anak menikmatinya",
+    "skills": "Keterampilan",
+    "whatYouNeed": "Yang dibutuhkan",
+    "nothingSpecial": "Tidak ada yang istimewa",
+    "simpleSteps": "Langkah sederhana",
+    "parentInvolvement": "Keterlibatan orang tua",
+    "safety": "Keamanan",
+    "realWorldLearning": "Belajar di dunia nyata",
+    "islamicNote": "Catatan karakter Islam",
+    "related": "Terkait",
     "supervision": {
-      "none": "Usually none",
-      "nearby": "Stay nearby",
-      "hands-on": "An adult helps"
+      "none": "Biasanya tidak ada",
+      "nearby": "Tetap di dekat",
+      "hands-on": "Orang dewasa membantu"
     }
   },
   "related": {
-    "moreNature": "More nature and growing activities",
-    "moreScreenFree": "Screen-free activities for Muslim kids",
-    "moreLittle": "Activities for ages 3–5",
-    "moreGrowing": "Activities for ages 6–8",
-    "tryInBustan": "Try this in Bustan",
-    "startFamily": "Start your family on this device"
+    "moreNature": "Lebih banyak kegiatan alam dan menumbuhkan",
+    "moreScreenFree": "Kegiatan bebas layar untuk anak Muslim",
+    "moreLittle": "Kegiatan usia 3–5",
+    "moreGrowing": "Kegiatan usia 6–8",
+    "tryInBustan": "Coba ini di Bustan",
+    "startFamily": "Mulai keluarga kalian di perangkat ini"
   },
   "featured": {
     "grow-a-bean": {
-      "why": "A cup, a bean, and a windowsill turn waiting into something a child can see. The short on-screen practice only names soil, seed, and water so the real pot is the point.",
-      "parentNote": "Help with the first pour of water, then let the child check the cup each day. Dried craft beans are not for eating.",
-      "realWorld": "The child practices one careful verb at a time, then leaves the screen to care for a living seed. That is Bustan’s screen-to-real-world loop."
+      "why": "Cangkir, kacang, dan ambang jendela mengubah menunggu menjadi sesuatu yang bisa dilihat anak. Latihan singkat di layar hanya menamai tanah, biji, dan air agar pot nyata yang menjadi inti.",
+      "parentNote": "Bantu tuang air pertama, lalu biarkan anak memeriksa cangkir setiap hari. Kacang kerajinan kering bukan untuk dimakan.",
+      "realWorld": "Anak berlatih satu kata kerja hati-hati pada satu waktu, lalu meninggalkan layar untuk merawat biji hidup. Itulah lingkaran Bustan dari layar ke dunia nyata."
     },
     "build-a-bridge": {
-      "why": "Tape and cardboard make a problem a child can test. If the span sags, they try again with a thicker fold or a shorter gap.",
-      "parentNote": "Keep scissors and hot glue away. Offer two boxes and a strip of card, then ask “what would make it stronger?” before fixing it yourself.",
-      "realWorld": "The digital books-and-plank game is only a picture of support. The mission is a bridge that holds a small toy in the room."
+      "why": "Pita dan kardus membuat masalah yang bisa diuji anak. Jika bentangan melendung, mereka mencoba lagi dengan lipatan lebih tebal atau celah lebih pendek.",
+      "parentNote": "Jauhkan gunting dan lem panas. Tawarkan dua kotak dan selembar karton, lalu tanyakan «apa yang membuatnya lebih kuat?» sebelum memperbaikinya sendiri.",
+      "realWorld": "Permainan digital buku-dan-papan hanyalah gambar penopang. Misinya jembatan yang menahan mainan kecil di ruangan."
     },
     "find-the-biggest": {
-      "why": "Comparing size is a thinking skill children can use at the table, in the garden, or with blocks. The pictures stay large and word-light.",
-      "parentNote": "After the screen, walk the kitchen or yard and find something bigger, middle, and smallest. Let the child decide, then check together.",
-      "realWorld": "Ordering three real objects is the mission. The app does not keep a score."
+      "why": "Membandingkan ukuran adalah keterampilan berpikir yang bisa dipakai anak di meja, di kebun, atau dengan balok. Gambar tetap besar dan hemat kata.",
+      "parentNote": "Setelah layar, jalan di dapur atau halaman dan temukan yang lebih besar, tengah, dan terkecil. Biarkan anak memutuskan, lalu periksa bersama.",
+      "realWorld": "Mengurutkan tiga benda nyata adalah misi. Aplikasi tidak menyimpan skor."
     },
     "cloud-watch": {
-      "why": "Looking up together costs nothing and asks for attention, not more video. One fluffy cloud is enough.",
-      "parentNote": "Sit where the child will not step into a road or a pool. Five quiet minutes outdoors beats a long lecture about weather.",
-      "realWorld": "The on-screen cloud is a hint. The mission is to notice a real sky and say what you both see."
+      "why": "Menengadah bersama tidak berbiaya dan meminta perhatian, bukan lebih banyak video. Satu awan lembut sudah cukup.",
+      "parentNote": "Duduk di tempat anak tidak akan menginjak jalan atau kolam. Lima menit tenang di luar mengalahkan ceramah panjang tentang cuaca.",
+      "realWorld": "Awan di layar adalah petunjuk. Misinya memperhatikan langit nyata dan mengatakan apa yang kalian berdua lihat."
     },
     "kindness-jar": {
-      "why": "Kindness becomes visible when a family drops a note or a bead for a real act, not a streak counter.",
-      "parentNote": "Keep the jar where everyone can reach it. Name the act in ordinary words. Do not turn it into a prize chart.",
-      "realWorld": "The child leaves the screen to do one kind thing, then the family marks it. Islamic wording on this activity is reviewed in-app; this page does not add rulings."
+      "why": "Kebaikan menjadi terlihat ketika keluarga memasukkan catatan atau manik untuk perbuatan nyata, bukan penghitung rentetan.",
+      "parentNote": "Simpan toples di tempat semua orang bisa meraih. Namai perbuatan dengan kata biasa. Jangan jadikan bagan hadiah.",
+      "realWorld": "Anak meninggalkan layar untuk satu perbuatan baik, lalu keluarga menandainya. Kata Islam pada kegiatan ini ditinjau di aplikasi; halaman ini tidak menambah hukum."
     },
     "prepare-the-table": {
-      "why": "Helping with a meal is practical responsibility. A child can carry napkins or place spoons without a performance.",
-      "parentNote": "Give one job that matches their height and strength. Hot dishes and knives stay with an adult.",
-      "realWorld": "The mission is a real table for a real meal. Bustan does not replace family teaching at food time."
+      "why": "Membantu saat makan adalah tanggung jawab praktis. Anak bisa membawa serbet atau menaruh sendok tanpa pertunjukan.",
+      "parentNote": "Berikan satu pekerjaan yang sesuai tinggi dan kekuatan mereka. Hidangan panas dan pisau tetap pada orang dewasa.",
+      "realWorld": "Misinya meja nyata untuk makan nyata. Bustan tidak menggantikan pengajaran keluarga saat makan."
     },
     "jump-and-crawl": {
-      "why": "A short movement path uses furniture cushions, not a playground app. The child repeats pictured steps, then does them on the floor.",
-      "parentNote": "Clear hard edges. No jumping from sofas onto tile. One adult nearby is enough.",
-      "realWorld": "The stretch-path pictures are a rehearsal. The mission is moving a real body through a safe path."
+      "why": "Jalur gerak singkat memakai bantal furnitur, bukan aplikasi taman bermain. Anak mengulang langkah bergambar, lalu melakukannya di lantai.",
+      "parentNote": "Singkirkan tepi keras. Jangan lompat dari sofa ke ubin. Satu orang dewasa di dekat sudah cukup.",
+      "realWorld": "Gambar jalur meregang adalah latihan. Misinya menggerakkan tubuh nyata melalui jalur yang aman."
     },
     "shadow-shapes": {
-      "why": "Light and shadow are everyday science. A lamp and a spoon teach more than another cartoon about night and day.",
-      "parentNote": "An adult places the lamp on a stable table. Never let a child move a hot bulb. Guess the object, then swap.",
-      "realWorld": "Matching pictures on screen is only practice. The mission is a real shadow on the wall."
+      "why": "Cahaya dan bayangan adalah sains sehari-hari. Lampu dan sendok mengajar lebih banyak daripada kartun lain tentang malam dan siang.",
+      "parentNote": "Orang dewasa menaruh lampu di meja yang stabil. Jangan biarkan anak menggerakkan bola lampu panas. Tebak benda, lalu bergantian.",
+      "realWorld": "Mencocokkan gambar di layar hanyalah latihan. Misinya bayangan nyata di dinding."
     }
   }
 }
