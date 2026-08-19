@@ -39,7 +39,7 @@
   "mission": {
     "helpSeed": "बीज की मदद करो।",
     "tryForReal": "अब तुम करो!",
-    "betterWithParent": "पास में माँ-पापा बेहतर.",
+    "betterWithParent": "इस वाले में किसी बड़े से मदद माँगो।",
     "startReal": "अब तुम करो!",
     "nextRealWorld": "अगला: असली काम"
   },
@@ -132,9 +132,9 @@
     "youDidIt": "तुमने कर दिखाया!",
     "comeAlong": "इधर आओ",
     "objects": {
-      "large": "बड़ा पेड़",
-      "medium": "मझोली झाड़ी",
-      "small": "छोटा अंकुर"
+      "large": "सबसे बड़ा",
+      "medium": "बीच वाला",
+      "small": "सबसे छोटा"
     },
     "slots": {
       "big": "सबसे बड़ी जगह",
@@ -148,7 +148,13 @@
     },
     "tap": "दबाओ!",
     "tapThis": "इसे दबाओ:",
-    "nextIs": "अगला: {step}"
+    "nextIs": "अगला: {step}",
+    "spoons": {
+      "large": "बड़ा चम्मच",
+      "medium": "मझोला चम्मच",
+      "small": "छोटा चम्मच"
+    },
+    "whichSpoon": "कौन सा चम्मच सबसे बड़ा है?"
   },
   "celebration": {
     "youDidIt": "तुमने कर दिखाया!",
@@ -180,7 +186,7 @@
     "do": "करो",
     "ready": "जाओ और करो!",
     "startMine": "जाओ और करो!",
-    "waiting": "मिस्क इंतज़ार कर रहा है।",
+    "waiting": "जब तुम वापस आओगे, बुस्तान यहीं होगा।",
     "goDoIt": "जाओ और करो!",
     "goGrowBean": "जाओ, सेम उगाओ!"
   },
@@ -251,6 +257,14 @@
     "goHomeTitle": "घर जाएँ?",
     "goHomeBody": "तुम्हारा सफर यहीं रहेगा।",
     "goHome": "घर जाओ",
-    "stay": "रुको"
+    "stay": "रुको",
+    "pathLabel": "यह साहस",
+    "pathPlay": "तस्वीर",
+    "pathReal": "सच में",
+    "pathBack": "वापस",
+    "pathGarden": "बगीचा",
+    "pathNow": "अब",
+    "pathDone": "हो गया",
+    "pathNext": "आगे"
   }
 }

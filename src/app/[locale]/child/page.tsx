@@ -46,12 +46,12 @@ export default function ChildHomePage() {
   const [heldWelcome, setHeldWelcome] = useState(false);
 
   if (!child) return <ChildLoading message={childCopy("loadingWorld")} />;
-  const welcome =
-    (departing && heldWelcome) || (!departing && !missionService.hasWelcome(child.id));
-
   const storedResume = missionService.resumePath(child.id);
   const resume = departing ? null : storedResume;
   const showResume = Boolean(resume);
+  const welcome =
+    !storedResume &&
+    ((departing && heldWelcome) || (!departing && !missionService.hasWelcome(child.id)));
   const completions = reflectionService.listForChild(child.id);
   const rec = (() => {
     try {
@@ -61,8 +61,7 @@ export default function ChildHomePage() {
     }
   })();
   const firstMission = firstDayMission(catalog, completions, child.id) ?? rec?.activity;
-  const offered =
-    resume && resumeActivity ? resumeActivity : (rec?.activity ?? firstMission);
+  const offered = resume && resumeActivity ? resumeActivity : firstMission;
   const levels = gardenForChild(
     child.id,
     reflectionService.listForChild(child.id),
@@ -76,6 +75,14 @@ export default function ChildHomePage() {
 
   function start(id: string) {
     if (departingRef.current) return;
+    if (
+      missionService.isOpen(child!.id) &&
+      missionService.get(child!.id).lastActiveMissionId !== id
+    ) {
+      markChildTransition();
+      router.push(missionService.resumePath(child!.id) ?? "/child");
+      return;
+    }
     departingRef.current = true;
     const fromWelcome = !missionService.hasWelcome(child!.id);
     flushSync(() => {
@@ -127,7 +134,7 @@ export default function ChildHomePage() {
               </div>
             )}
             <MissionInvite
-              title={showResume ? t("keepGoing") : offered.childTitle || offered.title}
+              title={offered.childTitle || offered.title}
               categoryId={offered.categoryId}
               character={CATEGORY_META[offered.categoryId].character}
               actionLabel={showResume ? t("keepGoing") : t("yes")}

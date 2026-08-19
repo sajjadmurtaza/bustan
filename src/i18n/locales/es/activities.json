@@ -1,6 +1,6 @@
 {
   "think-count-spoons": {
-    "title": "Cuenta las cucharas",
+    "title": "Cacería de cucharas",
     "description": "Encuentra cucharas en casa, cuéntalas y ordénalas por tamaño.",
     "materials": ["cucharas"],
     "materialsWarnings": [],
@@ -23,7 +23,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "¡Encuentra el más grande!"
+    "childTitle": "¡Encontremos las cucharas!"
   },
   "think-memory-tray": {
     "title": "Bandeja de memoria",
@@ -55,7 +55,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "¡Mira, luego recuerda!"
+    "childTitle": "¡Mira la bandeja!"
   },
   "think-pattern-blocks": {
     "title": "Bloques de patrones",
@@ -296,7 +296,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "¡Hazlo alto!"
+    "childTitle": "¡Haz una torre alta!"
   },
   "build-organize-drawer": {
     "title": "Ordenar un cajón",
@@ -425,7 +425,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "¡Mira en silencio!"
+    "childTitle": "¡Mira un insecto!"
   },
   "nature-shadow-sundial": {
     "title": "Reloj de sol con palo",
@@ -707,7 +707,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "¡Haz un amigo!"
+    "childTitle": "¡Haz un amigo de calcetín!"
   },
   "create-color-mix": {
     "title": "Mezclar colores en vasos",
@@ -785,7 +785,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "¡Dibuja afuera!"
+    "childTitle": "¡Dibuja la ventana!"
   },
   "deen-gratitude-dua": {
     "title": "Una dua corta de gracias",

@@ -39,7 +39,7 @@
   "mission": {
     "helpSeed": "Ayuda a la semilla.",
     "tryForReal": "¡Ahora TÚ!",
-    "betterWithParent": "Mejor con un padre cerca.",
+    "betterWithParent": "Pide a un adulto que te ayude con este.",
     "startReal": "¡Ahora TÚ!",
     "nextRealWorld": "Siguiente: actividad real"
   },
@@ -132,9 +132,9 @@
     "youDidIt": "¡Lo lograste!",
     "comeAlong": "Por aquí",
     "objects": {
-      "large": "Árbol grande",
-      "medium": "Arbusto mediano",
-      "small": "Brote pequeño"
+      "large": "El más grande",
+      "medium": "El del medio",
+      "small": "El más pequeño"
     },
     "slots": {
       "big": "Sitio del más grande",
@@ -148,7 +148,13 @@
     },
     "tap": "¡Toca!",
     "tapThis": "Toca esto:",
-    "nextIs": "Siguiente: {step}"
+    "nextIs": "Siguiente: {step}",
+    "spoons": {
+      "large": "Cuchara grande",
+      "medium": "Cuchara mediana",
+      "small": "Cuchara pequeña"
+    },
+    "whichSpoon": "¿Cuál cuchara es la más grande?"
   },
   "celebration": {
     "youDidIt": "¡Lo lograste!",
@@ -180,7 +186,7 @@
     "do": "Haz",
     "ready": "¡Ve y hazlo!",
     "startMine": "¡Ve y hazlo!",
-    "waiting": "Misk te espera.",
+    "waiting": "Bustan estará aquí cuando vuelvas.",
     "goDoIt": "¡Ve y hazlo!",
     "goGrowBean": "¡Ve a cultivar tu frijol!"
   },
@@ -251,6 +257,14 @@
     "goHomeTitle": "¿Ir a casa?",
     "goHomeBody": "Tu aventura se queda aquí.",
     "goHome": "Ir a casa",
-    "stay": "Quedarse"
+    "stay": "Quedarse",
+    "pathLabel": "Esta aventura",
+    "pathPlay": "Foto",
+    "pathReal": "De verdad",
+    "pathBack": "Volver",
+    "pathGarden": "Jardín",
+    "pathNow": "Ahora",
+    "pathDone": "Hecho",
+    "pathNext": "Siguiente"
   }
 }

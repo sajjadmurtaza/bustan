@@ -22,6 +22,7 @@ describe("mission resume", () => {
     );
     missionService.setStatus("child_1", "completed");
     expect(missionService.resumePath("child_1")).toBeNull();
+    expect(missionService.isOpen("child_1")).toBe(false);
   });
 
   it("does not jump from demo to completed", () => {
@@ -29,6 +30,19 @@ describe("mission resume", () => {
     expect(() => missionService.setStatus("child_1", "completed")).toThrow(
       InvalidMissionTransitionError,
     );
+  });
+
+  it("does not replace another in-progress mission unless asked", () => {
+    missionService.start("child_1", "nature-grow-bean");
+    missionService.setStatus("child_1", "away");
+    const blocked = missionService.start("child_1", "think-count-spoons");
+    expect(blocked.lastActiveMissionId).toBe("nature-grow-bean");
+    expect(blocked.missionStatus).toBe("away");
+    const replaced = missionService.start("child_1", "think-count-spoons", {
+      replace: true,
+    });
+    expect(replaced.lastActiveMissionId).toBe("think-count-spoons");
+    expect(replaced.missionStatus).toBe("digital_demo");
   });
 
   it("does not reset an in-progress mission when start is repeated", () => {

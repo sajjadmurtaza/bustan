@@ -47,7 +47,7 @@
   "home": {
     "eyebrow": "Family companion",
     "week": "{name}'s week",
-    "calm": "A calm picture of real-life doing. No scores, no ranking.",
+    "calm": "Where you are now. Then, if needed, one suggestion.",
     "giveUs": "Give us something to do",
     "loadingFamily": "Loading your family companion…",
     "why": "Why this activity",
@@ -59,11 +59,56 @@
     "mapEmpty": "The map will fill as missions are completed in real life.",
     "emerging": "Emerging interests",
     "addChild": "Add another child",
-    "browse": "Browse the library"
+    "browse": "Browse the library",
+    "adventure": "{name}'s adventure",
+    "childSees": "Child sees",
+    "rightNowLabel": "Right now",
+    "nextLabel": "Next",
+    "statePicture": "Looking at the pictures.",
+    "stateAway": "Doing it for real, away from the screen.",
+    "stateBack": "Back from the real activity.",
+    "nextPicture": "Open Child Mode so they can keep going.",
+    "nextAway": "When they're finished, return to Bustan and tap I'm Back!",
+    "nextBack": "They can tap how it felt, then see the garden.",
+    "keepGoing": "Continue this adventure"
+  },
+  "mission": {
+    "childSees": "On your child's screen",
+    "next": "Next",
+    "resume": "Resume adventure",
+    "chooseElse": "Choose something else",
+    "alreadyOpen": "{name} already has an adventure in progress.",
+    "none": "No adventure is open right now.",
+    "switchAsk": "Start a new adventure?",
+    "switchWarn": "This will close {current} and start {next}.",
+    "switchKeep": "Keep {current}",
+    "switchStart": "Start new adventure",
+    "state": {
+      "onPicture": "On the picture",
+      "away": "Doing it for real",
+      "reflect": "Ready to finish"
+    },
+    "detail": {
+      "onPicture": "{name} is still doing the short screen warm-up.",
+      "away": "{name} should be away from the screen trying the activity.",
+      "reflect": "{name} is back and can choose a face or make a drawing."
+    },
+    "nextAction": {
+      "onPicture": "Let them finish the picture activity.",
+      "away": "When they come back, tap I'm Back!",
+      "reflect": "Finish the short reflection and see the garden change."
+    }
   },
   "now": {
     "title": "Give us something to do",
-    "subtitle": "One practical answer for a busy moment. Safety rules stay in place.",
+    "subtitle": "One idea that fits this moment. Not a list.",
+    "happening": "What's happening?",
+    "moment": {
+      "any": "Nothing special",
+      "help": "Helping at home",
+      "ready": "Getting ready",
+      "outside": "Going outside"
+    },
     "time": "Time",
     "where": "Where",
     "energy": "Energy",
@@ -79,7 +124,7 @@
     "start": "Start this mission"
   },
   "library": {
-    "title": "Activity library",
+    "title": "Browse activities",
     "search": "Search activities",
     "searchPlaceholder": "Search skills or titles",
     "category": "Category",
@@ -193,6 +238,7 @@
   "recommend": {
     "likesCategory": "{name} likes {category}",
     "fitsMinutes": "this fits your {minutes}-minute setting",
+    "fitsMoment": "this fits {moment}",
     "variety": "{name} has not done a {category} activity recently",
     "safeAge": "this is a safe fit for age {age}",
     "fallback": "Recommended for {name} because it fits their age and is a safe next step.",

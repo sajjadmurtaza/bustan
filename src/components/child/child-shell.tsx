@@ -9,6 +9,7 @@ import { missionService } from "@/domains/mission/mission-service";
 import { useAmbientWorld } from "@/components/child/play/use-ambient-world";
 import { useExplorerProfile } from "@/i18n/use-explorer-profile";
 import { ChildPrimaryAction } from "@/components/child/play/child-primary-action";
+import { MissionLoopPath } from "@/components/child/mission-loop-path";
 import { Link, usePathname, useRouter } from "@/i18n/navigation";
 import { markChildTransition } from "@/components/child/play/child-nav-guard";
 
@@ -105,6 +106,7 @@ function ChildChromeFrame({ children }: { children: ReactNode }) {
           {t("parents")}
         </button>
       </header>
+      <MissionLoopPath />
       <main className="px-4 pb-12">{children}</main>
       {homeAsk ? (
         <div className="fixed inset-0 z-50 flex items-end justify-center bg-[#1b2b4b]/40 p-4 sm:items-center">

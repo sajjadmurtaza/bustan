@@ -40,7 +40,7 @@
     "helpSeed": "Help the seed.",
     "tryForReal": "Now YOU try!",
     "nextRealWorld": "Next: real-world activity",
-    "betterWithParent": "A parent nearby helps.",
+    "betterWithParent": "Ask a grown-up to help with this one.",
     "startReal": "Now YOU try!"
   },
   "demo": {
@@ -126,15 +126,21 @@
   "play": {
     "prompt": "Biggest to smallest",
     "findBiggest": "Find the biggest one.",
+    "whichSpoon": "Which spoon is biggest?",
     "nowOrder": "Now in order!",
     "lookAgain": "Hmm… try again.",
     "dropHere": "Drop it here!",
     "youDidIt": "You did it!",
     "comeAlong": "This way",
     "objects": {
-      "large": "Big tree",
-      "medium": "Medium bush",
-      "small": "Little sprout"
+      "large": "Biggest",
+      "medium": "Middle",
+      "small": "Smallest"
+    },
+    "spoons": {
+      "large": "Big spoon",
+      "medium": "Medium spoon",
+      "small": "Little spoon"
     },
     "slots": {
       "big": "Biggest place",
@@ -182,7 +188,7 @@
     "startMine": "Go do it!",
     "goDoIt": "Go do it!",
     "goGrowBean": "Go grow your bean!",
-    "waiting": "Misk is waiting."
+    "waiting": "Bustan will be here when you come back."
   },
   "reflect": {
     "discover": "How was it?",
@@ -251,6 +257,14 @@
     "goHomeTitle": "Go Home?",
     "goHomeBody": "Your adventure will stay here.",
     "goHome": "Go Home",
-    "stay": "Stay"
+    "stay": "Stay",
+    "pathLabel": "This adventure",
+    "pathPlay": "Picture",
+    "pathReal": "For real",
+    "pathBack": "Come back",
+    "pathGarden": "Garden",
+    "pathNow": "Now",
+    "pathDone": "Done",
+    "pathNext": "Next"
   }
 }

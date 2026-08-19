@@ -242,12 +242,12 @@ When the pot is planted, a short cheer, then **Now YOU try!**.
 
 Other picture plays use the same grammar:
 
-| Mission          | Child title           | What they do on screen                    |
-| ---------------- | --------------------- | ----------------------------------------- |
-| Grow a Bean      | **Grow a bean!**      | Soil, bean, water into the pot            |
-| Find the Biggest | **Find the Biggest!** | Biggest to smallest                       |
-| Find the shadow  | **Find the shadow!**  | A colored picture and its dark silhouette |
-| Build a Bridge   | **Build a bridge!**   | Left book, right book, plank, then test   |
+| Mission         | Child title                | What they do on screen                    |
+| --------------- | -------------------------- | ----------------------------------------- |
+| Grow a Bean     | **Grow a bean!**           | Soil, bean, water into the pot            |
+| Spoon Hunt      | **Let's Find the Spoons!** | Biggest to smallest spoons                |
+| Find the shadow | **Find the shadow!**       | A colored picture and its dark silhouette |
+| Build a Bridge  | **Build a bridge!**        | Left book, right book, plank, then test   |
 
 Also in the catalog: matching pairs, stretches, noticing, cloud-watch. Same loop after play.
 

@@ -1,6 +1,6 @@
 {
   "think-count-spoons": {
-    "title": "عُدّ الملاعق",
+    "title": "صيد الملاعق",
     "description": "ابحث عن ملاعق في البيت، عُدّها، ثم رتّبها من الأصغر إلى الأكبر.",
     "materials": ["ملاعق"],
     "materialsWarnings": [],
@@ -23,7 +23,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "جد الأكبر!"
+    "childTitle": "هيا نجد الملاعق!"
   },
   "think-memory-tray": {
     "title": "صينية الذاكرة",
@@ -49,7 +49,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "انظر ثم تذكّر!"
+    "childTitle": "الصينية انظر!"
   },
   "think-pattern-blocks": {
     "title": "مكعبات النمط",
@@ -284,7 +284,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "ابنِه عالياً!"
+    "childTitle": "ابنِ برجاً عالياً!"
   },
   "build-organize-drawer": {
     "title": "رتّب درجاً واحداً",
@@ -413,7 +413,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "راقب بهدوء!"
+    "childTitle": "راقب حشرة!"
   },
   "nature-shadow-sundial": {
     "title": "ساعة شمسية من عصا",
@@ -695,7 +695,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "اصنع صديقاً!"
+    "childTitle": "اصنع صديق جورب!"
   },
   "create-color-mix": {
     "title": "أكواب مزج الألوان",
@@ -773,7 +773,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "ارسم في الخارج!"
+    "childTitle": "ارسم النافذة!"
   },
   "deen-gratitude-dua": {
     "title": "دعاء شكر قصير",

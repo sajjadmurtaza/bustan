@@ -39,7 +39,7 @@
   "mission": {
     "helpSeed": "種を助けてあげよう。",
     "tryForReal": "こんどはきみ！",
-    "betterWithParent": "おとながそばにいると安心。",
+    "betterWithParent": "このばあいは、おおきいひとにてつだってもらって。",
     "startReal": "こんどはきみ！",
     "nextRealWorld": "つぎ：ほんものの活動"
   },
@@ -132,9 +132,9 @@
     "youDidIt": "できたよ！",
     "comeAlong": "こっちだよ",
     "objects": {
-      "large": "大きな木",
-      "medium": "中くらいの茂み",
-      "small": "小さな芽"
+      "large": "いちばんおおきい",
+      "medium": "まんなか",
+      "small": "いちばんちいさい"
     },
     "slots": {
       "big": "いちばん大きい場所",
@@ -148,7 +148,13 @@
     },
     "tap": "タップ!",
     "tapThis": "これをタップ:",
-    "nextIs": "つぎ: {step}"
+    "nextIs": "つぎ: {step}",
+    "spoons": {
+      "large": "おおきいスプーン",
+      "medium": "ふつうのスプーン",
+      "small": "ちいさいスプーン"
+    },
+    "whichSpoon": "どのスプーンがいちばんおおきい？"
   },
   "celebration": {
     "youDidIt": "できたよ！",
@@ -180,7 +186,7 @@
     "do": "やってみよう",
     "ready": "いってやってみよう！",
     "startMine": "いってやってみよう！",
-    "waiting": "ミスクが待っているよ。",
+    "waiting": "かえってきたら、ブスタンはここにいるよ。",
     "goDoIt": "いってやってみよう！",
     "goGrowBean": "まめをそだてにいこう！"
   },
@@ -251,6 +257,14 @@
     "goHomeTitle": "ホームへ？",
     "goHomeBody": "ぼうけんはここに残るよ。",
     "goHome": "ホームへ",
-    "stay": "とどまる"
+    "stay": "とどまる",
+    "pathLabel": "このぼうけん",
+    "pathPlay": "え",
+    "pathReal": "ほんばん",
+    "pathBack": "もどる",
+    "pathGarden": "にわ",
+    "pathNow": "いま",
+    "pathDone": "できた",
+    "pathNext": "つぎ"
   }
 }

@@ -59,7 +59,18 @@
     "mapEmpty": "Görevler gerçek hayatta tamamlandıkça harita dolar.",
     "emerging": "Beliren ilgiler",
     "addChild": "Başka bir çocuk ekle",
-    "browse": "Kütüphaneye göz at"
+    "browse": "Kütüphaneye göz at",
+    "adventure": "{name}’in macerası",
+    "childSees": "Çocuk şunu görür",
+    "rightNowLabel": "Şu anda",
+    "nextLabel": "Sırada",
+    "statePicture": "Resimlere bakıyor.",
+    "stateAway": "Ekrandan uzakta, gerçekten yapıyor.",
+    "stateBack": "Gerçek etkinlikten döndü.",
+    "nextPicture": "Devam etmesi için Çocuk Modunu açın.",
+    "nextAway": "Bitince Bustan’a dönüp Döndüm! diye dokunun.",
+    "nextBack": "Nasıl hissettiğine dokunabilir, sonra bahçeyi görür.",
+    "keepGoing": "Bu maceraya devam et"
   },
   "now": {
     "title": "Bize yapılacak bir şey verin",
@@ -76,7 +87,14 @@
     "none": "Yok",
     "household": "Basit ev eşyaları",
     "rightNow": "Hemen şimdi",
-    "start": "Bu görevi başlat"
+    "start": "Bu görevi başlat",
+    "happening": "Ne oluyor?",
+    "moment": {
+      "any": "Özel bir şey yok",
+      "help": "Evde yardım",
+      "ready": "Hazırlanmak",
+      "outside": "Dışarı çıkmak"
+    }
   },
   "library": {
     "title": "Etkinlik kütüphanesi",
@@ -196,7 +214,8 @@
     "variety": "{name} son zamanlarda bir {category} etkinliği yapmadı",
     "safeAge": "bu, {age} yaş için güvenli bir uyum",
     "fallback": "{name} için önerilir çünkü yaşına uyar ve güvenli bir sonraki adımdır.",
-    "because": "Önerilir çünkü {reasons}."
+    "because": "Önerilir çünkü {reasons}.",
+    "fitsMoment": "bu {moment} için uygun"
   },
   "insights": {
     "frequentCategory": "{name} sık sık {category} görevleri seçiyor.",
@@ -308,5 +327,32 @@
         "a": "Çocuk Ana sayfasına gidin. Görev kalır. Ebeveynde aynı menü. Sonra Yardım'ı açın."
       }
     }
+  },
+  "mission": {
+    "childSees": "Çocuğunun ekranında",
+    "next": "Sırada",
+    "resume": "Maceraya devam et",
+    "chooseElse": "Başka bir şey seç",
+    "alreadyOpen": "{name} şu anda bir macerada.",
+    "switchAsk": "Yeni bir macera başlatılsın mı?",
+    "switchWarn": "Bu {current} macerasını kapatıp {next} başlatır.",
+    "switchKeep": "{current} kalsın",
+    "switchStart": "Yeni macerayı başlat",
+    "state": {
+      "onPicture": "Resimde",
+      "away": "Gerçekten yapıyor",
+      "reflect": "Bitirmeye hazır"
+    },
+    "detail": {
+      "onPicture": "{name} hâlâ kısa ekran ısınmasında.",
+      "away": "{name} ekrandan uzakta etkinliği deniyor olmalı.",
+      "reflect": "{name} döndü; bir yüz seçebilir veya çizebilir."
+    },
+    "nextAction": {
+      "onPicture": "Resim etkinliğini bitirmesine izin ver.",
+      "away": "Dönünce Döndüm! diye dokunun.",
+      "reflect": "Kısa yansımayı bitirin ve bahçeyi görün."
+    },
+    "none": "Şu anda açık bir macera yok."
   }
 }

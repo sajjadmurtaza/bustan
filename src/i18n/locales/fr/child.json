@@ -39,7 +39,7 @@
   "mission": {
     "helpSeed": "Aide la graine.",
     "tryForReal": "À toi maintenant !",
-    "betterWithParent": "Mieux avec un parent près.",
+    "betterWithParent": "Demande à un adulte de t’aider pour celui-ci.",
     "startReal": "À toi maintenant !",
     "nextRealWorld": "Ensuite : activité réelle"
   },
@@ -132,9 +132,9 @@
     "youDidIt": "Tu as réussi !",
     "comeAlong": "Par ici",
     "objects": {
-      "large": "Grand arbre",
-      "medium": "Buisson moyen",
-      "small": "Petite pousse"
+      "large": "Le plus grand",
+      "medium": "Celui du milieu",
+      "small": "Le plus petit"
     },
     "slots": {
       "big": "Place du plus grand",
@@ -148,7 +148,13 @@
     },
     "tap": "Touche !",
     "tapThis": "Touche ceci :",
-    "nextIs": "Ensuite : {step}"
+    "nextIs": "Ensuite : {step}",
+    "spoons": {
+      "large": "Grande cuillère",
+      "medium": "Cuillère moyenne",
+      "small": "Petite cuillère"
+    },
+    "whichSpoon": "Quelle cuillère est la plus grande ?"
   },
   "celebration": {
     "youDidIt": "Tu as réussi !",
@@ -180,7 +186,7 @@
     "do": "Fais",
     "ready": "Vas-y !",
     "startMine": "Vas-y !",
-    "waiting": "Misk t’attend.",
+    "waiting": "Bustan sera là quand tu reviendras.",
     "goDoIt": "Vas-y !",
     "goGrowBean": "Va faire pousser ton haricot !"
   },
@@ -251,6 +257,14 @@
     "goHomeTitle": "Rentrer ?",
     "goHomeBody": "Ton aventure reste ici.",
     "goHome": "Rentrer",
-    "stay": "Rester"
+    "stay": "Rester",
+    "pathLabel": "Cette aventure",
+    "pathPlay": "Image",
+    "pathReal": "Pour de vrai",
+    "pathBack": "Revenir",
+    "pathGarden": "Jardin",
+    "pathNow": "Maintenant",
+    "pathDone": "Fait",
+    "pathNext": "Ensuite"
   }
 }

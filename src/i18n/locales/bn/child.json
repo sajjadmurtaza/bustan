@@ -39,7 +39,7 @@
   "mission": {
     "helpSeed": "বীজকে সাহায্য করো।",
     "tryForReal": "এবার তুমি!",
-    "betterWithParent": "বাবা-মা কাছে থাকলে ভালো.",
+    "betterWithParent": "এইটাতে একজন বড়দের সাহায্য নাও।",
     "startReal": "এবার তুমি!",
     "nextRealWorld": "পরের: আসল কাজ"
   },
@@ -132,9 +132,9 @@
     "youDidIt": "তুমি করে দেখালে!",
     "comeAlong": "এদিকে এসো",
     "objects": {
-      "large": "বড় গাছ",
-      "medium": "মাঝারি ঝোপ",
-      "small": "ছোট অঙ্কুর"
+      "large": "সবচেয়ে বড়",
+      "medium": "মাঝেরটা",
+      "small": "সবচেয়ে ছোট"
     },
     "slots": {
       "big": "সবচেয়ে বড় জায়গা",
@@ -148,7 +148,13 @@
     },
     "tap": "চাপো!",
     "tapThis": "এটা চাপো:",
-    "nextIs": "পরের: {step}"
+    "nextIs": "পরের: {step}",
+    "spoons": {
+      "large": "বড় চামচ",
+      "medium": "মাঝারি চামচ",
+      "small": "ছোট চামচ"
+    },
+    "whichSpoon": "কোন চামচ সবচেয়ে বড়?"
   },
   "celebration": {
     "youDidIt": "তুমি করে দেখালে!",
@@ -180,7 +186,7 @@
     "do": "করো",
     "ready": "গিয়ে করো!",
     "startMine": "গিয়ে করো!",
-    "waiting": "মিস্ক অপেক্ষা করছে।",
+    "waiting": "তুমি ফিরলে বুস্তান এখানেই থাকবে।",
     "goDoIt": "গিয়ে করো!",
     "goGrowBean": "গেয়ে শিম গজাও!"
   },
@@ -251,6 +257,14 @@
     "goHomeTitle": "বাড়ি যাবে?",
     "goHomeBody": "তোমার অভিযান এখানে থাকবে।",
     "goHome": "বাড়ি যাও",
-    "stay": "থাকো"
+    "stay": "থাকো",
+    "pathLabel": "এই অভিযান",
+    "pathPlay": "ছবি",
+    "pathReal": "আসলে",
+    "pathBack": "ফিরে",
+    "pathGarden": "বাগান",
+    "pathNow": "এখন",
+    "pathDone": "হয়েছে",
+    "pathNext": "পরে"
   }
 }

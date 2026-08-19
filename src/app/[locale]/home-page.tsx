@@ -16,6 +16,7 @@ import { gardenForChild } from "@/domains/garden/garden-service";
 import { worldMemory } from "@/domains/garden/world-memory";
 import { reflectionService } from "@/domains/reflection/reflection-service";
 import { useLocalizedActivities } from "@/i18n/use-localized-activities";
+import { LanguageSwitcher } from "@/components/parent/language-switcher";
 import { Link } from "@/i18n/navigation";
 import { CATEGORY_IDS } from "@/domains/garden/garden-service";
 import { systemClock } from "@/shared/lib/clock";
@@ -55,11 +56,11 @@ export function HomePage() {
 
   return (
     <div className="bg-cream text-navy">
-      <header className="mx-auto flex max-w-6xl items-center justify-between px-4 py-5">
+      <header className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-5">
         <p className="font-[family-name:var(--font-display)] text-2xl font-extrabold text-emerald">
           Bustan
         </p>
-        <div className="flex flex-wrap items-center gap-3">
+        <div className="flex flex-wrap items-center justify-end gap-3">
           <Link
             href="/activities"
             className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#fffaf0] px-5 font-semibold leading-none"
@@ -72,6 +73,7 @@ export function HomePage() {
           >
             {t("forParents")}
           </Link>
+          <LanguageSwitcher className="w-auto" />
         </div>
       </header>
 

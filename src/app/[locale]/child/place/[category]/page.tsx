@@ -2,6 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { useParams } from "next/navigation";
+import { useEffect } from "react";
 import { useApp } from "@/components/app-provider";
 import { Character } from "@/components/characters/character";
 import { ChildLoading } from "@/components/child/child-shell";
@@ -28,7 +29,10 @@ export default function PlacePage() {
   const { child, refresh } = useApp();
   const category = params.category;
   const meta = CATEGORY_META[category];
-  if (!child) return <ChildLoading />;
+  useEffect(() => {
+    if (child && !profile.showExplore) router.replace("/child");
+  }, [child, profile.showExplore, router]);
+  if (!child || !profile.showExplore) return <ChildLoading />;
   if (!meta) {
     return (
       <MissingEntity
@@ -50,6 +54,10 @@ export default function PlacePage() {
   const activeChild = child;
 
   function start(id: string) {
+    if (missionService.isOpen(activeChild.id)) {
+      router.push(missionService.resumePath(activeChild.id) ?? "/child");
+      return;
+    }
     missionService.start(activeChild.id, id);
     refresh();
     router.push(`/child/mission/${id}`);

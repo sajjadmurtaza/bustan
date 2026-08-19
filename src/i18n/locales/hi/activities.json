@@ -1,6 +1,6 @@
 {
   "think-count-spoons": {
-    "title": "चम्मच गिनो",
+    "title": "चम्मच खोज",
     "description": "घर में चम्मच खोजो, गिनो, फिर आकार से छाँटो।",
     "materials": ["चम्मच"],
     "materialsWarnings": [],
@@ -23,7 +23,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "सबसे बड़ा खोजो!"
+    "childTitle": "चलो चम्मच ढूँढें!"
   },
   "think-memory-tray": {
     "title": "याद की ट्रे",
@@ -49,7 +49,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "देखो, फिर याद रखो!"
+    "childTitle": "ट्रे देखो!"
   },
   "think-pattern-blocks": {
     "title": "पैटर्न ब्लॉक",
@@ -284,7 +284,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "ऊँचा बनाओ!"
+    "childTitle": "ऊँचा टॉवर बनाओ!"
   },
   "build-organize-drawer": {
     "title": "एक दराज सजाओ",
@@ -413,7 +413,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "चुपचाप देखो!"
+    "childTitle": "एक कीड़ा देखो!"
   },
   "nature-shadow-sundial": {
     "title": "डंडी की धूपघड़ी",
@@ -695,7 +695,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "दोस्त बनाओ!"
+    "childTitle": "मोज़े वाला दोस्त बनाओ!"
   },
   "create-color-mix": {
     "title": "रंग मिलाने वाले कप",
@@ -773,7 +773,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "बाहर बनाओ!"
+    "childTitle": "खिड़की बनाओ!"
   },
   "deen-gratitude-dua": {
     "title": "एक छोटी शुक्रिया दुआ",

@@ -59,7 +59,18 @@
     "mapEmpty": "El mapa se irá llenando al completar misiones en la vida real.",
     "emerging": "Intereses que emergen",
     "addChild": "Añadir otro niño",
-    "browse": "Explorar la biblioteca"
+    "browse": "Explorar la biblioteca",
+    "adventure": "La aventura de {name}",
+    "childSees": "El niño ve",
+    "rightNowLabel": "Ahora mismo",
+    "nextLabel": "Siguiente",
+    "statePicture": "Mirando las imágenes.",
+    "stateAway": "Haciéndolo de verdad, lejos de la pantalla.",
+    "stateBack": "De vuelta de la actividad real.",
+    "nextPicture": "Abre el modo niño para que pueda seguir.",
+    "nextAway": "Cuando terminen, vuelvan a Bustan y toquen ¡Ya volví!",
+    "nextBack": "Pueden tocar cómo se sintió y luego ver el jardín.",
+    "keepGoing": "Continuar esta aventura"
   },
   "now": {
     "title": "Dadnos algo que hacer",
@@ -76,7 +87,14 @@
     "none": "Ninguno",
     "household": "Objetos básicos de casa",
     "rightNow": "Ahora mismo",
-    "start": "Empezar esta misión"
+    "start": "Empezar esta misión",
+    "happening": "¿Qué está pasando?",
+    "moment": {
+      "any": "Nada especial",
+      "help": "Ayudar en casa",
+      "ready": "Prepararse",
+      "outside": "Salir"
+    }
   },
   "library": {
     "title": "Biblioteca de actividades",
@@ -196,7 +214,8 @@
     "variety": "{name} no ha hecho una actividad de {category} hace poco",
     "safeAge": "esto encaja de forma segura para {age} años",
     "fallback": "Recomendado para {name} porque encaja con su edad y es un siguiente paso seguro.",
-    "because": "Recomendado porque {reasons}."
+    "because": "Recomendado porque {reasons}.",
+    "fitsMoment": "esto encaja con {moment}"
   },
   "insights": {
     "frequentCategory": "{name} elige a menudo misiones de {category}.",
@@ -308,5 +327,32 @@
         "a": "Ve a Inicio en modo niño: la misión sigue. En padres, el mismo menú. Luego abre Ayuda."
       }
     }
+  },
+  "mission": {
+    "childSees": "En la pantalla de tu hijo",
+    "next": "Siguiente",
+    "resume": "Reanudar la aventura",
+    "chooseElse": "Elegir otra cosa",
+    "alreadyOpen": "{name} ya tiene una aventura en curso.",
+    "switchAsk": "¿Empezar una aventura nueva?",
+    "switchWarn": "Esto cerrará {current} y empezará {next}.",
+    "switchKeep": "Seguir con {current}",
+    "switchStart": "Empezar aventura nueva",
+    "state": {
+      "onPicture": "En la imagen",
+      "away": "Haciéndolo de verdad",
+      "reflect": "Listo para terminar"
+    },
+    "detail": {
+      "onPicture": "{name} sigue en el calentamiento corto de la pantalla.",
+      "away": "{name} debería estar lejos de la pantalla probando la actividad.",
+      "reflect": "{name} ha vuelto y puede elegir una cara o dibujar."
+    },
+    "nextAction": {
+      "onPicture": "Deja que termine la actividad de imagen.",
+      "away": "Cuando vuelva, toquen ¡Ya volví!",
+      "reflect": "Terminen la reflexión corta y vean el jardín."
+    },
+    "none": "No hay ninguna aventura abierta ahora."
   }
 }

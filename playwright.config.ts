@@ -1,7 +1,7 @@
 import { defineConfig, devices } from "@playwright/test";
 
 const critical =
-  /.*(parent-onboarding|mission-flow|garden-permanence|reduced-motion|routes-smoke).*\.spec\.ts/;
+  /.*(parent-onboarding|mission-flow|mission-loop|garden-permanence|reduced-motion|routes-smoke).*\.spec\.ts/;
 
 const port = process.env.PORT ?? "3000";
 

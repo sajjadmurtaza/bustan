@@ -38,6 +38,7 @@ export type ListMarkKind =
   | "either"
   | "likes_category"
   | "fits_minutes"
+  | "fits_moment"
   | "variety"
   | "safe_age"
   | "settings"
@@ -198,7 +199,12 @@ function MarkGlyph({ kind }: { kind: ListMarkKind }) {
       </>
     );
   }
-  if (kind === "troubleshooting" || kind === "help" || kind === "step") {
+  if (
+    kind === "troubleshooting" ||
+    kind === "help" ||
+    kind === "step" ||
+    kind === "fits_moment"
+  ) {
     return (
       <>
         <circle cx="20" cy="20" r="10" fill={SUN} />

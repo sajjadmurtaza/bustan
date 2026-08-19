@@ -1,6 +1,6 @@
 {
   "think-count-spoons": {
-    "title": "Compte les cuillères",
+    "title": "Chasse aux cuillères",
     "description": "Trouve des cuillères à la maison, compte-les, puis trie-les par taille.",
     "materials": ["cuillères"],
     "materialsWarnings": [],
@@ -29,7 +29,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Trouve le plus grand !"
+    "childTitle": "Allons trouver les cuillères !"
   },
   "think-memory-tray": {
     "title": "Plateau mémoire",
@@ -61,7 +61,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Regarde, puis souviens-toi !"
+    "childTitle": "Regarde le plateau !"
   },
   "think-pattern-blocks": {
     "title": "Cubes à motifs",
@@ -308,7 +308,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Fais-le tout haut !"
+    "childTitle": "Fais une grande tour !"
   },
   "build-organize-drawer": {
     "title": "Ranger un tiroir",
@@ -446,7 +446,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Regarde en silence !"
+    "childTitle": "Regarde un insecte !"
   },
   "nature-shadow-sundial": {
     "title": "Cadran solaire en bâton",
@@ -730,7 +730,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Fais un ami !"
+    "childTitle": "Fais un ami chaussette !"
   },
   "create-color-mix": {
     "title": "Mélanger les couleurs",
@@ -810,7 +810,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Dessine dehors !"
+    "childTitle": "Dessine la fenêtre !"
   },
   "deen-gratitude-dua": {
     "title": "Une courte dua de merci",

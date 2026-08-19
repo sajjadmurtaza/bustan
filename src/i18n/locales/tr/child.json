@@ -39,7 +39,7 @@
   "mission": {
     "helpSeed": "Tohuma yardım et.",
     "tryForReal": "Şimdi SEN!",
-    "betterWithParent": "Yanında bir ebeveyn iyi olur.",
+    "betterWithParent": "Bunda bir büyüklükten yardım iste.",
     "startReal": "Şimdi SEN!",
     "nextRealWorld": "Sırada: gerçek etkinlik"
   },
@@ -132,9 +132,9 @@
     "youDidIt": "Başardın!",
     "comeAlong": "Bu taraftan",
     "objects": {
-      "large": "Büyük ağaç",
-      "medium": "Orta boy çalı",
-      "small": "Küçük filiz"
+      "large": "En büyük",
+      "medium": "Ortadaki",
+      "small": "En küçük"
     },
     "slots": {
       "big": "En büyük yer",
@@ -148,7 +148,13 @@
     },
     "tap": "Dokun!",
     "tapThis": "Buna dokun:",
-    "nextIs": "Sırada: {step}"
+    "nextIs": "Sırada: {step}",
+    "spoons": {
+      "large": "Büyük kaşık",
+      "medium": "Orta kaşık",
+      "small": "Küçük kaşık"
+    },
+    "whichSpoon": "Hangi kaşık en büyük?"
   },
   "celebration": {
     "youDidIt": "Başardın!",
@@ -180,7 +186,7 @@
     "do": "Yap",
     "ready": "Git ve yap!",
     "startMine": "Git ve yap!",
-    "waiting": "Misk bekliyor.",
+    "waiting": "Döndüğünde Bustan burada olacak.",
     "goDoIt": "Git ve yap!",
     "goGrowBean": "Git fasulyeni büyüt!"
   },
@@ -251,6 +257,14 @@
     "goHomeTitle": "Eve git?",
     "goHomeBody": "Maceran burada kalır.",
     "goHome": "Eve git",
-    "stay": "Kal"
+    "stay": "Kal",
+    "pathLabel": "Bu macera",
+    "pathPlay": "Resim",
+    "pathReal": "Gerçekte",
+    "pathBack": "Dön",
+    "pathGarden": "Bahçe",
+    "pathNow": "Şimdi",
+    "pathDone": "Bitti",
+    "pathNext": "Sırada"
   }
 }

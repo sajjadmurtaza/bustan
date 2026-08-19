@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { useApp } from "@/components/app-provider";
 import { ChildLoading } from "@/components/child/child-shell";
@@ -14,6 +14,7 @@ import { recommendBored } from "@/domains/recommendations/recommend";
 import { reflectionService } from "@/domains/reflection/reflection-service";
 import { useRouter } from "@/i18n/navigation";
 import { useLocalizedActivities } from "@/i18n/use-localized-activities";
+import { useExplorerProfile } from "@/i18n/use-explorer-profile";
 import { CATEGORY_META, type CategoryId } from "@/lib/types";
 import type { Activity } from "@/lib/types";
 
@@ -32,8 +33,12 @@ export default function BoredPage() {
   const catalog = useLocalizedActivities();
   const router = useRouter();
   const { child, refresh } = useApp();
+  const profile = useExplorerProfile();
   const [picked, setPicked] = useState<Activity | null>(null);
-  if (!child) return <ChildLoading />;
+  useEffect(() => {
+    if (child && !profile.showBored) router.replace("/child");
+  }, [child, profile.showBored, router]);
+  if (!child || !profile.showBored) return <ChildLoading />;
 
   if (picked) {
     return (
@@ -44,6 +49,10 @@ export default function BoredPage() {
           character={CATEGORY_META[picked.categoryId].character}
           actionLabel={home("yes")}
           onClick={() => {
+            if (missionService.isOpen(child.id)) {
+              router.push(missionService.resumePath(child.id) ?? "/child");
+              return;
+            }
             missionService.start(child.id, picked.id);
             refresh();
             markChildTransition();

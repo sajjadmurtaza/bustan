@@ -19,7 +19,9 @@ export function DigitalDemoPlay({
   onReady: () => void;
 }) {
   if (demo.kind === "plant-bean") return <PlantGarden onDone={onReady} />;
-  if (demo.kind === "sort-sizes") return <SortSizesPlay onDone={onReady} />;
+  if (demo.kind === "sort-sizes") {
+    return <SortSizesPlay activityId={activityId} onDone={onReady} />;
+  }
   if (demo.kind === "stack-bridge") {
     return <StackBridgePlay activityId={activityId} onDone={onReady} />;
   }

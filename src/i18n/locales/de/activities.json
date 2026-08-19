@@ -1,6 +1,6 @@
 {
   "think-count-spoons": {
-    "title": "Zähl die Löffel",
+    "title": "Löffel-Suche",
     "description": "Finde Löffel zu Hause, zähl sie und sortier sie nach Größe.",
     "materials": ["Löffel"],
     "materialsWarnings": [],
@@ -29,7 +29,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Finde das Größte!"
+    "childTitle": "Lass uns die Löffel finden!"
   },
   "think-memory-tray": {
     "title": "Gedächtnis-Tablett",
@@ -61,7 +61,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Schau, dann merk dir’s!"
+    "childTitle": "Schau auf das Tablett!"
   },
   "think-pattern-blocks": {
     "title": "Muster-Bausteine",
@@ -313,7 +313,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Bau es hoch!"
+    "childTitle": "Bau einen hohen Turm!"
   },
   "build-organize-drawer": {
     "title": "Eine Schublade aufräumen",
@@ -444,7 +444,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Schau ganz still!"
+    "childTitle": "Schau ein Insekt an!"
   },
   "nature-shadow-sundial": {
     "title": "Stock-Sonnenuhr",
@@ -726,7 +726,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Mach einen Freund!"
+    "childTitle": "Mach einen Sockenfreund!"
   },
   "create-color-mix": {
     "title": "Farben mischen in Bechern",
@@ -804,7 +804,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Mal draußen!"
+    "childTitle": "Mal das Fenster!"
   },
   "deen-gratitude-dua": {
     "title": "Ein kurzes Dank-Dua",

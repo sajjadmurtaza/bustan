@@ -59,7 +59,18 @@
     "mapEmpty": "Peta akan terisi seiring misi diselesaikan di kehidupan nyata.",
     "emerging": "Minat yang muncul",
     "addChild": "Tambah anak lain",
-    "browse": "Telusuri perpustakaan"
+    "browse": "Telusuri perpustakaan",
+    "adventure": "Petualangan {name}",
+    "childSees": "Anak melihat",
+    "rightNowLabel": "Sekarang",
+    "nextLabel": "Berikutnya",
+    "statePicture": "Sedang melihat gambar.",
+    "stateAway": "Melakukannya sungguhan, jauh dari layar.",
+    "stateBack": "Kembali dari kegiatan nyata.",
+    "nextPicture": "Buka Mode Anak supaya mereka bisa lanjut.",
+    "nextAway": "Kalau sudah selesai, kembali ke Bustan dan ketuk Aku kembali!",
+    "nextBack": "Mereka bisa mengetuk rasanya bagaimana, lalu melihat kebun.",
+    "keepGoing": "Lanjutkan petualangan ini"
   },
   "now": {
     "title": "Berikan kami sesuatu untuk dikerjakan",
@@ -76,7 +87,14 @@
     "none": "Tidak ada",
     "household": "Barang rumah tangga sederhana",
     "rightNow": "Sekarang juga",
-    "start": "Mulai misi ini"
+    "start": "Mulai misi ini",
+    "happening": "Sedang apa?",
+    "moment": {
+      "any": "Tidak ada yang khusus",
+      "help": "Membantu di rumah",
+      "ready": "Bersiap-siap",
+      "outside": "Keluar rumah"
+    }
   },
   "library": {
     "title": "Perpustakaan kegiatan",
@@ -196,7 +214,8 @@
     "variety": "{name} belum melakukan kegiatan {category} belakangan ini",
     "safeAge": "ini cocok dan aman untuk usia {age}",
     "fallback": "Direkomendasikan untuk {name} karena sesuai usia mereka dan merupakan langkah berikutnya yang aman.",
-    "because": "Direkomendasikan karena {reasons}."
+    "because": "Direkomendasikan karena {reasons}.",
+    "fitsMoment": "ini cocok untuk {moment}"
   },
   "insights": {
     "frequentCategory": "{name} sering memilih misi {category}.",
@@ -308,5 +327,32 @@
         "a": "Ke Beranda anak. Misi tetap. Di orang tua, menu yang sama. Lalu buka Bantuan."
       }
     }
+  },
+  "mission": {
+    "childSees": "Di layar anakmu",
+    "next": "Berikutnya",
+    "resume": "Lanjutkan petualangan",
+    "chooseElse": "Pilih yang lain",
+    "alreadyOpen": "{name} sudah punya petualangan yang sedang berjalan.",
+    "switchAsk": "Mulai petualangan baru?",
+    "switchWarn": "Ini akan menutup {current} dan memulai {next}.",
+    "switchKeep": "Tetap {current}",
+    "switchStart": "Mulai petualangan baru",
+    "state": {
+      "onPicture": "Di gambar",
+      "away": "Melakukannya sungguhan",
+      "reflect": "Siap menyelesaikan"
+    },
+    "detail": {
+      "onPicture": "{name} masih melakukan pemanasan singkat di layar.",
+      "away": "{name} seharusnya jauh dari layar mencoba kegiatannya.",
+      "reflect": "{name} sudah kembali dan bisa memilih wajah atau menggambar."
+    },
+    "nextAction": {
+      "onPicture": "Biarkan mereka menyelesaikan kegiatan gambar.",
+      "away": "Saat kembali, ketuk Aku kembali!",
+      "reflect": "Selesaikan refleksi singkat dan lihat kebun."
+    },
+    "none": "Tidak ada petualangan yang sedang terbuka."
   }
 }

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { PublicCrumbs, PublicFrame, TryCta } from "@/components/public/public-frame";
 import {
@@ -68,6 +69,7 @@ export default async function PublicActivitySlugPage({ params }: PageProps) {
   if (!loaded) notFound();
   const { activity, featured } = loaded;
   const islam = activity.islamicConnection;
+  const missionT = await getTranslations({ locale: lang, namespace: "parent.mission" });
   return (
     <PublicFrame
       locale={locale}
@@ -86,6 +88,12 @@ export default async function PublicActivitySlugPage({ params }: PageProps) {
         <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold">
           {activity.title}
         </h1>
+        {activity.childTitle && activity.childTitle !== activity.title && (
+          <p className="mt-3 text-navy/80">
+            <span className="font-semibold">{missionT("childSees")}:</span> “
+            {activity.childTitle}”
+          </p>
+        )}
         <p className="mt-4 text-lg text-navy/80">{activity.description}</p>
         <dl className="mt-6 grid gap-3 sm:grid-cols-2">
           <Info label="Ages" value={`${activity.ageMin}–${activity.ageMax}`} />

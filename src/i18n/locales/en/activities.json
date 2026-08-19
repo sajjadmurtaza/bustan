@@ -1,6 +1,6 @@
 {
   "think-count-spoons": {
-    "title": "Count the Spoons",
+    "title": "Spoon Hunt",
     "description": "Find spoons at home, count them, then sort them by size.",
     "materials": ["spoons"],
     "materialsWarnings": [],
@@ -23,7 +23,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Find the Biggest!"
+    "childTitle": "Let's Find the Spoons!"
   },
   "think-memory-tray": {
     "title": "Memory Tray",
@@ -52,7 +52,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Look, then remember!"
+    "childTitle": "Look at the tray!"
   },
   "think-pattern-blocks": {
     "title": "Pattern Blocks",
@@ -287,7 +287,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Build it tall!"
+    "childTitle": "Build a tall tower!"
   },
   "build-organize-drawer": {
     "title": "Organize One Drawer",
@@ -416,7 +416,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Watch quietly!"
+    "childTitle": "Watch an insect!"
   },
   "nature-shadow-sundial": {
     "title": "Stick Sundial",
@@ -698,7 +698,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Make a friend!"
+    "childTitle": "Make a sock friend!"
   },
   "create-color-mix": {
     "title": "Color Mixing Cups",
@@ -776,7 +776,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Draw outside!"
+    "childTitle": "Draw the window!"
   },
   "deen-gratitude-dua": {
     "title": "A Short Thank-You Dua",

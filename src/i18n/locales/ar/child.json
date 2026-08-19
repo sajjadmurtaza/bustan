@@ -39,7 +39,7 @@
   "mission": {
     "helpSeed": "ساعد البذرة.",
     "tryForReal": "الآن جرّب أنت!",
-    "betterWithParent": "أجمل مع أحد الأهل.",
+    "betterWithParent": "اطلب من شخص كبير أن يساعد في هذا.",
     "startReal": "الآن جرّب أنت!",
     "nextRealWorld": "التالي: نشاط في الواقع"
   },
@@ -132,9 +132,9 @@
     "youDidIt": "نجحت!",
     "comeAlong": "من هنا",
     "objects": {
-      "large": "الشجرة الكبيرة",
-      "medium": "الشجيرة المتوسطة",
-      "small": "النبتة الصغيرة"
+      "large": "الأكبر",
+      "medium": "الأوسط",
+      "small": "الأصغر"
     },
     "slots": {
       "big": "مكان الأكبر",
@@ -148,7 +148,13 @@
     },
     "tap": "اضغط!",
     "tapThis": "اضغط هذا:",
-    "nextIs": "التالي: {step}"
+    "nextIs": "التالي: {step}",
+    "spoons": {
+      "large": "الملعقة الكبيرة",
+      "medium": "الملعقة المتوسطة",
+      "small": "الملعقة الصغيرة"
+    },
+    "whichSpoon": "أي ملعقة هي الأكبر؟"
   },
   "celebration": {
     "youDidIt": "نجحت!",
@@ -180,7 +186,7 @@
     "do": "افعل",
     "ready": "اذهب وجرّب!",
     "startMine": "اذهب وجرّب!",
-    "waiting": "مسك ينتظرك.",
+    "waiting": "بستان سيكون هنا عندما تعود.",
     "goDoIt": "اذهب وجرّب!",
     "goGrowBean": "اذهب وازرع فاصولياك!"
   },
@@ -251,6 +257,14 @@
     "goHomeTitle": "إلى البيت؟",
     "goHomeBody": "مغامرتك ستبقى هنا.",
     "goHome": "إلى البيت",
-    "stay": "ابقَ"
+    "stay": "ابقَ",
+    "pathLabel": "هذه المغامرة",
+    "pathPlay": "الصورة",
+    "pathReal": "بنفسك",
+    "pathBack": "ارجع",
+    "pathGarden": "الحديقة",
+    "pathNow": "الآن",
+    "pathDone": "تم",
+    "pathNext": "بعدين"
   }
 }

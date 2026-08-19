@@ -121,7 +121,7 @@ export default function AwayPage() {
       });
     }
     markChildTransition();
-    router.push(`/child/mission/${currentActivity.id}/reflect`);
+    router.replace(`/child/mission/${currentActivity.id}/reflect`);
   }
 
   return (
@@ -172,22 +172,14 @@ export default function AwayPage() {
         </>
       ) : (
         <>
-          <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold text-navy/80">
-            {currentActivity.id === "nature-grow-bean" ? t("goGrowBean") : t("goDoIt")}
-          </h1>
-          <div className="mx-auto mt-8 flex w-fit flex-col items-center gap-3 opacity-80">
-            <CategoryIcon
-              id={currentActivity.categoryId}
-              size={72}
-              label={currentActivity.childTitle || currentActivity.title}
-            />
-            <p className="text-xl font-extrabold">
-              {currentActivity.childTitle || currentActivity.title}
-            </p>
-          </div>
+          <p className="mt-10 text-6xl" aria-hidden>
+            🌿
+          </p>
+          <p className="mx-auto mt-6 max-w-sm text-2xl font-extrabold text-navy/80">
+            {t("waiting")}
+          </p>
           {showReturn && (
             <div className="mx-auto mt-16 max-w-xs">
-              <Character id="misk" size={72} motion="still" />
               <ChildPrimaryAction tone="clay" arrivalGuard onClick={goReflect}>
                 {t("imBack")}
               </ChildPrimaryAction>

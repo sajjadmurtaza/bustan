@@ -1,6 +1,6 @@
 {
   "think-count-spoons": {
-    "title": "Hitung sendoknya",
+    "title": "Berburu Sendok",
     "description": "Cari sendok di rumah, hitung, lalu urutkan menurut ukuran.",
     "materials": ["sendok"],
     "materialsWarnings": [],
@@ -29,7 +29,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Cari yang terbesar!"
+    "childTitle": "Ayo cari sendoknya!"
   },
   "think-memory-tray": {
     "title": "Nampan ingatan",
@@ -61,7 +61,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Lihat, lalu ingat!"
+    "childTitle": "Lihat baki itu!"
   },
   "think-pattern-blocks": {
     "title": "Balok pola",
@@ -305,7 +305,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Bangun tinggi!"
+    "childTitle": "Bangun menara tinggi!"
   },
   "build-organize-drawer": {
     "title": "Rapikan satu laci",
@@ -438,7 +438,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Tonton dengan tenang!"
+    "childTitle": "Lihat seekor serangga!"
   },
   "nature-shadow-sundial": {
     "title": "Jam matahari dari tongkat",
@@ -720,7 +720,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Buat teman!"
+    "childTitle": "Buat teman kaus kaki!"
   },
   "create-color-mix": {
     "title": "Cangkir campur warna",
@@ -798,7 +798,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Gambar di luar!"
+    "childTitle": "Gambar jendelanya!"
   },
   "deen-gratitude-dua": {
     "title": "Dua terima kasih yang singkat",

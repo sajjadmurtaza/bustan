@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { MOMENT_MISSION_IDS } from "./family-moment";
 import {
   firstDayMission,
   recommend,
@@ -144,6 +145,45 @@ describe("recommend", () => {
         })?.activity.id,
       ).toBeTruthy();
     }
+  });
+
+  it("prefers a helping mission when the parent says helping at home", () => {
+    const without = recommendNow(baseChild, ACTIVITIES, [], {
+      minutes: 15,
+      location: "indoor",
+      energy: "calm",
+      together: true,
+      materials: "household",
+    });
+    const withHelp = recommendNow(baseChild, ACTIVITIES, [], {
+      minutes: 15,
+      location: "indoor",
+      energy: "calm",
+      together: true,
+      materials: "household",
+      moment: "help",
+    });
+    expect(without?.activity.id).toBeTruthy();
+    expect(MOMENT_MISSION_IDS.help).toContain(withHelp?.activity.id);
+    expect(withHelp?.reasonItems[0]).toEqual({
+      id: "fits_moment",
+      values: { moment: "help" },
+    });
+  });
+
+  it("still honors age and safety when a moment is set", () => {
+    const toddler = createChild({ age: 3, parentAvailable: false, interests: [] });
+    const result = recommendNow(toddler, ACTIVITIES, [], {
+      minutes: 15,
+      location: "indoor",
+      energy: "calm",
+      together: false,
+      materials: "household",
+      moment: "help",
+    });
+    expect(result?.activity.ageMin).toBeLessThanOrEqual(3);
+    expect(result?.activity.safetyLevel).not.toBe("high");
+    expect(result?.activity.supervisionRequired).not.toBe("hands-on");
   });
 
   it("honors a parent 'now' filter without relaxing age or safety", () => {

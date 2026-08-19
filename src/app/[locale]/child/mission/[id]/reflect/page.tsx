@@ -10,9 +10,9 @@ import {
   ChildActionStack,
   ChildPrimaryAction,
 } from "@/components/child/play/child-primary-action";
-import { GrowthReveal } from "@/components/child/play/growth-reveal";
 import { ReflectionChoice } from "@/components/child/play/reflection-choice";
 import { SpeechBubble } from "@/components/child/speech-bubble";
+import { stashJustGrew } from "@/domains/garden/just-grew";
 import { missionService } from "@/domains/mission/mission-service";
 import {
   fromLegacyStatus,
@@ -41,10 +41,6 @@ export default function ReflectPage() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [emoji, setEmoji] = useState<Completion["enjoyment"]>("loved");
   const savingRef = useRef(false);
-  const [reveal, setReveal] = useState<{
-    completionId: string;
-    drawingUrl?: string;
-  } | null>(null);
   const childCopy = useTranslations("child");
   const childId = child?.id;
   const activityId = activity?.id;
@@ -55,7 +51,7 @@ export default function ReflectPage() {
     : null;
 
   useEffect(() => {
-    if (!childId || !activityId || reveal) return;
+    if (!childId || !activityId) return;
     const current = missionService.get(childId);
     const from = fromLegacyStatus(current.missionStatus);
     const intent = visitReflectIntent(activityId, current.lastActiveMissionId, from);
@@ -69,14 +65,14 @@ export default function ReflectPage() {
       });
       router.replace(intent.path);
     }
-  }, [activityId, childId, reveal, router]);
+  }, [activityId, childId, router]);
 
   if (!activity) {
     return (
       <MissingEntity title={errors("notFoundTitle")} detail={errors("missingReflect")} />
     );
   }
-  if (!child || (visit?.action === "redirect" && !reveal)) {
+  if (!child || visit?.action === "redirect") {
     return <ChildLoading message={childCopy("loadingPath")} />;
   }
   const activeChild = child;
@@ -110,22 +106,14 @@ export default function ReflectPage() {
       to: "completed",
       route: `/child/mission/${currentActivity.id}/reflect`,
     });
-    setReveal({ completionId: completion.id, drawingUrl: drawingDataUrl });
-  }
-
-  if (reveal) {
-    return (
-      <GrowthReveal
-        activityId={currentActivity.id}
-        category={currentActivity.categoryId}
-        completionId={reveal.completionId}
-        drawingUrl={reveal.drawingUrl}
-        onContinue={() => {
-          markChildTransition();
-          router.push("/child/garden");
-        }}
-      />
-    );
+    stashJustGrew({
+      activityId: currentActivity.id,
+      category: currentActivity.categoryId,
+      completionId: completion.id,
+      drawingUrl: drawingDataUrl,
+    });
+    markChildTransition();
+    router.replace("/child/garden");
   }
 
   return (

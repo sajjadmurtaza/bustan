@@ -26,6 +26,12 @@ export type SeedOptions = {
   reducedMotion?: boolean;
   sound?: boolean;
   pin?: string | null;
+  justGrew?: {
+    activityId: string;
+    category: string;
+    completionId: string;
+    drawingUrl?: string;
+  };
 };
 
 function childRecord(input: {
@@ -101,7 +107,7 @@ export function familyStore(options: SeedOptions = {}) {
 export async function seedFamily(page: Page, options: SeedOptions = {}) {
   const store = familyStore(options);
   await page.addInitScript(
-    ([key, value]) => {
+    ([key, value, justGrew]) => {
       // Seed once per tab so later UI writes survive reload.
       if (window.sessionStorage.getItem("bustan-e2e-seeded") === "1") return;
       for (const stored of Object.keys(window.localStorage)) {
@@ -114,8 +120,15 @@ export async function seedFamily(page: Page, options: SeedOptions = {}) {
       }
       window.localStorage.setItem(key, value);
       window.sessionStorage.setItem("bustan-e2e-seeded", "1");
+      if (justGrew) {
+        window.sessionStorage.setItem("bustan.justGrew", justGrew);
+      }
     },
-    [STORAGE_KEY, JSON.stringify(store)] as const,
+    [
+      STORAGE_KEY,
+      JSON.stringify(store),
+      options.justGrew ? JSON.stringify(options.justGrew) : "",
+    ] as const,
   );
 }
 

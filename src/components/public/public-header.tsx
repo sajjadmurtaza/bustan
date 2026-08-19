@@ -4,6 +4,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { useApp } from "@/components/app-provider";
 import { PUBLIC_NAV } from "@/domains/marketing/public-copy";
 import { parseLocale } from "@/i18n/config";
+import { LanguageSwitcher } from "@/components/parent/language-switcher";
 import { Link, usePathname } from "@/i18n/navigation";
 
 const pill =
@@ -72,6 +73,7 @@ export function PublicHeader() {
               {startLabel}
             </Link>
           ) : null}
+          <LanguageSwitcher className="w-auto" />
         </nav>
       </div>
     </header>

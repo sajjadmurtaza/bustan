@@ -39,7 +39,7 @@
   "mission": {
     "helpSeed": "Bantu bijinya.",
     "tryForReal": "Sekarang KAMU!",
-    "betterWithParent": "Lebih baik orang tua dekat.",
+    "betterWithParent": "Minta orang dewasa membantu yang ini.",
     "startReal": "Sekarang KAMU!",
     "nextRealWorld": "Berikutnya: kegiatan nyata"
   },
@@ -132,9 +132,9 @@
     "youDidIt": "Kamu berhasil!",
     "comeAlong": "Ke sini",
     "objects": {
-      "large": "Pohon besar",
-      "medium": "Semak sedang",
-      "small": "Tunas kecil"
+      "large": "Paling besar",
+      "medium": "Yang tengah",
+      "small": "Paling kecil"
     },
     "slots": {
       "big": "Tempat terbesar",
@@ -148,7 +148,13 @@
     },
     "tap": "Ketuk!",
     "tapThis": "Ketuk ini:",
-    "nextIs": "Berikutnya: {step}"
+    "nextIs": "Berikutnya: {step}",
+    "spoons": {
+      "large": "Sendok besar",
+      "medium": "Sendok sedang",
+      "small": "Sendok kecil"
+    },
+    "whichSpoon": "Sendok mana yang paling besar?"
   },
   "celebration": {
     "youDidIt": "Kamu berhasil!",
@@ -180,7 +186,7 @@
     "do": "Lakukan",
     "ready": "Pergi dan coba!",
     "startMine": "Pergi dan coba!",
-    "waiting": "Misk sedang menunggu.",
+    "waiting": "Bustan akan di sini saat kamu kembali.",
     "goDoIt": "Pergi dan coba!",
     "goGrowBean": "Pergi tanam kacangmu!"
   },
@@ -251,6 +257,14 @@
     "goHomeTitle": "Pulang?",
     "goHomeBody": "Petualanganmu tetap di sini.",
     "goHome": "Pulang",
-    "stay": "Tetap di sini"
+    "stay": "Tetap di sini",
+    "pathLabel": "Petualangan ini",
+    "pathPlay": "Gambar",
+    "pathReal": "Benar",
+    "pathBack": "Kembali",
+    "pathGarden": "Kebun",
+    "pathNow": "Sekarang",
+    "pathDone": "Selesai",
+    "pathNext": "Berikut"
   }
 }

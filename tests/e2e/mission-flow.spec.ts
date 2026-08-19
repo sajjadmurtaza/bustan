@@ -36,6 +36,16 @@ async function playBeanDemo(
   await expect(page.getByText(/5 \/ 4|4 \/ 3/)).toHaveCount(0);
 }
 
+async function playSpoonsDemo(page: import("@playwright/test").Page) {
+  await page.getByRole("button", { name: /big spoon/i }).click();
+  await page.getByRole("button", { name: /biggest place/i }).click();
+  await expect(page.getByText(/you found the biggest/i)).toBeVisible();
+  await page.getByRole("button", { name: /medium spoon/i }).click();
+  await page.getByRole("button", { name: /middle place/i }).click();
+  await page.getByRole("button", { name: /little spoon/i }).click();
+  await page.getByRole("button", { name: /smallest place/i }).click();
+}
+
 test("plant demo can be completed by tapping tools into the pot", async ({ page }) => {
   await seedFamily(page, {
     mission: {
@@ -137,13 +147,7 @@ test("size order demo snaps objects into visual slots", async ({ page }) => {
     },
   });
   await page.goto(L("/child/mission/think-count-spoons"));
-  await page.getByRole("button", { name: /big tree/i }).click();
-  await page.getByRole("button", { name: /biggest place/i }).click();
-  await expect(page.getByText(/you found the biggest/i)).toBeVisible();
-  await page.getByRole("button", { name: /medium bush/i }).click();
-  await page.getByRole("button", { name: /middle place/i }).click();
-  await page.getByRole("button", { name: /little sprout/i }).click();
-  await page.getByRole("button", { name: /smallest place/i }).click();
+  await playSpoonsDemo(page);
   await expect(page.getByRole("button", { name: /now you try/i })).toBeVisible({
     timeout: 4000,
   });
@@ -168,12 +172,7 @@ test("count the spoons golden path saves reflection and parent garden", async ({
     },
   });
   await page.goto(L("/child/mission/think-count-spoons"));
-  await page.getByRole("button", { name: /big tree/i }).click();
-  await page.getByRole("button", { name: /biggest place/i }).click();
-  await page.getByRole("button", { name: /medium bush/i }).click();
-  await page.getByRole("button", { name: /middle place/i }).click();
-  await page.getByRole("button", { name: /little sprout/i }).click();
-  await page.getByRole("button", { name: /smallest place/i }).click();
+  await playSpoonsDemo(page);
   const startReal = page.getByRole("button", { name: /now you try/i });
   await expect(startReal).toBeVisible({ timeout: 4000 });
   await startReal.click();
@@ -188,6 +187,9 @@ test("count the spoons golden path saves reflection and parent garden", async ({
   await page.waitForTimeout(CHILD_ARRIVAL_MS);
   await page.getByRole("button", { name: /loved it/i }).click();
   await page.getByRole("button", { name: /i.?m done/i }).click();
+  await expect(page).toHaveURL(/\/garden/);
+  await expect(page.getByRole("button", { name: /see your garden/i })).toBeVisible();
+  await page.waitForTimeout(CHILD_ARRIVAL_MS);
   await page.getByRole("button", { name: /see your garden/i }).click();
   await expect(page).toHaveURL(/\/garden/);
   await expect(page.getByText(/invalidmission/i)).toHaveCount(0);
@@ -235,7 +237,9 @@ test("seeded steps-only mission can leave the screen and reflect", async ({ page
   await page.waitForTimeout(CHILD_ARRIVAL_MS);
   await page.getByRole("button", { name: /loved it/i }).click();
   await page.getByRole("button", { name: /i.?m done/i }).click();
+  await expect(page).toHaveURL(/\/garden/);
   await expect(page.getByRole("button", { name: /see your garden/i })).toBeVisible();
+  await page.waitForTimeout(CHILD_ARRIVAL_MS);
   await page.getByRole("button", { name: /see your garden/i }).click();
   await expect(page).toHaveURL(/\/garden/);
 });
@@ -280,8 +284,10 @@ test("bean golden path reaches the world with a lasting plant", async ({ page })
   await page.waitForTimeout(CHILD_ARRIVAL_MS);
   await page.getByRole("button", { name: /loved it/i }).click();
   await page.getByRole("button", { name: /i.?m done/i }).click();
-  await page.getByRole("button", { name: /see your garden/i }).click();
   await expect(page).toHaveURL(/\/garden/);
+  await expect(page.getByRole("button", { name: /see your garden/i })).toBeVisible();
+  await page.waitForTimeout(CHILD_ARRIVAL_MS);
+  await page.getByRole("button", { name: /see your garden/i }).click();
   await expect(page.getByText(/level 0/i)).toHaveCount(0);
   await expect(
     page.getByRole("button", { name: /creation garden, your bean plant/i }),
@@ -381,12 +387,12 @@ test("arabic size-order golden path stays fully Arabic", async ({ page }) => {
     },
   });
   await page.goto(localePath("ar", "/child/mission/think-count-spoons"));
-  await page.getByRole("button", { name: "الشجرة الكبيرة" }).click();
+  await page.getByRole("button", { name: "الملعقة الكبيرة" }).click();
   await page.getByRole("button", { name: "مكان الأكبر" }).click();
   await expect(page.getByText("وجدت الأكبر!")).toBeVisible();
-  await page.getByRole("button", { name: "الشجيرة المتوسطة" }).click();
+  await page.getByRole("button", { name: "الملعقة المتوسطة" }).click();
   await page.getByRole("button", { name: "مكان الأوسط" }).click();
-  await page.getByRole("button", { name: "النبتة الصغيرة" }).click();
+  await page.getByRole("button", { name: "الملعقة الصغيرة" }).click();
   await page.getByRole("button", { name: "مكان الأصغر" }).click();
   await expect(page.getByRole("button", { name: "الآن جرّب أنت!" })).toBeVisible({
     timeout: 4000,
@@ -394,9 +400,10 @@ test("arabic size-order golden path stays fully Arabic", async ({ page }) => {
   await expect(page.getByText("Today's Adventure")).toHaveCount(0);
   await expect(page.getByText("Level 0")).toHaveCount(0);
   await expect(page.getByText("Find the Biggest")).toHaveCount(0);
+  await expect(page.getByText("Spoon Hunt")).toHaveCount(0);
   await page.getByRole("button", { name: "الآن جرّب أنت!" }).click();
   await expect(page).toHaveURL(/\/ar\/child\/mission\/think-count-spoons\/away/);
-  await expect(page.getByText("جد الأكبر!")).toBeVisible();
+  await expect(page.getByText("هيا نجد الملاعق!")).toBeVisible();
 });
 
 test("urdu child home localizes the bean invite", async ({ page }) => {
@@ -428,7 +435,8 @@ test("language switch keeps the current parent route", async ({ page }) => {
   await expect(page.getByRole("heading", { name: /einstellungen/i })).toBeVisible();
   await page.goto("/de/parents/activities");
   await expect(page.getByText("Count the Spoons")).toHaveCount(0);
-  await expect(page.getByRole("heading", { name: "Zähl die Löffel" })).toBeVisible();
+  await expect(page.getByText("Spoon Hunt")).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Löffel-Suche" })).toBeVisible();
 });
 
 test("match pairs flips pictures not words", async ({ page }) => {
@@ -578,6 +586,8 @@ test("I'm Back and See your garden work on the first tap", async ({ page }) => {
   await page.getByRole("button", { name: /i.?m done/i }).click();
   await page.getByRole("button", { name: /see your garden/i }).click();
   await expect(page).toHaveURL(/\/garden/);
+  await page.goBack();
+  await expect(page).not.toHaveURL(/\/reflect/);
 });
 
 test("I'm Back tap-through does not submit reflection", async ({ page }) => {

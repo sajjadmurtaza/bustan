@@ -5,6 +5,7 @@ import type { RecommendReasonItem } from "@/domains/recommendations/recommend";
 
 export function useFormatRecommend() {
   const t = useTranslations("parent.recommend");
+  const moments = useTranslations("parent.now.moment");
   const categories = useTranslations("common.categories");
 
   function reasonText(item: RecommendReasonItem): string {
@@ -19,6 +20,12 @@ export function useFormatRecommend() {
     }
     if (item.id === "variety") {
       return t("variety", { name: item.values.name ?? "", category });
+    }
+    if (item.id === "fits_moment") {
+      const moment = item.values.moment;
+      return t("fitsMoment", {
+        moment: moment && moment !== "any" ? moments(moment) : "",
+      });
     }
     return t("safeAge", { age: item.values.age ?? 0 });
   }

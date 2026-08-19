@@ -8,6 +8,7 @@ import { CategoryScene, ListMark } from "@/components/parent/list-picture";
 import { activityService } from "@/domains/activities/activity-service";
 import { CATEGORY_IDS } from "@/domains/garden/garden-service";
 import { Link } from "@/i18n/navigation";
+import { ChildSees } from "@/components/parent/child-sees";
 import { useLocalizedActivities } from "@/i18n/use-localized-activities";
 import type { CategoryId } from "@/lib/types";
 import { surface } from "@/shared/design/tokens";
@@ -129,6 +130,7 @@ export function ActivitiesLibraryPage() {
                 <h2 className="mt-1 font-[family-name:var(--font-display)] text-2xl font-bold break-words">
                   {activity.title}
                 </h2>
+                <ChildSees title={activity.childTitle || activity.title} />
               </div>
             </div>
             <p className="mt-2 break-words text-navy/70">{activity.description}</p>

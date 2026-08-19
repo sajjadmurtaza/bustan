@@ -39,7 +39,7 @@
   "mission": {
     "helpSeed": "Hilf dem Samen.",
     "tryForReal": "Jetzt DU!",
-    "betterWithParent": "Ein Elternteil hilft gern.",
+    "betterWithParent": "Bitte einen Erwachsenen, bei diesem zu helfen.",
     "startReal": "Jetzt DU!",
     "nextRealWorld": "Als Nächstes: echte Aktivität"
   },
@@ -132,9 +132,9 @@
     "youDidIt": "Du hast es geschafft!",
     "comeAlong": "Hier entlang",
     "objects": {
-      "large": "Großer Baum",
-      "medium": "Mittlerer Busch",
-      "small": "Kleiner Spross"
+      "large": "Größtes",
+      "medium": "Mittleres",
+      "small": "Kleinstes"
     },
     "slots": {
       "big": "Größter Platz",
@@ -148,7 +148,13 @@
     },
     "tap": "Tippen!",
     "tapThis": "Tippe das:",
-    "nextIs": "Als Nächstes: {step}"
+    "nextIs": "Als Nächstes: {step}",
+    "spoons": {
+      "large": "Großer Löffel",
+      "medium": "Mittlerer Löffel",
+      "small": "Kleiner Löffel"
+    },
+    "whichSpoon": "Welcher Löffel ist am größten?"
   },
   "celebration": {
     "youDidIt": "Du hast es geschafft!",
@@ -180,7 +186,7 @@
     "do": "Mach",
     "ready": "Geh und mach’s!",
     "startMine": "Geh und mach’s!",
-    "waiting": "Misk wartet.",
+    "waiting": "Bustan ist da, wenn du zurückkommst.",
     "goDoIt": "Geh und mach’s!",
     "goGrowBean": "Geh und pflanze deine Bohne!"
   },
@@ -251,6 +257,14 @@
     "goHomeTitle": "Nach Hause?",
     "goHomeBody": "Dein Abenteuer bleibt hier.",
     "goHome": "Nach Hause",
-    "stay": "Bleiben"
+    "stay": "Bleiben",
+    "pathLabel": "Dieses Abenteuer",
+    "pathPlay": "Bild",
+    "pathReal": "Echt",
+    "pathBack": "Zurück",
+    "pathGarden": "Garten",
+    "pathNow": "Jetzt",
+    "pathDone": "Fertig",
+    "pathNext": "Als Nächstes"
   }
 }

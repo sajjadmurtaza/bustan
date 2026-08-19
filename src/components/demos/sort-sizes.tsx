@@ -39,7 +39,16 @@ type Drag = {
   moved: boolean;
 };
 
-export function SortSizesPlay({ onDone }: { onDone: () => void }) {
+export function SortSizesPlay({
+  activityId,
+  onDone,
+}: {
+  activityId?: string;
+  onDone: () => void;
+}) {
+  const spoonHunt = activityId === "think-count-spoons";
+  const objectKey = spoonHunt ? "spoons" : "objects";
+  const figureTheme = spoonHunt ? "spoon" : "size";
   const t = useTranslations("child.play");
   const celebration = useTranslations("child.celebration");
   const reduce = useSafeReducedMotion();
@@ -247,7 +256,9 @@ export function SortSizesPlay({ onDone }: { onDone: () => void }) {
     ? profile.progressiveSizeOrder
       ? t("nowOrder")
       : t("prompt")
-    : t("findBiggest");
+    : spoonHunt
+      ? t("whichSpoon")
+      : t("findBiggest");
 
   return (
     <div className="relative touch-pan-y overflow-visible rounded-[2rem] bg-white p-4 sm:p-6">
@@ -283,7 +294,7 @@ export function SortSizesPlay({ onDone }: { onDone: () => void }) {
         {tray.map((id) => (
           <VisualHint key={id} level={hintSize === id ? hintLevel : 0}>
             <DraggableObject
-              label={t(`objects.${id}`)}
+              label={t(`${objectKey}.${id}`)}
               dragging={drag?.id === id}
               selected={selected === id}
               liftOnce={play.phase === "instruction" && id === "large"}
@@ -294,7 +305,7 @@ export function SortSizesPlay({ onDone }: { onDone: () => void }) {
               onPointerDown={(event) => onPointerDown(id, event)}
               onClick={() => onObjectClick(id)}
             >
-              <SizeFigure id={id} huge={profile.band === "little"} />
+              <SizeFigure id={id} theme={figureTheme} huge={profile.band === "little"} />
             </DraggableObject>
           </VisualHint>
         ))}
@@ -332,7 +343,11 @@ export function SortSizesPlay({ onDone }: { onDone: () => void }) {
                 />
                 {held && (
                   <div className="pointer-events-none absolute inset-0 flex items-end justify-center">
-                    <SizeFigure id={held} huge={profile.band === "little"} />
+                    <SizeFigure
+                      id={held}
+                      theme={figureTheme}
+                      huge={profile.band === "little"}
+                    />
                     <SuccessBurst
                       active={burst && glowSlot === slot}
                       achievement={`size-${slot}`}
@@ -343,6 +358,7 @@ export function SortSizesPlay({ onDone }: { onDone: () => void }) {
                   <div className="pointer-events-none absolute inset-0 flex items-end justify-center opacity-45">
                     <SizeFigure
                       id={drag?.id ?? selected ?? "large"}
+                      theme={figureTheme}
                       huge={profile.band === "little"}
                     />
                   </div>

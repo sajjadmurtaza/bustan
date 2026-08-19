@@ -2,7 +2,7 @@
 
 Do not ask “Do you like it?” Give a 5–8-year-old the device with no UI explanation.
 
-Activity: `think-count-spoons` digital demo — three plants, three size places.
+Activity: `think-count-spoons` digital demo — three spoons, three size places.
 
 ## Watch
 

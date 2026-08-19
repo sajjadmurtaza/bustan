@@ -97,6 +97,10 @@ describe("mission state machine", () => {
     expect(visitAwayIntent("nature-grow-bean", "nature-grow-bean", "away")).toEqual({
       action: "start",
     });
+    expect(visitAwayIntent("nature-grow-bean", "nature-grow-bean", "completed")).toEqual({
+      action: "redirect",
+      path: "/child",
+    });
     expect(visitReflectIntent("nature-grow-bean", "nature-grow-bean", "away")).toEqual({
       action: "redirect",
       path: "/child/mission/nature-grow-bean/away",
@@ -107,6 +111,71 @@ describe("mission state machine", () => {
       action: "redirect",
       path: "/child/mission/nature-grow-bean",
     });
+    expect(
+      visitReflectIntent("nature-grow-bean", "nature-grow-bean", "completed"),
+    ).toEqual({
+      action: "redirect",
+      path: "/child",
+    });
+  });
+
+  it("never replays a finished mission from any loop URL", () => {
+    const finished = "think-memory-tray" as const;
+    expect(visitMissionIntent(finished, finished, "completed")).toEqual({
+      action: "redirect",
+      path: "/child",
+    });
+    expect(visitAwayIntent(finished, finished, "completed")).toEqual({
+      action: "redirect",
+      path: "/child",
+    });
+    expect(visitReflectIntent(finished, finished, "completed")).toEqual({
+      action: "redirect",
+      path: "/child",
+    });
+    expect(resumePath(finished, "completed")).toBeNull();
+    expect(mayRenderVisitedMission(finished, finished, "completed")).toBe(false);
+  });
+
+  it("sends each loop URL to the matching open phase", () => {
+    const id = "think-memory-tray";
+    const cases = [
+      {
+        status: "not_started" as const,
+        mission: { action: "start" as const },
+        away: { action: "start" as const },
+        reflect: { action: "redirect" as const, path: `/child/mission/${id}` },
+      },
+      {
+        status: "digital_demo" as const,
+        mission: { action: "start" as const },
+        away: { action: "start" as const },
+        reflect: { action: "redirect" as const, path: `/child/mission/${id}` },
+      },
+      {
+        status: "away" as const,
+        mission: { action: "redirect" as const, path: `/child/mission/${id}/away` },
+        away: { action: "start" as const },
+        reflect: { action: "redirect" as const, path: `/child/mission/${id}/away` },
+      },
+      {
+        status: "ready_to_reflect" as const,
+        mission: { action: "redirect" as const, path: `/child/mission/${id}/reflect` },
+        away: { action: "redirect" as const, path: `/child/mission/${id}/reflect` },
+        reflect: { action: "start" as const },
+      },
+      {
+        status: "completed" as const,
+        mission: { action: "redirect" as const, path: "/child" },
+        away: { action: "redirect" as const, path: "/child" },
+        reflect: { action: "redirect" as const, path: "/child" },
+      },
+    ];
+    for (const row of cases) {
+      expect(visitMissionIntent(id, id, row.status)).toEqual(row.mission);
+      expect(visitAwayIntent(id, id, row.status)).toEqual(row.away);
+      expect(visitReflectIntent(id, id, row.status)).toEqual(row.reflect);
+    }
   });
 
   it("maps resume routes from lifecycle status", () => {

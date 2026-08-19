@@ -1,13 +1,16 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { useApp } from "@/components/app-provider";
 import { Character } from "@/components/characters/character";
 import { ChildLoading } from "@/components/child/child-shell";
 import { SpeechBubble } from "@/components/child/speech-bubble";
 import { LivingWorld } from "@/components/world/living-world";
+import { GrowthReveal } from "@/components/child/play/growth-reveal";
 import { activityService } from "@/domains/activities/activity-service";
 import { gardenForChild } from "@/domains/garden/garden-service";
+import { clearJustGrew, readJustGrew, type JustGrew } from "@/domains/garden/just-grew";
 import { reflectionService } from "@/domains/reflection/reflection-service";
 import { CATEGORY_IDS } from "@/domains/garden/garden-service";
 import { worldMemory } from "@/domains/garden/world-memory";
@@ -20,7 +23,29 @@ export default function ChildGardenPage() {
   const characters = useTranslations("common.characters");
   const common = useTranslations("common");
   const { child } = useApp();
-  if (!child) return <ChildLoading message={childCopy("loadingGarden")} />;
+  const [reveal, setReveal] = useState<JustGrew | null | undefined>(undefined);
+
+  useEffect(() => {
+    setReveal(readJustGrew());
+  }, []);
+
+  if (!child || reveal === undefined) {
+    return <ChildLoading message={childCopy("loadingGarden")} />;
+  }
+  if (reveal) {
+    return (
+      <GrowthReveal
+        activityId={reveal.activityId}
+        category={reveal.category}
+        completionId={reveal.completionId}
+        drawingUrl={reveal.drawingUrl}
+        onContinue={() => {
+          clearJustGrew();
+          setReveal(null);
+        }}
+      />
+    );
+  }
   const completions = reflectionService.listForChild(child.id);
   const catalog = activityService.list();
   const levels = gardenForChild(child.id, completions, catalog);

@@ -10,25 +10,44 @@ import {
 import { systemClock } from "@/shared/lib/clock";
 import type { ActiveMission } from "@/lib/types";
 
+export type StartMissionOptions = {
+  /** Only after an adult confirms they want to close the open mission. */
+  replace?: boolean;
+};
+
 const emptyMission = (): ActiveMission => ({
   lastActiveMissionId: null,
   missionStatus: null,
   missionStartedAt: null,
 });
 
+function isOpenMission(mission: ActiveMission): boolean {
+  return (
+    Boolean(mission.lastActiveMissionId) &&
+    (mission.missionStatus === "digital_demo" ||
+      mission.missionStatus === "away" ||
+      mission.missionStatus === "ready_to_reflect")
+  );
+}
+
 export const missionService = {
   get(childId: string): ActiveMission {
     return progressRepository.get().missions[childId] ?? emptyMission();
   },
-  start(childId: string, activityId: string): ActiveMission {
+  isOpen(childId: string): boolean {
+    return isOpenMission(missionService.get(childId));
+  },
+  start(
+    childId: string,
+    activityId: string,
+    options: StartMissionOptions = {},
+  ): ActiveMission {
     const progress = progressRepository.get();
     const current = progress.missions[childId] ?? emptyMission();
-    if (
-      current.lastActiveMissionId === activityId &&
-      (current.missionStatus === "digital_demo" ||
-        current.missionStatus === "away" ||
-        current.missionStatus === "ready_to_reflect")
-    ) {
+    if (current.lastActiveMissionId === activityId && isOpenMission(current)) {
+      return current;
+    }
+    if (!options.replace && isOpenMission(current)) {
       return current;
     }
     const mission: ActiveMission = {

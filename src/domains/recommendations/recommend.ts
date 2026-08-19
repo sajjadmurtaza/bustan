@@ -1,14 +1,20 @@
 import { CATEGORY_META } from "@/lib/types";
 import type { Activity, Child, Completion } from "@/lib/types";
 import { NoSafeActivityError } from "@/shared/errors/domain-error";
+import {
+  type FamilyMoment,
+  isMomentMission,
+  preferMomentActivities,
+} from "./family-moment";
 
 export type RecommendReasonItem = {
-  id: "likes_category" | "fits_minutes" | "variety" | "safe_age";
+  id: "likes_category" | "fits_minutes" | "variety" | "safe_age" | "fits_moment";
   values: {
     name?: string;
     category?: Activity["categoryId"];
     minutes?: number;
     age?: number;
+    moment?: FamilyMoment;
   };
 };
 
@@ -223,9 +229,11 @@ export function recommendNow(
     energy: "calm" | "active";
     together: boolean;
     materials: "none" | "household";
+    moment?: FamilyMoment;
   },
 ): RecommendResult | null {
   try {
+    const moment = filters.moment ?? "any";
     const calm: Activity["categoryId"][] = ["think", "create", "deen", "nature"];
     const active: Activity["categoryId"][] = ["move", "build"];
     const energyCats = filters.energy === "calm" ? calm : active;
@@ -239,16 +247,15 @@ export function recommendNow(
       ) {
         return false;
       }
-      if (!energyCats.includes(activity.categoryId)) return false;
+      if (moment === "any" && !energyCats.includes(activity.categoryId)) return false;
       if (!filters.together && activity.supervisionRequired === "hands-on") return false;
       if (filters.materials === "none" && activity.materials.length > 0) return false;
       return true;
     });
-    const pool =
-      soft.length > 0
-        ? soft
-        : activities.filter((activity) => passesHard(activity, child));
-    return recommend(
+    const hard = activities.filter((activity) => passesHard(activity, child));
+    const narrowed = soft.length > 0 ? soft : hard;
+    const pool = preferMomentActivities(narrowed, moment);
+    const result = recommend(
       {
         ...child,
         typicalMinutes: filters.minutes,
@@ -259,6 +266,11 @@ export function recommendNow(
       pool.length ? pool : activities,
       completions,
     );
+    if (!isMomentMission(result.activity.id, moment)) return result;
+    return {
+      ...result,
+      reasonItems: [{ id: "fits_moment", values: { moment } }, ...result.reasonItems],
+    };
   } catch (error) {
     if (isNoSafeActivity(error)) return null;
     throw error;

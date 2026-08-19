@@ -91,7 +91,7 @@ export default function MissionPage() {
       route: `/child/mission/${currentActivity.id}/away`,
     });
     markChildTransition();
-    router.push(`/child/mission/${currentActivity.id}/away`);
+    router.replace(`/child/mission/${currentActivity.id}/away`);
   }
 
   return (

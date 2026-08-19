@@ -15,12 +15,19 @@ import {
 import { useFormatRecommend } from "@/i18n/format-recommend";
 import { Link, useRouter } from "@/i18n/navigation";
 import { CategoryScene, ListMark } from "@/components/parent/list-picture";
-import { useLocalizedActivities } from "@/i18n/use-localized-activities";
+import { ActiveMissionPanel } from "@/components/parent/active-mission-panel";
+import { ChildSees } from "@/components/parent/child-sees";
+import { StartOrReplace } from "@/components/parent/start-or-replace";
+import {
+  useLocalizedActivities,
+  useLocalizedActivity,
+} from "@/i18n/use-localized-activities";
 import { systemClock } from "@/shared/lib/clock";
 import { surface } from "@/shared/design/tokens";
 
 export default function ParentHomePage() {
   const t = useTranslations("parent.home");
+  const missionT = useTranslations("parent.mission");
   const growthT = useTranslations("parent.growth");
   const involvement = useTranslations("common.involvement");
   const loc = useTranslations("common.location");
@@ -28,7 +35,11 @@ export default function ParentHomePage() {
   const format = useFormatRecommend();
   const catalog = useLocalizedActivities();
   const router = useRouter();
-  const { ready, parent, child, refresh } = useApp();
+  const { ready, parent, child } = useApp();
+  const activeId = child ? missionService.get(child.id).lastActiveMissionId : null;
+  const activeActivity = useLocalizedActivity(activeId ?? "");
+  const activeOpen = child ? missionService.isOpen(child.id) : false;
+  const activeStatus = child ? missionService.get(child.id).missionStatus : null;
 
   useEffect(() => {
     if (!ready) return;
@@ -71,7 +82,9 @@ export default function ParentHomePage() {
             {t("eyebrow")}
           </p>
           <h1 className="mt-1 font-[family-name:var(--font-display)] text-4xl font-extrabold break-words">
-            {t("week", { name: child.nickname })}
+            {activeOpen
+              ? t("adventure", { name: child.nickname })
+              : t("week", { name: child.nickname })}
           </h1>
           <p className="mt-2 max-w-xl text-navy/70">{t("calm")}</p>
         </div>
@@ -83,6 +96,21 @@ export default function ParentHomePage() {
         </Link>
       </div>
 
+      {activeOpen && activeActivity && (
+        <div className="mt-8">
+          <ActiveMissionPanel
+            childName={child.nickname}
+            activity={activeActivity}
+            status={activeStatus}
+            chooseElseHref="/parents/now"
+          />
+        </div>
+      )}
+
+      {!activeOpen && (
+        <p className="mt-8 text-lg font-semibold text-navy/80">{missionT("none")}</p>
+      )}
+
       <section className="mt-8 overflow-hidden rounded-[2rem] bg-[#1b2b4b] p-6 text-cream sm:p-8">
         {story.map((line) => (
           <p key={line} className="text-lg leading-relaxed">
@@ -91,7 +119,7 @@ export default function ParentHomePage() {
         ))}
       </section>
 
-      {rec && (
+      {rec && !activeOpen && (
         <section className="mt-8 grid gap-6 lg:grid-cols-[1.2fr_0.8fr]">
           <div className={surface.warm}>
             <div className="flex items-start gap-3">
@@ -105,6 +133,7 @@ export default function ParentHomePage() {
                 </h2>
               </div>
             </div>
+            <ChildSees title={rec.activity.childTitle || rec.activity.title} />
             <p className="mt-2 text-navy/70">{rec.activity.description}</p>
             <p className="mt-3 text-sm font-semibold text-emerald">
               {involvement(rec.activity.involvement)} ·{" "}
@@ -122,24 +151,18 @@ export default function ParentHomePage() {
             <p className="mt-4 text-sm text-navy/60">
               {t("tryFirst", { name: child.nickname })}
             </p>
-            <div className="mt-6 flex flex-wrap gap-3">
+            <div className="mt-2 flex flex-wrap gap-3">
               <Link
                 href={`/parents/activities/${rec.activity.id}`}
                 className="min-h-12 rounded-full bg-white px-5 py-2 font-semibold"
               >
                 {t("materialsSafety")}
               </Link>
-              <button
-                type="button"
-                className="min-h-12 rounded-full bg-emerald px-5 py-2 font-bold text-white"
-                onClick={() => {
-                  missionService.start(child.id, rec.activity.id);
-                  refresh();
-                  router.push("/child");
-                }}
-              >
-                {t("startAdventure", { name: child.nickname })}
-              </button>
+              <StartOrReplace
+                childId={child.id}
+                next={rec.activity}
+                label={t("startAdventure", { name: child.nickname })}
+              />
             </div>
           </div>
           <div className={surface.card}>
@@ -150,12 +173,12 @@ export default function ParentHomePage() {
             <div className="mt-4 flex flex-wrap gap-2">
               {Object.entries(growth)
                 .filter(([, count]) => count > 0)
-                .map(([area, count]) => (
+                .map(([area]) => (
                   <span
                     key={area}
                     className="rounded-full bg-[#eaf6ee] px-3 py-2 text-sm"
                   >
-                    {growthT(area as GrowthArea)} · {count}
+                    {growthT(area as GrowthArea)}
                   </span>
                 ))}
               {Object.values(growth).every((count) => count === 0) && (

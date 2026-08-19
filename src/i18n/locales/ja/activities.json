@@ -1,6 +1,6 @@
 {
   "think-count-spoons": {
-    "title": "スプーンをかぞえよう",
+    "title": "スプーンさがし",
     "description": "家でスプーンを見つけ、かぞえて、大きさで分けよう。",
     "materials": ["スプーン"],
     "materialsWarnings": [],
@@ -23,7 +23,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "いちばん おおきい のを さがして！"
+    "childTitle": "スプーンをさがそう！"
   },
   "think-memory-tray": {
     "title": "おぼえるトレイ",
@@ -52,7 +52,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "みて、おぼえて！"
+    "childTitle": "トレイをみて！"
   },
   "think-pattern-blocks": {
     "title": "もようブロック",
@@ -284,7 +284,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "たかくつもう！"
+    "childTitle": "たかいタワーをつくろう！"
   },
   "build-organize-drawer": {
     "title": "ひきだしをひとつととのえよう",
@@ -413,7 +413,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "しずかにみて！"
+    "childTitle": "むしをみて！"
   },
   "nature-shadow-sundial": {
     "title": "ぼうの ひどけい",
@@ -695,7 +695,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "おともだちをつくろう！"
+    "childTitle": "くつしたのおともだちをつくろう！"
   },
   "create-color-mix": {
     "title": "いろをまぜよう",
@@ -773,7 +773,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "そとをえがこう！"
+    "childTitle": "まどをえがこう！"
   },
   "deen-gratitude-dua": {
     "title": "みじかい かんしゃの ドゥア",

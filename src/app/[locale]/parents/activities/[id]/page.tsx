@@ -3,11 +3,12 @@
 import { useTranslations } from "next-intl";
 import { useParams } from "next/navigation";
 import { useApp } from "@/components/app-provider";
-import { missionService } from "@/domains/mission/mission-service";
 import { MaterialIcon } from "@/components/child/icons/material-icon";
 import { CategoryScene } from "@/components/parent/list-picture";
+import { ChildSees } from "@/components/parent/child-sees";
+import { StartOrReplace } from "@/components/parent/start-or-replace";
 import { MissingEntity } from "@/components/recovery/missing-entity";
-import { Link, useRouter } from "@/i18n/navigation";
+import { Link } from "@/i18n/navigation";
 import { useLocalizedActivity } from "@/i18n/use-localized-activities";
 
 export default function ActivityDetailPage() {
@@ -23,8 +24,7 @@ export default function ActivityDetailPage() {
   const loc = useTranslations("common.location");
   const common = useTranslations("common");
   const errors = useTranslations("common.errors");
-  const router = useRouter();
-  const { child, refresh } = useApp();
+  const { child } = useApp();
   const activity = useLocalizedActivity(params.id);
   if (!activity) {
     return (
@@ -49,6 +49,7 @@ export default function ActivityDetailPage() {
           <h1 className="mt-1 font-[family-name:var(--font-display)] text-4xl font-extrabold">
             {activity.title}
           </h1>
+          <ChildSees title={activity.childTitle || activity.title} />
         </div>
       </div>
       <p className="mt-3 max-w-2xl text-lg text-navy/75">{activity.description}</p>
@@ -151,17 +152,7 @@ export default function ActivityDetailPage() {
           {common("back")}
         </Link>
         {child && (
-          <button
-            type="button"
-            className="min-h-12 rounded-full bg-emerald px-5 py-3 font-bold text-white"
-            onClick={() => {
-              missionService.start(child.id, activity.id);
-              refresh();
-              router.push(`/child/mission/${activity.id}`);
-            }}
-          >
-            {t("startChild")}
-          </button>
+          <StartOrReplace childId={child.id} next={activity} label={t("startChild")} />
         )}
       </div>
     </>

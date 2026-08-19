@@ -44,8 +44,8 @@ function involvementFrom(supervision: Activity["supervisionRequired"]): Involvem
 }
 
 const CHILD_TITLES: Record<string, string> = {
-  "think-count-spoons": "Find the Biggest!",
-  "think-memory-tray": "Look, then remember!",
+  "think-count-spoons": "Let's Find the Spoons!",
+  "think-memory-tray": "Look at the tray!",
   "think-pattern-blocks": "Make a pattern!",
   "think-shadow-shapes": "Find the shadow!",
   "think-footstep-measure": "Step and count!",
@@ -54,12 +54,12 @@ const CHILD_TITLES: Record<string, string> = {
   "build-cup-phone": "Make a phone!",
   "build-toy-car": "Make a car!",
   "build-tape-book": "Fix the page!",
-  "build-tower-challenge": "Build it tall!",
+  "build-tower-challenge": "Build a tall tower!",
   "build-organize-drawer": "Tidy one drawer!",
   "nature-grow-bean": "Grow a bean!",
   "nature-cloud-watch": "Watch the clouds!",
   "nature-leaf-detective": "Find a leaf!",
-  "nature-insect-sit": "Watch quietly!",
+  "nature-insect-sit": "Watch an insect!",
   "nature-shadow-sundial": "Make a sundial!",
   "nature-rock-collection": "Collect rocks!",
   "move-obstacle": "Jump & Crawl!",
@@ -70,10 +70,10 @@ const CHILD_TITLES: Record<string, string> = {
   "move-sock-river": "Jump the river!",
   "create-thankful-drawing": "Draw thanks!",
   "create-tiny-book": "Make a book!",
-  "create-sock-puppet": "Make a friend!",
+  "create-sock-puppet": "Make a sock friend!",
   "create-color-mix": "Mix colors!",
   "create-helper-machine": "Invent a helper!",
-  "create-window-story": "Draw outside!",
+  "create-window-story": "Draw the window!",
   "deen-gratitude-dua": "Say thank you!",
   "deen-set-table": "Set the table!",
   "deen-clean-space": "Clean a little!",
@@ -126,7 +126,7 @@ function make(
 
 export const ACTIVITIES: Activity[] = [
   make("think-count-spoons", "think", {
-    title: "Count the Spoons",
+    title: "Spoon Hunt",
     description: "Find spoons at home, count them, then sort them by size.",
     ageMin: 3,
     ageMax: 8,

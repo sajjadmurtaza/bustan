@@ -1,6 +1,6 @@
 {
   "think-count-spoons": {
-    "title": "Kaşıkları say",
+    "title": "Kaşık Avı",
     "description": "Evde kaşık bul, say, sonra boyuta göre ayır.",
     "materials": ["kaşıklar"],
     "materialsWarnings": [],
@@ -23,7 +23,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "En büyüğü bul!"
+    "childTitle": "Kaşıkları bulalım!"
   },
   "think-memory-tray": {
     "title": "Hafıza tepsisi",
@@ -52,7 +52,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Bak, sonra hatırla!"
+    "childTitle": "Tepsiye bak!"
   },
   "think-pattern-blocks": {
     "title": "Örüntü blokları",
@@ -290,7 +290,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Yüksek yap!"
+    "childTitle": "Yüksek bir kule yap!"
   },
   "build-organize-drawer": {
     "title": "Bir çekmeceyi düzenle",
@@ -419,7 +419,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Sessizce izle!"
+    "childTitle": "Bir böcek izle!"
   },
   "nature-shadow-sundial": {
     "title": "Çubuk güneş saati",
@@ -701,7 +701,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Bir arkadaş yap!"
+    "childTitle": "Çoraptan arkadaş yap!"
   },
   "create-color-mix": {
     "title": "Renk karıştırma bardakları",
@@ -779,7 +779,7 @@
     "quranReviewStatus": "",
     "hadithText": "",
     "hadithReviewStatus": "",
-    "childTitle": "Dışarıyı çiz!"
+    "childTitle": "Pencereyi çiz!"
   },
   "deen-gratitude-dua": {
     "title": "Kısa bir teşekkür duası",

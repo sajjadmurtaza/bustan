@@ -59,7 +59,18 @@
     "mapEmpty": "リアルなミッションを終えると、地図が埋まっていきます。",
     "emerging": "芽生えつつある興味",
     "addChild": "もう一人の子どもを追加",
-    "browse": "ライブラリを見る"
+    "browse": "ライブラリを見る",
+    "adventure": "{name}のぼうけん",
+    "childSees": "こどもが見るのは",
+    "rightNowLabel": "いま",
+    "nextLabel": "つぎ",
+    "statePicture": "えをみています。",
+    "stateAway": "がめんをはなれて、ほんものでやっています。",
+    "stateBack": "ほんもののあそびからもどりました。",
+    "nextPicture": "こどもモードをひらいて、つづけましょう。",
+    "nextAway": "おわったらブスタンにもどって、かえってきたよ！をおして。",
+    "nextBack": "どんなきもちだったかたっちして、にわをみよう。",
+    "keepGoing": "このぼうけんをつづける"
   },
   "now": {
     "title": "なにかやることがほしい",
@@ -76,7 +87,14 @@
     "none": "なし",
     "household": "身近な家庭用品",
     "rightNow": "いま",
-    "start": "このミッションをはじめる"
+    "start": "このミッションをはじめる",
+    "happening": "いま何をしていますか？",
+    "moment": {
+      "any": "とくになし",
+      "help": "おてつだい",
+      "ready": "したく",
+      "outside": "そとにでる"
+    }
   },
   "library": {
     "title": "活動ライブラリ",
@@ -196,7 +214,8 @@
     "variety": "{name}は最近{category}の活動をしていません",
     "safeAge": "{age}歳に安心して合う内容です",
     "fallback": "{name}の年齢に合い、次の一歩として安全なのでおすすめします。",
-    "because": "おすすめの理由：{reasons}。"
+    "because": "おすすめの理由：{reasons}。",
+    "fitsMoment": "これは{moment}に合います"
   },
   "insights": {
     "frequentCategory": "{name}は{category}のミッションをよく選びます。",
@@ -308,5 +327,32 @@
         "a": "こどものホームへ。ミッションは残ります。保護者では同じメニュー。必要ならヘルプを開き直します。"
       }
     }
+  },
+  "mission": {
+    "childSees": "こどものがめんでは",
+    "next": "つぎ",
+    "resume": "ぼうけんをつづける",
+    "chooseElse": "べつのものをえらぶ",
+    "alreadyOpen": "{name}は、いまべつのぼうけんのとちゅうです。",
+    "switchAsk": "あたらしいぼうけんをはじめる？",
+    "switchWarn": "{current}をとじて、{next}をはじめます。",
+    "switchKeep": "{current}をつづける",
+    "switchStart": "あたらしくはじめる",
+    "state": {
+      "onPicture": "えのところ",
+      "away": "ほんものでやっている",
+      "reflect": "おわるじゅんび"
+    },
+    "detail": {
+      "onPicture": "{name}はまだ、みじかいがめんのじゅんびをしています。",
+      "away": "{name}はがめんをはなれて、ほんものをためしているはずです。",
+      "reflect": "{name}はもどって、かおをえらんだり、えをかいたりできます。"
+    },
+    "nextAction": {
+      "onPicture": "えのあそびをおわらせてあげて。",
+      "away": "かえってきたら、かえってきたよ！をおして。",
+      "reflect": "みじかいふりかえりをおえて、にわをみて。"
+    },
+    "none": "いまひらいているぼうけんはないよ。"
   }
 }

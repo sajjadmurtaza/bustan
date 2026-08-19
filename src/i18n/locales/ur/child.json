@@ -39,7 +39,7 @@
   "mission": {
     "helpSeed": "بیج کی مدد کرو۔",
     "tryForReal": "اب تم کرو!",
-    "betterWithParent": "والدین قریب ہوں تو اچھا.",
+    "betterWithParent": "اس والے کام میں بڑے سے مدد مانگو۔",
     "startReal": "اب تم کرو!",
     "nextRealWorld": "اگلا: حقیقی کام"
   },
@@ -132,9 +132,9 @@
     "youDidIt": "تم نے کر دکھایا!",
     "comeAlong": "ادھر آؤ",
     "objects": {
-      "large": "بڑا درخت",
-      "medium": "درمیانہ جھاڑی",
-      "small": "چھوٹی کونپل"
+      "large": "سب سے بڑا",
+      "medium": "درمیانہ",
+      "small": "سب سے چھوٹا"
     },
     "slots": {
       "big": "سب سے بڑی جگہ",
@@ -148,7 +148,13 @@
     },
     "tap": "یہ دباؤ!",
     "tapThis": "یہ دباؤ:",
-    "nextIs": "اگلا: {step}"
+    "nextIs": "اگلا: {step}",
+    "spoons": {
+      "large": "بڑا چمچ",
+      "medium": "درمیانہ چمچ",
+      "small": "چھوٹا چمچ"
+    },
+    "whichSpoon": "کون سا چمچ سب سے بڑا ہے؟"
   },
   "celebration": {
     "youDidIt": "تم نے کر دکھایا!",
@@ -180,7 +186,7 @@
     "do": "کرو",
     "ready": "جا کر کرو!",
     "startMine": "جا کر کرو!",
-    "waiting": "مسک انتظار کر رہا ہے۔",
+    "waiting": "بستان یہاں ہوگا جب تم واپس آؤ گے۔",
     "goDoIt": "جا کر کرو!",
     "goGrowBean": "جاؤ، پھلی اگاؤ!"
   },
@@ -251,6 +257,14 @@
     "goHomeTitle": "گھر جائیں؟",
     "goHomeBody": "تمہارا سفر یہاں رہے گا۔",
     "goHome": "گھر جاؤ",
-    "stay": "رہو"
+    "stay": "رہو",
+    "pathLabel": "یہ مہم",
+    "pathPlay": "تصویر",
+    "pathReal": "خود کرو",
+    "pathBack": "واپس آؤ",
+    "pathGarden": "باغ",
+    "pathNow": "اب",
+    "pathDone": "ہو گیا",
+    "pathNext": "اگلا"
   }
 }
