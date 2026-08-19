@@ -9,6 +9,7 @@ import {
   localeDirection,
   parseLocale,
 } from "./config";
+import { loadMessages } from "@/i18n/load-messages";
 import { localizeActivity } from "@/domains/activities/localize-activity";
 import { createActivity } from "@/shared/testing/factories";
 
@@ -56,6 +57,15 @@ describe("locale config", () => {
     expect(parseLocale("zh-Hans")).toBe("zh");
     expect(parseLocale("ru-RU")).toBe("ru");
     expect(parseLocale(undefined)).toBe("en");
+  });
+});
+
+describe("loadMessages", () => {
+  it("loads public copy for every locale the layout can request", async () => {
+    const ur = await loadMessages("ur");
+    const ar = await loadMessages("ar");
+    expect(typeof ur.public.about).toBe("object");
+    expect(typeof ar.public.about).toBe("object");
   });
 });
 
