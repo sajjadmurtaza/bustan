@@ -13,13 +13,15 @@ import { missionService } from "@/domains/mission/mission-service";
 import { useExplorerProfile } from "@/i18n/use-explorer-profile";
 import { usePathname } from "@/i18n/navigation";
 
-const STEP_COPY: Record<MissionLoopStep, "pathPlay" | "pathReal" | "pathBack" | "pathGarden"> =
-  {
-    picture: "pathPlay",
-    real: "pathReal",
-    back: "pathBack",
-    garden: "pathGarden",
-  };
+const STEP_COPY: Record<
+  MissionLoopStep,
+  "pathPlay" | "pathReal" | "pathBack" | "pathGarden"
+> = {
+  picture: "pathPlay",
+  real: "pathReal",
+  back: "pathBack",
+  garden: "pathGarden",
+};
 
 export function MissionLoopPath() {
   const path = usePathname();

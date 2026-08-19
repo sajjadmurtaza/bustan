@@ -1,5 +1,11 @@
 import { afterEach, describe, expect, it } from "vitest";
-import { JUST_GREW_KEY, clearJustGrew, parseJustGrew, readJustGrew, stashJustGrew } from "./just-grew";
+import {
+  JUST_GREW_KEY,
+  clearJustGrew,
+  parseJustGrew,
+  readJustGrew,
+  stashJustGrew,
+} from "./just-grew";
 
 afterEach(() => {
   sessionStorage.removeItem(JUST_GREW_KEY);

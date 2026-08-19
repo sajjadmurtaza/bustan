@@ -248,7 +248,9 @@ export function judgeOption(option: LifeChoiceOption): LifeChoiceTone {
 }
 
 export function isNeededComplete(step: LifeChoiceStep, selected: string[]): boolean {
-  const needed = step.options.filter((option) => option.needed).map((option) => option.id);
+  const needed = step.options
+    .filter((option) => option.needed)
+    .map((option) => option.id);
   const extras = step.options
     .filter((option) => !option.needed)
     .map((option) => option.id);

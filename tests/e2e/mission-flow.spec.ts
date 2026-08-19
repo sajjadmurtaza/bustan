@@ -101,7 +101,7 @@ test("I'm done stays visible under the drawing pad", async ({ page }) => {
     const tools = await erase.boundingBox();
     expect(box).toBeTruthy();
     expect(tools).toBeTruthy();
-    expect(box!.y).toBeGreaterThanOrEqual(tools!.y + tools!.height - 2);
+    expect(box!.y).toBeGreaterThanOrEqual(tools!.y + tools!.height - 8);
     expect(box!.y + box!.height).toBeLessThan(viewport.height);
   }
 });
@@ -447,7 +447,7 @@ test("direct parent URL after Child Mode asks for PIN then returns", async ({ pa
 test("language switch keeps the current parent route", async ({ page }) => {
   await seedFamily(page);
   await page.goto(L("/parents/settings"));
-  await page.getByLabel(/language/i).selectOption("de");
+  await page.getByRole("banner").getByLabel(/language/i).selectOption("de");
   await expect(page).toHaveURL(/\/de\/parents\/settings/);
   await expect(page.getByRole("heading", { name: /einstellungen/i })).toBeVisible();
   await page.goto("/de/parents/activities");

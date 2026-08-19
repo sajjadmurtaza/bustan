@@ -1018,7 +1018,10 @@ export const ACTIVITIES: Activity[] = [
     thinkAboutIt: ["What details did you notice only after looking longer?"],
     skills: ["observation", "art", "attention"],
     reflectionQuestions: ["What did you discover?"],
-    digitalDemo: { kind: "life-choice", prompt: "A game asks for your home. What should you do?" },
+    digitalDemo: {
+      kind: "life-choice",
+      prompt: "A game asks for your home. What should you do?",
+    },
     islamicConnection: {
       characterTheme: "attention",
       explanation: "Slow looking helps us notice what we usually rush past.",

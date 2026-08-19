@@ -18,9 +18,9 @@ describe("family day plan", () => {
     const slots = buildTimeline(DEFAULT_DAY, now);
     const kinds = slots.map((slot) => (slot.type === "now" ? "now" : slot.item.id));
     expect(kinds).toEqual(["school", "home", "now", "swimming", "dinner"]);
-    expect(slots.find((slot) => slot.type === "item" && slot.item.id === "school")).toMatchObject(
-      { passed: true },
-    );
+    expect(
+      slots.find((slot) => slot.type === "item" && slot.item.id === "school"),
+    ).toMatchObject({ passed: true });
   });
 
   it("hides the now marker when looking at another day", () => {
@@ -34,7 +34,9 @@ describe("family day plan", () => {
   it("does not invent overdue or remaining counts", () => {
     const slots = buildTimeline(DEFAULT_DAY, new Date("2026-08-19T21:00:00"));
     expect(slots.at(-1)).toEqual({ type: "now", minute: 21 * 60 });
-    expect(slots.filter((slot) => slot.type === "item").every((slot) => slot.passed)).toBe(true);
+    expect(
+      slots.filter((slot) => slot.type === "item").every((slot) => slot.passed),
+    ).toBe(true);
   });
 
   it("offers only the next idea as a usable moment", () => {
@@ -43,7 +45,9 @@ describe("family day plan", () => {
     const dinner = DEFAULT_DAY.find((item) => item.id === "dinner")!;
     expect(opportunityTone(DEFAULT_DAY, swimming, now, { today: true })).toBe("moment");
     expect(opportunityTone(DEFAULT_DAY, dinner, now, { today: true })).toBe("possible");
-    expect(opportunityTone(DEFAULT_DAY, swimming, now, { today: false })).toBe("possible");
+    expect(opportunityTone(DEFAULT_DAY, swimming, now, { today: false })).toBe(
+      "possible",
+    );
   });
 
   it("gives children only upcoming context, never a backlog", () => {

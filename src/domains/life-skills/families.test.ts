@@ -1,10 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { ACTIVITIES } from "@/domains/activities/seed";
-import {
-  FAMILY_MISSIONS,
-  LIFE_SKILL_FAMILIES,
-  familiesForMission,
-} from "./families";
+import { FAMILY_MISSIONS, LIFE_SKILL_FAMILIES, familiesForMission } from "./families";
 import { LIFE_CHOICE_SPECS } from "./choice-spec";
 
 describe("life skill families", () => {
@@ -13,7 +9,10 @@ describe("life skill families", () => {
     for (const family of LIFE_SKILL_FAMILIES) {
       const ids = FAMILY_MISSIONS[family];
       expect(ids.length, family).toBeGreaterThan(0);
-      expect(ids.every((id) => catalog.has(id)), family).toBe(true);
+      expect(
+        ids.every((id) => catalog.has(id)),
+        family,
+      ).toBe(true);
     }
   });
 

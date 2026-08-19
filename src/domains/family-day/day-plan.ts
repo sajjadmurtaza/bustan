@@ -21,8 +21,7 @@ export type SometimeItem = {
 };
 
 export type TimelineSlot =
-  | { type: "now"; minute: number }
-  | { type: "item"; item: DayItem; passed: boolean };
+  { type: "now"; minute: number } | { type: "item"; item: DayItem; passed: boolean };
 
 export const DEFAULT_DAY: DayItem[] = [
   {
@@ -177,11 +176,7 @@ export function buildTimeline(
   return slots;
 }
 
-export function laterForChild(
-  items: DayItem[],
-  now: Date,
-  limit = 3,
-): DayItem[] {
+export function laterForChild(items: DayItem[], now: Date, limit = 3): DayItem[] {
   const minute = minuteOfDay(now);
   return [...items]
     .filter((item) => item.minute > minute && item.childLabelKey)

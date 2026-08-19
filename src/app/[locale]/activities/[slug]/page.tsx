@@ -93,7 +93,10 @@ export default async function PublicActivitySlugPage({ params }: PageProps) {
         )}
         <p className="mt-4 text-lg text-navy/80">{activity.description}</p>
         <dl className="mt-6 grid gap-3 sm:grid-cols-2">
-          <Info label={t("activity.ages")} value={`${activity.ageMin}–${activity.ageMax}`} />
+          <Info
+            label={t("activity.ages")}
+            value={`${activity.ageMin}–${activity.ageMax}`}
+          />
           <Info
             label={t("activity.time")}
             value={t("activity.minutes", { count: activity.durationMinutes })}
@@ -114,11 +117,12 @@ export default async function PublicActivitySlugPage({ params }: PageProps) {
         </ul>
         <h2 className="mt-8 text-2xl font-bold">{t("activity.whatYouNeed")}</h2>
         <ul className="mt-3 list-disc ps-5 text-navy/80">
-          {(activity.materials.length ? activity.materials : [t("activity.nothingSpecial")]).map(
-            (item) => (
-              <li key={item}>{item}</li>
-            ),
-          )}
+          {(activity.materials.length
+            ? activity.materials
+            : [t("activity.nothingSpecial")]
+          ).map((item) => (
+            <li key={item}>{item}</li>
+          ))}
         </ul>
         {activity.materialsWarnings.length > 0 ? (
           <p className="mt-3 font-semibold text-navy/80">
@@ -172,9 +176,7 @@ export default async function PublicActivitySlugPage({ params }: PageProps) {
               className="font-semibold underline-offset-4 hover:underline"
               href={activity.ageMin <= 5 ? "/activities/age-3-5" : "/activities/age-6-8"}
             >
-              {activity.ageMin <= 5
-                ? t("related.moreLittle")
-                : t("related.moreGrowing")}
+              {activity.ageMin <= 5 ? t("related.moreLittle") : t("related.moreGrowing")}
             </Link>
           </li>
         </ul>

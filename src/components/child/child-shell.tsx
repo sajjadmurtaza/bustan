@@ -13,11 +13,38 @@ import { MissionLoopPath } from "@/components/child/mission-loop-path";
 import { Link, usePathname, useRouter } from "@/i18n/navigation";
 import { markChildTransition } from "@/components/child/play/child-nav-guard";
 import { LaterContext } from "@/components/child/later-context";
+import { Character } from "@/components/characters/character";
+import { childColor, childScale } from "@/shared/design/tokens";
 
 export function ChildLoading({ message }: { message?: string }) {
   const t = useTranslations("child");
+  const line = message ?? t("loadingPath");
   return (
-    <p className="text-[length:var(--child-question)]">{message ?? t("loadingPath")}</p>
+    <div
+      role="status"
+      aria-live="polite"
+      className="flex min-h-[18rem] flex-col items-center justify-center gap-4 px-6 py-10 text-center"
+    >
+      <div className="relative flex h-28 w-28 items-center justify-center">
+        <span
+          aria-hidden
+          className="absolute inset-0 rounded-full motion-safe:animate-pulse"
+          style={{ backgroundColor: `${childColor.think}80` }}
+        />
+        <div className="relative pointer-events-none">
+          <Character
+            id="misk"
+            size={childScale.characterHint}
+            showName={false}
+            state="think"
+            motion="ambient"
+          />
+        </div>
+      </div>
+      <p className="max-w-xs font-[family-name:var(--font-display)] text-[length:var(--child-question)] font-extrabold text-navy">
+        {line}
+      </p>
+    </div>
   );
 }
 
@@ -108,7 +135,7 @@ function ChildChromeFrame({ children }: { children: ReactNode }) {
         </button>
       </header>
       <MissionLoopPath />
-      {!onAway && child ? (
+      {onHome && child ? (
         <div className="flex justify-center px-4">
           <LaterContext
             childName={profile.showExplore ? child.nickname : undefined}

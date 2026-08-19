@@ -123,9 +123,7 @@ test("opening reflect after the mission is finished goes home", async ({ page })
       activityId: "think-memory-tray",
       status: "completed",
     },
-    completions: [
-      { id: "done_1", childId: "child_1", activityId: "think-memory-tray" },
-    ],
+    completions: [{ id: "done_1", childId: "child_1", activityId: "think-memory-tray" }],
   });
   await page.goto(L("/child/mission/think-memory-tray/reflect"));
   await expect(page).toHaveURL(/\/child$/);
@@ -141,9 +139,7 @@ test("opening the picture after the mission is finished goes home", async ({ pag
       activityId: "think-memory-tray",
       status: "completed",
     },
-    completions: [
-      { id: "done_1", childId: "child_1", activityId: "think-memory-tray" },
-    ],
+    completions: [{ id: "done_1", childId: "child_1", activityId: "think-memory-tray" }],
   });
   await page.goto(L("/child/mission/think-memory-tray"));
   await expect(page).toHaveURL(/\/child$/);
@@ -159,9 +155,7 @@ test("opening away after the mission is finished goes home", async ({ page }) =>
       activityId: "think-memory-tray",
       status: "completed",
     },
-    completions: [
-      { id: "done_1", childId: "child_1", activityId: "think-memory-tray" },
-    ],
+    completions: [{ id: "done_1", childId: "child_1", activityId: "think-memory-tray" }],
   });
   await page.goto(L("/child/mission/think-memory-tray/away"));
   await expect(page).toHaveURL(/\/child$/);
@@ -179,9 +173,7 @@ test("home after a finished mission offers the next one, not Keep Going", async 
       activityId: "think-memory-tray",
       status: "completed",
     },
-    completions: [
-      { id: "done_1", childId: "child_1", activityId: "think-memory-tray" },
-    ],
+    completions: [{ id: "done_1", childId: "child_1", activityId: "think-memory-tray" }],
   });
   await page.goto(L("/child"));
   await expect(page.getByRole("button", { name: /^yes!$/i })).toBeVisible();
@@ -200,9 +192,7 @@ test("garden overlay after I'm done is shown once then stays a garden", async ({
       activityId: "think-memory-tray",
       status: "completed",
     },
-    completions: [
-      { id: "done_1", childId: "child_1", activityId: "think-memory-tray" },
-    ],
+    completions: [{ id: "done_1", childId: "child_1", activityId: "think-memory-tray" }],
     justGrew: {
       activityId: "think-memory-tray",
       category: "think",
@@ -220,9 +210,7 @@ test("garden overlay after I'm done is shown once then stays a garden", async ({
   await expect(page.getByText(/look! it grew/i)).toHaveCount(0);
 });
 
-test("back after I'm done does not reopen away or the drawing form", async ({
-  page,
-}) => {
+test("back after I'm done does not reopen away or the drawing form", async ({ page }) => {
   await seedFamily(page, {
     mission: {
       childId: "child_1",
