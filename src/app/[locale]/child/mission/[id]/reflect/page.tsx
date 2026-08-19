@@ -27,6 +27,7 @@ import { useLocalizedActivity } from "@/i18n/use-localized-activities";
 import { canvasHasInk } from "@/domains/reflection/canvas-ink";
 import { CATEGORY_META, type Completion } from "@/lib/types";
 import { markChildTransition } from "@/components/child/play/child-nav-guard";
+import { reflectionDraftService } from "@/domains/reflection/reflection-draft";
 
 const FACE_VALUES = ["loved", "okay", "did_not_enjoy"] as const;
 
@@ -39,16 +40,33 @@ export default function ReflectPage() {
   const { child, refresh } = useApp();
   const activity = useLocalizedActivity(params.id);
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const [emoji, setEmoji] = useState<Completion["enjoyment"]>("loved");
   const savingRef = useRef(false);
   const childCopy = useTranslations("child");
   const childId = child?.id;
   const activityId = activity?.id;
+  const savedDraft =
+    childId && activityId ? reflectionDraftService.get(childId, activityId) : null;
+  const [emoji, setEmoji] = useState<Completion["enjoyment"]>(
+    savedDraft?.enjoyment ?? "loved",
+  );
+  const [drawingDataUrl, setDrawingDataUrl] = useState<string | undefined>(
+    savedDraft?.drawingDataUrl,
+  );
+  const restoredDraftRef = useRef<string | null>(null);
   const stored = childId ? missionService.get(childId) : null;
   const fromStatus = fromLegacyStatus(stored?.missionStatus);
   const visit = activityId
     ? visitReflectIntent(activityId, stored?.lastActiveMissionId ?? null, fromStatus)
     : null;
+
+  useEffect(() => {
+    if (!savedDraft) return;
+    const key = `${savedDraft.childId}:${savedDraft.activityId}`;
+    if (restoredDraftRef.current === key) return;
+    restoredDraftRef.current = key;
+    setEmoji(savedDraft.enjoyment);
+    setDrawingDataUrl(savedDraft.drawingDataUrl);
+  }, [savedDraft]);
 
   useEffect(() => {
     if (!childId || !activityId) return;
@@ -98,6 +116,7 @@ export default function ReflectPage() {
       wouldRepeat: true,
       notes: "",
     });
+    reflectionDraftService.clear(activeChild.id);
     refresh();
     traceMissionTransition({
       mission: currentActivity.id,
@@ -133,7 +152,15 @@ export default function ReflectPage() {
             label={
               value === "loved" ? t("loved") : value === "okay" ? t("okay") : t("hard")
             }
-            onSelect={setEmoji}
+            onSelect={(next) => {
+              setEmoji(next);
+              reflectionDraftService.save({
+                childId: activeChild.id,
+                activityId: currentActivity.id,
+                enjoyment: next,
+                drawingDataUrl,
+              });
+            }}
           />
         ))}
       </div>
@@ -142,7 +169,19 @@ export default function ReflectPage() {
         {t("drawHint")}
       </p>
       <div className="mt-2">
-        <DrawingCanvas canvasRef={canvasRef} />
+        <DrawingCanvas
+          canvasRef={canvasRef}
+          initialDataUrl={drawingDataUrl}
+          onChange={(nextDrawing) => {
+            setDrawingDataUrl(nextDrawing);
+            reflectionDraftService.save({
+              childId: activeChild.id,
+              activityId: currentActivity.id,
+              enjoyment: emoji ?? "loved",
+              drawingDataUrl: nextDrawing,
+            });
+          }}
+        />
       </div>
       <ChildActionStack pin>
         <ChildPrimaryAction arrivalGuard onClick={save}>

@@ -447,7 +447,10 @@ test("direct parent URL after Child Mode asks for PIN then returns", async ({ pa
 test("language switch keeps the current parent route", async ({ page }) => {
   await seedFamily(page);
   await page.goto(L("/parents/settings"));
-  await page.getByRole("banner").getByLabel(/language/i).selectOption("de");
+  await page
+    .getByRole("banner")
+    .getByLabel(/language/i)
+    .selectOption("de");
   await expect(page).toHaveURL(/\/de\/parents\/settings/);
   await expect(page.getByRole("heading", { name: /einstellungen/i })).toBeVisible();
   await page.goto("/de/parents/activities");
@@ -688,6 +691,140 @@ test("resume returns to the away screen after reload", async ({ page }) => {
   await page.goto(L("/child"));
   await page.getByRole("link", { name: /keep going|^yes!$/i }).click();
   await expect(page).toHaveURL(/\/away/);
+});
+
+test("refresh while doing the real activity does not return to preparation", async ({
+  page,
+}) => {
+  await seedFamily(page, {
+    mission: {
+      childId: "child_1",
+      activityId: "think-footstep-measure",
+      status: "away",
+    },
+  });
+  await page.goto(L("/child/mission/think-footstep-measure/away"));
+  await page.getByRole("button", { name: /go do it/i }).click();
+  await expect(page.getByText(/bustan will be here/i)).toBeVisible();
+  await expect
+    .poll(() =>
+      page.evaluate(() => {
+        const raw = window.localStorage.getItem("bustan.local.v1");
+        if (!raw) return null;
+        return JSON.parse(raw).progress?.missions?.child_1?.awayStartedAt ?? null;
+      }),
+    )
+    .not.toBeNull();
+
+  await page.reload();
+
+  await expect(page.getByText(/bustan will be here/i)).toBeVisible();
+  await expect(page.getByRole("button", { name: /go do it/i })).toHaveCount(0);
+  await expect(page.getByRole("button", { name: /i.?m back/i })).toBeVisible({
+    timeout: 8000,
+  });
+});
+
+test("reflection feeling and drawing survive reload", async ({ page }) => {
+  await seedFamily(page, {
+    mission: {
+      childId: "child_1",
+      activityId: "think-footstep-measure",
+      status: "ready_to_reflect",
+    },
+  });
+  await page.goto(L("/child/mission/think-footstep-measure/reflect"));
+  await page.getByRole("button", { name: /^good$/i }).click();
+  const canvas = page.locator("canvas");
+  const box = await canvas.boundingBox();
+  expect(box).toBeTruthy();
+  await page.mouse.move(box!.x + 40, box!.y + 40);
+  await page.mouse.down();
+  await page.mouse.move(box!.x + 120, box!.y + 100, { steps: 5 });
+  await page.mouse.up();
+  await expect
+    .poll(() =>
+      page.evaluate(() => {
+        const raw = window.localStorage.getItem("bustan.local.v1");
+        if (!raw) return null;
+        return JSON.parse(raw).progress?.reflectionDrafts?.child_1 ?? null;
+      }),
+    )
+    .toMatchObject({ enjoyment: "okay" });
+
+  await page.reload();
+
+  await expect(page.getByRole("button", { name: /^good$/i })).toHaveAttribute(
+    "aria-pressed",
+    "true",
+  );
+  await expect
+    .poll(() =>
+      canvas.evaluate((element) => {
+        const drawing = element as HTMLCanvasElement;
+        const context = drawing.getContext("2d");
+        if (!context) return false;
+        const pixels = context.getImageData(0, 0, drawing.width, drawing.height).data;
+        return Array.from(pixels).some((value, index) => index % 4 === 3 && value > 0);
+      }),
+    )
+    .toBe(true);
+
+  await page.getByRole("button", { name: /^undo$/i }).click();
+  await expect
+    .poll(() =>
+      canvas.evaluate((element) => {
+        const drawing = element as HTMLCanvasElement;
+        const context = drawing.getContext("2d");
+        if (!context) return false;
+        const pixels = context.getImageData(0, 0, drawing.width, drawing.height).data;
+        return Array.from(pixels).some((value, index) => index % 4 === 3 && value > 0);
+      }),
+    )
+    .toBe(true);
+});
+
+test("undo persists the drawing removal across reload", async ({ page }) => {
+  await seedFamily(page, {
+    mission: {
+      childId: "child_1",
+      activityId: "think-footstep-measure",
+      status: "ready_to_reflect",
+    },
+  });
+  await page.goto(L("/child/mission/think-footstep-measure/reflect"));
+  const canvas = page.locator("canvas");
+  const box = await canvas.boundingBox();
+  expect(box).toBeTruthy();
+  await page.mouse.move(box!.x + 40, box!.y + 40);
+  await page.mouse.down();
+  await page.mouse.move(box!.x + 120, box!.y + 100, { steps: 5 });
+  await page.mouse.up();
+  await page.getByRole("button", { name: /^undo$/i }).click();
+
+  await expect
+    .poll(() =>
+      page.evaluate(() => {
+        const raw = window.localStorage.getItem("bustan.local.v1");
+        if (!raw) return "missing";
+        return (
+          JSON.parse(raw).progress?.reflectionDrafts?.child_1?.drawingDataUrl ?? "blank"
+        );
+      }),
+    )
+    .toBe("blank");
+  await page.reload();
+  await expect
+    .poll(() =>
+      canvas.evaluate((element) => {
+        const drawing = element as HTMLCanvasElement;
+        const context = drawing.getContext("2d");
+        if (!context) return false;
+        const pixels = context.getImageData(0, 0, drawing.width, drawing.height).data;
+        return Array.from(pixels).some((value, index) => index % 4 === 3 && value > 0);
+      }),
+    )
+    .toBe(false);
 });
 
 test("completed mission URL does not flash Now YOU try", async ({ page }) => {

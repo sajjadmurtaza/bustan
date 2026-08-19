@@ -27,6 +27,7 @@ export function ReflectionChoice({
   return (
     <button
       type="button"
+      aria-pressed={selected}
       onClick={() => onSelect(value)}
       className={`flex min-h-24 flex-col items-center justify-center rounded-[1.6rem] px-2 text-sm font-bold ${
         selected ? "bg-[#f4c95d]" : "bg-[#fffaf0]"

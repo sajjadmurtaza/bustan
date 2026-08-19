@@ -38,9 +38,9 @@ describe("life choice resolution", () => {
     const step = lifeChoiceSpec("build-organize-drawer")!.steps[0]!;
     const shoes = step.options.find((option) => option.id === "shoes")!;
     const door = step.options.find((option) => option.id === "door")!;
-    expect(isSequencePick(shoes, [], step)).toBe(true);
-    expect(isSequencePick(door, [], step)).toBe(false);
-    expect(isSequencePick(door, ["shoes", "bag"], step)).toBe(true);
+    expect(isSequencePick(shoes, [])).toBe(true);
+    expect(isSequencePick(door, [])).toBe(false);
+    expect(isSequencePick(door, ["shoes", "bag"])).toBe(true);
     expect(nextSequenceOption(step, [])?.id).toBe("shoes");
     expect(nextSequenceOption(step, ["shoes"])?.id).toBe("bag");
     expect(nextSequenceOption(step, ["shoes", "bag"])?.id).toBe("door");

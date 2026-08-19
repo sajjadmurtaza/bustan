@@ -142,12 +142,22 @@ export type ActiveMission = {
   missionStartedAt: string | null;
   /** Picture play finished; do not restart it on resume. */
   demoReady?: boolean;
+  /** The child left the device and began the real-world activity. */
+  awayStartedAt?: string;
+};
+
+export type ReflectionDraft = {
+  childId: string;
+  activityId: string;
+  enjoyment: NonNullable<Completion["enjoyment"]>;
+  drawingDataUrl?: string;
 };
 
 export type ProgressState = {
   completions: Completion[];
   missions: Record<string, ActiveMission>;
   welcomedChildIds: string[];
+  reflectionDrafts?: Record<string, ReflectionDraft>;
 };
 
 export type AccessibilitySettings = {

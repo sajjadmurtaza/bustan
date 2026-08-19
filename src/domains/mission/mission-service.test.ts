@@ -91,6 +91,17 @@ describe("mission resume", () => {
     expect(missionService.get("child_1").demoReady).toBe(true);
   });
 
+  it("remembers that the child already left the screen", () => {
+    missionService.beginRealWorld("child_1", "nature-grow-bean");
+    expect(missionService.get("child_1").awayStartedAt).toBeUndefined();
+
+    const started = missionService.markAwayStarted("child_1");
+    const repeated = missionService.markAwayStarted("child_1");
+
+    expect(started.awayStartedAt).toMatch(/^\d{4}-\d{2}-\d{2}T/);
+    expect(repeated.awayStartedAt).toBe(started.awayStartedAt);
+  });
+
   it("keeps welcome state per child", () => {
     expect(missionService.hasWelcome("child_a")).toBe(false);
     missionService.markWelcome("child_a");

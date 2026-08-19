@@ -260,7 +260,7 @@ export function isNeededComplete(step: LifeChoiceStep, selected: string[]): bool
   );
 }
 
-export function nextSequenceOrder(selected: string[], step: LifeChoiceStep): number {
+export function nextSequenceOrder(selected: string[]): number {
   return selected.length + 1;
 }
 
@@ -269,15 +269,10 @@ export function nextSequenceOption(
   selected: string[],
 ): LifeChoiceOption | null {
   return (
-    step.options.find((option) => option.order === nextSequenceOrder(selected, step)) ??
-    null
+    step.options.find((option) => option.order === nextSequenceOrder(selected)) ?? null
   );
 }
 
-export function isSequencePick(
-  option: LifeChoiceOption,
-  selected: string[],
-  step: LifeChoiceStep,
-): boolean {
-  return option.order === nextSequenceOrder(selected, step);
+export function isSequencePick(option: LifeChoiceOption, selected: string[]): boolean {
+  return option.order === nextSequenceOrder(selected);
 }

@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { useSafeReducedMotion } from "@/shared/lib/use-safe-reduced-motion";
 import { useTranslations } from "next-intl";
+import type { ReactNode } from "react";
 import type { CharacterId, CharacterState } from "@/lib/types";
 
 const PALETTES: Record<
@@ -74,6 +75,40 @@ const STATE_SHIFT: Record<CharacterState, { y: number; rotate: number }> = {
   move: { y: -3, rotate: 5 },
 };
 
+function CharacterFrame({
+  decorative,
+  onTap,
+  label,
+  className,
+  children,
+}: {
+  decorative: boolean;
+  onTap?: () => void;
+  label: string;
+  className: string;
+  children: ReactNode;
+}) {
+  if (decorative) {
+    return (
+      <span aria-hidden="true" className={className}>
+        {children}
+      </span>
+    );
+  }
+  if (!onTap) {
+    return (
+      <span role="img" aria-label={label} className={className}>
+        {children}
+      </span>
+    );
+  }
+  return (
+    <button type="button" onClick={onTap} aria-label={label} className={className}>
+      {children}
+    </button>
+  );
+}
+
 export function Character({
   id,
   state = "idle",
@@ -82,6 +117,7 @@ export function Character({
   label,
   showName = true,
   motion: motionKind = "still",
+  decorative = false,
 }: {
   id: CharacterId;
   state?: CharacterState;
@@ -90,6 +126,7 @@ export function Character({
   label?: string;
   showName?: boolean;
   motion?: "still" | "ambient" | "attention";
+  decorative?: boolean;
 }) {
   const reduce = useSafeReducedMotion();
   const t = useTranslations("common.characters");
@@ -101,10 +138,10 @@ export function Character({
 
   if (id === "misk") {
     return (
-      <button
-        type="button"
-        onClick={onTap}
-        aria-label={label ?? role}
+      <CharacterFrame
+        decorative={decorative}
+        onTap={onTap}
+        label={label ?? role}
         className="inline-flex min-h-12 min-w-12 items-center justify-center"
       >
         <motion.svg
@@ -140,15 +177,15 @@ export function Character({
             strokeWidth="2"
           />
         </motion.svg>
-      </button>
+      </CharacterFrame>
     );
   }
 
   return (
-    <button
-      type="button"
-      onClick={onTap}
-      aria-label={label ?? `${name}, ${role}`}
+    <CharacterFrame
+      decorative={decorative}
+      onTap={onTap}
+      label={label ?? `${name}, ${role}`}
       className="inline-flex min-h-12 min-w-12 flex-col items-center"
     >
       <motion.svg
@@ -248,6 +285,6 @@ export function Character({
           {name}
         </span>
       ) : null}
-    </button>
+    </CharacterFrame>
   );
 }

@@ -34,6 +34,7 @@ export function ChildLoading({ message }: { message?: string }) {
         <div className="relative pointer-events-none">
           <Character
             id="misk"
+            decorative
             size={childScale.characterHint}
             showName={false}
             state="think"

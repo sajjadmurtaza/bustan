@@ -25,6 +25,7 @@ import { useLocalizedActivity } from "@/i18n/use-localized-activities";
 import { useExplorerProfile } from "@/i18n/use-explorer-profile";
 import { CATEGORY_META } from "@/lib/types";
 import { markChildTransition } from "@/components/child/play/child-nav-guard";
+import { awayRecoveryState } from "@/domains/mission/away-recovery";
 
 export default function AwayPage() {
   const params = useParams<{ id: string }>();
@@ -43,8 +44,15 @@ export default function AwayPage() {
   const visit = activityId
     ? visitAwayIntent(activityId, stored?.lastActiveMissionId ?? null, fromStatus)
     : null;
+  const recovered = awayRecoveryState(
+    stored?.awayStartedAt,
+    new Date(),
+    profile.awayReturnDelayMs,
+  );
   const [started, setStarted] = useState(false);
   const [showReturn, setShowReturn] = useState(false);
+  const activeStarted = started || recovered.started;
+  const activeShowReturn = showReturn || recovered.showReturn;
   const returnTimer = useRef<number | null>(null);
   const returningRef = useRef(false);
 
@@ -77,12 +85,18 @@ export default function AwayPage() {
   }, [childId, activityId, router]);
 
   useEffect(() => {
+    if (!recovered.started || recovered.showReturn) return;
+    returnTimer.current = window.setTimeout(
+      () => setShowReturn(true),
+      recovered.remainingMs,
+    );
     return () => {
       if (returnTimer.current) window.clearTimeout(returnTimer.current);
     };
-  }, []);
+  }, [recovered.remainingMs, recovered.showReturn, recovered.started]);
 
   function beginAway() {
+    if (child) missionService.markAwayStarted(child.id);
     setStarted(true);
     returnTimer.current = window.setTimeout(
       () => setShowReturn(true),
@@ -126,7 +140,7 @@ export default function AwayPage() {
 
   return (
     <div className="mx-auto max-w-xl text-center">
-      {!started ? (
+      {!activeStarted ? (
         <>
           <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold sm:text-5xl">
             {t("nowYou")}
@@ -178,7 +192,7 @@ export default function AwayPage() {
           <p className="mx-auto mt-6 max-w-sm text-2xl font-extrabold text-navy/80">
             {t("waiting")}
           </p>
-          {showReturn && (
+          {activeShowReturn && (
             <div className="mx-auto mt-16 max-w-xs">
               <ChildPrimaryAction tone="clay" arrivalGuard onClick={goReflect}>
                 {t("imBack")}

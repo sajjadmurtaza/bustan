@@ -97,4 +97,20 @@ describe("storage migrations", () => {
     expect(migrated.family.activeChildId).toBe("child_ok");
     expect(migrated.progress.completions).toEqual([]);
   });
+
+  it("drops malformed real-world departure timestamps", () => {
+    const migrated = migrateStore({
+      progress: {
+        missions: {
+          child_1: {
+            lastActiveMissionId: "nature-grow-bean",
+            missionStatus: "away",
+            awayStartedAt: "not-a-date",
+          },
+        },
+      },
+    });
+
+    expect(migrated.progress.missions.child_1?.awayStartedAt).toBeUndefined();
+  });
 });

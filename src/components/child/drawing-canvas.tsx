@@ -1,7 +1,8 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { canvasHasInk } from "@/domains/reflection/canvas-ink";
 
 const COLORS = ["#1b2b4b", "#1f8a6e", "#e07a3d", "#f4c95d"] as const;
 const DEFAULT_COLOR = COLORS[0];
@@ -10,14 +11,34 @@ const CANVAS_H = 280;
 
 export function DrawingCanvas({
   canvasRef,
+  initialDataUrl,
+  onChange,
 }: {
   canvasRef: React.RefObject<HTMLCanvasElement | null>;
+  initialDataUrl?: string;
+  onChange?: (drawingDataUrl: string | undefined) => void;
 }) {
   const t = useTranslations("child.reflect");
   const [color, setColor] = useState<string>(DEFAULT_COLOR);
   const [erasing, setErasing] = useState(false);
   const [hasInk, setHasInk] = useState(false);
   const history = useRef<ImageData[]>([]);
+  const restored = useRef(false);
+
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas || !initialDataUrl || restored.current) return;
+    restored.current = true;
+    const image = new Image();
+    image.onload = () => {
+      const ctx = canvas.getContext("2d", { willReadFrequently: true });
+      if (!ctx) return;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
+      setHasInk(true);
+    };
+    image.src = initialDataUrl;
+  }, [canvasRef, initialDataUrl]);
 
   function context() {
     return canvasRef.current?.getContext("2d", { willReadFrequently: true }) ?? null;
@@ -56,10 +77,11 @@ export function DrawingCanvas({
     const canvas = canvasRef.current;
     const ctx = context();
     const previous = history.current.pop();
-    if (!canvas || !ctx) return;
+    if (!canvas || !ctx || !previous) return;
     ctx.clearRect(0, 0, canvas.width, canvas.height);
-    if (previous) ctx.putImageData(previous, 0, 0);
-    setHasInk(Boolean(previous && previous.data.some((value) => value !== 0)));
+    ctx.putImageData(previous, 0, 0);
+    setHasInk(previous.data.some((value) => value !== 0));
+    saveDraft();
   }
 
   function clear() {
@@ -69,6 +91,16 @@ export function DrawingCanvas({
     snapshot();
     ctx.clearRect(0, 0, canvas.width, canvas.height);
     setHasInk(false);
+    onChange?.(undefined);
+  }
+
+  function saveDraft() {
+    const canvas = canvasRef.current;
+    if (!canvas || !canvasHasInk(canvas)) {
+      onChange?.(undefined);
+      return;
+    }
+    onChange?.(canvas.toDataURL());
   }
 
   return (
@@ -87,6 +119,8 @@ export function DrawingCanvas({
             if (event.buttons !== 1) return;
             paintAt(event, "move");
           }}
+          onPointerUp={saveDraft}
+          aria-label={t("drawPlaceholder")}
         />
         {!hasInk ? (
           <p className="pointer-events-none absolute inset-0 flex items-center justify-center px-6 text-center text-[length:var(--child-min)] font-extrabold text-navy/35">

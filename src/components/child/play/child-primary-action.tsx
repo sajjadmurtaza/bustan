@@ -89,6 +89,7 @@ export function ChildPrimaryAction({
     SIZES[size],
     pulseOnce && !reduce && !acknowledged ? "child-cta-pulse" : "",
     "disabled:opacity-60",
+    accepted ? "cursor-wait opacity-80" : "",
     acknowledged && !reduce
       ? "scale-[0.97] shadow-[inset_0_3px_8px_rgba(27,43,75,0.18)]"
       : "",
@@ -142,6 +143,8 @@ export function ChildPrimaryAction({
         style={{ minHeight }}
         data-testid="child-primary-action"
         data-accepted={accepted ? "true" : undefined}
+        aria-disabled={disabled || accepted}
+        aria-busy={accepted}
         onPointerDown={onPointerDown}
         onPointerUp={onPointerUp}
         onPointerCancel={() => {
@@ -150,7 +153,7 @@ export function ChildPrimaryAction({
         }}
         onKeyDown={onKeyDown}
         onClick={(event: MouseEvent<HTMLAnchorElement>) => {
-          if (disabled || !guard.current.consume()) {
+          if (disabled || accepted || !guard.current.consume()) {
             event.preventDefault();
             event.stopPropagation();
             return;
@@ -162,6 +165,12 @@ export function ChildPrimaryAction({
         }}
       >
         {children}
+        {accepted ? (
+          <span
+            aria-hidden
+            className="ms-3 h-3 w-3 animate-pulse rounded-full bg-current motion-reduce:animate-none"
+          />
+        ) : null}
       </Link>
     );
   }
@@ -177,13 +186,20 @@ export function ChildPrimaryAction({
         guard.current.reset();
         setPressed(false);
       }}
-      disabled={disabled}
+      disabled={disabled || accepted}
+      aria-busy={accepted}
       data-testid="child-primary-action"
       data-accepted={accepted ? "true" : undefined}
       className={className}
       style={{ minHeight }}
     >
       {children}
+      {accepted ? (
+        <span
+          aria-hidden
+          className="ms-3 h-3 w-3 animate-pulse rounded-full bg-current motion-reduce:animate-none"
+        />
+      ) : null}
     </button>
   );
 }

@@ -4,6 +4,7 @@ import type {
   Completion,
   LocalStore,
   MissionStatus,
+  ReflectionDraft,
   SettingsState,
 } from "@/lib/types";
 import { fromLegacyStatus } from "@/domains/missions/model/mission-machine";
@@ -20,7 +21,12 @@ export function emptyStore(): LocalStore {
     schemaVersion: CURRENT_SCHEMA_VERSION,
     auth: { parent: null, sessionParentId: null },
     family: { children: [], activeChildId: null },
-    progress: { completions: [], missions: {}, welcomedChildIds: [] },
+    progress: {
+      completions: [],
+      missions: {},
+      welcomedChildIds: [],
+      reflectionDrafts: {},
+    },
     settings: {
       parentPin: null,
       preferredLocale: null,
@@ -135,6 +141,33 @@ function migrateMissions(raw: unknown): Record<string, ActiveMission> {
       missionStartedAt:
         typeof item.missionStartedAt === "string" ? item.missionStartedAt : null,
       demoReady: item.demoReady === true,
+      awayStartedAt:
+        typeof item.awayStartedAt === "string" &&
+        Number.isFinite(Date.parse(item.awayStartedAt))
+          ? item.awayStartedAt
+          : undefined,
+    };
+  }
+  return next;
+}
+
+function migrateReflectionDrafts(raw: unknown): Record<string, ReflectionDraft> {
+  const rec = asRecord(raw);
+  if (!rec) return {};
+  const next: Record<string, ReflectionDraft> = {};
+  for (const [childId, draft] of Object.entries(rec)) {
+    const item = asRecord(draft);
+    if (!item || typeof item.activityId !== "string") continue;
+    const enjoyment = item.enjoyment;
+    if (enjoyment !== "loved" && enjoyment !== "okay" && enjoyment !== "did_not_enjoy") {
+      continue;
+    }
+    next[childId] = {
+      childId,
+      activityId: item.activityId,
+      enjoyment,
+      drawingDataUrl:
+        typeof item.drawingDataUrl === "string" ? item.drawingDataUrl : undefined,
     };
   }
   return next;
@@ -190,6 +223,7 @@ export function migrateStore(raw: unknown): LocalStore {
       welcomedChildIds: Array.isArray(progress?.welcomedChildIds)
         ? progress.welcomedChildIds.filter((id): id is string => typeof id === "string")
         : [],
+      reflectionDrafts: migrateReflectionDrafts(progress?.reflectionDrafts),
     },
     settings: {
       parentPin: typeof settings?.parentPin === "string" ? settings.parentPin : null,

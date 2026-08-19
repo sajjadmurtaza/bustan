@@ -81,7 +81,7 @@ export function LifeChoicePlay({
 
     if (active.pattern === "sequence") {
       if (selected.includes(option.id)) return;
-      if (!isSequencePick(option, selected, stage)) {
+      if (!isSequencePick(option, selected)) {
         setFeedback("look");
         play("micro");
         speak(t("haveAnotherLook"));

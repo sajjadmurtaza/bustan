@@ -54,7 +54,10 @@ test("parent gate submits with Enter", async ({ page }) => {
 test("language switcher changes the current route locale", async ({ page }) => {
   await seedFamily(page);
   await page.goto(L("/parents/settings"));
-  await page.getByLabel(/language/i).selectOption("de");
+  await page
+    .getByRole("banner")
+    .getByLabel(/language/i)
+    .selectOption("de");
   await expect(page).toHaveURL(/\/de\/parents\/settings/);
   await expect(page.getByRole("heading", { name: /einstellungen/i })).toBeVisible();
 });

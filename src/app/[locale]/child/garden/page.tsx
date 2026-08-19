@@ -26,6 +26,8 @@ export default function ChildGardenPage() {
   const [reveal, setReveal] = useState<JustGrew | null | undefined>(undefined);
 
   useEffect(() => {
+    // sessionStorage is client-only; undefined keeps SSR and hydration aligned.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setReveal(readJustGrew());
   }, []);
 

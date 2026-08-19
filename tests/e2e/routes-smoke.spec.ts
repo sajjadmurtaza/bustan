@@ -193,11 +193,11 @@ test("child chrome keeps Home and Parents on a mission", async ({ page }) => {
     },
   });
   await page.goto(L("/child/mission/think-count-spoons"));
-  await expect(page.getByRole("link", { name: "Home" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Home", exact: true })).toBeVisible();
   await expect(page.getByRole("button", { name: "Parents" })).toBeVisible();
-  await page.getByRole("link", { name: "Home" }).click();
+  await page.getByRole("link", { name: "Home", exact: true }).click();
   await expect(page.getByText(/your adventure will stay here/i)).toBeVisible();
   await page.getByRole("button", { name: "Go Home" }).click();
   await expect(page).toHaveURL(/\/en\/child$/);
-  await expect(page.getByRole("heading", { name: /keep going/i })).toBeVisible();
+  await expect(page.getByRole("link", { name: /keep going/i })).toBeVisible();
 });
