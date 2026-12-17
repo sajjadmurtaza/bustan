@@ -1,0 +1,238 @@
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@/i18n/config";
+
+/**
+ * Home commercial intents — native keyword per SupportedLocale.
+ * Coverage gated by `npm run validate:seo` and vitest.
+ */
+export type KeywordPair = {
+  /** Intent key — not `id`, which is the Indonesian locale code. */
+  key: string;
+  en: string;
+  ar: string;
+  ur: string;
+  ja: string;
+  de: string;
+  fr: string;
+  hi: string;
+  bn: string;
+  tr: string;
+  es: string;
+  id: string;
+  ko: string;
+  zh: string;
+  ru: string;
+};
+
+/** Same set as product UI locales — no invented FR/unshipped codes. */
+export const KEYWORD_LANGS = SUPPORTED_LOCALES;
+
+export const KEYWORD_PAIRS: KeywordPair[] = [
+  {
+    key: "brand",
+    en: "Bustan",
+    ar: "بستان",
+    ur: "بستان",
+    ja: "Bustan",
+    de: "Bustan",
+    fr: "Bustan",
+    hi: "बुस्तान",
+    bn: "বুস্তান",
+    tr: "Bustan",
+    es: "Bustan",
+    id: "Bustan",
+    ko: "Bustan",
+    zh: "Bustan",
+    ru: "Bustan",
+  },
+  {
+    key: "muslim-kids-activities",
+    en: "Muslim kids activities",
+    ar: "أنشطة للأطفال المسلمين",
+    ur: "مسلم بچوں کی سرگرمیاں",
+    ja: "ムスリムの子ども向け活動",
+    de: "Aktivitäten für muslimische Kinder",
+    fr: "activités pour enfants musulmans",
+    hi: "मुस्लिम बच्चों की गतिविधियाँ",
+    bn: "মুসলিম শিশুদের কার্যক্রম",
+    tr: "Müslüman çocuk etkinlikleri",
+    es: "actividades para niños musulmanes",
+    id: "kegiatan anak Muslim",
+    ko: "무슬림 아이 활동",
+    zh: "穆斯林儿童活动",
+    ru: "занятия для мусульманских детей",
+  },
+  {
+    key: "screen-free-muslim-kids",
+    en: "screen-free Muslim kids",
+    ar: "أطفال مسلمون بلا شاشات",
+    ur: "اسکرین فری مسلم بچے",
+    ja: "スクリーンフリーのムスリムの子ども",
+    de: "bildschirmfreie muslimische Kinder",
+    fr: "enfants musulmans sans écran",
+    hi: "स्क्रीन-फ्री मुस्लिम बच्चे",
+    bn: "স্ক্রিন-ফ্রি মুসলিম শিশু",
+    tr: "ekransız Müslüman çocuklar",
+    es: "niños musulmanes sin pantallas",
+    id: "anak Muslim bebas layar",
+    ko: "스크린 프리 무슬림 아이",
+    zh: "少看屏幕的穆斯林孩子",
+    ru: "мусульманские дети без экранов",
+  },
+  {
+    key: "islamic-character-for-kids",
+    en: "Islamic character for kids",
+    ar: "الأخلاق الإسلامية للأطفال",
+    ur: "بچوں کے لیے اسلامی کردار",
+    ja: "子ども向けのイスラーム的人格",
+    de: "islamischer Charakter für Kinder",
+    fr: "caractère islamique pour enfants",
+    hi: "बच्चों के लिए इस्लामी चरित्र",
+    bn: "শিশুদের জন্য ইসলামী চরিত্র",
+    tr: "çocuklar için İslami karakter",
+    es: "carácter islámico para niños",
+    id: "akhlak Islami untuk anak",
+    ko: "아이를 위한 이슬람 성품",
+    zh: "给孩子的伊斯兰品格",
+    ru: "исламский характер для детей",
+  },
+  {
+    key: "ramadan-kids",
+    en: "Ramadan kids activities",
+    ar: "أنشطة رمضان للأطفال",
+    ur: "رمضان بچوں کی سرگرمیاں",
+    ja: "ラマダンの子ども向け活動",
+    de: "Ramadan-Aktivitäten für Kinder",
+    fr: "activités Ramadan pour enfants",
+    hi: "रमज़ान बच्चों की गतिविधियाँ",
+    bn: "রমজান শিশুদের কার্যক্রম",
+    tr: "çocuklar için Ramazan etkinlikleri",
+    es: "actividades de Ramadán para niños",
+    id: "kegiatan Ramadan untuk anak",
+    ko: "라마단 아이 활동",
+    zh: "斋月儿童活动",
+    ru: "занятия для детей в Рамадан",
+  },
+  {
+    key: "real-world-missions",
+    en: "real-world missions for kids",
+    ar: "مهمات واقعية للأطفال",
+    ur: "بچوں کے لیے حقیقی دنیا کے مشن",
+    ja: "子ども向け実世界ミッション",
+    de: "echte Missionen für Kinder",
+    fr: "missions réelles pour enfants",
+    hi: "बच्चों के लिए वास्तविक मिशन",
+    bn: "শিশুদের জন্য বাস্তব মিশন",
+    tr: "çocuklar için gerçek dünya görevleri",
+    es: "misiones reales para niños",
+    id: "misi nyata untuk anak",
+    ko: "아이를 위한 실제 미션",
+    zh: "给孩子的真实世界任务",
+    ru: "реальные миссии для детей",
+  },
+  {
+    key: "replace-cartoons",
+    en: "replace cartoons with real play",
+    ar: "استبدل الرسوم بلعب حقيقي",
+    ur: "کارٹون کی جگہ حقیقی کھیل",
+    ja: "アニメを本物の遊びに替える",
+    de: "Cartoons durch echtes Spiel ersetzen",
+    fr: "remplacer les dessins animés par le vrai jeu",
+    hi: "कार्टून की जगह असली खेल",
+    bn: "কার্টুনের বদলে আসল খেলা",
+    tr: "çizgi film yerine gerçek oyun",
+    es: "sustituir dibujos por juego real",
+    id: "ganti kartun dengan bermain nyata",
+    ko: "만화를 실제 놀이로 바꾸기",
+    zh: "用真实玩耍代替动画片",
+    ru: "заменить мультфильмы настоящей игрой",
+  },
+  {
+    key: "muslim-family-activities",
+    en: "Muslim family activities",
+    ar: "أنشطة للعائلات المسلمة",
+    ur: "مسلم خاندانی سرگرمیاں",
+    ja: "ムスリム家族の活動",
+    de: "Aktivitäten für muslimische Familien",
+    fr: "activités pour familles musulmanes",
+    hi: "मुस्लिम पारिवारिक गतिविधियाँ",
+    bn: "মুসলিম পারিবারিক কার্যক্রম",
+    tr: "Müslüman aile etkinlikleri",
+    es: "actividades para familias musulmanas",
+    id: "kegiatan keluarga Muslim",
+    ko: "무슬림 가족 활동",
+    zh: "穆斯林家庭活动",
+    ru: "занятия для мусульманских семей",
+  },
+  {
+    key: "screen-to-real-world",
+    en: "screen to real-world activities",
+    ar: "من الشاشة إلى نشاط حقيقي",
+    ur: "اسکرین سے حقیقی سرگرمی",
+    ja: "画面から実世界の活動へ",
+    de: "vom Bildschirm zur echten Aktivität",
+    fr: "de l’écran à une activité réelle",
+    hi: "स्क्रीन से असली गतिविधि तक",
+    bn: "স্ক্রিন থেকে বাস্তব কাজ",
+    tr: "ekrandan gerçek etkinliğe",
+    es: "de la pantalla a la actividad real",
+    id: "dari layar ke kegiatan nyata",
+    ko: "화면에서 실제 활동으로",
+    zh: "从屏幕到真实活动",
+    ru: "от экрана к реальному делу",
+  },
+  {
+    key: "hands-on-home-missions",
+    en: "hands-on home missions",
+    ar: "مهمات منزلية عملية",
+    ur: "گھر پر عملی مشن",
+    ja: "家庭での手を動かすミッション",
+    de: "praktische Missionen zu Hause",
+    fr: "missions pratiques à la maison",
+    hi: "घर पर हाथों से मिशन",
+    bn: "বাড়িতে হাতেকলমে মিশন",
+    tr: "evde uygulamalı görevler",
+    es: "misiones prácticas en casa",
+    id: "misi praktis di rumah",
+    ko: "집에서 손으로 하는 미션",
+    zh: "家里动手任务",
+    ru: "практические миссии дома",
+  },
+  {
+    key: "islamic-kindness-acts",
+    en: "Islamic kindness acts for kids",
+    ar: "أفعال لطف إسلامية للأطفال",
+    ur: "بچوں کے لیے اسلامی مہربانی کے کام",
+    ja: "子ども向けのイスラーム的やさしさ",
+    de: "islamische Freundlichkeit für Kinder",
+    fr: "actes de gentillesse islamique pour enfants",
+    hi: "बच्चों के लिए इस्लामी दयालु काम",
+    bn: "শিশুদের জন্য ইসলামী দয়ার কাজ",
+    tr: "çocuklar için İslami iyilik",
+    es: "actos de bondad islámica para niños",
+    id: "perbuatan kebaikan Islami untuk anak",
+    ko: "아이를 위한 이슬람 친절 실천",
+    zh: "给孩子的伊斯兰善行",
+    ru: "исламские добрые дела для детей",
+  },
+  {
+    key: "short-family-missions",
+    en: "short family missions",
+    ar: "مهمات عائلية قصيرة",
+    ur: "مختصر خاندانی مشن",
+    ja: "短い家族ミッション",
+    de: "kurze Familienmissionen",
+    fr: "missions familiales courtes",
+    hi: "छोटे पारिवारिक मिशन",
+    bn: "ছোট পারিবারিক মিশন",
+    tr: "kısa aile görevleri",
+    es: "misiones familiares cortas",
+    id: "misi keluarga singkat",
+    ko: "짧은 가족 미션",
+    zh: "短时家庭任务",
+    ru: "короткие семейные миссии",
+  },
+];
+
+export function keywordsFor(locale: SupportedLocale): string[] {
+  return KEYWORD_PAIRS.map((pair) => pair[locale]);
+}

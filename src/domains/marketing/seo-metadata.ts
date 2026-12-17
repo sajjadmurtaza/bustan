@@ -10,6 +10,7 @@ import {
   seoFor,
   siteUrl,
 } from "./seo";
+import { keywordsFor } from "./seo-keywords";
 
 export function buildMetadata(
   locale: string,
@@ -32,6 +33,7 @@ export function buildMetadata(
     metadataBase: new URL(siteUrl()),
     title: seo.title,
     description: seo.description,
+    keywords: keywordsFor(lang),
     robots: seo.robots,
     alternates: {
       canonical: url,

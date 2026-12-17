@@ -14,6 +14,10 @@ import {
   seoFor,
 } from "../src/domains/marketing/seo";
 import { DEFAULT_LOCALE, SUPPORTED_LOCALES, htmlLang } from "../src/i18n/config";
+import {
+  KEYWORD_PAIRS,
+  keywordsFor,
+} from "../src/domains/marketing/seo-keywords";
 import robots from "../src/app/robots";
 import sitemap from "../src/app/sitemap";
 
@@ -21,6 +25,11 @@ const errors: string[] = [];
 
 function fail(message: string) {
   errors.push(message);
+}
+
+function isBrandOnlyMatch(local: string, english: string): boolean {
+  const brand = /^bustan$/i;
+  return brand.test(local.trim()) && brand.test(english.trim());
 }
 
 for (const rest of indexableRests()) {
@@ -129,6 +138,33 @@ for (const slug of slugs) {
 }
 if (PUBLIC_CATEGORY_SLUGS.length !== 6) fail("expected six category landings");
 if (PUBLIC_AGE_SLUGS.length !== 2) fail("expected two age landings");
+
+if (KEYWORD_PAIRS.length < 10 || KEYWORD_PAIRS.length > 12) {
+  fail(`expected 10–12 keyword pairs, got ${KEYWORD_PAIRS.length}`);
+}
+const enKeywords = keywordsFor(DEFAULT_LOCALE);
+for (const locale of SUPPORTED_LOCALES) {
+  const kws = keywordsFor(locale);
+  if (kws.length !== KEYWORD_PAIRS.length) {
+    fail(`keywordsFor(${locale}) length ${kws.length} !== ${KEYWORD_PAIRS.length}`);
+  }
+  if (kws.some((kw) => !kw.trim())) {
+    fail(`empty keyword for ${locale}`);
+  }
+  if (locale === DEFAULT_LOCALE) continue;
+  let differ = 0;
+  for (let i = 0; i < kws.length; i++) {
+    const local = kws[i]!;
+    const english = enKeywords[i]!;
+    if (local !== english || isBrandOnlyMatch(local, english)) differ += 1;
+  }
+  const pct = differ / kws.length;
+  if (pct < 0.7) {
+    fail(
+      `keywordsFor(${locale}) only ${(pct * 100).toFixed(0)}% differ from English (need ≥70%)`,
+    );
+  }
+}
 
 if (errors.length) {
   console.error(errors.join("\n"));
