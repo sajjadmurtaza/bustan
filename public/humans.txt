@@ -1,0 +1,4 @@
+# Bustan
+Site: kids Quran learning
+Languages: see llms.txt / sitemap locales
+Note: Independent educational product.

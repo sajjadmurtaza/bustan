@@ -20,6 +20,8 @@ import {
 } from "../src/domains/marketing/seo-keywords";
 import robots from "../src/app/robots";
 import sitemap from "../src/app/sitemap";
+import { existsSync, readFileSync } from "fs";
+import { join } from "path";
 
 const errors: string[] = [];
 
@@ -164,6 +166,17 @@ for (const locale of SUPPORTED_LOCALES) {
       `keywordsFor(${locale}) only ${(pct * 100).toFixed(0)}% differ from English (need ≥70%)`,
     );
   }
+}
+
+const nextConfig = readFileSync(join(process.cwd(), "next.config.ts"), "utf8");
+if (!nextConfig.includes('rel="describedby"') || !nextConfig.includes("/llms.txt")) {
+  fail("next.config missing AEO Link header for llms.txt");
+}
+if (!existsSync(join(process.cwd(), "src/app/apple-icon.tsx"))) {
+  fail("missing src/app/apple-icon.tsx");
+}
+if (!existsSync(join(process.cwd(), "public/humans.txt"))) {
+  fail("missing public/humans.txt");
 }
 
 if (errors.length) {
