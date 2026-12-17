@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { ACTIVITIES } from "@/domains/activities/seed";
-import { DEFAULT_LOCALE, SUPPORTED_LOCALES } from "@/i18n/config";
+import { DEFAULT_LOCALE, SUPPORTED_LOCALES, htmlLang } from "@/i18n/config";
 import { FAQS } from "./seo-copy";
 import {
   OG_LOCALE,
@@ -85,8 +85,9 @@ describe("hreflang and schema", () => {
   it("emits reciprocal alternates for every supported locale", () => {
     const alts = alternateUrls("/de/parents");
     expect(alts.map((item) => item.hreflang).sort()).toEqual(
-      [...SUPPORTED_LOCALES].sort(),
+      [...SUPPORTED_LOCALES].map(htmlLang).sort(),
     );
+    expect(alts.find((item) => item.locale === "zh")?.hreflang).toBe("zh-Hans");
     expect(alts.every((item) => item.href.startsWith(siteUrl()))).toBe(true);
     expect(alts.find((item) => item.locale === "en")?.href).toBe(
       `${siteUrl()}/en/parents`,
@@ -95,10 +96,11 @@ describe("hreflang and schema", () => {
       expect.arrayContaining(["ko", "zh", "ru", "es"]),
     );
     expect(Object.keys(OG_LOCALE).sort()).toEqual([...SUPPORTED_LOCALES].sort());
-    expect(seoFor("/ko").title).toMatch(/실제/);
-    expect(seoFor("/zh").title).toMatch(/真实/);
-    expect(seoFor("/ru").title).toMatch(/настоящ/i);
-    expect(seoFor("/es").title).toMatch(/Misiones|niños/i);
+    for (const locale of SUPPORTED_LOCALES) {
+      if (locale === DEFAULT_LOCALE) continue;
+      expect(seoFor(localePath(locale)).title).not.toBe(seoFor("/en").title);
+      expect(seoFor(localePath(locale)).description).not.toBe(seoFor("/en").description);
+    }
   });
 
   it("adds FAQ schema only on home", () => {

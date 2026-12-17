@@ -26,6 +26,11 @@ describe("locale config", () => {
     expect(LOCALE_CONFIG.ru.nativeName).toBe("Русский");
     expect(htmlLang("zh")).toBe("zh-Hans");
     expect(htmlLang("ko")).toBe("ko");
+    expect(SUPPORTED_LOCALES.every((code) => LOCALE_CONFIG[code].flag.length > 0)).toBe(
+      true,
+    );
+    expect(LOCALE_CONFIG.ja.flag).toBe("🇯🇵");
+    expect(LOCALE_CONFIG.ar.flag).toBe("🇸🇦");
   });
 
   it("lists the language menu as English first, then A–Z by English name", () => {

@@ -70,6 +70,8 @@ CI runs this before the production build.
 
 ## QA matrix (manual)
 
-Visit `/en`, `/ar`, `/ko`, `/zh`, `/ru`, `/es`, `/en/activities`, `/en/activities/grow-a-bean`, `/en/guides/screen-free-muslim-kids`.
+Visit each locale home (`/en`, `/ar`, `/bn`, `/de`, `/es`, `/fr`, `/hi`, `/id`, `/ja`, `/ko`, `/ru`, `/tr`, `/ur`, `/zh`) plus `/en/activities`, `/en/activities/grow-a-bean`, `/en/guides/screen-free-muslim-kids`.
+
+Confirm `hreflang` includes every supported language (`zh-Hans` for Mandarin) plus `x-default` pointing at `/en`. Sitemap URLs must include every locale for each public rest.
 
 Check title, description, one H1, visible copy, internal links, `dir`, and that Child Mode games are not loaded on those URLs.

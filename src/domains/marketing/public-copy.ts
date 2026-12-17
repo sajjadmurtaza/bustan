@@ -172,181 +172,426 @@ export const CATALOG_COPY = all({
   },
 });
 
-const CATEGORY_EN: Record<PublicCategorySlug, SeoCopy> = {
-  think: {
-    title: "Thinking activities for kids | Bustan",
-    description:
-      "Compare, notice, and sort with short real-world thinking missions. The screen only rehearses; the room does the work.",
-  },
-  build: {
-    title: "Building activities for kids | Bustan",
-    description:
-      "Cardboard, tape, and simple tests. Children try a structure, then fix it with their hands.",
-  },
-  grow: {
-    title: "Nature and growing activities for kids | Bustan",
-    description:
-      "Beans, clouds, leaves, and outdoor noticing. Care for something living or look at the real sky.",
-  },
-  create: {
-    title: "Making and drawing activities for kids | Bustan",
-    description:
-      "Thankful drawings, tiny books, and making with scraps. Creation is a short making time, not a content feed.",
-  },
-  move: {
-    title: "Movement activities for kids | Bustan",
-    description:
-      "Jump, crawl, walk, and stretch on a safe path at home. Pictures first, then the floor.",
-  },
-  character: {
-    title: "Character and kindness activities for kids | Bustan",
-    description:
-      "Kindness, helping at meals, and gratitude practiced as real acts. No points. Islamic notes stay reviewed and modest.",
-  },
-};
-
 export const CATEGORY_COPY: Record<
   PublicCategorySlug,
   Record<SupportedLocale, SeoCopy>
-> = Object.fromEntries(
-  (Object.keys(CATEGORY_EN) as PublicCategorySlug[]).map((slug) => [
-    slug,
-    all({
-      en: CATEGORY_EN[slug],
-      ar: {
-        title: `${CATEGORY_EN[slug].title.replace(" | Bustan", " | بستان")}`,
-        description: CATEGORY_EN[slug].description,
-      },
-      ur: CATEGORY_EN[slug],
-      ja: CATEGORY_EN[slug],
-      de: CATEGORY_EN[slug],
-      fr: CATEGORY_EN[slug],
-      hi: CATEGORY_EN[slug],
-      bn: CATEGORY_EN[slug],
-      tr: CATEGORY_EN[slug],
-      es: CATEGORY_EN[slug],
-      id: CATEGORY_EN[slug],
-      ko: CATEGORY_EN[slug],
-      zh: CATEGORY_EN[slug],
-      ru: CATEGORY_EN[slug],
-    }),
-  ]),
-) as Record<PublicCategorySlug, Record<SupportedLocale, SeoCopy>>;
-
-// Native category titles for key locales (snippets parents actually see).
-CATEGORY_COPY.think.ar = {
-  title: "أنشطة التفكير للأطفال | بستان",
-  description:
-    "قارن ولاحظ ورتّب في مهمات تفكير قصيرة. الشاشة تمرين فقط؛ الغرفة هي العمل.",
-};
-CATEGORY_COPY.think.de = {
-  title: "Denkspiele für Kinder | Bustan",
-  description:
-    "Vergleichen, merken, sortieren: kurze Denkmissionen. Der Bildschirm übt nur; der Raum macht die Arbeit.",
-};
-CATEGORY_COPY.build.ar = {
-  title: "أنشطة البناء للأطفال | بستان",
-  description: "كرتون وشريط واختبارات بسيطة. يجرّب الطفل بنية ثم يصلحها بيديه.",
-};
-CATEGORY_COPY.grow.ar = {
-  title: "أنشطة الطبيعة والنمو للأطفال | بستان",
-  description: "فاصوليا وغيم وأوراق وملاحظة في الخارج. اعتنِ بحيّ أو انظر إلى السماء.",
-};
-CATEGORY_COPY.move.ar = {
-  title: "أنشطة الحركة للأطفال | بستان",
-  description: "اقفز وزحف وامشِ على مسار آمن في البيت. صور أولاً ثم الأرض.",
-};
-CATEGORY_COPY.character.ar = {
-  title: "أنشطة الخلق واللطف للأطفال | بستان",
-  description:
-    "لطف ومساعدة على المائدة وشكر كأفعال حقيقية. بلا نقاط. الملاحظات الإسلامية مراجعة ومعتدلة.",
-};
-CATEGORY_COPY.create.ar = {
-  title: "أنشطة الرسم والصنع للأطفال | بستان",
-  description: "رسوم شكر وكتب صغيرة وصنع من بقايا. وقت صنع قصير لا جدول محتوى.",
-};
-CATEGORY_COPY.think.ko = {
-  title: "아이들을 위한 생각 활동 | Bustan",
-  description:
-    "비교하고, 살피고, 나누는 짧은 생각 미션. 화면은 연습일 뿐, 진짜는 방에서 합니다.",
-};
-CATEGORY_COPY.build.ko = {
-  title: "아이들을 위한 만들기 활동 | Bustan",
-  description: "골판지, 테이프, 간단한 시험. 아이가 구조를 시도한 뒤 손으로 고칩니다.",
-};
-CATEGORY_COPY.grow.ko = {
-  title: "자연과 키우기 활동 | Bustan",
-  description:
-    "콩, 구름, 잎, 바깥에서 살피기. 살아 있는 것을 돌보거나 진짜 하늘을 봅니다.",
-};
-CATEGORY_COPY.create.ko = {
-  title: "그리고 만들기 활동 | Bustan",
-  description:
-    "감사 그림, 작은 책, 조각으로 만들기. 짧은 만드는 시간이지 콘텐츠 피드가 아닙니다.",
-};
-CATEGORY_COPY.move.ko = {
-  title: "아이들을 위한 몸 활동 | Bustan",
-  description: "집에서 안전한 길로 뛰고, 기고, 걷고, 뻗기. 그림 먼저, 그다음 바닥.",
-};
-CATEGORY_COPY.character.ko = {
-  title: "친절과 성품 활동 | Bustan",
-  description:
-    "친절, 식사 돕기, 감사를 실제 행동으로. 점수 없음. 이슬람 안내는 검토되고 검소합니다.",
-};
-CATEGORY_COPY.think.zh = {
-  title: "给孩子的思考活动 | Bustan",
-  description: "比较、注意、分类的短思考任务。屏幕只是排练，房间才是功课。",
-};
-CATEGORY_COPY.build.zh = {
-  title: "给孩子的搭建活动 | Bustan",
-  description: "纸箱、胶带和简单测试。孩子先试结构，再用手修好。",
-};
-CATEGORY_COPY.grow.zh = {
-  title: "自然与种植活动 | Bustan",
-  description: "豆子、云、叶子，以及户外观察。照料活物，或看看真正的天空。",
-};
-CATEGORY_COPY.create.zh = {
-  title: "绘画与制作活动 | Bustan",
-  description: "感恩画、小书、边角料制作。这是一段短的动手时间，不是内容流。",
-};
-CATEGORY_COPY.move.zh = {
-  title: "给孩子的运动活动 | Bustan",
-  description: "在家里安全的路上跳、爬、走、伸展。先看图，再到地板上。",
-};
-CATEGORY_COPY.character.zh = {
-  title: "品格与善意活动 | Bustan",
-  description:
-    "把善意、帮忙吃饭、感恩做成真实行动。没有分数。伊斯兰说明经过审阅、保持克制。",
-};
-CATEGORY_COPY.think.ru = {
-  title: "Занятия на мышление | Bustan",
-  description:
-    "Сравнивать, замечать, сортировать в коротких миссиях. Экран только репетирует; работает комната.",
-};
-CATEGORY_COPY.build.ru = {
-  title: "Занятия на строительство | Bustan",
-  description:
-    "Картон, скотч и простые проверки. Ребёнок пробует конструкцию, потом чинит руками.",
-};
-CATEGORY_COPY.grow.ru = {
-  title: "Природа и рост | Bustan",
-  description:
-    "Фасоль, облака, листья и наблюдение снаружи. Ухаживать за живым или смотреть в небо.",
-};
-CATEGORY_COPY.create.ru = {
-  title: "Рисование и мастерить | Bustan",
-  description:
-    "Рисунки благодарности, крошечные книги, поделки из обрезков. Короткое время делать, не лента контента.",
-};
-CATEGORY_COPY.move.ru = {
-  title: "Движение для детей | Bustan",
-  description:
-    "Прыгать, ползать, ходить и тянуться по безопасному пути дома. Сначала картинки, потом пол.",
-};
-CATEGORY_COPY.character.ru = {
-  title: "Характер и доброта | Bustan",
-  description:
-    "Доброта, помощь за столом и благодарность как настоящие поступки. Без очков. Исламские заметки скромные и проверенные.",
+> = {
+  think: all({
+    en: {
+      title: "Thinking activities for kids | Bustan",
+      description:
+        "Compare, notice, and sort with short real-world thinking missions. The screen only rehearses; the room does the work.",
+    },
+    ar: {
+      title: "أنشطة التفكير للأطفال | بستان",
+      description:
+        "قارن ولاحظ ورتّب في مهمات تفكير قصيرة. الشاشة تمرين فقط؛ الغرفة هي العمل.",
+    },
+    ur: {
+      title: "بچوں کے لیے سوچنے کی سرگرمیاں | بستان",
+      description:
+        "مختصر حقیقی سوچ کے مشن میں موازنہ کریں، دیکھیں اور ترتیب دیں۔ اسکرین صرف مشق ہے؛ کام کمرے میں ہوتا ہے۔",
+    },
+    ja: {
+      title: "子どもの考える活動｜Bustan",
+      description:
+        "比べる・気づく・分ける短い思考ミッション。画面は練習だけで、仕事は部屋でします。",
+    },
+    de: {
+      title: "Denkspiele für Kinder | Bustan",
+      description:
+        "Vergleichen, merken, sortieren: kurze Denkmissionen. Der Bildschirm übt nur; der Raum macht die Arbeit.",
+    },
+    fr: {
+      title: "Activités de réflexion pour enfants | Bustan",
+      description:
+        "Comparer, remarquer, trier dans de courtes missions. L’écran répète seulement ; la pièce fait le travail.",
+    },
+    hi: {
+      title: "बच्चों के लिए सोचने की गतिविधियाँ | बुस्तान",
+      description:
+        "छोटे सोच मिशन में तुलना, ध्यान और छँटाई। स्क्रीन सिर्फ़ अभ्यास है; काम कमरे में होता है।",
+    },
+    bn: {
+      title: "শিশুদের চিন্তার কাজ | বুস্তান",
+      description:
+        "ছোট চিন্তার মিশনে তুলনা, খেয়াল ও সাজানো। পর্দা শুধু অনুশীলন; কাজ ঘরে হয়।",
+    },
+    tr: {
+      title: "Çocuklar için düşünme etkinlikleri | Bustan",
+      description:
+        "Kısa düşünme görevlerinde karşılaştır, fark et, sırala. Ekran yalnızca prova; iş odada olur.",
+    },
+    es: {
+      title: "Actividades de pensamiento para niños | Bustan",
+      description:
+        "Compara, observa y ordena en misiones cortas. La pantalla solo ensaya; el trabajo está en la habitación.",
+    },
+    id: {
+      title: "Kegiatan berpikir untuk anak | Bustan",
+      description:
+        "Bandingkan, perhatikan, dan urutkan dalam misi singkat. Layar hanya latihan; kerja terjadi di ruangan.",
+    },
+    ko: {
+      title: "아이들을 위한 생각 활동 | Bustan",
+      description:
+        "비교하고, 살피고, 나누는 짧은 생각 미션. 화면은 연습일 뿐, 진짜는 방에서 합니다.",
+    },
+    zh: {
+      title: "给孩子的思考活动 | Bustan",
+      description: "比较、注意、分类的短思考任务。屏幕只是排练，房间才是功课。",
+    },
+    ru: {
+      title: "Занятия на мышление | Bustan",
+      description:
+        "Сравнивать, замечать, сортировать в коротких миссиях. Экран только репетирует; работает комната.",
+    },
+  }),
+  build: all({
+    en: {
+      title: "Building activities for kids | Bustan",
+      description:
+        "Cardboard, tape, and simple tests. Children try a structure, then fix it with their hands.",
+    },
+    ar: {
+      title: "أنشطة البناء للأطفال | بستان",
+      description: "كرتون وشريط واختبارات بسيطة. يجرّب الطفل بنية ثم يصلحها بيديه.",
+    },
+    ur: {
+      title: "بچوں کے لیے بنانے کی سرگرمیاں | بستان",
+      description:
+        "گتے، ٹیپ اور سادہ آزمائشیں۔ بچہ ڈھانچہ بناتا ہے پھر ہاتھوں سے درست کرتا ہے۔",
+    },
+    ja: {
+      title: "子どもの工作活動｜Bustan",
+      description: "段ボール、テープ、簡単な試し。子どもが形を作り、手で直します。",
+    },
+    de: {
+      title: "Bauen für Kinder | Bustan",
+      description:
+        "Karton, Klebeband und einfache Tests. Kinder versuchen eine Struktur und bessern sie mit den Händen aus.",
+    },
+    fr: {
+      title: "Activités de construction pour enfants | Bustan",
+      description:
+        "Carton, ruban et tests simples. L’enfant essaie une structure, puis la corrige de ses mains.",
+    },
+    hi: {
+      title: "बच्चों के लिए बनाने की गतिविधियाँ | बुस्तान",
+      description:
+        "गत्ता, टेप और सरल जाँच। बच्चा ढाँचा बनाता है, फिर हाथों से सुधारता है।",
+    },
+    bn: {
+      title: "শিশুদের নির্মাণ কাজ | বুস্তান",
+      description: "কার্টন, টেপ ও সহজ পরীক্ষা। শিশু কাঠামো করে, পরে হাতে ঠিক করে।",
+    },
+    tr: {
+      title: "Çocuklar için yapım etkinlikleri | Bustan",
+      description:
+        "Mukavva, bant ve basit denemeler. Çocuk bir yapı dener, sonra elleriyle düzeltir.",
+    },
+    es: {
+      title: "Actividades de construcción para niños | Bustan",
+      description:
+        "Cartón, cinta y pruebas simples. El niño prueba una estructura y la arregla con las manos.",
+    },
+    id: {
+      title: "Kegiatan membangun untuk anak | Bustan",
+      description:
+        "Kardus, pita, dan uji sederhana. Anak mencoba struktur, lalu memperbaikinya dengan tangan.",
+    },
+    ko: {
+      title: "아이들을 위한 만들기 활동 | Bustan",
+      description: "골판지, 테이프, 간단한 시험. 아이가 구조를 시도한 뒤 손으로 고칩니다.",
+    },
+    zh: {
+      title: "给孩子的搭建活动 | Bustan",
+      description: "纸箱、胶带和简单测试。孩子先试结构，再用手修好。",
+    },
+    ru: {
+      title: "Занятия на строительство | Bustan",
+      description:
+        "Картон, скотч и простые проверки. Ребёнок пробует конструкцию, потом чинит руками.",
+    },
+  }),
+  grow: all({
+    en: {
+      title: "Nature and growing activities for kids | Bustan",
+      description:
+        "Beans, clouds, leaves, and outdoor noticing. Care for something living or look at the real sky.",
+    },
+    ar: {
+      title: "أنشطة الطبيعة والنمو للأطفال | بستان",
+      description: "فاصوليا وغيم وأوراق وملاحظة في الخارج. اعتنِ بحيّ أو انظر إلى السماء.",
+    },
+    ur: {
+      title: "فطرت اور اگانے کی سرگرمیاں | بستان",
+      description:
+        "پھلیاں، بادل، پتے اور باہر دیکھنا۔ کسی جاندار کی دیکھ بھال یا اصلی آسمان دیکھیں۔",
+    },
+    ja: {
+      title: "自然と育てる活動｜Bustan",
+      description:
+        "豆、雲、葉、外での観察。生きものを世話するか、本物の空を見ます。",
+    },
+    de: {
+      title: "Natur und Wachsen | Bustan",
+      description:
+        "Bohnen, Wolken, Blätter und draußen schauen. Pflege etwas Lebendes oder sieh den echten Himmel.",
+    },
+    fr: {
+      title: "Nature et jardinage pour enfants | Bustan",
+      description:
+        "Haricots, nuages, feuilles et observation dehors. Soigner un vivant ou regarder le vrai ciel.",
+    },
+    hi: {
+      title: "प्रकृति और उगाने की गतिविधियाँ | बुस्तान",
+      description:
+        "सेम, बादल, पत्ते और बाहर देखना। किसी जीव की देखभाल करें या असली आकाश देखें।",
+    },
+    bn: {
+      title: "প্রকৃতি ও বাড়ানোর কাজ | বুস্তান",
+      description: "শিম, মেঘ, পাতা ও বাইরে দেখা। জীবন্ত কিছুর যত্ন বা আকাশ দেখা।",
+    },
+    tr: {
+      title: "Doğa ve yetiştirme etkinlikleri | Bustan",
+      description:
+        "Fasulye, bulut, yaprak ve dışarıda bakmak. Canlı bir şeye bakmak veya gerçek gökyüzüne bakmak.",
+    },
+    es: {
+      title: "Naturaleza y cultivo para niños | Bustan",
+      description:
+        "Frijoles, nubes, hojas y mirar afuera. Cuida algo vivo o mira el cielo de verdad.",
+    },
+    id: {
+      title: "Alam dan menanam untuk anak | Bustan",
+      description:
+        "Kacang, awan, daun, dan melihat di luar. Jaga sesuatu yang hidup atau lihat langit sungguhan.",
+    },
+    ko: {
+      title: "자연과 키우기 활동 | Bustan",
+      description:
+        "콩, 구름, 잎, 바깥에서 살피기. 살아 있는 것을 돌보거나 진짜 하늘을 봅니다.",
+    },
+    zh: {
+      title: "自然与种植活动 | Bustan",
+      description: "豆子、云、叶子，以及户外观察。照料活物，或看看真正的天空。",
+    },
+    ru: {
+      title: "Природа и рост | Bustan",
+      description:
+        "Фасоль, облака, листья и наблюдение снаружи. Ухаживать за живым или смотреть в небо.",
+    },
+  }),
+  create: all({
+    en: {
+      title: "Making and drawing activities for kids | Bustan",
+      description:
+        "Thankful drawings, tiny books, and making with scraps. Creation is a short making time, not a content feed.",
+    },
+    ar: {
+      title: "أنشطة الرسم والصنع للأطفال | بستان",
+      description: "رسوم شكر وكتب صغيرة وصنع من بقايا. وقت صنع قصير لا جدول محتوى.",
+    },
+    ur: {
+      title: "بنانے اور کھینچنے کی سرگرمیاں | بستان",
+      description:
+        "شکریہ کی تصویریں، چھوٹی کتابیں اور بچے ہوئے ٹکڑوں سے بنانا۔ مختصر بنانے کا وقت، مواد کی فیڈ نہیں۔",
+    },
+    ja: {
+      title: "描く・作る活動｜Bustan",
+      description:
+        "ありがとうの絵、小さな本、端切れづくり。短い制作の時間であり、配信ではありません。",
+    },
+    de: {
+      title: "Malen und Basteln | Bustan",
+      description:
+        "Dankbilder, Mini-Bücher und Reste. Kurze Machzeit, kein Content-Feed.",
+    },
+    fr: {
+      title: "Dessin et fabrication pour enfants | Bustan",
+      description:
+        "Dessins de gratitude, petits livres, chutes. Un court temps de faire, pas un flux de contenus.",
+    },
+    hi: {
+      title: "बनाने और चित्र बनाने की गतिविधियाँ | बुस्तान",
+      description:
+        "धन्यवाद चित्र, छोटी किताबें, कतरनों से बनाना। छोटा बनाने का समय, कंटेंट फ़ीड नहीं।",
+    },
+    bn: {
+      title: "আঁকা ও তৈরির কাজ | বুস্তান",
+      description:
+        "কৃতজ্ঞতার ছবি, ছোট বই, টুকরো দিয়ে তৈরি। ছোট তৈরির সময়, কনটেন্ট ফিড নয়।",
+    },
+    tr: {
+      title: "Çizme ve yapma etkinlikleri | Bustan",
+      description:
+        "Şükür resimleri, minik kitaplar, artıklarla yapmak. Kısa yapma zamanı, içerik akışı değil.",
+    },
+    es: {
+      title: "Dibujo y creación para niños | Bustan",
+      description:
+        "Dibujos de agradecimiento, libritos y recortes. Un rato corto de hacer, no un feed.",
+    },
+    id: {
+      title: "Menggambar dan membuat untuk anak | Bustan",
+      description:
+        "Gambar syukur, buku kecil, dan sisa bahan. Waktu membuat singkat, bukan umpan konten.",
+    },
+    ko: {
+      title: "그리고 만들기 활동 | Bustan",
+      description:
+        "감사 그림, 작은 책, 조각으로 만들기. 짧은 만드는 시간이지 콘텐츠 피드가 아닙니다.",
+    },
+    zh: {
+      title: "绘画与制作活动 | Bustan",
+      description: "感恩画、小书、边角料制作。这是一段短的动手时间，不是内容流。",
+    },
+    ru: {
+      title: "Рисование и мастерить | Bustan",
+      description:
+        "Рисунки благодарности, крошечные книги, поделки из обрезков. Короткое время делать, не лента контента.",
+    },
+  }),
+  move: all({
+    en: {
+      title: "Movement activities for kids | Bustan",
+      description:
+        "Jump, crawl, walk, and stretch on a safe path at home. Pictures first, then the floor.",
+    },
+    ar: {
+      title: "أنشطة الحركة للأطفال | بستان",
+      description: "اقفز وزحف وامشِ على مسار آمن في البيت. صور أولاً ثم الأرض.",
+    },
+    ur: {
+      title: "بچوں کے لیے حرکت کی سرگرمیاں | بستان",
+      description:
+        "گھر میں محفوظ راستے پر کودو، رینگو، چلو اور کھینچو۔ پہلے تصویریں، پھر فرش۔",
+    },
+    ja: {
+      title: "子どもの体を動かす活動｜Bustan",
+      description: "家の安全な道で跳ぶ・はう・歩く・伸ばす。絵のあと、床へ。",
+    },
+    de: {
+      title: "Bewegung für Kinder | Bustan",
+      description:
+        "Springen, krabbeln, gehen und strecken auf einem sicheren Weg zu Hause. Bilder zuerst, dann der Boden.",
+    },
+    fr: {
+      title: "Activités de mouvement pour enfants | Bustan",
+      description:
+        "Sauter, ramper, marcher et s’étirer sur un chemin sûr à la maison. D’abord les images, puis le sol.",
+    },
+    hi: {
+      title: "बच्चों के लिए हलचल की गतिविधियाँ | बुस्तान",
+      description:
+        "घर में सुरक्षित रास्ते पर कूदो, रेंगो, चलो और खिंचाव करो। पहले चित्र, फिर फ़र्श।",
+    },
+    bn: {
+      title: "শিশুদের নড়াচড়ার কাজ | বুস্তান",
+      description: "বাড়িতে নিরাপদ পথে লাফাও, হামাগুড়ি, হাঁটো। আগে ছবি, পরে মেঝে।",
+    },
+    tr: {
+      title: "Çocuklar için hareket etkinlikleri | Bustan",
+      description:
+        "Evde güvenli bir yolda zıpla, sürün, yürü, esne. Önce resimler, sonra yer.",
+    },
+    es: {
+      title: "Actividades de movimiento para niños | Bustan",
+      description:
+        "Salta, gatea, camina y estírate en un camino seguro en casa. Primero las fotos, luego el suelo.",
+    },
+    id: {
+      title: "Kegiatan gerak untuk anak | Bustan",
+      description:
+        "Lompat, merangkak, jalan, dan meregang di jalur aman di rumah. Gambar dulu, lalu lantai.",
+    },
+    ko: {
+      title: "아이들을 위한 몸 활동 | Bustan",
+      description: "집에서 안전한 길로 뛰고, 기고, 걷고, 뻗기. 그림 먼저, 그다음 바닥.",
+    },
+    zh: {
+      title: "给孩子的运动活动 | Bustan",
+      description: "在家里安全的路上跳、爬、走、伸展。先看图，再到地板上。",
+    },
+    ru: {
+      title: "Движение для детей | Bustan",
+      description:
+        "Прыгать, ползать, ходить и тянуться по безопасному пути дома. Сначала картинки, потом пол.",
+    },
+  }),
+  character: all({
+    en: {
+      title: "Character and kindness activities for kids | Bustan",
+      description:
+        "Kindness, helping at meals, and gratitude practiced as real acts. No points. Islamic notes stay reviewed and modest.",
+    },
+    ar: {
+      title: "أنشطة الخلق واللطف للأطفال | بستان",
+      description:
+        "لطف ومساعدة على المائدة وشكر كأفعال حقيقية. بلا نقاط. الملاحظات الإسلامية مراجعة ومعتدلة.",
+    },
+    ur: {
+      title: "اخلاق اور مہربانی کی سرگرمیاں | بستان",
+      description:
+        "مہربانی، کھانے میں مدد اور شکر حقیقی عمل کے طور پر۔ کوئی پوائنٹس نہیں۔ اسلامی نوٹس جائزہ شدہ اور سادہ رہتے ہیں۔",
+    },
+    ja: {
+      title: "やさしさと品格の活動｜Bustan",
+      description:
+        "やさしさ、食事の手伝い、感謝を本物の行為に。点数なし。イスラームの注記は控えめで確認済み。",
+    },
+    de: {
+      title: "Charakter und Güte | Bustan",
+      description:
+        "Güte, Hilfe beim Essen und Dank als echte Taten. Keine Punkte. Islamische Hinweise bleiben geprüft und bescheiden.",
+    },
+    fr: {
+      title: "Caractère et bonté pour enfants | Bustan",
+      description:
+        "Bonté, aide au repas et gratitude comme vrais actes. Pas de points. Les notes islamiques restent relues et modestes.",
+    },
+    hi: {
+      title: "चरित्र और दया की गतिविधियाँ | बुस्तान",
+      description:
+        "दया, भोजन में मदद और कृतज्ञता असली काम के रूप में। अंक नहीं। इस्लामी नोट जाँचे हुए और सादे रहते हैं।",
+    },
+    bn: {
+      title: "চরিত্র ও দয়ার কাজ | বুস্তান",
+      description:
+        "দয়া, খাবারে সাহায্য, কৃতজ্ঞতা সত্য কাজ হিসেবে। পয়েন্ট নেই। ইসলামি নোট পর্যালোচিত ও সংযত।",
+    },
+    tr: {
+      title: "Karakter ve nezaket etkinlikleri | Bustan",
+      description:
+        "Nezaket, yemekte yardım ve şükür gerçek işler olarak. Puan yok. İslami notlar gözden geçirilmiş ve sade kalır.",
+    },
+    es: {
+      title: "Carácter y amabilidad para niños | Bustan",
+      description:
+        "Amabilidad, ayuda en las comidas y gratitud como actos reales. Sin puntos. Las notas islámicas siguen revisadas y modestas.",
+    },
+    id: {
+      title: "Karakter dan kebaikan untuk anak | Bustan",
+      description:
+        "Kebaikan, membantu makan, dan syukur sebagai perbuatan nyata. Tanpa poin. Catatan Islam tetap ditinjau dan sederhana.",
+    },
+    ko: {
+      title: "친절과 성품 활동 | Bustan",
+      description:
+        "친절, 식사 돕기, 감사를 실제 행동으로. 점수 없음. 이슬람 안내는 검토되고 검소합니다.",
+    },
+    zh: {
+      title: "品格与善意活动 | Bustan",
+      description:
+        "把善意、帮忙吃饭、感恩做成真实行动。没有分数。伊斯兰说明经过审阅、保持克制。",
+    },
+    ru: {
+      title: "Характер и доброта | Bustan",
+      description:
+        "Доброта, помощь за столом и благодарность как настоящие поступки. Без очков. Исламские заметки скромные и проверенные.",
+    },
+  }),
 };
 
 export const AGE_COPY = {

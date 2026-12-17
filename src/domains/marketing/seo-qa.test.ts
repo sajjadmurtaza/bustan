@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { SUPPORTED_LOCALES } from "@/i18n/config";
+import { SUPPORTED_LOCALES, htmlLang } from "@/i18n/config";
 import { FAQS } from "./seo-copy";
 import {
   PUBLIC_RESTS,
@@ -28,7 +28,7 @@ describe("SEO QA gates", () => {
         titles.set(key, rest);
         const alts = alternateUrls(localePath(locale, rest));
         expect(alts.map((item) => item.hreflang).sort()).toEqual(
-          [...SUPPORTED_LOCALES].sort(),
+          [...SUPPORTED_LOCALES].map(htmlLang).sort(),
         );
         expect(alts.every((item) => item.href.startsWith("http"))).toBe(true);
         expect(new Set(alts.map((item) => item.href)).size).toBe(

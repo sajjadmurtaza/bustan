@@ -13,7 +13,7 @@ import {
   localePath,
   seoFor,
 } from "../src/domains/marketing/seo";
-import { SUPPORTED_LOCALES } from "../src/i18n/config";
+import { DEFAULT_LOCALE, SUPPORTED_LOCALES, htmlLang } from "../src/i18n/config";
 import robots from "../src/app/robots";
 import sitemap from "../src/app/sitemap";
 
@@ -35,6 +35,12 @@ for (const rest of indexableRests()) {
     const alts = alternateUrls(localePath(locale, rest));
     if (alts.length !== SUPPORTED_LOCALES.length) {
       fail(`hreflang count ${locale}/${rest}`);
+    }
+    if (alts.some((item) => item.hreflang !== htmlLang(item.locale))) {
+      fail(`hreflang tag mismatch ${locale}/${rest}`);
+    }
+    if (seo.title === seoFor(localePath(DEFAULT_LOCALE, rest), topic).title && locale !== DEFAULT_LOCALE) {
+      fail(`English title leftover ${locale}/${rest}`);
     }
   }
 }
@@ -64,6 +70,19 @@ if (
 if (!map.some((entry) => entry.url.endsWith("/en/activities/grow-a-bean"))) {
   fail("sitemap missing grow-a-bean");
 }
+const homeEn = map.find((entry) => entry.url.endsWith("/en"));
+const sitemapLangs = homeEn?.alternates?.languages ?? {};
+for (const locale of SUPPORTED_LOCALES) {
+  const tag = htmlLang(locale);
+  if (!sitemapLangs[tag]?.endsWith(`/${locale}`)) {
+    fail(`sitemap missing hreflang ${tag} for /${locale}`);
+  }
+}
+if (!sitemapLangs["x-default"]?.endsWith(`/${DEFAULT_LOCALE}`)) {
+  fail("sitemap missing x-default English home");
+}
+if (!map.some((entry) => entry.url.endsWith("/ja"))) fail("sitemap missing Japanese home");
+if (!map.some((entry) => entry.url.endsWith("/ar"))) fail("sitemap missing Arabic home");
 if (
   map.some(
     (entry) =>

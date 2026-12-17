@@ -177,7 +177,7 @@ export function alternateUrls(pathname: string): {
   const rest = restPath(pathname);
   return SUPPORTED_LOCALES.map((locale) => ({
     locale,
-    hreflang: locale,
+    hreflang: htmlLang(locale),
     href: absoluteUrl(localePath(locale, rest)),
   }));
 }
@@ -266,7 +266,7 @@ export function jsonLd(
       "@type": "WebSite",
       name: "Bustan",
       url: siteUrl(),
-      inLanguage: [...SUPPORTED_LOCALES],
+      inLanguage: SUPPORTED_LOCALES.map(htmlLang),
       description: HOME_COPY[seo.lang].description,
       publisher: { "@type": "Organization", name: "Bustan", url: siteUrl() },
     },
@@ -310,7 +310,7 @@ export function jsonLd(
       operatingSystem: "Web",
       isAccessibleForFree: true,
       offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-      inLanguage: [...SUPPORTED_LOCALES],
+      inLanguage: SUPPORTED_LOCALES.map(htmlLang),
       description: seo.description,
       url,
     });

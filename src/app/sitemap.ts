@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { SUPPORTED_LOCALES } from "@/i18n/config";
+import { DEFAULT_LOCALE, SUPPORTED_LOCALES, htmlLang } from "@/i18n/config";
 import { PUBLIC_CONTENT_DATE } from "@/domains/marketing/public-catalog";
 import { indexableRests, localePath, siteUrl } from "@/domains/marketing/seo";
 
@@ -15,10 +15,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: {
         languages: Object.fromEntries([
           ...SUPPORTED_LOCALES.map((other) => [
-            other,
+            htmlLang(other),
             `${origin}${localePath(other, rest)}`,
           ]),
-          ["x-default", `${origin}${localePath("en", rest)}`],
+          ["x-default", `${origin}${localePath(DEFAULT_LOCALE, rest)}`],
         ]),
       },
     })),

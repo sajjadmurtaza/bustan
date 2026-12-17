@@ -1,0 +1,26 @@
+# Bustan
+
+> A local-first companion for Muslim families. Short illustrated missions that send children into real-world activities — not another thing to watch.
+
+Bustan is crawlable HTML with locale-prefixed marketing URLs. Prefer the locale paths below.
+
+## Product facts
+
+- Ages ~3–8; parent-guided; Child Mode is separate from marketing
+- Completing a mission can grow a garden; missed days never reset it
+- No scores, coins, or streak shame
+- Data stays local-first in the browser for family use
+
+## Languages (14)
+
+en, ar, ur, ja, de, fr, hi, bn, tr, es, id, ko, zh, ru — URLs: `/{locale}` and `/{locale}/parents`
+
+## Primary URLs
+
+- /en
+- /en/parents
+- /en/about
+- /sitemap.xml
+- /robots.txt
+
+Replace `/en` with any supported locale. Private child/onboarding routes are noindex.

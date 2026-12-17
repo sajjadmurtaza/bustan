@@ -21,7 +21,7 @@ Bustan is localized from the first screen. Language is presentation: mission sta
 | `tr` | Turkish           | Türkçe           | LTR       |
 | `ur` | Urdu              | اردو             | RTL       |
 
-Single source of truth: `src/i18n/config.ts`. The language dropdown uses `LANGUAGE_MENU_LOCALES` (English first, then A–Z by English name).
+Single source of truth: `src/i18n/config.ts`. The language control in the public and parent headers is a labeled emerald pill with a regional flag and the native name (`LANGUAGE_MENU_LOCALES`: English first, then A–Z by English name).
 
 ## Stack
 
